@@ -93,7 +93,7 @@ Ví dụ cho MVP: `dim_month[month_key]` → `workforce_monthly[month_key]` và 
 **Giới hạn của Mart đối với dashboard:**
 - Mart có grain tháng + agency, nên **không có category và không có tháng hiệu lực**. Biểu đồ theo loại hành động và góc nhìn theo `effective_month` ở D2 chưa làm được trên Mart; cần nạp Fact sự kiện hoặc thêm Mart mới (hỏi TV3).
 - `dim_agency` có `agency_key` khác nhau theo từng tháng. Khi so sánh nhiều tháng (K02, K03, D3), nhóm và lọc theo `agency_code`, không theo `agency_key`.
-- Dòng agency Unknown (key 0) chiếm khá nhiều: tháng 04/2025 có 206.687 dòng Employment, 1.591 Accessions, 1.936 Separations. Hiển thị nhóm này riêng, không ẩn đi.
+- Dòng agency Unknown (key 0): dump `3b467c00…` không còn bản ghi Fact Unknown (0 dòng ở Employment, Accessions, Separations). Vẫn giữ chỗ hiển thị nhóm Unknown riêng nếu dữ liệu sau này phát sinh, không ẩn đi.
 
 ### 4.1.1. Tên schema và bảng đã có trong repo
 
