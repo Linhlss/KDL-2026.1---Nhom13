@@ -1,5 +1,10 @@
 # Federal Workforce Intelligence — Nhóm 13
 
+## TV5 tuần 1 — TV1 đã nghiệm thu
+
+L5-01 và L5-02 đã **DONE/PASS**, người xác nhận **TV1**, ghi nhận ngày 29/11/2026. [Nguồn xác nhận](evidence/TV5_week1/TV1_acceptance_20261129.md), [bàn giao tuần 1](reports/TV5_week1_summary.md), [biểu đồ tiến độ TV5](dashboard_tv5/README.md). L5-03 hoãn công bố; QA DB/ETL/SQL–DAX của các tuần sau giữ trạng thái riêng.
+
+
 Kho dữ liệu và Business Intelligence cho phân tích quy mô, cơ cấu và biến động nhân sự liên bang Hoa Kỳ. Môn MI4214; năm vai trò; kế hoạch 39 ngày từ ngày khởi động chưa chốt.
 
 **Hiện trạng (27/11/2026):** pipeline G2/G3 của TV3 đã có trên `main`, đi qua nhánh tích hợp của TV1 `tv1/g3-integration`. Nhánh này thay thế PR #43 và giữ nguyên commit của TV3.

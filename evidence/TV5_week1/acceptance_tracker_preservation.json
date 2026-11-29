@@ -1,0 +1,269 @@
+{
+  "before_sha256": "28ec8838659606841e24313fd9dcd904d911111098cb61b7520310bb8c875302",
+  "after_sha256": "749aabe721f6b82039760a266fecfdc827b6ee474126c64f53e62df6bead3bb5",
+  "authoring": "Artifact Tool import/edit/recalculate/render/export; transplant scoped cell values and recalculated caches into original package to preserve native features",
+  "cells_checked": 3276,
+  "input_cells_changed": 8,
+  "formula_caches_updated": 15,
+  "changes": [
+    {
+      "sheet_xml": "xl/worksheets/sheet1.xml",
+      "cell": "E6",
+      "old": "0",
+      "new": "2",
+      "kind": "formula_cache"
+    },
+    {
+      "sheet_xml": "xl/worksheets/sheet1.xml",
+      "cell": "I6",
+      "old": "0",
+      "new": "0.021739130434782608",
+      "kind": "formula_cache"
+    },
+    {
+      "sheet_xml": "xl/worksheets/sheet1.xml",
+      "cell": "J11",
+      "old": "0",
+      "new": "2",
+      "kind": "formula_cache"
+    },
+    {
+      "sheet_xml": "xl/worksheets/sheet1.xml",
+      "cell": "K11",
+      "old": "0",
+      "new": "0.09523809523809523",
+      "kind": "formula_cache"
+    },
+    {
+      "sheet_xml": "xl/worksheets/sheet1.xml",
+      "cell": "C15",
+      "old": "0",
+      "new": "2",
+      "kind": "formula_cache"
+    },
+    {
+      "sheet_xml": "xl/worksheets/sheet1.xml",
+      "cell": "D15",
+      "old": "0",
+      "new": "0.11764705882352941",
+      "kind": "formula_cache"
+    },
+    {
+      "sheet_xml": "xl/worksheets/sheet1.xml",
+      "cell": "B22",
+      "old": "15",
+      "new": "13",
+      "kind": "formula_cache"
+    },
+    {
+      "sheet_xml": "xl/worksheets/sheet2.xml",
+      "cell": "M81",
+      "old": "REVIEW",
+      "new": "DONE",
+      "kind": "input"
+    },
+    {
+      "sheet_xml": "xl/worksheets/sheet2.xml",
+      "cell": "Q81",
+      "old": "CHUA_REVIEW",
+      "new": "PASS",
+      "kind": "input"
+    },
+    {
+      "sheet_xml": "xl/worksheets/sheet2.xml",
+      "cell": "R81",
+      "old": "",
+      "new": "TV1",
+      "kind": "input"
+    },
+    {
+      "sheet_xml": "xl/worksheets/sheet2.xml",
+      "cell": "S81",
+      "old": "0",
+      "new": "1",
+      "kind": "formula_cache"
+    },
+    {
+      "sheet_xml": "xl/worksheets/sheet2.xml",
+      "cell": "V81",
+      "old": "29/11/2026: Đã bàn giao test plan Q01–Q15, matrix C01–C11 và sổ phát hiện. 100% là sản phẩm đã soạn, chờ TV1 review; không tự ký PASS.",
+      "new": "29/11/2026: TV1 xác nhận L5-01 đạt DONE/PASS. Nguồn: evidence/TV5_week1/TV1_acceptance_20261129.md.",
+      "kind": "input"
+    },
+    {
+      "sheet_xml": "xl/worksheets/sheet2.xml",
+      "cell": "M82",
+      "old": "REVIEW",
+      "new": "DONE",
+      "kind": "input"
+    },
+    {
+      "sheet_xml": "xl/worksheets/sheet2.xml",
+      "cell": "Q82",
+      "old": "CHUA_REVIEW",
+      "new": "PASS",
+      "kind": "input"
+    },
+    {
+      "sheet_xml": "xl/worksheets/sheet2.xml",
+      "cell": "R82",
+      "old": "",
+      "new": "TV1",
+      "kind": "input"
+    },
+    {
+      "sheet_xml": "xl/worksheets/sheet2.xml",
+      "cell": "S82",
+      "old": "0",
+      "new": "1",
+      "kind": "formula_cache"
+    },
+    {
+      "sheet_xml": "xl/worksheets/sheet2.xml",
+      "cell": "V82",
+      "old": "29/11/2026: Đã quét độc lập 12 Parquet, 9.181.290 dòng, 6.848 kiểm tra PASS; review 64 mục Dictionary. Codebook lịch sử còn PARTIAL; chờ TV1 nghiệm thu.",
+      "new": "29/11/2026: TV1 xác nhận L5-02 đạt DONE/PASS. Nguồn: evidence/TV5_week1/TV1_acceptance_20261129.md. Miền mã lịch sử còn PARTIAL.",
+      "kind": "input"
+    },
+    {
+      "sheet_xml": "xl/worksheets/sheet3.xml",
+      "cell": "G8",
+      "old": "0",
+      "new": "1",
+      "kind": "formula_cache"
+    },
+    {
+      "sheet_xml": "xl/worksheets/sheet3.xml",
+      "cell": "H8",
+      "old": "0",
+      "new": "0.16666666666666666",
+      "kind": "formula_cache"
+    },
+    {
+      "sheet_xml": "xl/worksheets/sheet3.xml",
+      "cell": "I8",
+      "old": "CHƯA NGHIỆM THU",
+      "new": "ĐANG TRIỂN KHAI",
+      "kind": "formula_cache"
+    },
+    {
+      "sheet_xml": "xl/worksheets/sheet3.xml",
+      "cell": "G16",
+      "old": "0",
+      "new": "1",
+      "kind": "formula_cache"
+    },
+    {
+      "sheet_xml": "xl/worksheets/sheet3.xml",
+      "cell": "H16",
+      "old": "0",
+      "new": "0.05263157894736842",
+      "kind": "formula_cache"
+    },
+    {
+      "sheet_xml": "xl/worksheets/sheet3.xml",
+      "cell": "I16",
+      "old": "CHƯA NGHIỆM THU",
+      "new": "ĐANG TRIỂN KHAI",
+      "kind": "formula_cache"
+    }
+  ],
+  "formula_texts_preserved": true,
+  "styles_preserved": true,
+  "sheet_order_preserved": true,
+  "feature_counts_preserved": true,
+  "unchanged_package_entries_preserved": true,
+  "native_feature_counts": {
+    "xl/worksheets/sheet1.xml": {
+      "mergeCells": 1,
+      "dataValidations": 0,
+      "conditionalFormatting": 2,
+      "autoFilter": 0,
+      "sheetProtection": 0,
+      "pane": 1,
+      "drawing": 0,
+      "tableParts": 0
+    },
+    "xl/worksheets/sheet2.xml": {
+      "mergeCells": 1,
+      "dataValidations": 1,
+      "conditionalFormatting": 3,
+      "autoFilter": 0,
+      "sheetProtection": 0,
+      "pane": 1,
+      "drawing": 0,
+      "tableParts": 1
+    },
+    "xl/worksheets/sheet3.xml": {
+      "mergeCells": 1,
+      "dataValidations": 0,
+      "conditionalFormatting": 1,
+      "autoFilter": 0,
+      "sheetProtection": 0,
+      "pane": 1,
+      "drawing": 0,
+      "tableParts": 1
+    },
+    "xl/worksheets/sheet4.xml": {
+      "mergeCells": 1,
+      "dataValidations": 1,
+      "conditionalFormatting": 0,
+      "autoFilter": 0,
+      "sheetProtection": 0,
+      "pane": 1,
+      "drawing": 0,
+      "tableParts": 1
+    },
+    "xl/worksheets/sheet5.xml": {
+      "mergeCells": 1,
+      "dataValidations": 1,
+      "conditionalFormatting": 0,
+      "autoFilter": 0,
+      "sheetProtection": 0,
+      "pane": 1,
+      "drawing": 0,
+      "tableParts": 1
+    },
+    "xl/worksheets/sheet6.xml": {
+      "mergeCells": 1,
+      "dataValidations": 1,
+      "conditionalFormatting": 0,
+      "autoFilter": 0,
+      "sheetProtection": 0,
+      "pane": 1,
+      "drawing": 0,
+      "tableParts": 1
+    },
+    "xl/worksheets/sheet7.xml": {
+      "mergeCells": 1,
+      "dataValidations": 1,
+      "conditionalFormatting": 0,
+      "autoFilter": 0,
+      "sheetProtection": 0,
+      "pane": 1,
+      "drawing": 0,
+      "tableParts": 1
+    },
+    "xl/worksheets/sheet8.xml": {
+      "mergeCells": 1,
+      "dataValidations": 1,
+      "conditionalFormatting": 0,
+      "autoFilter": 0,
+      "sheetProtection": 0,
+      "pane": 1,
+      "drawing": 0,
+      "tableParts": 1
+    },
+    "xl/worksheets/sheet9.xml": {
+      "mergeCells": 1,
+      "dataValidations": 0,
+      "conditionalFormatting": 0,
+      "autoFilter": 0,
+      "sheetProtection": 0,
+      "pane": 1,
+      "drawing": 0,
+      "tableParts": 0
+    }
+  },
+  "unexpected": []
+}

@@ -1,0 +1,200 @@
+{
+  "cells_checked": 2341,
+  "allowed_cells": [
+    "M81",
+    "M82",
+    "N81",
+    "N82",
+    "O81",
+    "O82",
+    "O83",
+    "P81",
+    "P82",
+    "P83",
+    "U81",
+    "U82",
+    "U83",
+    "V81",
+    "V82",
+    "V83"
+  ],
+  "changes": [
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M82",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M81",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N81",
+      "before": [
+        "value",
+        0.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U83",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        "2026-11-29T00:00:00.000Z"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V82",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 20/11. Đối chiếu TV1 (evidence/TV1_week2) không thay review này. Issue #35."
+      ],
+      "after": [
+        "value",
+        "29/11/2026: Đã quét độc lập 12 Parquet, 9.181.290 dòng, 6.848 kiểm tra PASS; review 64 mục Dictionary. Codebook lịch sử còn PARTIAL; chờ TV1 nghiệm thu."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U81",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        "2026-11-29T00:00:00.000Z"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U82",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        "2026-11-29T00:00:00.000Z"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V81",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 19/11. Issue #34."
+      ],
+      "after": [
+        "value",
+        "29/11/2026: Đã bàn giao test plan Q01–Q15, matrix C01–C11 và sổ phát hiện. 100% là sản phẩm đã soạn, chờ TV1 review; không tự ký PASS."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N82",
+      "before": [
+        "value",
+        0.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O81",
+      "before": null,
+      "after": [
+        "value",
+        "tests/test_plan.md; reports/11_criteria_readiness.md; reports/qa_issue_log.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P82",
+      "before": null,
+      "after": [
+        "value",
+        "evidence/TV5_week1/run_20261129_week1_audit/summary.json; reports/qa_dictionary_semantics_review.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P83",
+      "before": null,
+      "after": [
+        "value",
+        "tests/publication_precheck.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O82",
+      "before": null,
+      "after": [
+        "value",
+        "reports/qa_tv2_profiling_review.md; reports/03_inventory_crosscheck.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V83",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 21/11, sau khi TV4 có link. Issue #36."
+      ],
+      "after": [
+        "value",
+        "HOÃN THEO NGƯỜI DÙNG 29/11/2026: bỏ qua public lúc này, chỉ công bố khi hoàn tất toàn bộ. Không là blocker tuần 1. TODO là trạng thái lưu trong template, không phải task còn phải làm ngay; xem reports/qa_powerbi_publish.md."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O83",
+      "before": null,
+      "after": [
+        "value",
+        "reports/qa_powerbi_publish.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P81",
+      "before": null,
+      "after": [
+        "value",
+        "tests/test_cases_q01_q15.csv; reports/qa_acceptance_matrix.csv; evidence/TV5_week1/package_verification.txt"
+      ]
+    }
+  ],
+  "unexpected": [],
+  "sheet_order_preserved": true,
+  "feature_counts_preserved": true
+}

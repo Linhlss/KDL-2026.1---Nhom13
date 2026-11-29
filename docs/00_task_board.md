@@ -1,5 +1,11 @@
 # Bảng công việc và bàn giao G2 G3
 
+## TV5 tuần 1 — cập nhật 29/11/2026
+
+L5-01/L5-02 đã được **TV1 nghiệm thu DONE/PASS ngày 29/11/2026**: [bàn giao tuần 1](../reports/TV5_week1_summary.md), [test plan Q01–Q15](../tests/test_plan.md), [ma trận C01–C11](../reports/11_criteria_readiness.md), [audit 12 file](../reports/qa_tv2_profiling_review.md). Đã quét 9.181.290 dòng; 6.848 phép đối chiếu PASS, 0 FAIL; raw không đổi. [Xác nhận trực tiếp của TV1](../evidence/TV5_week1/TV1_acceptance_20261129.md).
+
+**Theo quyết định trực tiếp của người dùng 29/11/2026, công bố công khai của TV4/L5-03 được hoãn đến khi hoàn tất toàn bộ sản phẩm.** Không coi quyền tenant hay URL public là blocker tuần 1. [Ghi nhận phạm vi](../reports/qa_powerbi_publish.md) và [checklist cuối dự án](../tests/publication_precheck.md) giữ nguyên yêu cầu kiểm anonymous/model/export lúc công bố; không tự ghi PASS. Các dòng lịch cũ bên dưới được giữ để truy vết, riêng trạng thái L5-01…03 đã cập nhật.
+
 ## Tuần 3 của TV3
 
 Nhánh `tv3/g3-full-pipeline` kế thừa PR G2 #43 chưa merge. [Báo cáo G3](../reports/TV3_week3_summary.md) và [runbook](TV3_week3_runbook.md) ghi actual và dependency, không tự chốt G3/DONE thay reviewer. ID dưới đây theo phân công V3; chưa gán số issue GitHub tuần 3 khi chưa có.
@@ -40,7 +46,7 @@ ID tracker là chuẩn. [Bảng đối chiếu ID](00_task_id_crosswalk.csv) gi�
 | L3-03 | TV3 | 20/11 | REVIEW | TV4 / TV5 | [06_architecture_components.drawio](../diagrams/06_architecture_components.drawio); chờ TV4 tự kết nối | [#23](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/23) |
 | L3-04 | TV3 | khi có ERD v0 | REVIEW | TV5 | [Biên bản ERD đã cập nhật G2](TV3_week1_erd_review.md); TV5 kiểm lineage và ngoại lệ miền mã độc lập | [#24](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/24) |
 | L4-01 | TV4 | 19/11 | TODO | TV5 | `docs/10_publish_feasibility.md`, `evidence/TV4_week1/` (sẽ tạo) | [#12](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/12) |
-| L5-01 | TV5 | 19/11 | TODO | TV1 | `tests/test_plan.md`, `reports/qa_issue_log.csv` (sẽ tạo) | [#34](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/34) |
+| L5-01 | TV5 | 19/11 (lịch cũ) | DONE/PASS — TV1 xác nhận 29/11 | TV1 | [Test plan](../tests/test_plan.md), [matrix](../reports/11_criteria_readiness.md), [sổ phát hiện](../reports/qa_issue_log.csv); [xác nhận TV1](../evidence/TV5_week1/TV1_acceptance_20261129.md) | [#34](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/34) |
 
 ## Issue tuần 2 — đường tới G2 (tạo 18/11/2026)
 
@@ -62,8 +68,8 @@ Hạn theo T0 = 18/11/2026. Thứ tự và phụ thuộc: [Việc tiếp theo c�
 | L4-02 | TV4 | 20/11 | TODO | [#31](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/31) |
 | L4-03/L4-04 | TV4 | 21/11 | TODO | [#32](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/32) |
 | L4-05/L4-06 | TV4 | 25/11 | TODO | [#33](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/33) |
-| L5-02 | TV5 | 20/11 | TODO | [#35](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/35) |
-| L5-03 | TV5 | 21/11 | TODO | [#36](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/36) |
+| L5-02 | TV5 | 20/11 (lịch cũ) | DONE/PASS — [audit nguồn độc lập](../reports/qa_tv2_profiling_review.md), [TV1 xác nhận 29/11](../evidence/TV5_week1/TV1_acceptance_20261129.md) | [#35](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/35) |
+| L5-03 | TV5 | Cuối dự án theo người dùng 29/11 | DEFERRED_BY_USER — [ghi nhận](../reports/qa_powerbi_publish.md); không chặn tuần 1 | [#36](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/36) |
 | L5-04 | TV5 | 21/11 | TODO | [#37](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/37) |
 | L5-05 | TV5 | 21–23/11 | TODO | [#38](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/38) |
 | L5-06 | TV5 | 25/11 | TODO | [#39](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/39) |
