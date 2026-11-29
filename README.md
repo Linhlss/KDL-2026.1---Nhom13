@@ -1,5 +1,10 @@
 # Federal Workforce Intelligence — Nhóm 13
 
+## Chốt review TV5 — 29/11/2026
+
+[Kết luận từng việc và issue](reports/TV5_status_review_20261129.md): L5-01/L5-02 đã nghiệm thu; L5-04/L5-05 đang làm tiếp sau kiểm prototype/ERD. Hồ sơ kiểm tuần 1 TV2/TV3 có 8/9 task đạt; L2-02 thiếu bản lưu Duty Stations. Tracker đã đồng bộ toàn nhóm, không tính kết quả này thành nghiệm thu full pipeline/SQL–DAX/public.
+
+
 ## TV5 tuần 1 — TV1 đã nghiệm thu
 
 L5-01 và L5-02 đã **DONE/PASS**, người xác nhận **TV1**, ghi nhận ngày 29/11/2026. [Nguồn xác nhận](evidence/TV5_week1/TV1_acceptance_20261129.md), [bàn giao tuần 1](reports/TV5_week1_summary.md), [biểu đồ tiến độ TV5](dashboard_tv5/README.md). L5-03 hoãn công bố; QA DB/ETL/SQL–DAX của các tuần sau giữ trạng thái riêng.

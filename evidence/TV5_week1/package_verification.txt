@@ -1,5 +1,5 @@
 TV5 WEEK-1 PACKAGE VERIFICATION
-2026-11-29T18:40:39.976225+07:00
+2026-11-29T20:05:10.924533+07:00
 PASS Non-empty required file: tests/test_plan.md
 PASS Non-empty required file: tests/test_cases_q01_q15.csv
 PASS Non-empty required file: reports/11_criteria_readiness.md
@@ -71,9 +71,10 @@ PASS Dashboard source hash matches current tracker
 PASS TV1 confirmation covers exactly two week-1 tasks
 PASS Confirmed tasks are DONE/PASS with TV1 and matching computed acceptance
 PASS Acceptance update preserves unrelated cells, native formulas, styles and features
-PASS Acceptance preservation report matches the delivered workbook
+PASS Final authorized tracker sync matches the delivered workbook hash
+PASS Final Google Sheets sync preserves unrelated values, existing formulas and native workbook features
 PASS Dashboard records publication as deferred, not a blocker
-PASS Week 2–3 tasks remain untouched and unexecuted
+PASS Partial prototype/ERD reviews do not falsely accept full week-2/3 work
 PASS Local handoff link resolves: tests/test_plan.md -> ../evidence/TV5_week1/TV1_acceptance_20261129.md
 PASS Local handoff link resolves: tests/test_plan.md -> test_cases_q01_q15.csv
 PASS Local handoff link resolves: tests/test_plan.md -> ../reports/qa_issue_log.csv
@@ -107,7 +108,13 @@ PASS Local handoff link resolves: reports/TV5_week1_summary.md -> qa_dictionary_
 PASS Local handoff link resolves: reports/TV5_week1_summary.md -> qa_powerbi_publish.md
 PASS Local handoff link resolves: reports/TV5_week1_summary.md -> ../tests/publication_precheck.md
 PASS Local handoff link resolves: reports/TV5_week1_summary.md -> ../evidence/TV5_week1/README.md
+PASS Local handoff link resolves: reports/TV5_week1_summary.md -> TV5_status_review_20261129.md
 PASS Local handoff link resolves: evidence/TV5_week1/README.md -> TV1_acceptance_20261129.md
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> ../../reports/TV5_upstream_week1_review.md
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> upstream_review_20261129/results.json
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> upstream_review_20261129/source_replay/summary.json
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> upstream_review_20261129/database_replay.json
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> upstream_review_20261129/tracker_preservation.json
 PASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/command_output.txt
 PASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/summary.json
 PASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/inventory_crosscheck.csv
@@ -124,5 +131,8 @@ PASS Local handoff link resolves: evidence/TV5_week1/README.md -> requirements-q
 PASS Local handoff link resolves: evidence/TV5_week1/README.md -> ../../tests/test_plan.md
 PASS Local handoff link resolves: evidence/TV5_week1/README.md -> ../../reports/qa_powerbi_publish.md
 PASS Local handoff link resolves: evidence/TV5_week1/README.md -> ../../reports/TV5_week1_technical_review.md
-TOTAL 124; PASS 124; FAIL 0
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> ../../reports/TV5_status_review_20261129.md
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> final_review_20261129/decision.json
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> final_review_20261129/tracker_sync.json
+TOTAL 134; PASS 134; FAIL 0
 This validates retained evidence and handoff coverage, not formal human acceptance.

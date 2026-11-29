@@ -1,0 +1,8 @@
+      table_name       | raw_text_columns 
+-----------------------+------------------
+ prototype_accessions  |               68
+ prototype_employment  |               64
+ prototype_separations |               69
+(3 rows)
+
+

@@ -64,6 +64,10 @@ def main():
         task['effectiveStatus']='DEFERRED' if task['id']=='L5-03' else task['status']
         task['technicalVerified'] = review['task_results'].get(task['id']) == 'PASS_TECHNICAL_REVIEW'
         task['technicalReviewSource'] = 'technical-review' if task['technicalVerified'] else None
+        if task['id'] in ('L5-04','L5-05') and task['status']=='DOING':
+            task['readiness']='Đã kiểm một phần · chưa nghiệm thu'
+            task['finding']='Đã kiểm prototype/ERD tuần 1: 32 kiểm PostgreSQL và đối chiếu khóa mẫu. Chưa nghiệm thu pipeline G2 đầy đủ hoặc audit từng quan hệ.'
+            task['nextAction']='Tiếp tục #37 kiểm đủ tháng 04 qua Staging/ODS/Fact/Mart; #38 audit từng quan hệ. Không dùng kết quả mẫu làm PASS toàn pipeline.'
         if task['technicalVerified']:
             if acceptance and task['id'] in acceptance['tasks']:
                 if not task['acceptedComputed'] or task['confirmer']!='TV1':
@@ -82,7 +86,7 @@ def main():
         week['done']=sum(t['acceptedComputed'] for t in tasks)
         week['acceptedPercent']=100*week['done']/len(tasks)
     data['method']['technical'] = 'Đã kiểm chứng kỹ thuật: có review tách biệt và bằng chứng tái lập. Tỷ lệ tuần tính trên số task hiện làm, loại task hoãn; luôn hiển thị số task hoãn và tỷ lệ trên kế hoạch gốc. Nghiệm thu tracker vẫn tách riêng.'
-    data['method']['limitation'] = 'Review kỹ thuật tuần 1 xác nhận L5-01/L5-02. Các kết quả DB/ETL/SQL-DAX tuần sau và nghiệm thu chính thức không được suy ra từ audit nguồn.'
+    data['method']['limitation'] = 'L5-01/L5-02 đã nghiệm thu. L5-04/L5-05 có kiểm prototype/ERD và đang làm tiếp; chưa nghiệm thu full G2/G3, business FK, SQL-DAX, benchmark hoặc public.'
     data['filesAuditScope'] = 'Đối chiếu hồ sơ cục bộ và tái chạy audit nguồn trong workspace tách biệt; không coi hồ sơ chưa commit là đã bàn giao trên GitHub.'
     sources=[s for s in data['sources'] if s['id'] not in ('technical-review','formal-acceptance')]
     sources.insert(0,dict(id='technical-review',title='Review kỹ thuật tuần 1 · PASS',path=REPORT_PATH,meaning='Codex tái kiểm 12 điều kiện và 6.848 phép đo; L5-01/L5-02 đạt phạm vi tuần 1.'))

@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-11-29T19:38:48.838324+07:00",
+  "source_hashes_match": true,
+  "task_counts": {
+    "total": 9,
+    "passed": 8,
+    "failed": 1
+  },
+  "ui_checks": {
+    "tv2_filter": "5 tasks, 4 pass",
+    "tv3_filter": "4 tasks, 4 pass",
+    "all_filter": "9 tasks, 8 pass",
+    "failure_dialog": "L2-02 FAIL and TV2 action visible",
+    "evidence_report": "8/9 QA report opens",
+    "csv_download": "9 task rows; 8 PASS and L2-02 FAIL"
+  },
+  "original_tv5_accepted_tasks": [
+    "L5-01",
+    "L5-02"
+  ],
+  "publication_deferred": true
+}

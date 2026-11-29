@@ -17,3 +17,26 @@ table{font-size:14px}th{font-size:12px}.task-title{min-width:180px}.finding-cell
 @media(max-width:760px){.week-original{grid-column:1 / span 2;line-height:1.6}.week-value small{max-width:108px}.section-heading:has(.metric-control){align-items:flex-start}.metric-control{gap:3px}.metric-control button{font-size:12px;padding:8px}.qa-complete button{margin-left:0}}
 
 .done-pill{background:#e9f5ef;color:#226c54}
+/* Independent TV5 review of the other members' week-1 deliverables. */
+.upstream-section { margin: 2rem 0; }
+.upstream-summary { display: grid; grid-template-columns: 180px 150px 1fr; gap: 1.5rem; align-items: center; padding: 1.5rem; margin-bottom: 1rem; background: #edf3ff; border: 1px solid #cfdcf5; border-radius: 12px; }
+.upstream-summary strong { display: block; color: #17376e; font-size: 2rem; line-height: 1.2; }
+.upstream-summary span, .upstream-summary p { font-size: 1rem; color: #344861; }
+.upstream-summary p { margin: 0; line-height: 1.6; }
+.upstream-issue { display: flex; gap: 1.5rem; align-items: center; justify-content: space-between; margin: 1rem 0; padding: 1.2rem 1.5rem; background: #fff5e7; border: 1px solid #e9c993; border-radius: 10px; }
+.upstream-issue strong { color: #724400; font-size: 1rem; }
+.upstream-issue p { margin: .4rem 0 0; color: #5f4b2a; font-size: 1rem; line-height: 1.55; }
+.upstream-issue button { flex: 0 0 auto; }
+.upstream-table { min-width: 960px; }
+.upstream-table td { vertical-align: top; font-size: 1rem; line-height: 1.55; white-space: normal; }
+.upstream-table td:first-child { width: 22%; min-width: 190px; }
+.upstream-table td:nth-child(2) { width: 16%; min-width: 145px; }
+.upstream-table td:nth-child(3) { width: 33%; }
+.upstream-table td:nth-child(4) { width: 25%; }
+.upstream-formal { display: block; margin-top: .6rem; color: #53637a; font-size: .875rem; line-height: 1.5; }
+.qa-fail-pill { background: #fbe9e6; color: #922c20; }
+@media(max-width: 800px) {
+  .upstream-summary { grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .upstream-summary p { grid-column: 1/-1; }
+  .upstream-issue { flex-direction: column; align-items: flex-start; gap: .6rem; }
+}

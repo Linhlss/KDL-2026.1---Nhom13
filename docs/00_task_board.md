@@ -1,10 +1,23 @@
 # Bảng công việc và bàn giao G2 G3
 
+## Đồng bộ cuối 29/11/2026
+
+[Review TV5 và chốt issue](../reports/TV5_status_review_20261129.md): L5-01/L5-02 DONE/PASS; L5-04/L5-05 DOING vì mới kiểm prototype/ERD; L5-03 hoãn. Qua hồ sơ TV5, tám đầu việc tuần 1 TV2/TV3 được chốt; L2-02 thiếu bản lưu Duty Stations giữ FAIL. Tracker Google Sheets và workbook đã đồng bộ đủ 92 task: 15 DONE, 26 REVIEW, 15 DOING, 36 TODO. Các đoạn có ngày cũ dưới đây là lịch sử; trạng thái hiện tại theo tracker và mục này.
+
+Pipeline G2/G3 đã vào main qua #49; PR #60 (category/K10/benchmark bổ sung) và #48 (Power BI tuần 3) vẫn chờ merge/review. TV4 đã có bằng chứng Windows; không còn chờ ERD/inventory lần đầu. QA full G2/G3 và SQL–DAX độc lập chưa được nghiệm thu.
+
+
 ## TV5 tuần 1 — cập nhật 29/11/2026
 
 L5-01/L5-02 đã được **TV1 nghiệm thu DONE/PASS ngày 29/11/2026**: [bàn giao tuần 1](../reports/TV5_week1_summary.md), [test plan Q01–Q15](../tests/test_plan.md), [ma trận C01–C11](../reports/11_criteria_readiness.md), [audit 12 file](../reports/qa_tv2_profiling_review.md). Đã quét 9.181.290 dòng; 6.848 phép đối chiếu PASS, 0 FAIL; raw không đổi. [Xác nhận trực tiếp của TV1](../evidence/TV5_week1/TV1_acceptance_20261129.md).
 
 **Theo quyết định trực tiếp của người dùng 29/11/2026, công bố công khai của TV4/L5-03 được hoãn đến khi hoàn tất toàn bộ sản phẩm.** Không coi quyền tenant hay URL public là blocker tuần 1. [Ghi nhận phạm vi](../reports/qa_powerbi_publish.md) và [checklist cuối dự án](../tests/publication_precheck.md) giữ nguyên yêu cầu kiểm anonymous/model/export lúc công bố; không tự ghi PASS. Các dòng lịch cũ bên dưới được giữ để truy vết, riêng trạng thái L5-01…03 đã cập nhật.
+
+## TV5 kiểm tuần 1 TV2/TV3 — 29/11/2026
+
+Đã kiểm đủ **9 đầu việc: 8 ĐẠT QA, L2-02 CHƯA ĐẠT**. [Báo cáo từng task](../reports/TV5_upstream_week1_review.md) và [CSV](../reports/TV5_upstream_week1_review.csv) ghi tiêu chuẩn, actual, bằng chứng, giới hạn và người xử lý. Kết quả ở cột Q tracker; tám task đạt đã chốt DONE theo yêu cầu TV1. Cột N tự báo và cột J phân công được giữ nguyên. L2-04/L3-04 là review phối hợp theo kế hoạch thực thi.
+
+**TV2 bổ sung L2-02:** bản lưu Duty Stations kèm URL/ngày lấy/SHA-256/phạm vi. **L3-03 đã có bằng chứng Windows TV4** trong hồ sơ MVP tuần 2. **L3-04 không còn BLOCKED vì thiếu ERD**; gói TV2 đã có và các số đo mẫu đã tái kiểm. Không dùng kết quả này để nghiệm thu SQL–DAX, business FK hoặc full pipeline tuần 2–3.
 
 ## Tuần 3 của TV3
 
@@ -30,23 +43,23 @@ ID tracker là chuẩn. [Bảng đối chiếu ID](00_task_id_crosswalk.csv) gi�
 | Task | Owner | Hạn | Trạng thái | Reviewer | Sản phẩm / việc tiếp theo | Issue |
 |---|---|---|---|---|---|---|
 | L1-01 | TV1 | Ngày 1 | REVIEW | TV4 | [00_scope_decisions.md](../docs/00_scope_decisions.md)<br>[00_task_board.md](../docs/00_task_board.md) | [#1](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/1) |
-| L1-02 | TV1 | Ngày 3 | REVIEW | TV2 / TV3 | [R01_confirmation.md](../evidence/TV1_week1/R01_confirmation.md) | [#2](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/2) |
-| L1-03 | TV1 | Ngày 3 | **DONE — PASS (đối chiếu workbook 20252)** | TV5 (Minh Châu) | [Yêu cầu môn học](00_course_requirements.md), [ghi nhận review](../evidence/TV5_week1/L1-03_review.md); việc hành chính còn theo dõi #1, #2 | [#3](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/3) |
-| L1-04 | TV1 | Ngày 6 | REVIEW | TV2 | [01_business_scope.md](../docs/01_business_scope.md) | [#4](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/4) |
-| L1-05 | TV1 | Ngày 7 | REVIEW | TV2 | [01_business_process.drawio](../diagrams/01_business_process.drawio)<br>[01_business_tree.drawio](../diagrams/01_business_tree.drawio) | [#5](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/5) |
-| L1-06 | TV1 | Ngày 7 | REVIEW | TV2 | [01_touchpoint_mapping.csv](../docs/01_touchpoint_mapping.csv)<br>[02_kpi_dictionary.csv](../docs/02_kpi_dictionary.csv) | [#6](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/6) |
-| L2-01 | TV2 | 19/11 | REVIEW | TV5 | [Inventory CSV](03_source_inventory.csv) có SHA-256/schema_hash/source_url và [manifest](../data/manifest/sha256.txt); TV3 kiểm lại ba file MVP, chín file còn lại theo bằng chứng TV2 | [#7](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/7) |
-| L2-02 | TV2 | 20/11 | REVIEW · miền mã PARTIAL | TV5 | [Nguồn reference và phạm vi](../data/reference/README.md)<br>[Reference manifest](../data/reference/reference_manifest.csv) | [#8](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/8) |
-| L2-03 | TV2 | 20/11 | REVIEW | TV5 | [Dictionary CSV](03_data_dictionary.csv); giới hạn codebook theo gói reference | [#9](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/9) |
-| L2-04 | TV2 | 21/11 | REVIEW | TV3 / TV5 | [ERD nguồn](../diagrams/04_relational_source_erd.drawio), [audit và mapping](04_source_model_handoff.md) | [#10](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/10) |
-| L2-05 | TV2 | 25/11 | REVIEW | TV5 | [Taxonomy](03_taxonomy.md)<br>[Source flow](../diagrams/03_opm_source_flow.drawio) | [#11](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/11) |
+| L1-02 | TV1 | Ngày 3 | DONE | TV2 / TV3 | [R01_confirmation.md](../evidence/TV1_week1/R01_confirmation.md) | [#2](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/2) |
+| L1-03 | TV1 | Ngày 3 | DONE | TV5 (Minh Châu) | [Yêu cầu môn học](00_course_requirements.md), [ghi nhận review](../evidence/TV5_week1/L1-03_review.md); việc hành chính còn theo dõi #1, #2 | [#3](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/3) |
+| L1-04 | TV1 | Ngày 6 | DONE | TV2 | [01_business_scope.md](../docs/01_business_scope.md) | [#4](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/4) |
+| L1-05 | TV1 | Ngày 7 | DONE | TV2 | [01_business_process.drawio](../diagrams/01_business_process.drawio)<br>[01_business_tree.drawio](../diagrams/01_business_tree.drawio) | [#5](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/5) |
+| L1-06 | TV1 | Ngày 7 | DONE | TV2 | [01_touchpoint_mapping.csv](../docs/01_touchpoint_mapping.csv)<br>[02_kpi_dictionary.csv](../docs/02_kpi_dictionary.csv) | [#6](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/6) |
+| L2-01 | TV2 | 19/11 | DONE | TV5 | [Inventory CSV](03_source_inventory.csv) có SHA-256/schema_hash/source_url và [manifest](../data/manifest/sha256.txt); TV3 kiểm lại ba file MVP, chín file còn lại theo bằng chứng TV2  [QA 29/11](../reports/TV5_upstream_week1_review.md)  [Chốt nghiệm thu 29/11](../reports/TV5_status_review_20261129.md) | [#7](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/7) |
+| L2-02 | TV2 | 20/11 | DOING | TV5 | [Nguồn reference và phạm vi](../data/reference/README.md)<br>[Reference manifest](../data/reference/reference_manifest.csv)  [QA 29/11](../reports/TV5_upstream_week1_review.md) | [#8](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/8) |
+| L2-03 | TV2 | 20/11 | DONE | TV5 | [Dictionary CSV](03_data_dictionary.csv); giới hạn codebook theo gói reference  [QA 29/11](../reports/TV5_upstream_week1_review.md)  [Chốt nghiệm thu 29/11](../reports/TV5_status_review_20261129.md) | [#9](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/9) |
+| L2-04 | TV2 | 21/11 | DONE | TV3 / TV5 | [ERD nguồn](../diagrams/04_relational_source_erd.drawio), [audit và mapping](04_source_model_handoff.md)  [QA 29/11](../reports/TV5_upstream_week1_review.md)  [Chốt nghiệm thu 29/11](../reports/TV5_status_review_20261129.md) | [#10](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/10) |
+| L2-05 | TV2 | 25/11 | DONE | TV5 | [Taxonomy](03_taxonomy.md)<br>[Source flow](../diagrams/03_opm_source_flow.drawio)  [QA 29/11](../reports/TV5_upstream_week1_review.md)  [Chốt nghiệm thu 29/11](../reports/TV5_status_review_20261129.md) | [#11](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/11) |
 | L2-profiling | TV2 | — | REVIEW | TV5 (L5-02) | [data_quality.md](../evidence/TV2_week1/TV2_Data_Quality_Phan_Tich_V1/data_quality.md) — PR #13; TV1 đo lại khớp 12 file, 9.181.290 dòng, `count`=1, 593 event lệch tháng | [#13](https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/13) |
-| L3-01 | TV3 | 19/11 | REVIEW | TV5 | [06_environment_setup.md](06_environment_setup.md), [01_create_schemas.sql](../sql/01_create_schemas.sql) | [#21](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/21) |
-| L3-02 | TV3 | 20/11 | REVIEW | TV5 | [Prototype tuần 1](../reports/TV3_week1_prototype_results.md); đã bổ sung Separations 24.088, [bằng chứng tuần 2](../evidence/TV3_week2/03_separations_prototype.txt). Pipeline G2 nạp đủ ba file tháng 04 | [#22](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/22) |
-| L3-03 | TV3 | 20/11 | REVIEW | TV4 / TV5 | [06_architecture_components.drawio](../diagrams/06_architecture_components.drawio); chờ TV4 tự kết nối | [#23](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/23) |
-| L3-04 | TV3 | khi có ERD v0 | REVIEW | TV5 | [Biên bản ERD đã cập nhật G2](TV3_week1_erd_review.md); TV5 kiểm lineage và ngoại lệ miền mã độc lập | [#24](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/24) |
-| L4-01 | TV4 | 19/11 | TODO | TV5 | `docs/10_publish_feasibility.md`, `evidence/TV4_week1/` (sẽ tạo) | [#12](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/12) |
-| L5-01 | TV5 | 19/11 (lịch cũ) | DONE/PASS — TV1 xác nhận 29/11 | TV1 | [Test plan](../tests/test_plan.md), [matrix](../reports/11_criteria_readiness.md), [sổ phát hiện](../reports/qa_issue_log.csv); [xác nhận TV1](../evidence/TV5_week1/TV1_acceptance_20261129.md) | [#34](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/34) |
+| L3-01 | TV3 | 19/11 | DONE | TV5 | [06_environment_setup.md](06_environment_setup.md), [01_create_schemas.sql](../sql/01_create_schemas.sql)  [QA 29/11](../reports/TV5_upstream_week1_review.md)  [Chốt nghiệm thu 29/11](../reports/TV5_status_review_20261129.md) | [#21](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/21) |
+| L3-02 | TV3 | 20/11 | DONE | TV5 | [Prototype tuần 1](../reports/TV3_week1_prototype_results.md); đã bổ sung Separations 24.088, [bằng chứng tuần 2](../evidence/TV3_week2/03_separations_prototype.txt). Pipeline G2 nạp đủ ba file tháng 04  [QA 29/11](../reports/TV5_upstream_week1_review.md)  [Chốt nghiệm thu 29/11](../reports/TV5_status_review_20261129.md) | [#22](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/22) |
+| L3-03 | TV3 | 20/11 | DONE | TV4 / TV5 | [06_architecture_components.drawio](../diagrams/06_architecture_components.drawio); [TV4 đã có bằng chứng Windows](11_mvp_k01_result.md)  [QA 29/11](../reports/TV5_upstream_week1_review.md)  [Chốt nghiệm thu 29/11](../reports/TV5_status_review_20261129.md) | [#23](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/23) |
+| L3-04 | TV3 | khi có ERD v0 | DONE | TV5 | [Biên bản ERD đã cập nhật G2](TV3_week1_erd_review.md); TV5 kiểm lineage và ngoại lệ miền mã độc lập  [QA 29/11](../reports/TV5_upstream_week1_review.md)  [Chốt nghiệm thu 29/11](../reports/TV5_status_review_20261129.md) | [#24](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/24) |
+| L4-01 | TV4 | 19/11 | REVIEW | TV5 | `docs/10_publish_feasibility.md`, `evidence/TV4_week1/` (sẽ tạo) | [#12](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/12) |
+| L5-01 | TV5 | 19/11 (lịch cũ) | DONE | TV1 | [Test plan](../tests/test_plan.md), [matrix](../reports/11_criteria_readiness.md), [sổ phát hiện](../reports/qa_issue_log.csv); [xác nhận TV1](../evidence/TV5_week1/TV1_acceptance_20261129.md)  [Chốt nghiệm thu 29/11](../reports/TV5_status_review_20261129.md) | [#34](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/34) |
 
 ## Issue tuần 2 — đường tới G2 (tạo 18/11/2026)
 

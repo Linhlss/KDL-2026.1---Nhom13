@@ -26,7 +26,7 @@
     const query = normalize($('#search').value.trim());
     const tasks = data.tasks.filter(t => (!selectedWeek || t.week === selectedWeek) && (!query || normalize(`${t.id} ${t.title} ${t.description} ${t.finding}`).includes(query)));
     $('#task-count').textContent = `${tasks.length} / 9 nhiệm vụ`;
-    $('#task-rows').innerHTML = tasks.map(t => `<tr><td><button class="task-title" data-task="${t.id}">${esc(t.title)}<small>${t.id} · ${esc(t.criterion)}</small></button></td><td>Tuần ${t.week}</td><td><span class="pill ${t.effectiveStatus === "DEFERRED" ? "deferred-pill" : t.status === "DONE" ? "done-pill" : t.status === "REVIEW" ? "review-pill" : "todo-pill"}">${esc(t.effectiveStatus === "DEFERRED" ? "HOÃN" : t.status)}</span></td><td><div class="task-progress"><span class="tiny-track"><i style="width:${Math.max(0,Math.min(100,t.selfProgress))}%"></i></span>${percent(t.selfProgress)}</div></td><td class="accepted-value">${t.acceptedComputed ? 'PASS · '+esc(t.confirmer) : t.effectiveStatus === 'DEFERRED' ? 'Hoãn' : 'Chưa nghiệm thu'}</td><td class="finding-cell"><span>${esc(t.readiness)}</span><br>${t.acceptedComputed ? 'TV1 xác nhận 29/11/2026' : t.handoffComplete ? "Đã có hồ sơ QA tuần 1" : t.effectiveStatus === "DEFERRED" ? "Không chặn tuần 1" : "Chưa có kết quả QA TV5"}</td><td><button class="chevron-button" data-task="${t.id}" aria-label="Xem chi tiết ${t.id}">⋯</button></td></tr>`).join('');
+    $('#task-rows').innerHTML = tasks.map(t => `<tr><td><button class="task-title" data-task="${t.id}">${esc(t.title)}<small>${t.id} · ${esc(t.criterion)}</small></button></td><td>Tuần ${t.week}</td><td><span class="pill ${t.effectiveStatus === "DEFERRED" ? "deferred-pill" : t.status === "DONE" ? "done-pill" : t.status === "REVIEW" ? "review-pill" : "todo-pill"}">${esc(t.effectiveStatus === "DEFERRED" ? "HOÃN" : t.status)}</span></td><td><div class="task-progress"><span class="tiny-track"><i style="width:${Math.max(0,Math.min(100,t.selfProgress))}%"></i></span>${percent(t.selfProgress)}</div></td><td class="accepted-value">${t.acceptedComputed ? 'PASS · '+esc(t.confirmer) : t.effectiveStatus === 'DEFERRED' ? 'Hoãn' : 'Chưa nghiệm thu'}</td><td class="finding-cell"><span>${esc(t.readiness)}</span><br>${t.acceptedComputed ? 'TV1 xác nhận 29/11/2026' : t.status === "DOING" ? "Đã kiểm một phần; chưa nghiệm thu" : t.handoffComplete ? "Đã có hồ sơ QA tuần 1" : t.effectiveStatus === "DEFERRED" ? "Không chặn tuần 1" : "Chưa có kết quả QA TV5"}</td><td><button class="chevron-button" data-task="${t.id}" aria-label="Xem chi tiết ${t.id}">⋯</button></td></tr>`).join('');
     $('#empty-state').hidden = tasks.length !== 0;
     $$('[data-week]').forEach(b => {const selected = Number(b.dataset.week) === selectedWeek;b.classList.toggle('selected', selected);b.setAttribute('aria-pressed', String(selected));});
   }
@@ -70,8 +70,36 @@
     $('#toast').textContent = 'Đã tạo báo cáo CSV gồm 9 nhiệm vụ và căn cứ đối chiếu.';$('#toast').hidden=false;setTimeout(()=>$('#toast').hidden=true,4000);
   }
 
+  let upstreamOwner = 'all';
+  function renderUpstream() {
+    const review = data.upstreamReview;
+    if (!review) return;
+    const tasks = review.tasks.filter(t => upstreamOwner === 'all' || t.owner === upstreamOwner);
+    $('#upstream-pass').textContent = `${review.passed} / ${review.total}`;
+    $('#upstream-fail').textContent = review.failed;
+    $('#upstream-count').textContent = `${tasks.length} đầu việc · ${tasks.filter(t=>t.result==='PASS').length} đạt QA`;
+    $('#upstream-rows').innerHTML = tasks.map(t => `<tr><td><button class="task-title" data-upstream-task="${t.id}">${esc(t.title)}<small>${t.id} · ${t.owner} thực hiện</small></button></td><td><span class="pill ${t.result==='PASS'?'done-pill':'qa-fail-pill'}">${t.result==='PASS'?'ĐẠT QA':'CHƯA ĐẠT'}</span><small class="upstream-formal">${esc(t.formalStatus)}</small></td><td>${esc(t.finding)}</td><td>${esc(t.nextAction)}</td><td><button class="chevron-button" data-upstream-task="${t.id}" aria-label="Xem bằng chứng ${t.id}">⋯</button></td></tr>`).join('');
+    $$('[data-upstream-owner]').forEach(b=>{const on=b.dataset.upstreamOwner===upstreamOwner;b.classList.toggle('selected',on);b.setAttribute('aria-pressed',String(on));});
+  }
+  function upstreamDialog(id) {
+    const t = data.upstreamReview?.tasks.find(t=>t.id===id);
+    if (!t) return;
+    currentTask = null;
+    openDialog(`${t.id} · ${t.owner} · TV5 KIỂM TUẦN 1`, `<h2 id="dialog-title">${esc(t.title)}</h2><div class="dialog-meta"><span class="pill ${t.result==='PASS'?'done-pill':'qa-fail-pill'}">${t.result==='PASS'?'ĐẠT QA':'CHƯA ĐẠT'}</span><span class="pill">${esc(t.formalStatus)}</span></div><div class="dialog-finding">${esc(t.finding)}</div><h3>Tiêu chuẩn kiểm</h3><p>${esc(t.expected)}</p><h3>Việc tiếp theo và người phụ trách</h3><p>${esc(t.nextAction)}</p><h3>Phạm vi kết luận</h3><p>${esc(t.limits)}</p><h3>Sản phẩm đã kiểm</h3><ul class="file-list">${t.products.map(p=>`<li>${sourceButton(p)}</li>`).join('')}</ul><h3>Bằng chứng</h3><ul class="file-list">${t.evidence.map(p=>`<li>${sourceButton(p)}</li>`).join('')}</ul><p><button class="text-button" data-source="upstream-review">Đọc báo cáo kiểm đầy đủ</button></p><h3>Các ô tracker đã cập nhật</h3>${rawTaskTable(t)}<p class="modal-note">Người thực hiện review: ${esc(data.upstreamReview.reviewer)}. Phân công gốc (J): ${esc(t.reviewerExpected)}. Cột N giữ tự báo của người làm. Tám task đạt đã chốt DONE theo yêu cầu TV1; không ghi chữ ký riêng của thành viên khác. Công bố công khai vẫn hoãn theo người dùng.</p>`);
+  }
+  function downloadUpstreamCsv() {
+    const r=data.upstreamReview;
+    if(!r)return;
+    const rows=[['TV5 kiểm TV2/TV3 tuần 1','29/11/2026','8 đạt QA / 9 task; 8 task upstream đã chốt DONE theo yêu cầu TV1'],['Task','Owner','Nội dung','Kết quả TV5','Kết luận','Việc tiếp theo','Giới hạn','Trạng thái tracker','Tiến độ tự báo giữ nguyên (%)','Ô nguồn'],...r.tasks.map(t=>[t.id,t.owner,t.title,t.result,t.finding,t.nextAction,t.limits,t.status,t.selfProgress,`92_nhiem_vu!M${t.row}:V${t.row}`])];
+    const csv='\uFEFF'+rows.map(row=>row.map(v=>`"${String(v??'').replace(/"/g,'""')}"`).join(',')).join('\r\n');
+    const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8;'}));
+    const link=document.createElement('a');link.href=url;link.download='TV5_kiem_TV2_TV3_tuan_1_20261129.csv';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+  }
+
   document.addEventListener('click', e => {
     const b = e.target.closest('button'); if(!b) return;
+    if (b.dataset.upstreamTask) {upstreamDialog(b.dataset.upstreamTask);return;}
+    if (b.dataset.upstreamOwner) {upstreamOwner=b.dataset.upstreamOwner;renderUpstream();return;}
     if (b.dataset.task) {taskDialog(b.dataset.task);return;}
     if (b.dataset.source) {if(!dialog.open) currentTask=null;sourceDialog(b.dataset.source);return;}
     if (b.dataset.week !== undefined) {setWeek(Number(b.dataset.week));return;}
@@ -85,6 +113,7 @@
   $('#clear-filters').addEventListener('click',()=>{$('#search').value='';setWeek(0);});
   $('#view-tracker').addEventListener('click',trackerDialog);
   $('#export-button').addEventListener('click',downloadCsv);
+  $('#upstream-export').addEventListener('click',downloadUpstreamCsv);
   $$('.nav-item').forEach(a=>a.addEventListener('click',()=>{$$('.nav-item').forEach(el=>el.classList.toggle('active',el===a));}));
   $('#source-name').textContent=data.source;$('#source-hash').textContent=data.sourceSha256;
   $('#sql-pass').textContent=data.upstreamStats.sqlPass;$('#rerun-pass').textContent=data.upstreamStats.rerunPass;$('#dax-pending').textContent=data.upstreamStats.daxPending;
@@ -97,5 +126,5 @@
   track.setAttribute('aria-valuenow',String(acceptedPercent));
   track.querySelector('span').style.width=`${acceptedPercent}%`;
   $('#source-cards').innerHTML=data.sources.map(s=>`<button class="source-card" data-source="${s.id}"><span class="source-icon">${docIcon}</span><span><strong>${esc(s.title)}</strong><small>${esc(s.path)}</small></span><span class="source-more" aria-hidden="true">⋯</span></button>`).join('');
-  renderWeeks();renderTasks();
+  renderWeeks();renderTasks();renderUpstream();
 })();

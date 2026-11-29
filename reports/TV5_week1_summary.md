@@ -24,3 +24,7 @@ Nghiệm thu L5-02 chỉ bao gồm audit nguồn/định nghĩa tuần 1. Miền
 ## Bước tiếp theo
 
 TV5 bắt đầu L5-04/L5-05: replay trên DB QA riêng và kiểm quan hệ nguồn. Tiếp theo L5-06 kiểm MVP cùng filter với TV4. TV2 nhận phát hiện QA-W1-002 để bổ sung căn cứ miền mã lịch sử.
+
+## Bổ sung sau review toàn bộ ngày 29/11/2026
+
+[Hồ sơ chốt mới](TV5_status_review_20261129.md) ghi 8/9 đầu việc TV2/TV3 đạt qua kiểm của TV5. L5-04/L5-05 đã kiểm một phần prototype/ERD nên chuyển DOING; chưa nghiệm thu full pipeline hoặc từng FK nghiệp vụ. Hai việc DONE và phần trăm nghiệm thu TV5 giữ nguyên.

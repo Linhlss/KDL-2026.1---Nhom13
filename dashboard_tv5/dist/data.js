@@ -1,6 +1,6 @@
 window.PROGRESS_DATA = {
   "source": "Progress_Tracker_DW_BI_Nhom13_5_5_tuan.xlsx",
-  "sourceSha256": "749aabe721f6b82039760a266fecfdc827b6ee474126c64f53e62df6bead3bb5",
+  "sourceSha256": "ebbfc3029a6b5754b02deb43bb43e305835e013ff1f948b5b49042f927b6a6c7",
   "asOf": "2026-11-29",
   "sheet": "92_nhiem_vu",
   "tasks": [
@@ -17,12 +17,12 @@ window.PROGRESS_DATA = {
       "priority": "P0",
       "status": "DONE",
       "selfProgress": 100,
-      "productLink": "tests/test_plan.md; reports/11_criteria_readiness.md; reports/qa_issue_log.csv",
-      "evidenceLink": "tests/test_cases_q01_q15.csv; reports/qa_acceptance_matrix.csv; evidence/TV5_week1/package_verification.txt",
+      "productLink": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/tests/test_plan.md",
+      "evidenceLink": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/evidence/TV5_week1/TV1_acceptance_20261129.md",
       "reviewResult": "PASS",
       "confirmer": "TV1",
       "accepted": 1,
-      "note": "29/11/2026: TV1 xác nhận L5-01 đạt DONE/PASS. Nguồn: evidence/TV5_week1/TV1_acceptance_20261129.md.",
+      "note": "Hạn mới theo T0=18/11/2026: 19/11. Issue #34. 29/11/2026: TV1 xác nhận L5-01 đạt DONE/PASS; đủ kế hoạch Q01–Q15, ma trận C01–C11 và sổ lỗi. Minh chứng ở cột P.",
       "row": 81,
       "range": "A81:W81",
       "rawCells": {
@@ -92,12 +92,12 @@ window.PROGRESS_DATA = {
           "formulaAttributes": null
         },
         "O81": {
-          "value": "tests/test_plan.md; reports/11_criteria_readiness.md; reports/qa_issue_log.csv",
+          "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/tests/test_plan.md",
           "formula": null,
           "formulaAttributes": null
         },
         "P81": {
-          "value": "tests/test_cases_q01_q15.csv; reports/qa_acceptance_matrix.csv; evidence/TV5_week1/package_verification.txt",
+          "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/evidence/TV5_week1/TV1_acceptance_20261129.md",
           "formula": null,
           "formulaAttributes": null
         },
@@ -129,12 +129,12 @@ window.PROGRESS_DATA = {
           }
         },
         "U81": {
-          "value": "2026-11-29T00:00:00.000Z",
+          "value": 46355,
           "formula": null,
           "formulaAttributes": null
         },
         "V81": {
-          "value": "29/11/2026: TV1 xác nhận L5-01 đạt DONE/PASS. Nguồn: evidence/TV5_week1/TV1_acceptance_20261129.md.",
+          "value": "Hạn mới theo T0=18/11/2026: 19/11. Issue #34. 29/11/2026: TV1 xác nhận L5-01 đạt DONE/PASS; đủ kế hoạch Q01–Q15, ma trận C01–C11 và sổ lỗi. Minh chứng ở cột P.",
           "formula": null,
           "formulaAttributes": null
         },
@@ -200,12 +200,12 @@ window.PROGRESS_DATA = {
       "priority": "P0",
       "status": "DONE",
       "selfProgress": 100,
-      "productLink": "reports/qa_tv2_profiling_review.md; reports/03_inventory_crosscheck.csv",
-      "evidenceLink": "evidence/TV5_week1/run_20261129_week1_audit/summary.json; reports/qa_dictionary_semantics_review.csv",
+      "productLink": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/reports/qa_tv2_profiling_review.md",
+      "evidenceLink": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/evidence/TV5_week1/TV1_acceptance_20261129.md",
       "reviewResult": "PASS",
       "confirmer": "TV1",
       "accepted": 1,
-      "note": "29/11/2026: TV1 xác nhận L5-02 đạt DONE/PASS. Nguồn: evidence/TV5_week1/TV1_acceptance_20261129.md. Miền mã lịch sử còn PARTIAL.",
+      "note": "Hạn mới theo T0=18/11/2026: 20/11. Đối chiếu TV1 (evidence/TV1_week2) không thay review này. Issue #35. 29/11/2026: TV1 xác nhận L5-02 đạt DONE/PASS trong phạm vi audit nguồn tuần 1; miền mã lịch sử còn PARTIAL. Minh chứng ở cột P.",
       "row": 82,
       "range": "A82:W82",
       "rawCells": {
@@ -275,12 +275,12 @@ window.PROGRESS_DATA = {
           "formulaAttributes": null
         },
         "O82": {
-          "value": "reports/qa_tv2_profiling_review.md; reports/03_inventory_crosscheck.csv",
+          "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/reports/qa_tv2_profiling_review.md",
           "formula": null,
           "formulaAttributes": null
         },
         "P82": {
-          "value": "evidence/TV5_week1/run_20261129_week1_audit/summary.json; reports/qa_dictionary_semantics_review.csv",
+          "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/evidence/TV5_week1/TV1_acceptance_20261129.md",
           "formula": null,
           "formulaAttributes": null
         },
@@ -312,12 +312,12 @@ window.PROGRESS_DATA = {
           }
         },
         "U82": {
-          "value": "2026-11-29T00:00:00.000Z",
+          "value": 46355,
           "formula": null,
           "formulaAttributes": null
         },
         "V82": {
-          "value": "29/11/2026: TV1 xác nhận L5-02 đạt DONE/PASS. Nguồn: evidence/TV5_week1/TV1_acceptance_20261129.md. Miền mã lịch sử còn PARTIAL.",
+          "value": "Hạn mới theo T0=18/11/2026: 20/11. Đối chiếu TV1 (evidence/TV1_week2) không thay review này. Issue #35. 29/11/2026: TV1 xác nhận L5-02 đạt DONE/PASS trong phạm vi audit nguồn tuần 1; miền mã lịch sử còn PARTIAL. Minh chứng ở cột P.",
           "formula": null,
           "formulaAttributes": null
         },
@@ -378,12 +378,12 @@ window.PROGRESS_DATA = {
       "priority": "P0",
       "status": "TODO",
       "selfProgress": 0,
-      "productLink": "reports/qa_powerbi_publish.md",
-      "evidenceLink": "tests/publication_precheck.md",
+      "productLink": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/reports/qa_powerbi_publish.md",
+      "evidenceLink": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/tests/publication_precheck.md",
       "reviewResult": "CHUA_REVIEW",
       "confirmer": null,
       "accepted": 0,
-      "note": "HOÃN THEO NGƯỜI DÙNG 29/11/2026: bỏ qua public lúc này, chỉ công bố khi hoàn tất toàn bộ. Không là blocker tuần 1. TODO là trạng thái lưu trong template, không phải task còn phải làm ngay; xem reports/qa_powerbi_publish.md.",
+      "note": "29/11/2026: HOÃN kiểm công bố đến giai đoạn hoàn thiện sản phẩm theo TV1, thay mốc cũ 21/11. Không chặn tuần 1; chưa test/PASS công bố. TODO là trạng thái lưu của template. Xem sản phẩm và checklist ở cột O/P.",
       "row": 83,
       "range": "A83:W83",
       "rawCells": {
@@ -453,12 +453,12 @@ window.PROGRESS_DATA = {
           "formulaAttributes": null
         },
         "O83": {
-          "value": "reports/qa_powerbi_publish.md",
+          "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/reports/qa_powerbi_publish.md",
           "formula": null,
           "formulaAttributes": null
         },
         "P83": {
-          "value": "tests/publication_precheck.md",
+          "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/tests/publication_precheck.md",
           "formula": null,
           "formulaAttributes": null
         },
@@ -490,12 +490,12 @@ window.PROGRESS_DATA = {
           }
         },
         "U83": {
-          "value": "2026-11-29T00:00:00.000Z",
+          "value": 46355,
           "formula": null,
           "formulaAttributes": null
         },
         "V83": {
-          "value": "HOÃN THEO NGƯỜI DÙNG 29/11/2026: bỏ qua public lúc này, chỉ công bố khi hoàn tất toàn bộ. Không là blocker tuần 1. TODO là trạng thái lưu trong template, không phải task còn phải làm ngay; xem reports/qa_powerbi_publish.md.",
+          "value": "29/11/2026: HOÃN kiểm công bố đến giai đoạn hoàn thiện sản phẩm theo TV1, thay mốc cũ 21/11. Không chặn tuần 1; chưa test/PASS công bố. TODO là trạng thái lưu của template. Xem sản phẩm và checklist ở cột O/P.",
           "formula": null,
           "formulaAttributes": null
         },
@@ -553,14 +553,14 @@ window.PROGRESS_DATA = {
       "criterion": "C11",
       "reviewerExpected": "TV1 / TV3",
       "priority": "P0",
-      "status": "TODO",
+      "status": "DOING",
       "selfProgress": 0,
-      "productLink": null,
-      "evidenceLink": null,
+      "productLink": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/tests/tv5_upstream_week1_review.py",
+      "evidenceLink": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV5_status_review_20261129.md",
       "reviewResult": "CHUA_REVIEW",
       "confirmer": null,
       "accepted": 0,
-      "note": "Hạn mới theo T0=18/11/2026: 21/11. Kế hoạch đánh số L5-04 là replay prototype TV3; SQL test ODS 23/11. Issue #37.",
+      "note": "Hạn mới theo T0=18/11/2026: 21/11. Kế hoạch đánh số L5-04 là replay prototype TV3; SQL test ODS 23/11. Issue #37.\nĐồng bộ 29/11/2026: Đã có SQL/test kỹ thuật của TV3 để tham khảo; chưa thấy TV5 chạy độc lập T01–T06 và ký kết quả. Giữ TODO, không dùng PASS tự kiểm của TV3 thay QA.\nChốt 29/11/2026: đã có kiểm prototype/ERD tuần 1 trong hồ sơ TV5. Mới hoàn thành một phần; chưa PASS toàn pipeline G2 (nguồn → ODS → Fact → Mart), #37 giữ mở.",
       "row": 84,
       "range": "A84:W84",
       "rawCells": {
@@ -620,7 +620,7 @@ window.PROGRESS_DATA = {
           "formulaAttributes": null
         },
         "M84": {
-          "value": "TODO",
+          "value": "DOING",
           "formula": null,
           "formulaAttributes": null
         },
@@ -630,12 +630,12 @@ window.PROGRESS_DATA = {
           "formulaAttributes": null
         },
         "O84": {
-          "value": null,
+          "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/tests/tv5_upstream_week1_review.py",
           "formula": null,
           "formulaAttributes": null
         },
         "P84": {
-          "value": null,
+          "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV5_status_review_20261129.md",
           "formula": null,
           "formulaAttributes": null
         },
@@ -667,12 +667,12 @@ window.PROGRESS_DATA = {
           }
         },
         "U84": {
-          "value": 46344,
+          "value": 46355,
           "formula": null,
           "formulaAttributes": null
         },
         "V84": {
-          "value": "Hạn mới theo T0=18/11/2026: 21/11. Kế hoạch đánh số L5-04 là replay prototype TV3; SQL test ODS 23/11. Issue #37.",
+          "value": "Hạn mới theo T0=18/11/2026: 21/11. Kế hoạch đánh số L5-04 là replay prototype TV3; SQL test ODS 23/11. Issue #37.\nĐồng bộ 29/11/2026: Đã có SQL/test kỹ thuật của TV3 để tham khảo; chưa thấy TV5 chạy độc lập T01–T06 và ký kết quả. Giữ TODO, không dùng PASS tự kiểm của TV3 thay QA.\nChốt 29/11/2026: đã có kiểm prototype/ERD tuần 1 trong hồ sơ TV5. Mới hoàn thành một phần; chưa PASS toàn pipeline G2 (nguồn → ODS → Fact → Mart), #37 giữ mở.",
           "formula": null,
           "formulaAttributes": null
         },
@@ -684,7 +684,7 @@ window.PROGRESS_DATA = {
       },
       "title": "SQL tests & replay prototype",
       "subtitle": "Kiểm Source → ODS",
-      "finding": "Có bộ test và gói replay của TV3; chưa tìm thấy kết quả chạy riêng của TV5.",
+      "finding": "Đã kiểm prototype/ERD tuần 1: 32 kiểm PostgreSQL và đối chiếu khóa mẫu. Chưa nghiệm thu pipeline G2 đầy đủ hoặc audit từng quan hệ.",
       "expectedFiles": [
         "sql/tests/source_ods_tests.sql",
         "reports/qa_tv3_prototype_review.md"
@@ -695,18 +695,18 @@ window.PROGRESS_DATA = {
         "tests/g2_replay_checks.py",
         "reports/TV3_week2_summary.md"
       ],
-      "nextAction": "Chạy trên môi trường QA riêng; kiểm file/row count, PK/FK, ordinal, NULL/REDACTED, date role và rollback. Ghi actual và phạm vi đã chạy.",
+      "nextAction": "Tiếp tục #37 kiểm đủ tháng 04 qua Staging/ODS/Fact/Mart; #38 audit từng quan hệ. Không dùng kết quả mẫu làm PASS toàn pipeline.",
       "due": "21–23/11/2026",
-      "readiness": "Gói replay đã có",
+      "readiness": "Đã kiểm một phần · chưa nghiệm thu",
       "acceptanceChecks": [
         false,
         false,
         false,
-        false,
-        false
+        true,
+        true
       ],
       "acceptedComputed": 0,
-      "effectiveStatus": "TODO",
+      "effectiveStatus": "DOING",
       "handoffComplete": false,
       "expectedFileAudit": [
         {
@@ -732,14 +732,14 @@ window.PROGRESS_DATA = {
       "criterion": "C04",
       "reviewerExpected": "TV1",
       "priority": "P0",
-      "status": "TODO",
+      "status": "DOING",
       "selfProgress": 0,
-      "productLink": null,
-      "evidenceLink": null,
+      "productLink": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/tests/tv5_upstream_week1_review.py",
+      "evidenceLink": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV5_status_review_20261129.md",
       "reviewResult": "CHUA_REVIEW",
       "confirmer": null,
       "accepted": 0,
-      "note": "Hạn mới theo T0=18/11/2026: 21–23/11, khi có ERD. Issue #38.",
+      "note": "Hạn mới theo T0=18/11/2026: 21–23/11, khi có ERD. Issue #38.\nĐồng bộ 29/11/2026: ERD/audit TV2 và review kỹ thuật TV3 đã có. TV5 cần kiểm lại độc lập phạm vi PK/FK và ghi rõ VERIFIED/PARTIAL/UNSUPPORTED; hai việc tuần 1 được TV1 duyệt không bao gồm nghiệm thu FK lịch sử.\nChốt 29/11/2026: đã có kiểm prototype/ERD tuần 1 trong hồ sơ TV5. Mới hoàn thành một phần; chưa PASS toàn audit từng quan hệ và before/after JOIN; #38 giữ mở.",
       "row": 85,
       "range": "A85:W85",
       "rawCells": {
@@ -804,7 +804,7 @@ window.PROGRESS_DATA = {
           "formulaAttributes": null
         },
         "M85": {
-          "value": "TODO",
+          "value": "DOING",
           "formula": null,
           "formulaAttributes": null
         },
@@ -814,12 +814,12 @@ window.PROGRESS_DATA = {
           "formulaAttributes": null
         },
         "O85": {
-          "value": null,
+          "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/tests/tv5_upstream_week1_review.py",
           "formula": null,
           "formulaAttributes": null
         },
         "P85": {
-          "value": null,
+          "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV5_status_review_20261129.md",
           "formula": null,
           "formulaAttributes": null
         },
@@ -851,12 +851,12 @@ window.PROGRESS_DATA = {
           }
         },
         "U85": {
-          "value": 46344,
+          "value": 46355,
           "formula": null,
           "formulaAttributes": null
         },
         "V85": {
-          "value": "Hạn mới theo T0=18/11/2026: 21–23/11, khi có ERD. Issue #38.",
+          "value": "Hạn mới theo T0=18/11/2026: 21–23/11, khi có ERD. Issue #38.\nĐồng bộ 29/11/2026: ERD/audit TV2 và review kỹ thuật TV3 đã có. TV5 cần kiểm lại độc lập phạm vi PK/FK và ghi rõ VERIFIED/PARTIAL/UNSUPPORTED; hai việc tuần 1 được TV1 duyệt không bao gồm nghiệm thu FK lịch sử.\nChốt 29/11/2026: đã có kiểm prototype/ERD tuần 1 trong hồ sơ TV5. Mới hoàn thành một phần; chưa PASS toàn audit từng quan hệ và before/after JOIN; #38 giữ mở.",
           "formula": null,
           "formulaAttributes": null
         },
@@ -868,7 +868,7 @@ window.PROGRESS_DATA = {
       },
       "title": "Review ERD & quan hệ khóa",
       "subtitle": "Kiểm PK/FK độc lập",
-      "finding": "Có ERD, relationship audit và review của TV3; chưa tìm thấy chữ ký hoặc kết quả review độc lập của TV5.",
+      "finding": "Đã kiểm prototype/ERD tuần 1: 32 kiểm PostgreSQL và đối chiếu khóa mẫu. Chưa nghiệm thu pipeline G2 đầy đủ hoặc audit từng quan hệ.",
       "expectedFiles": [
         "reports/qa_erd_fk_review.csv"
       ],
@@ -877,18 +877,18 @@ window.PROGRESS_DATA = {
         "docs/04_source_model_handoff.md",
         "docs/TV3_week1_erd_review.md"
       ],
-      "nextAction": "Đối chiếu từng quan hệ, uniqueness, null, orphan và số dòng trước/sau JOIN; ghi VERIFIED/PARTIAL/UNSUPPORTED và người review.",
+      "nextAction": "Tiếp tục #37 kiểm đủ tháng 04 qua Staging/ODS/Fact/Mart; #38 audit từng quan hệ. Không dùng kết quả mẫu làm PASS toàn pipeline.",
       "due": "21–23/11/2026",
-      "readiness": "Đầu vào đã có",
+      "readiness": "Đã kiểm một phần · chưa nghiệm thu",
       "acceptanceChecks": [
         false,
         false,
         false,
-        false,
-        false
+        true,
+        true
       ],
       "acceptedComputed": 0,
-      "effectiveStatus": "TODO",
+      "effectiveStatus": "DOING",
       "handoffComplete": false,
       "expectedFileAudit": [
         {
@@ -917,7 +917,7 @@ window.PROGRESS_DATA = {
       "reviewResult": "CHUA_REVIEW",
       "confirmer": null,
       "accepted": 0,
-      "note": "Hạn mới theo T0=18/11/2026: 25/11 – ký PASS/FAIL G2. Issue #39.",
+      "note": "Hạn mới theo T0=18/11/2026: 25/11 – ký PASS/FAIL G2. Issue #39.\nĐồng bộ 29/11/2026: MVP tháng 04 của TV3/TV4 đã chạy. Chưa thấy biên bản MVP độc lập TV5 từ source tới DAX; nhận dump/runbook và đối soát đúng cùng phiên bản.",
       "row": 86,
       "range": "A86:W86",
       "rawCells": {
@@ -1024,12 +1024,12 @@ window.PROGRESS_DATA = {
           }
         },
         "U86": {
-          "value": 46344,
+          "value": 46355,
           "formula": null,
           "formulaAttributes": null
         },
         "V86": {
-          "value": "Hạn mới theo T0=18/11/2026: 25/11 – ký PASS/FAIL G2. Issue #39.",
+          "value": "Hạn mới theo T0=18/11/2026: 25/11 – ký PASS/FAIL G2. Issue #39.\nĐồng bộ 29/11/2026: MVP tháng 04 của TV3/TV4 đã chạy. Chưa thấy biên bản MVP độc lập TV5 từ source tới DAX; nhận dump/runbook và đối soát đúng cùng phiên bản.",
           "formula": null,
           "formulaAttributes": null
         },
@@ -1090,7 +1090,7 @@ window.PROGRESS_DATA = {
       "reviewResult": "CHUA_REVIEW",
       "confirmer": null,
       "accepted": 0,
-      "note": null,
+      "note": "Đồng bộ 29/11/2026: Pipeline main có 84 SQL PASS và 12 DAX PENDING do bên triển khai chạy. TV5 chưa replay riêng 12 file, không chuyển DONE từ bằng chứng tự kiểm này.",
       "row": 87,
       "range": "A87:W87",
       "rawCells": {
@@ -1197,12 +1197,12 @@ window.PROGRESS_DATA = {
           }
         },
         "U87": {
-          "value": null,
+          "value": 46355,
           "formula": null,
           "formulaAttributes": null
         },
         "V87": {
-          "value": null,
+          "value": "Đồng bộ 29/11/2026: Pipeline main có 84 SQL PASS và 12 DAX PENDING do bên triển khai chạy. TV5 chưa replay riêng 12 file, không chuyển DONE từ bằng chứng tự kiểm này.",
           "formula": null,
           "formulaAttributes": null
         },
@@ -1263,7 +1263,7 @@ window.PROGRESS_DATA = {
       "reviewResult": "CHUA_REVIEW",
       "confirmer": null,
       "accepted": 0,
-      "note": null,
+      "note": "Đồng bộ 29/11/2026: TV3/TV1 đã có rerun bằng chứng; TV5 chưa chạy lại trên môi trường riêng và ký idempotence. Dùng bản mới, không đếm log của người triển khai là QA độc lập.",
       "row": 88,
       "range": "A88:W88",
       "rawCells": {
@@ -1370,12 +1370,12 @@ window.PROGRESS_DATA = {
           }
         },
         "U88": {
-          "value": null,
+          "value": 46355,
           "formula": null,
           "formulaAttributes": null
         },
         "V88": {
-          "value": null,
+          "value": "Đồng bộ 29/11/2026: TV3/TV1 đã có rerun bằng chứng; TV5 chưa chạy lại trên môi trường riêng và ký idempotence. Dùng bản mới, không đếm log của người triển khai là QA độc lập.",
           "formula": null,
           "formulaAttributes": null
         },
@@ -1436,7 +1436,7 @@ window.PROGRESS_DATA = {
       "reviewResult": "CHUA_REVIEW",
       "confirmer": null,
       "accepted": 0,
-      "note": null,
+      "note": "Đồng bộ 29/11/2026: Nhận KPI dictionary/mapping TV2 và bộ tham chiếu PR #60; K05/K09 còn mở, report/effective và BLANK/0 cần kiểm. Chưa có kết quả kiểm độc lập 10 KPI của TV5.",
       "row": 89,
       "range": "A89:W89",
       "rawCells": {
@@ -1543,12 +1543,12 @@ window.PROGRESS_DATA = {
           }
         },
         "U89": {
-          "value": null,
+          "value": 46355,
           "formula": null,
           "formulaAttributes": null
         },
         "V89": {
-          "value": null,
+          "value": "Đồng bộ 29/11/2026: Nhận KPI dictionary/mapping TV2 và bộ tham chiếu PR #60; K05/K09 còn mở, report/effective và BLANK/0 cần kiểm. Chưa có kết quả kiểm độc lập 10 KPI của TV5.",
           "formula": null,
           "formulaAttributes": null
         },
@@ -3581,7 +3581,7 @@ window.PROGRESS_DATA = {
     "self": "Trung bình tiến độ tự báo ở cột N của 3 task mỗi tuần (thang 0–100).",
     "accepted": "Số task đủ DONE + PASS + người xác nhận (R) + link sản phẩm (O) + link minh chứng (P), chia tổng số task. Đối chiếu cột S.",
     "scope": "Chỉ 9 nhiệm vụ TV5 sở hữu: L5-01 đến L5-09. Mỗi tuần có 3 nhiệm vụ, trọng số ngang nhau. Tổng 3 tuần không gồm task tuần 4–5,5.",
-    "limitation": "Review kỹ thuật tuần 1 xác nhận L5-01/L5-02. Các kết quả DB/ETL/SQL-DAX tuần sau và nghiệm thu chính thức không được suy ra từ audit nguồn.",
+    "limitation": "L5-01/L5-02 đã nghiệm thu. L5-04/L5-05 có kiểm prototype/ERD và đang làm tiếp; chưa nghiệm thu full G2/G3, business FK, SQL-DAX, benchmark hoặc public.",
     "dates": "Tuần lấy từ cột C; không tự suy lịch từ ngày hiện tại. Cai_dat!B5 chưa có ngày khởi động. Hạn tuần 1–2 lấy từ ghi chú kế hoạch, tuần 3 giữ ngày tương đối.",
     "technical": "Đã kiểm chứng kỹ thuật: có review tách biệt và bằng chứng tái lập. Tỷ lệ tuần tính trên số task hiện làm, loại task hoãn; luôn hiển thị số task hoãn và tỷ lệ trên kế hoạch gốc. Nghiệm thu tracker vẫn tách riêng."
   },
@@ -3615,8 +3615,8 @@ window.PROGRESS_DATA = {
       "title": "Task board và quy tắc nghiệm thu",
       "path": "docs/00_task_board.md",
       "meaning": "L5-01/L5-02 đã được TV1 nghiệm thu DONE/PASS ngày 29/11/2026. L5-03 hoãn; các việc tuần 2–3 giữ trạng thái riêng.",
-      "sha256": "c145059c0941339fdb9508b5e1087ae71374e21f56117f68173132c8475f5ce1",
-      "text": "# Bảng công việc và bàn giao G2 G3\n\n## TV5 tuần 1 — cập nhật 29/11/2026\n\nL5-01/L5-02 đã được **TV1 nghiệm thu DONE/PASS ngày 29/11/2026**: [bàn giao tuần 1](../reports/TV5_week1_summary.md), [test plan Q01–Q15](../tests/test_plan.md), [ma trận C01–C11](../reports/11_criteria_readiness.md), [audit 12 file](../reports/qa_tv2_profiling_review.md). Đã quét 9.181.290 dòng; 6.848 phép đối chiếu PASS, 0 FAIL; raw không đổi. [Xác nhận trực tiếp của TV1](../evidence/TV5_week1/TV1_acceptance_20261129.md).\n\n**Theo quyết định trực tiếp của người dùng 29/11/2026, công bố công khai của TV4/L5-03 được hoãn đến khi hoàn tất toàn bộ sản phẩm.** Không coi quyền tenant hay URL public là blocker tuần 1. [Ghi nhận phạm vi](../reports/qa_powerbi_publish.md) và [checklist cuối dự án](../tests/publication_precheck.md) giữ nguyên yêu cầu kiểm anonymous/model/export lúc công bố; không tự ghi PASS. Các dòng lịch cũ bên dưới được giữ để truy vết, riêng trạng thái L5-01…03 đã cập nhật.\n\n## Tuần 3 của TV3\n\nNhánh `tv3/g3-full-pipeline` kế thừa PR G2 #43 chưa merge. [Báo cáo G3](../reports/TV3_week3_summary.md) và [runbook](TV3_week3_runbook.md) ghi actual và dependency, không tự chốt G3/DONE thay reviewer. ID dưới đây theo phân công V3; chưa gán số issue GitHub tuần 3 khi chưa có.\n\n| Task | Owner | Trạng thái gửi review | Sản phẩm và phần chờ |\n| --- | --- | --- | --- |\n| L3-10 | TV3 | REVIEW | [12-file counts](../reports/week3/07_file_counts.csv), [load log](../reports/week3/07_load_log.csv), [before–after](../reports/week3/07_before_after.csv); TV2/TV5 xác nhận |\n| L3-11 | TV3 | REVIEW phần thực thi; model PROPOSED | 3 Fact, PK/FK/Unknown, [catalog quan sát](../reports/week3/08_dimension_observed.csv); chờ bus matrix/catalog và grain chính thức TV4 |\n| L3-12 | TV3 | REVIEW phần tháng/cơ quan | 2 Mart đủ bốn kỳ, [SQL KPI](../sql/07_g3_kpi.sql); chiều/category bổ sung chờ TV4 thống nhất |\n| L3-13 | TV3 | REVIEW tự kiểm | [J06](../reports/week3/07_reconciliation.csv), [May rerun](../reports/week3/TV3_week3_rerun_results.csv), [hướng dẫn lỗi/version](TV3_week3_runbook.md); TV5 QA độc lập còn chờ, replacement thật NOT_TESTED |\n\nH07 gửi review; TV4 còn cần nhận Mart/Windows/PBIX và TV5 ký kết quả độc lập. TV1 điền lịch thực tế và chốt G3. Chi tiết phần còn mở nằm trong báo cáo tuần 3.\n\n> **Cập nhật nhánh TV3 ngày 23/11/2026:** gói tuần 2 **REVIEW** tại [PR nháp #43](https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/43). Đã có đầu vào TV2, pipeline ba nguồn tháng 04 và gói [TV4 restore/Power BI](../handoff/TV3_G2/README.md), [TV5 replay Windows](../handoff/TV3_G2/TV5_REPLAY.md). Mô hình **PROPOSED, chờ TV4**; tích hợp và nghiệm thu **chờ TV4/TV5**. Kết quả tự kiểm của TV3 chưa thay cho nghiệm thu độc lập. Các mốc 18/11 bên dưới giữ để truy vết lịch sử.\n\n> **Cập nhật 18/11/2026:** PR [#13](https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/13) (TV2 profiling v1) và [#14](https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/14) (TV3 prototype) đã merge vào `main` ở trạng thái REVIEW. Thứ tự việc tiếp theo và hạn theo T0 = 18/11: [**Việc tiếp theo của từng thành viên**](00_next_steps_by_member.md). Tiêu chuẩn PASS: [Kế hoạch thực thi](../Ke_hoach_thuc_thi_TV2_TV3_phoi_hop_TV4_TV5_Nhom13.md).\n\nID tracker là chuẩn. [Bảng đối chiếu ID](00_task_id_crosswalk.csv) giải thích 23 task tracker TV1 và 21 mục gộp trong phân công Markdown.\n\n**REVIEW** nghĩa là đã có bản soạn để nhận góp ý, chưa nghiệm thu. **TODO** nghĩa là chưa có sản phẩm được xác nhận. Không đánh dấu checkbox hoàn thành thay người review.\n\n| Task | Owner | Hạn | Trạng thái | Reviewer | Sản phẩm / việc tiếp theo | Issue |\n|---|---|---|---|---|---|---|\n| L1-01 | TV1 | Ngày 1 | REVIEW | TV4 | [00_scope_decisions.md](../docs/00_scope_decisions.md)<br>[00_task_board.md](../docs/00_task_board.md) | [#1](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/1) |\n| L1-02 | TV1 | Ngày 3 | REVIEW | TV2 / TV3 | [R01_confirmation.md](../evidence/TV1_week1/R01_confirmation.md) | [#2](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/2) |\n| L1-03 | TV1 | Ngày 3 | **DONE — PASS (đối chiếu workbook 20252)** | TV5 (Minh Châu) | [Yêu cầu môn học](00_course_requirements.md), [ghi nhận review](../evidence/TV5_week1/L1-03_review.md); việc hành chính còn theo dõi #1, #2 | [#3](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/3) |\n| L1-04 | TV1 | Ngày 6 | REVIEW | TV2 | [01_business_scope.md](../docs/01_business_scope.md) | [#4](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/4) |\n| L1-05 | TV1 | Ngày 7 | REVIEW | TV2 | [01_business_process.drawio](../diagrams/01_business_process.drawio)<br>[01_business_tree.drawio](../diagrams/01_business_tree.drawio) | [#5](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/5) |\n| L1-06 | TV1 | Ngày 7 | REVIEW | TV2 | [01_touchpoint_mapping.csv](../docs/01_touchpoint_mapping.csv)<br>[02_kpi_dictionary.csv](../docs/02_kpi_dictionary.csv) | [#6](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/6) |\n| L2-01 | TV2 | 19/11 | REVIEW | TV5 | [Inventory CSV](03_source_inventory.csv) có SHA-256/schema_hash/source_url và [manifest](../data/manifest/sha256.txt); TV3 kiểm lại ba file MVP, chín file còn lại theo bằng chứng TV2 | [#7](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/7) |\n| L2-02 | TV2 | 20/11 | REVIEW · miền mã PARTIAL | TV5 | [Nguồn reference và phạm vi](../data/reference/README.md)<br>[Reference manifest](../data/reference/reference_manifest.csv) | [#8](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/8) |\n| L2-03 | TV2 | 20/11 | REVIEW | TV5 | [Dictionary CSV](03_data_dictionary.csv); giới hạn codebook theo gói reference | [#9](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/9) |\n| L2-04 | TV2 | 21/11 | REVIEW | TV3 / TV5 | [ERD nguồn](../diagrams/04_relational_source_erd.drawio), [audit và mapping](04_source_model_handoff.md) | [#10](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/10) |\n| L2-05 | TV2 | 25/11 | REVIEW | TV5 | [Taxonomy](03_taxonomy.md)<br>[Source flow](../diagrams/03_opm_source_flow.drawio) | [#11](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/11) |\n| L2-profiling | TV2 | — | REVIEW | TV5 (L5-02) | [data_quality.md](../evidence/TV2_week1/TV2_Data_Quality_Phan_Tich_V1/data_quality.md) — PR #13; TV1 đo lại khớp 12 file, 9.181.290 dòng, `count`=1, 593 event lệch tháng | [#13](https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/13) |\n| L3-01 | TV3 | 19/11 | REVIEW | TV5 | [06_environment_setup.md](06_environment_setup.md), [01_create_schemas.sql](../sql/01_create_schemas.sql) | [#21](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/21) |\n| L3-02 | TV3 | 20/11 | REVIEW | TV5 | [Prototype tuần 1](../reports/TV3_week1_prototype_results.md); đã bổ sung Separations 24.088, [bằng chứng tuần 2](../evidence/TV3_week2/03_separations_prototype.txt). Pipeline G2 nạp đủ ba file tháng 04 | [#22](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/22) |\n| L3-03 | TV3 | 20/11 | REVIEW | TV4 / TV5 | [06_architecture_components.drawio](../diagrams/06_architecture_components.drawio); chờ TV4 tự kết nối | [#23](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/23) |\n| L3-04 | TV3 | khi có ERD v0 | REVIEW | TV5 | [Biên bản ERD đã cập nhật G2](TV3_week1_erd_review.md); TV5 kiểm lineage và ngoại lệ miền mã độc lập | [#24](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/24) |\n| L4-01 | TV4 | 19/11 | TODO | TV5 | `docs/10_publish_feasibility.md`, `evidence/TV4_week1/` (sẽ tạo) | [#12](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/12) |\n| L5-01 | TV5 | 19/11 (lịch cũ) | DONE/PASS — TV1 xác nhận 29/11 | TV1 | [Test plan](../tests/test_plan.md), [matrix](../reports/11_criteria_readiness.md), [sổ phát hiện](../reports/qa_issue_log.csv); [xác nhận TV1](../evidence/TV5_week1/TV1_acceptance_20261129.md) | [#34](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/34) |\n\n## Issue tuần 2 — đường tới G2 (tạo 18/11/2026)\n\nHạn theo T0 = 18/11/2026. Thứ tự và phụ thuộc: [Việc tiếp theo của từng thành viên](00_next_steps_by_member.md). Hạn mới của #7–#12 được ghi trong comment của từng issue.\n\n| Task | Owner | Hạn | Trạng thái | Issue |\n|---|---|---|---|---|\n| L2-06 | TV2 | 21/11 | REVIEW · [gói audit/mapping](04_source_model_handoff.md) | [#16](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/16) |\n| L2-07 | TV2 | 22/11 | REVIEW · [lookup và ngoại lệ](../data/reference/README.md), miền mã PARTIAL | [#17](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/17) |\n| L2-08 | TV2 | 23/11 | REVIEW · [source-to-target](04_source_to_target_mapping.csv) | [#18](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/18) |\n| L2-11/12/13 | TV2 | 25/11 | REVIEW · [bằng chứng quy tắc nguồn](../evidence/TV2_week2/README.md), J02 PostgreSQL theo bằng chứng TV3 | [#19](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/19) |\n| L2-09/L2-10 | TV2 | sau ERD v0 | REVIEW · [EDA](../reports/05_eda_findings.md) | [#20](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/20) |\n| L3-05 | TV3 | 20/11 | REVIEW · DDL nguồn/ODS/audit có bằng chứng; chờ TV5 | [#25](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/25) |\n| L3-06 | TV3 | 21/11 | REVIEW · J00/J01 đủ ba nguồn; chờ TV5 replay | [#26](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/26) |\n| J02 | TV3 | 22/11 | REVIEW · typed/raw và before–after; chờ TV2/TV5 | [#27](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/27) |\n| L3-07 | TV3 | 23/11 | PROPOSED · mô hình chạy được; chờ TV4 duyệt bus matrix/catalog/grain | [#28](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/28) |\n| L3-08 | TV3 | 24/11 | REVIEW · phần TV3; tích hợp Windows/PBIX/SQL–DAX và QA chờ TV4/TV5 | [#29](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/29) |\n| L3-09 | TV3 | 25/11 | REVIEW · đủ sơ đồ và bản xem; chờ TV4/TV5 | [#30](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/30) |\n| L4-02 | TV4 | 20/11 | TODO | [#31](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/31) |\n| L4-03/L4-04 | TV4 | 21/11 | TODO | [#32](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/32) |\n| L4-05/L4-06 | TV4 | 25/11 | TODO | [#33](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/33) |\n| L5-02 | TV5 | 20/11 (lịch cũ) | DONE/PASS — [audit nguồn độc lập](../reports/qa_tv2_profiling_review.md), [TV1 xác nhận 29/11](../evidence/TV5_week1/TV1_acceptance_20261129.md) | [#35](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/35) |\n| L5-03 | TV5 | Cuối dự án theo người dùng 29/11 | DEFERRED_BY_USER — [ghi nhận](../reports/qa_powerbi_publish.md); không chặn tuần 1 | [#36](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/36) |\n| L5-04 | TV5 | 21/11 | TODO | [#37](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/37) |\n| L5-05 | TV5 | 21–23/11 | TODO | [#38](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/38) |\n| L5-06 | TV5 | 25/11 | TODO | [#39](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/39) |\n\n## Sẵn sàng bàn giao nghĩa là gì?\n\nTiến độ L3-01 đến L3-04, sản phẩm và bằng chứng nằm trong [bảng bàn giao tuần 1 của TV3](../reports/TV3_week1_summary.md).\n\nTiến độ triển khai G2 của TV3, đầu vào TV2 đã tích hợp và phần còn chờ TV4/TV5 nằm trong [bảng bàn giao tuần 2](../reports/TV3_week2_summary.md).\n\nTV2 đọc được phạm vi và biết phải trả inventory, dictionary, ERD v0, taxonomy/flow cho ai. TV2 không đợi cả chuỗi TV1 → TV2 → TV3 tuần tự kết thúc: có thể khảo sát dữ liệu ngay, TV3 thử môi trường, TV4 thử công bố và TV5 kiểm đếm song song.\n\nL1-03 đã được TV5 (Minh Châu) review PASS trong phạm vi đối chiếu workbook 20252 để bàn giao TV2; issue #3 đã đóng. Thông báo học kỳ/hạn nộp tiếp tục ở #1, bằng chứng gốc chấp thuận ERD ở #2 và kiểm Publish to web ở #12. Tracker cần đồng bộ nếu chưa cập nhật. Các mục khác chỉ được tính nghiệm thu khi có DONE, PASS, reviewer và bằng chứng đúng quy ước. Mức tự báo 100% chỉ ghi nhận đã nộp bản soạn. Ngày khởi động và lịch họp vẫn chưa điền.\n\nXem [phiếu bắt đầu của TV2](00_handoff_tv1_tv2.md) và [ghi nhận bàn giao tuần 1](../evidence/TV1_week1/handoff_record.md) để truy vết lịch sử. Nhánh này đã có ETL/database/EDA và bằng chứng kỹ thuật; PBIX, bằng chứng Windows và kết luận QA độc lập vẫn do TV4/TV5 bổ sung.\n"
+      "sha256": "7711e5c5828794f3504c353ffec1a387f188908775338244a4135731a326ce29",
+      "text": "# Bảng công việc và bàn giao G2 G3\n\n## Đồng bộ cuối 29/11/2026\n\n[Review TV5 và chốt issue](../reports/TV5_status_review_20261129.md): L5-01/L5-02 DONE/PASS; L5-04/L5-05 DOING vì mới kiểm prototype/ERD; L5-03 hoãn. Qua hồ sơ TV5, tám đầu việc tuần 1 TV2/TV3 được chốt; L2-02 thiếu bản lưu Duty Stations giữ FAIL. Tracker Google Sheets và workbook đã đồng bộ đủ 92 task: 15 DONE, 26 REVIEW, 15 DOING, 36 TODO. Các đoạn có ngày cũ dưới đây là lịch sử; trạng thái hiện tại theo tracker và mục này.\n\nPipeline G2/G3 đã vào main qua #49; PR #60 (category/K10/benchmark bổ sung) và #48 (Power BI tuần 3) vẫn chờ merge/review. TV4 đã có bằng chứng Windows; không còn chờ ERD/inventory lần đầu. QA full G2/G3 và SQL–DAX độc lập chưa được nghiệm thu.\n\n\n## TV5 tuần 1 — cập nhật 29/11/2026\n\nL5-01/L5-02 đã được **TV1 nghiệm thu DONE/PASS ngày 29/11/2026**: [bàn giao tuần 1](../reports/TV5_week1_summary.md), [test plan Q01–Q15](../tests/test_plan.md), [ma trận C01–C11](../reports/11_criteria_readiness.md), [audit 12 file](../reports/qa_tv2_profiling_review.md). Đã quét 9.181.290 dòng; 6.848 phép đối chiếu PASS, 0 FAIL; raw không đổi. [Xác nhận trực tiếp của TV1](../evidence/TV5_week1/TV1_acceptance_20261129.md).\n\n**Theo quyết định trực tiếp của người dùng 29/11/2026, công bố công khai của TV4/L5-03 được hoãn đến khi hoàn tất toàn bộ sản phẩm.** Không coi quyền tenant hay URL public là blocker tuần 1. [Ghi nhận phạm vi](../reports/qa_powerbi_publish.md) và [checklist cuối dự án](../tests/publication_precheck.md) giữ nguyên yêu cầu kiểm anonymous/model/export lúc công bố; không tự ghi PASS. Các dòng lịch cũ bên dưới được giữ để truy vết, riêng trạng thái L5-01…03 đã cập nhật.\n\n## TV5 kiểm tuần 1 TV2/TV3 — 29/11/2026\n\nĐã kiểm đủ **9 đầu việc: 8 ĐẠT QA, L2-02 CHƯA ĐẠT**. [Báo cáo từng task](../reports/TV5_upstream_week1_review.md) và [CSV](../reports/TV5_upstream_week1_review.csv) ghi tiêu chuẩn, actual, bằng chứng, giới hạn và người xử lý. Kết quả ở cột Q tracker; tám task đạt đã chốt DONE theo yêu cầu TV1. Cột N tự báo và cột J phân công được giữ nguyên. L2-04/L3-04 là review phối hợp theo kế hoạch thực thi.\n\n**TV2 bổ sung L2-02:** bản lưu Duty Stations kèm URL/ngày lấy/SHA-256/phạm vi. **L3-03 đã có bằng chứng Windows TV4** trong hồ sơ MVP tuần 2. **L3-04 không còn BLOCKED vì thiếu ERD**; gói TV2 đã có và các số đo mẫu đã tái kiểm. Không dùng kết quả này để nghiệm thu SQL–DAX, business FK hoặc full pipeline tuần 2–3.\n\n## Tuần 3 của TV3\n\nNhánh `tv3/g3-full-pipeline` kế thừa PR G2 #43 chưa merge. [Báo cáo G3](../reports/TV3_week3_summary.md) và [runbook](TV3_week3_runbook.md) ghi actual và dependency, không tự chốt G3/DONE thay reviewer. ID dưới đây theo phân công V3; chưa gán số issue GitHub tuần 3 khi chưa có.\n\n| Task | Owner | Trạng thái gửi review | Sản phẩm và phần chờ |\n| --- | --- | --- | --- |\n| L3-10 | TV3 | REVIEW | [12-file counts](../reports/week3/07_file_counts.csv), [load log](../reports/week3/07_load_log.csv), [before–after](../reports/week3/07_before_after.csv); TV2/TV5 xác nhận |\n| L3-11 | TV3 | REVIEW phần thực thi; model PROPOSED | 3 Fact, PK/FK/Unknown, [catalog quan sát](../reports/week3/08_dimension_observed.csv); chờ bus matrix/catalog và grain chính thức TV4 |\n| L3-12 | TV3 | REVIEW phần tháng/cơ quan | 2 Mart đủ bốn kỳ, [SQL KPI](../sql/07_g3_kpi.sql); chiều/category bổ sung chờ TV4 thống nhất |\n| L3-13 | TV3 | REVIEW tự kiểm | [J06](../reports/week3/07_reconciliation.csv), [May rerun](../reports/week3/TV3_week3_rerun_results.csv), [hướng dẫn lỗi/version](TV3_week3_runbook.md); TV5 QA độc lập còn chờ, replacement thật NOT_TESTED |\n\nH07 gửi review; TV4 còn cần nhận Mart/Windows/PBIX và TV5 ký kết quả độc lập. TV1 điền lịch thực tế và chốt G3. Chi tiết phần còn mở nằm trong báo cáo tuần 3.\n\n> **Cập nhật nhánh TV3 ngày 23/11/2026:** gói tuần 2 **REVIEW** tại [PR nháp #43](https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/43). Đã có đầu vào TV2, pipeline ba nguồn tháng 04 và gói [TV4 restore/Power BI](../handoff/TV3_G2/README.md), [TV5 replay Windows](../handoff/TV3_G2/TV5_REPLAY.md). Mô hình **PROPOSED, chờ TV4**; tích hợp và nghiệm thu **chờ TV4/TV5**. Kết quả tự kiểm của TV3 chưa thay cho nghiệm thu độc lập. Các mốc 18/11 bên dưới giữ để truy vết lịch sử.\n\n> **Cập nhật 18/11/2026:** PR [#13](https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/13) (TV2 profiling v1) và [#14](https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/14) (TV3 prototype) đã merge vào `main` ở trạng thái REVIEW. Thứ tự việc tiếp theo và hạn theo T0 = 18/11: [**Việc tiếp theo của từng thành viên**](00_next_steps_by_member.md). Tiêu chuẩn PASS: [Kế hoạch thực thi](../Ke_hoach_thuc_thi_TV2_TV3_phoi_hop_TV4_TV5_Nhom13.md).\n\nID tracker là chuẩn. [Bảng đối chiếu ID](00_task_id_crosswalk.csv) giải thích 23 task tracker TV1 và 21 mục gộp trong phân công Markdown.\n\n**REVIEW** nghĩa là đã có bản soạn để nhận góp ý, chưa nghiệm thu. **TODO** nghĩa là chưa có sản phẩm được xác nhận. Không đánh dấu checkbox hoàn thành thay người review.\n\n| Task | Owner | Hạn | Trạng thái | Reviewer | Sản phẩm / việc tiếp theo | Issue |\n|---|---|---|---|---|---|---|\n| L1-01 | TV1 | Ngày 1 | REVIEW | TV4 | [00_scope_decisions.md](../docs/00_scope_decisions.md)<br>[00_task_board.md](../docs/00_task_board.md) | [#1](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/1) |\n| L1-02 | TV1 | Ngày 3 | DONE | TV2 / TV3 | [R01_confirmation.md](../evidence/TV1_week1/R01_confirmation.md) | [#2](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/2) |\n| L1-03 | TV1 | Ngày 3 | DONE | TV5 (Minh Châu) | [Yêu cầu môn học](00_course_requirements.md), [ghi nhận review](../evidence/TV5_week1/L1-03_review.md); việc hành chính còn theo dõi #1, #2 | [#3](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/3) |\n| L1-04 | TV1 | Ngày 6 | DONE | TV2 | [01_business_scope.md](../docs/01_business_scope.md) | [#4](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/4) |\n| L1-05 | TV1 | Ngày 7 | DONE | TV2 | [01_business_process.drawio](../diagrams/01_business_process.drawio)<br>[01_business_tree.drawio](../diagrams/01_business_tree.drawio) | [#5](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/5) |\n| L1-06 | TV1 | Ngày 7 | DONE | TV2 | [01_touchpoint_mapping.csv](../docs/01_touchpoint_mapping.csv)<br>[02_kpi_dictionary.csv](../docs/02_kpi_dictionary.csv) | [#6](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/6) |\n| L2-01 | TV2 | 19/11 | DONE | TV5 | [Inventory CSV](03_source_inventory.csv) có SHA-256/schema_hash/source_url và [manifest](../data/manifest/sha256.txt); TV3 kiểm lại ba file MVP, chín file còn lại theo bằng chứng TV2  [QA 29/11](../reports/TV5_upstream_week1_review.md)  [Chốt nghiệm thu 29/11](../reports/TV5_status_review_20261129.md) | [#7](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/7) |\n| L2-02 | TV2 | 20/11 | DOING | TV5 | [Nguồn reference và phạm vi](../data/reference/README.md)<br>[Reference manifest](../data/reference/reference_manifest.csv)  [QA 29/11](../reports/TV5_upstream_week1_review.md) | [#8](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/8) |\n| L2-03 | TV2 | 20/11 | DONE | TV5 | [Dictionary CSV](03_data_dictionary.csv); giới hạn codebook theo gói reference  [QA 29/11](../reports/TV5_upstream_week1_review.md)  [Chốt nghiệm thu 29/11](../reports/TV5_status_review_20261129.md) | [#9](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/9) |\n| L2-04 | TV2 | 21/11 | DONE | TV3 / TV5 | [ERD nguồn](../diagrams/04_relational_source_erd.drawio), [audit và mapping](04_source_model_handoff.md)  [QA 29/11](../reports/TV5_upstream_week1_review.md)  [Chốt nghiệm thu 29/11](../reports/TV5_status_review_20261129.md) | [#10](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/10) |\n| L2-05 | TV2 | 25/11 | DONE | TV5 | [Taxonomy](03_taxonomy.md)<br>[Source flow](../diagrams/03_opm_source_flow.drawio)  [QA 29/11](../reports/TV5_upstream_week1_review.md)  [Chốt nghiệm thu 29/11](../reports/TV5_status_review_20261129.md) | [#11](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/11) |\n| L2-profiling | TV2 | — | REVIEW | TV5 (L5-02) | [data_quality.md](../evidence/TV2_week1/TV2_Data_Quality_Phan_Tich_V1/data_quality.md) — PR #13; TV1 đo lại khớp 12 file, 9.181.290 dòng, `count`=1, 593 event lệch tháng | [#13](https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/13) |\n| L3-01 | TV3 | 19/11 | DONE | TV5 | [06_environment_setup.md](06_environment_setup.md), [01_create_schemas.sql](../sql/01_create_schemas.sql)  [QA 29/11](../reports/TV5_upstream_week1_review.md)  [Chốt nghiệm thu 29/11](../reports/TV5_status_review_20261129.md) | [#21](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/21) |\n| L3-02 | TV3 | 20/11 | DONE | TV5 | [Prototype tuần 1](../reports/TV3_week1_prototype_results.md); đã bổ sung Separations 24.088, [bằng chứng tuần 2](../evidence/TV3_week2/03_separations_prototype.txt). Pipeline G2 nạp đủ ba file tháng 04  [QA 29/11](../reports/TV5_upstream_week1_review.md)  [Chốt nghiệm thu 29/11](../reports/TV5_status_review_20261129.md) | [#22](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/22) |\n| L3-03 | TV3 | 20/11 | DONE | TV4 / TV5 | [06_architecture_components.drawio](../diagrams/06_architecture_components.drawio); [TV4 đã có bằng chứng Windows](11_mvp_k01_result.md)  [QA 29/11](../reports/TV5_upstream_week1_review.md)  [Chốt nghiệm thu 29/11](../reports/TV5_status_review_20261129.md) | [#23](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/23) |\n| L3-04 | TV3 | khi có ERD v0 | DONE | TV5 | [Biên bản ERD đã cập nhật G2](TV3_week1_erd_review.md); TV5 kiểm lineage và ngoại lệ miền mã độc lập  [QA 29/11](../reports/TV5_upstream_week1_review.md)  [Chốt nghiệm thu 29/11](../reports/TV5_status_review_20261129.md) | [#24](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/24) |\n| L4-01 | TV4 | 19/11 | REVIEW | TV5 | `docs/10_publish_feasibility.md`, `evidence/TV4_week1/` (sẽ tạo) | [#12](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/12) |\n| L5-01 | TV5 | 19/11 (lịch cũ) | DONE | TV1 | [Test plan](../tests/test_plan.md), [matrix](../reports/11_criteria_readiness.md), [sổ phát hiện](../reports/qa_issue_log.csv); [xác nhận TV1](../evidence/TV5_week1/TV1_acceptance_20261129.md)  [Chốt nghiệm thu 29/11](../reports/TV5_status_review_20261129.md) | [#34](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/34) |\n\n## Issue tuần 2 — đường tới G2 (tạo 18/11/2026)\n\nHạn theo T0 = 18/11/2026. Thứ tự và phụ thuộc: [Việc tiếp theo của từng thành viên](00_next_steps_by_member.md). Hạn mới của #7–#12 được ghi trong comment của từng issue.\n\n| Task | Owner | Hạn | Trạng thái | Issue |\n|---|---|---|---|---|\n| L2-06 | TV2 | 21/11 | REVIEW · [gói audit/mapping](04_source_model_handoff.md) | [#16](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/16) |\n| L2-07 | TV2 | 22/11 | REVIEW · [lookup và ngoại lệ](../data/reference/README.md), miền mã PARTIAL | [#17](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/17) |\n| L2-08 | TV2 | 23/11 | REVIEW · [source-to-target](04_source_to_target_mapping.csv) | [#18](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/18) |\n| L2-11/12/13 | TV2 | 25/11 | REVIEW · [bằng chứng quy tắc nguồn](../evidence/TV2_week2/README.md), J02 PostgreSQL theo bằng chứng TV3 | [#19](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/19) |\n| L2-09/L2-10 | TV2 | sau ERD v0 | REVIEW · [EDA](../reports/05_eda_findings.md) | [#20](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/20) |\n| L3-05 | TV3 | 20/11 | REVIEW · DDL nguồn/ODS/audit có bằng chứng; chờ TV5 | [#25](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/25) |\n| L3-06 | TV3 | 21/11 | REVIEW · J00/J01 đủ ba nguồn; chờ TV5 replay | [#26](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/26) |\n| J02 | TV3 | 22/11 | REVIEW · typed/raw và before–after; chờ TV2/TV5 | [#27](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/27) |\n| L3-07 | TV3 | 23/11 | PROPOSED · mô hình chạy được; chờ TV4 duyệt bus matrix/catalog/grain | [#28](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/28) |\n| L3-08 | TV3 | 24/11 | REVIEW · phần TV3; tích hợp Windows/PBIX/SQL–DAX và QA chờ TV4/TV5 | [#29](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/29) |\n| L3-09 | TV3 | 25/11 | REVIEW · đủ sơ đồ và bản xem; chờ TV4/TV5 | [#30](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/30) |\n| L4-02 | TV4 | 20/11 | TODO | [#31](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/31) |\n| L4-03/L4-04 | TV4 | 21/11 | TODO | [#32](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/32) |\n| L4-05/L4-06 | TV4 | 25/11 | TODO | [#33](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/33) |\n| L5-02 | TV5 | 20/11 (lịch cũ) | DONE/PASS — [audit nguồn độc lập](../reports/qa_tv2_profiling_review.md), [TV1 xác nhận 29/11](../evidence/TV5_week1/TV1_acceptance_20261129.md) | [#35](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/35) |\n| L5-03 | TV5 | Cuối dự án theo người dùng 29/11 | DEFERRED_BY_USER — [ghi nhận](../reports/qa_powerbi_publish.md); không chặn tuần 1 | [#36](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/36) |\n| L5-04 | TV5 | 21/11 | TODO | [#37](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/37) |\n| L5-05 | TV5 | 21–23/11 | TODO | [#38](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/38) |\n| L5-06 | TV5 | 25/11 | TODO | [#39](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/39) |\n\n## Sẵn sàng bàn giao nghĩa là gì?\n\nTiến độ L3-01 đến L3-04, sản phẩm và bằng chứng nằm trong [bảng bàn giao tuần 1 của TV3](../reports/TV3_week1_summary.md).\n\nTiến độ triển khai G2 của TV3, đầu vào TV2 đã tích hợp và phần còn chờ TV4/TV5 nằm trong [bảng bàn giao tuần 2](../reports/TV3_week2_summary.md).\n\nTV2 đọc được phạm vi và biết phải trả inventory, dictionary, ERD v0, taxonomy/flow cho ai. TV2 không đợi cả chuỗi TV1 → TV2 → TV3 tuần tự kết thúc: có thể khảo sát dữ liệu ngay, TV3 thử môi trường, TV4 thử công bố và TV5 kiểm đếm song song.\n\nL1-03 đã được TV5 (Minh Châu) review PASS trong phạm vi đối chiếu workbook 20252 để bàn giao TV2; issue #3 đã đóng. Thông báo học kỳ/hạn nộp tiếp tục ở #1, bằng chứng gốc chấp thuận ERD ở #2 và kiểm Publish to web ở #12. Tracker cần đồng bộ nếu chưa cập nhật. Các mục khác chỉ được tính nghiệm thu khi có DONE, PASS, reviewer và bằng chứng đúng quy ước. Mức tự báo 100% chỉ ghi nhận đã nộp bản soạn. Ngày khởi động và lịch họp vẫn chưa điền.\n\nXem [phiếu bắt đầu của TV2](00_handoff_tv1_tv2.md) và [ghi nhận bàn giao tuần 1](../evidence/TV1_week1/handoff_record.md) để truy vết lịch sử. Nhánh này đã có ETL/database/EDA và bằng chứng kỹ thuật; PBIX, bằng chứng Windows và kết luận QA độc lập vẫn do TV4/TV5 bổ sung.\n"
     },
     {
       "id": "next",
@@ -3639,8 +3639,8 @@ window.PROGRESS_DATA = {
       "title": "Bàn giao tuần 1 của TV5",
       "path": "reports/TV5_week1_summary.md",
       "meaning": "L5-01/L5-02 đã được TV1 nghiệm thu DONE/PASS ngày 29/11/2026. L5-03 hoãn; các việc tuần 2–3 giữ trạng thái riêng.",
-      "sha256": "90c13b6ff2dc539fe35f494c5122129dc7488c1641f8bb00e0a6cb564217d79f",
-      "text": "# Bàn giao tuần 1 — TV5\n\n**TV1 đã xác nhận L5-01 và L5-02 đạt DONE/PASS ngày 29/11/2026.** Nguồn: [tin nhắn xác nhận trực tiếp](../evidence/TV5_week1/TV1_acceptance_20261129.md). L5-03 giữ hoãn công bố.\n\n| Task | Sản phẩm và bằng chứng | Trạng thái | Người xác nhận |\n|---|---|---|---|\n| L5-01 | Test plan Q01–Q15, matrix C01–C11, sổ phát hiện có owner/bước/expected/actual/evidence | DONE / PASS | TV1 |\n| L5-02 | Audit 12 Parquet, 9.181.290 dòng; 6.848 phép đo khớp; review 64 mục Dictionary trong phạm vi tuần 1 | DONE / PASS | TV1 |\n| L5-03 | Hồ sơ hoãn và checklist công bố cuối dự án | DEFERRED_BY_USER, chưa test/PASS | Chưa nghiệm thu công bố |\n\n## Tài liệu chính\n\n- [Xác nhận nghiệm thu TV1](../evidence/TV5_week1/TV1_acceptance_20261129.md), [review kỹ thuật](TV5_week1_technical_review.md).\n- [Test plan](../tests/test_plan.md), [15 test cases](../tests/test_cases_q01_q15.csv), [ma trận tiêu chí](11_criteria_readiness.md), [sổ phát hiện](qa_issue_log.csv).\n- [Audit nguồn độc lập](qa_tv2_profiling_review.md), [inventory](03_inventory_crosscheck.csv), [review nghĩa trường](qa_dictionary_semantics_review.csv).\n- [Hồ sơ công bố hoãn](qa_powerbi_publish.md), [checklist công bố](../tests/publication_precheck.md), [evidence index](../evidence/TV5_week1/README.md).\n\n## Tiến độ sau xác nhận\n\nHai việc hiện làm của tuần 1 đã nghiệm thu đủ. Theo ba task gốc: **2/3 = 66,7% đã nghiệm thu và 1 hoãn**. Trong chín task tuần 1–3: **2/9 = 22,2%**. Tracker toàn bộ kế hoạch TV5 có 17 task, nên tổng quan toàn dự án hiển thị **2/17 = 11,8%** (định dạng ô hiện làm tròn 12%). Không đổi mẫu số hoặc tự tính task hoãn là PASS.\n\nNghiệm thu L5-02 chỉ bao gồm audit nguồn/định nghĩa tuần 1. Miền mã lịch sử vẫn PARTIAL; DB/ETL, PK/FK, SQL–DAX, benchmark và công bố chưa được nghiệm thu qua xác nhận này. Các kịch bản tương ứng giữ NOT_RUN/PARTIAL/DEFERRED.\n\n## Bước tiếp theo\n\nTV5 bắt đầu L5-04/L5-05: replay trên DB QA riêng và kiểm quan hệ nguồn. Tiếp theo L5-06 kiểm MVP cùng filter với TV4. TV2 nhận phát hiện QA-W1-002 để bổ sung căn cứ miền mã lịch sử.\n"
+      "sha256": "8d0c092a5e80d7c598543c493bb67b4a752d29136dc36fa46c731a563f99e6e2",
+      "text": "# Bàn giao tuần 1 — TV5\n\n**TV1 đã xác nhận L5-01 và L5-02 đạt DONE/PASS ngày 29/11/2026.** Nguồn: [tin nhắn xác nhận trực tiếp](../evidence/TV5_week1/TV1_acceptance_20261129.md). L5-03 giữ hoãn công bố.\n\n| Task | Sản phẩm và bằng chứng | Trạng thái | Người xác nhận |\n|---|---|---|---|\n| L5-01 | Test plan Q01–Q15, matrix C01–C11, sổ phát hiện có owner/bước/expected/actual/evidence | DONE / PASS | TV1 |\n| L5-02 | Audit 12 Parquet, 9.181.290 dòng; 6.848 phép đo khớp; review 64 mục Dictionary trong phạm vi tuần 1 | DONE / PASS | TV1 |\n| L5-03 | Hồ sơ hoãn và checklist công bố cuối dự án | DEFERRED_BY_USER, chưa test/PASS | Chưa nghiệm thu công bố |\n\n## Tài liệu chính\n\n- [Xác nhận nghiệm thu TV1](../evidence/TV5_week1/TV1_acceptance_20261129.md), [review kỹ thuật](TV5_week1_technical_review.md).\n- [Test plan](../tests/test_plan.md), [15 test cases](../tests/test_cases_q01_q15.csv), [ma trận tiêu chí](11_criteria_readiness.md), [sổ phát hiện](qa_issue_log.csv).\n- [Audit nguồn độc lập](qa_tv2_profiling_review.md), [inventory](03_inventory_crosscheck.csv), [review nghĩa trường](qa_dictionary_semantics_review.csv).\n- [Hồ sơ công bố hoãn](qa_powerbi_publish.md), [checklist công bố](../tests/publication_precheck.md), [evidence index](../evidence/TV5_week1/README.md).\n\n## Tiến độ sau xác nhận\n\nHai việc hiện làm của tuần 1 đã nghiệm thu đủ. Theo ba task gốc: **2/3 = 66,7% đã nghiệm thu và 1 hoãn**. Trong chín task tuần 1–3: **2/9 = 22,2%**. Tracker toàn bộ kế hoạch TV5 có 17 task, nên tổng quan toàn dự án hiển thị **2/17 = 11,8%** (định dạng ô hiện làm tròn 12%). Không đổi mẫu số hoặc tự tính task hoãn là PASS.\n\nNghiệm thu L5-02 chỉ bao gồm audit nguồn/định nghĩa tuần 1. Miền mã lịch sử vẫn PARTIAL; DB/ETL, PK/FK, SQL–DAX, benchmark và công bố chưa được nghiệm thu qua xác nhận này. Các kịch bản tương ứng giữ NOT_RUN/PARTIAL/DEFERRED.\n\n## Bước tiếp theo\n\nTV5 bắt đầu L5-04/L5-05: replay trên DB QA riêng và kiểm quan hệ nguồn. Tiếp theo L5-06 kiểm MVP cùng filter với TV4. TV2 nhận phát hiện QA-W1-002 để bổ sung căn cứ miền mã lịch sử.\n\n## Bổ sung sau review toàn bộ ngày 29/11/2026\n\n[Hồ sơ chốt mới](TV5_status_review_20261129.md) ghi 8/9 đầu việc TV2/TV3 đạt qua kiểm của TV5. L5-04/L5-05 đã kiểm một phần prototype/ERD nên chuyển DOING; chưa nghiệm thu full pipeline hoặc từng FK nghiệp vụ. Hai việc DONE và phần trăm nghiệm thu TV5 giữ nguyên.\n"
     },
     {
       "id": "plan",
@@ -3671,8 +3671,8 @@ window.PROGRESS_DATA = {
       "title": "Kiểm tra gói hồ sơ",
       "path": "evidence/TV5_week1/package_verification.txt",
       "meaning": "L5-01/L5-02 đã được TV1 nghiệm thu DONE/PASS ngày 29/11/2026. L5-03 hoãn; các việc tuần 2–3 giữ trạng thái riêng.",
-      "sha256": "0196bad5e65d6ebf74a6adcf44b0450395dd2c1cb3a42c85da3095a99e240619",
-      "text": "TV5 WEEK-1 PACKAGE VERIFICATION\n2026-11-29T18:40:39.976225+07:00\nPASS Non-empty required file: tests/test_plan.md\nPASS Non-empty required file: tests/test_cases_q01_q15.csv\nPASS Non-empty required file: reports/11_criteria_readiness.md\nPASS Non-empty required file: reports/qa_acceptance_matrix.csv\nPASS Non-empty required file: reports/qa_issue_log.csv\nPASS Non-empty required file: reports/qa_tv2_profiling_review.md\nPASS Non-empty required file: reports/03_inventory_crosscheck.csv\nPASS Non-empty required file: reports/qa_dictionary_data_review.csv\nPASS Non-empty required file: reports/qa_dictionary_semantics_review.csv\nPASS Non-empty required file: reports/qa_powerbi_publish.md\nPASS Non-empty required file: tests/publication_precheck.md\nPASS Non-empty required file: reports/TV5_week1_summary.md\nPASS Non-empty required file: tests/tv5_source_audit.py\nPASS Non-empty required file: evidence/TV5_week1/README.md\nPASS Non-empty required file: evidence/TV5_week1/requirements-qa.txt\nPASS Non-empty required file: evidence/TV5_week1/reference/provenance.json\nPASS Non-empty required file: evidence/TV5_week1/reference/FWD_Data_Dictionary_20261129.xlsx\nPASS Non-empty required file: evidence/TV5_week1/tracker_update_preservation.json\nPASS LATEST_RUN points to unchanged summary\nPASS Check count reconciles to actual CSV rows\nPASS Unique check IDs\nPASS PASS count reconciles to CSV\nPASS Executed measurements have zero failures\nPASS Full scope: 12 files, 9,181,290 rows and 301,504,795 bytes\nPASS Family totals match baseline\nPASS 593 differing event months retained\nPASS Audit input/code unchanged: docs/03_source_inventory.csv\nPASS Audit input/code unchanged: data/manifest/sha256.txt\nPASS Audit input/code unchanged: docs/03_data_dictionary.csv\nPASS Audit input/code unchanged: evidence/TV1_week2/baseline_crosscheck.csv\nPASS Audit input/code unchanged: evidence/TV2_week1/TV2_Data_Quality_Phan_Tich_V1/file_summary.csv\nPASS Audit input/code unchanged: evidence/TV2_week1/TV2_Data_Quality_Phan_Tich_V1/column_profile.csv\nPASS Audit input/code unchanged: evidence/TV2_week1/TV2_Data_Quality_Phan_Tich_V1/column_quality_aggregated.csv\nPASS Audit input/code unchanged: tests/tv5_source_audit.py\nPASS Coverage is all 804 file-field profiles, without duplicates\nPASS 201 family-field profiles available\nPASS Summed per-file scanned rows\nPASS Every file count is numeric 1 and sum=counted rows\nPASS 12 before/after hashes and metadata prove raw immutability during scan\nPASS Current raw still matches audited hash: employment_202503_v4.parquet\nPASS Current raw still matches audited hash: employment_202504_v4.parquet\nPASS Current raw still matches audited hash: employment_202505_v4.parquet\nPASS Current raw still matches audited hash: employment_202506_v4.parquet\nPASS Current raw still matches audited hash: accessions_202503_v5.parquet\nPASS Current raw still matches audited hash: accessions_202504_v5.parquet\nPASS Current raw still matches audited hash: accessions_202505_v5.parquet\nPASS Current raw still matches audited hash: accessions_202506_v5.parquet\nPASS Current raw still matches audited hash: separations_202503_v5.parquet\nPASS Current raw still matches audited hash: separations_202504_v5.parquet\nPASS Current raw still matches audited hash: separations_202505_v5.parquet\nPASS Current raw still matches audited hash: separations_202506_v5.parquet\nPASS 64 distinct dictionary review entries\nPASS 61 raw definitions and 3 derived report-month contracts\nPASS All dictionary data measurements match\nPASS Official dictionary snapshot hash is preserved\nPASS Exact official worksheet locators for every raw definition\nPASS Exactly Q01–Q15, no missing or duplicate test\nPASS Every test has all mandatory fields, including actual/steps/owner/status/evidence\nPASS No unexecuted full-scope tests mislabeled PASS\nPASS Partial scopes are explicit for dictionary/domain, model, time and ETL\nPASS Publication deferred by current user instruction\nPASS Exactly C01–C11 with owners, criteria and evidence\nPASS Course criteria not falsely accepted from plan/source-only results\nPASS Issue log has complete owner/severity/expected/actual/reproduction/deadline/retest\nPASS Publication is not a week-1 FAIL or blocker\nPASS Tracker has no unrelated cell/formula changes across all original sheets\nPASS Tracker sheet order and native feature counts are preserved\nPASS Dashboard source hash matches current tracker\nPASS TV1 confirmation covers exactly two week-1 tasks\nPASS Confirmed tasks are DONE/PASS with TV1 and matching computed acceptance\nPASS Acceptance update preserves unrelated cells, native formulas, styles and features\nPASS Acceptance preservation report matches the delivered workbook\nPASS Dashboard records publication as deferred, not a blocker\nPASS Week 2–3 tasks remain untouched and unexecuted\nPASS Local handoff link resolves: tests/test_plan.md -> ../evidence/TV5_week1/TV1_acceptance_20261129.md\nPASS Local handoff link resolves: tests/test_plan.md -> test_cases_q01_q15.csv\nPASS Local handoff link resolves: tests/test_plan.md -> ../reports/qa_issue_log.csv\nPASS Local handoff link resolves: reports/11_criteria_readiness.md -> qa_acceptance_matrix.csv\nPASS Local handoff link resolves: reports/11_criteria_readiness.md -> ../evidence/TV5_week1/TV1_acceptance_20261129.md\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/TV1_acceptance_20261129.md\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/run_20261129_week1_audit/command_output.txt\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/run_20261129_week1_audit/summary.json\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/run_20261129_week1_audit/checks.csv\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/run_20261129_week1_audit/column_profile.csv\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/run_20261129_week1_audit/column_quality_aggregated.csv\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/reference/provenance.json\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> qa_dictionary_semantics_review.csv\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> 03_inventory_crosscheck.csv\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> qa_dictionary_data_review.csv\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> qa_dictionary_semantics_review.csv\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/run_20261129_week1_audit/raw_immutability.csv\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> qa_issue_log.csv\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/TV1_acceptance_20261129.md\nPASS Local handoff link resolves: reports/qa_powerbi_publish.md -> ../tests/publication_precheck.md\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> ../evidence/TV5_week1/TV1_acceptance_20261129.md\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> ../evidence/TV5_week1/TV1_acceptance_20261129.md\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> TV5_week1_technical_review.md\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> ../tests/test_plan.md\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> ../tests/test_cases_q01_q15.csv\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> 11_criteria_readiness.md\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> qa_issue_log.csv\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> qa_tv2_profiling_review.md\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> 03_inventory_crosscheck.csv\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> qa_dictionary_semantics_review.csv\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> qa_powerbi_publish.md\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> ../tests/publication_precheck.md\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> ../evidence/TV5_week1/README.md\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> TV1_acceptance_20261129.md\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/command_output.txt\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/summary.json\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/inventory_crosscheck.csv\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/checks.csv\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/column_profile.csv\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/column_quality_aggregated.csv\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/dictionary_data_review.csv\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/raw_immutability.csv\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> reference/FWD_Data_Dictionary_20261129.xlsx\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> reference/provenance.json\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> reference/FWD_definitions_reviewed.csv\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> L1-03_review.md\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> requirements-qa.txt\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> ../../tests/test_plan.md\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> ../../reports/qa_powerbi_publish.md\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> ../../reports/TV5_week1_technical_review.md\nTOTAL 124; PASS 124; FAIL 0\nThis validates retained evidence and handoff coverage, not formal human acceptance.\n"
+      "sha256": "70f249c381689e64d782d2aa8e542f4233539b175d59097ffaf901568d927240",
+      "text": "TV5 WEEK-1 PACKAGE VERIFICATION\n2026-11-29T20:05:10.924533+07:00\nPASS Non-empty required file: tests/test_plan.md\nPASS Non-empty required file: tests/test_cases_q01_q15.csv\nPASS Non-empty required file: reports/11_criteria_readiness.md\nPASS Non-empty required file: reports/qa_acceptance_matrix.csv\nPASS Non-empty required file: reports/qa_issue_log.csv\nPASS Non-empty required file: reports/qa_tv2_profiling_review.md\nPASS Non-empty required file: reports/03_inventory_crosscheck.csv\nPASS Non-empty required file: reports/qa_dictionary_data_review.csv\nPASS Non-empty required file: reports/qa_dictionary_semantics_review.csv\nPASS Non-empty required file: reports/qa_powerbi_publish.md\nPASS Non-empty required file: tests/publication_precheck.md\nPASS Non-empty required file: reports/TV5_week1_summary.md\nPASS Non-empty required file: tests/tv5_source_audit.py\nPASS Non-empty required file: evidence/TV5_week1/README.md\nPASS Non-empty required file: evidence/TV5_week1/requirements-qa.txt\nPASS Non-empty required file: evidence/TV5_week1/reference/provenance.json\nPASS Non-empty required file: evidence/TV5_week1/reference/FWD_Data_Dictionary_20261129.xlsx\nPASS Non-empty required file: evidence/TV5_week1/tracker_update_preservation.json\nPASS LATEST_RUN points to unchanged summary\nPASS Check count reconciles to actual CSV rows\nPASS Unique check IDs\nPASS PASS count reconciles to CSV\nPASS Executed measurements have zero failures\nPASS Full scope: 12 files, 9,181,290 rows and 301,504,795 bytes\nPASS Family totals match baseline\nPASS 593 differing event months retained\nPASS Audit input/code unchanged: docs/03_source_inventory.csv\nPASS Audit input/code unchanged: data/manifest/sha256.txt\nPASS Audit input/code unchanged: docs/03_data_dictionary.csv\nPASS Audit input/code unchanged: evidence/TV1_week2/baseline_crosscheck.csv\nPASS Audit input/code unchanged: evidence/TV2_week1/TV2_Data_Quality_Phan_Tich_V1/file_summary.csv\nPASS Audit input/code unchanged: evidence/TV2_week1/TV2_Data_Quality_Phan_Tich_V1/column_profile.csv\nPASS Audit input/code unchanged: evidence/TV2_week1/TV2_Data_Quality_Phan_Tich_V1/column_quality_aggregated.csv\nPASS Audit input/code unchanged: tests/tv5_source_audit.py\nPASS Coverage is all 804 file-field profiles, without duplicates\nPASS 201 family-field profiles available\nPASS Summed per-file scanned rows\nPASS Every file count is numeric 1 and sum=counted rows\nPASS 12 before/after hashes and metadata prove raw immutability during scan\nPASS Current raw still matches audited hash: employment_202503_v4.parquet\nPASS Current raw still matches audited hash: employment_202504_v4.parquet\nPASS Current raw still matches audited hash: employment_202505_v4.parquet\nPASS Current raw still matches audited hash: employment_202506_v4.parquet\nPASS Current raw still matches audited hash: accessions_202503_v5.parquet\nPASS Current raw still matches audited hash: accessions_202504_v5.parquet\nPASS Current raw still matches audited hash: accessions_202505_v5.parquet\nPASS Current raw still matches audited hash: accessions_202506_v5.parquet\nPASS Current raw still matches audited hash: separations_202503_v5.parquet\nPASS Current raw still matches audited hash: separations_202504_v5.parquet\nPASS Current raw still matches audited hash: separations_202505_v5.parquet\nPASS Current raw still matches audited hash: separations_202506_v5.parquet\nPASS 64 distinct dictionary review entries\nPASS 61 raw definitions and 3 derived report-month contracts\nPASS All dictionary data measurements match\nPASS Official dictionary snapshot hash is preserved\nPASS Exact official worksheet locators for every raw definition\nPASS Exactly Q01–Q15, no missing or duplicate test\nPASS Every test has all mandatory fields, including actual/steps/owner/status/evidence\nPASS No unexecuted full-scope tests mislabeled PASS\nPASS Partial scopes are explicit for dictionary/domain, model, time and ETL\nPASS Publication deferred by current user instruction\nPASS Exactly C01–C11 with owners, criteria and evidence\nPASS Course criteria not falsely accepted from plan/source-only results\nPASS Issue log has complete owner/severity/expected/actual/reproduction/deadline/retest\nPASS Publication is not a week-1 FAIL or blocker\nPASS Tracker has no unrelated cell/formula changes across all original sheets\nPASS Tracker sheet order and native feature counts are preserved\nPASS Dashboard source hash matches current tracker\nPASS TV1 confirmation covers exactly two week-1 tasks\nPASS Confirmed tasks are DONE/PASS with TV1 and matching computed acceptance\nPASS Acceptance update preserves unrelated cells, native formulas, styles and features\nPASS Final authorized tracker sync matches the delivered workbook hash\nPASS Final Google Sheets sync preserves unrelated values, existing formulas and native workbook features\nPASS Dashboard records publication as deferred, not a blocker\nPASS Partial prototype/ERD reviews do not falsely accept full week-2/3 work\nPASS Local handoff link resolves: tests/test_plan.md -> ../evidence/TV5_week1/TV1_acceptance_20261129.md\nPASS Local handoff link resolves: tests/test_plan.md -> test_cases_q01_q15.csv\nPASS Local handoff link resolves: tests/test_plan.md -> ../reports/qa_issue_log.csv\nPASS Local handoff link resolves: reports/11_criteria_readiness.md -> qa_acceptance_matrix.csv\nPASS Local handoff link resolves: reports/11_criteria_readiness.md -> ../evidence/TV5_week1/TV1_acceptance_20261129.md\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/TV1_acceptance_20261129.md\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/run_20261129_week1_audit/command_output.txt\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/run_20261129_week1_audit/summary.json\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/run_20261129_week1_audit/checks.csv\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/run_20261129_week1_audit/column_profile.csv\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/run_20261129_week1_audit/column_quality_aggregated.csv\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/reference/provenance.json\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> qa_dictionary_semantics_review.csv\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> 03_inventory_crosscheck.csv\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> qa_dictionary_data_review.csv\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> qa_dictionary_semantics_review.csv\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/run_20261129_week1_audit/raw_immutability.csv\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> qa_issue_log.csv\nPASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/TV1_acceptance_20261129.md\nPASS Local handoff link resolves: reports/qa_powerbi_publish.md -> ../tests/publication_precheck.md\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> ../evidence/TV5_week1/TV1_acceptance_20261129.md\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> ../evidence/TV5_week1/TV1_acceptance_20261129.md\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> TV5_week1_technical_review.md\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> ../tests/test_plan.md\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> ../tests/test_cases_q01_q15.csv\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> 11_criteria_readiness.md\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> qa_issue_log.csv\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> qa_tv2_profiling_review.md\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> 03_inventory_crosscheck.csv\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> qa_dictionary_semantics_review.csv\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> qa_powerbi_publish.md\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> ../tests/publication_precheck.md\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> ../evidence/TV5_week1/README.md\nPASS Local handoff link resolves: reports/TV5_week1_summary.md -> TV5_status_review_20261129.md\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> TV1_acceptance_20261129.md\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> ../../reports/TV5_upstream_week1_review.md\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> upstream_review_20261129/results.json\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> upstream_review_20261129/source_replay/summary.json\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> upstream_review_20261129/database_replay.json\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> upstream_review_20261129/tracker_preservation.json\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/command_output.txt\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/summary.json\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/inventory_crosscheck.csv\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/checks.csv\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/column_profile.csv\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/column_quality_aggregated.csv\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/dictionary_data_review.csv\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/raw_immutability.csv\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> reference/FWD_Data_Dictionary_20261129.xlsx\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> reference/provenance.json\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> reference/FWD_definitions_reviewed.csv\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> L1-03_review.md\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> requirements-qa.txt\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> ../../tests/test_plan.md\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> ../../reports/qa_powerbi_publish.md\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> ../../reports/TV5_week1_technical_review.md\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> ../../reports/TV5_status_review_20261129.md\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> final_review_20261129/decision.json\nPASS Local handoff link resolves: evidence/TV5_week1/README.md -> final_review_20261129/tracker_sync.json\nTOTAL 134; PASS 134; FAIL 0\nThis validates retained evidence and handoff coverage, not formal human acceptance.\n"
     },
     {
       "id": "mvp",
@@ -3695,24 +3695,24 @@ window.PROGRESS_DATA = {
       "title": "Bàn giao kỹ thuật G3 của TV3",
       "path": "reports/TV3_week3_summary.md",
       "meaning": "Full baseline, rerun và các giới hạn; chưa chốt nghiệm thu G3.",
-      "sha256": "e13d4edcb6e3606e56d5dc6a7d87be19d0c99f1ddbf7bda8bde0818a96e260ef",
-      "text": "# Bàn giao tuần 3 của TV3\n\n**REVIEW phần kỹ thuật TV3; G3 chưa được nghiệm thu.** Đã nạp thật đủ 12 Parquet tháng 03–06/2025, build ba Fact và hai Mart theo grain tháng/cơ quan. Mô hình vẫn PROPOSED chờ TV4; Windows/PBIX/SQL–DAX và QA độc lập chờ TV4/TV5.\n\nNhánh `tv3/g3-full-pipeline` kế thừa G2 commit `3b30235`, PR G2 #43 chưa merge tại lúc tạo nhánh. [Runbook G3](../docs/TV3_week3_runbook.md), [quyết định mô hình](../docs/TV3_g3_model_review.md) và [sơ đồ](../diagrams/10_g3_full_pipeline.svg) ghi scope/dependency. Kế hoạch nguồn: Ke_hoach_Tuan_3_TV3_Nhom13.docx, phiên bản 1.0 ngày 23/11/2026.\n\n| Task | Trạng thái | Sản phẩm thực chạy |\n| --- | --- | --- |\n| L3-10 | REVIEW | 12 file Source=Staging=ODS; [counts](week3/07_file_counts.csv), [audit](week3/07_load_log.csv), [before–after](week3/07_before_after.csv) |\n| L3-11 | REVIEW thực thi; model PROPOSED | 3 Fact, khóa/FK/time roles, [catalog quan sát](week3/08_dimension_observed.csv), [quality checks](week3/09_quality_checks.csv) |\n| L3-12 | REVIEW tháng/cơ quan | Workforce Mart 510 nhóm và flows Mart 361 nhóm đủ bốn kỳ; [KPI SQL](week3/05_kpi_monthly.csv); category/các chiều bổ sung chờ TV4 |\n| L3-13 | REVIEW tự kiểm | [J06](week3/07_reconciliation.csv), [rerun May](week3/TV3_week3_rerun_results.csv), [failure tests](../evidence/TV3_week3/02_source_regression.txt); TV5 độc lập chờ xác nhận |\n\n| Tháng | Employment | Accessions | Separations | K02 | K08 |\n| --- | ---: | ---: | ---: | ---: | ---: |\n| 202503 | 2289192 | 4862 | 22061 | NULL | -17199 |\n| 202504 | 2271969 | 7153 | 24088 | -17223 | -16935 |\n| 202505 | 2255056 | 8813 | 26415 | -16913 | -17602 |\n| 202506 | 2241780 | 9954 | 19947 | -13276 | -9993 |\n\nTổng dòng Fact: Employment 9,057,997; Accessions 30,782; Separations 92,511. Tổng 9,181,290 bản ghi qua các kỳ, không phải số người duy nhất.\n\n**Kiểm chứng:** 84 J06 PASS + 12 DAX PENDING; 152 kiểm raw/ODS, ordinal, time role và FK PASS. Giữ 593 event khác kỳ (269 Accessions, 324 Separations), riêng May 107. PK/UNIQUE/FK đều validated; lookup không nhân/mất dòng. [Chất lượng theo file và Unknown](week3/09_source_quality.csv) ghi số thực đo.\n\n**Rerun May thật:** ba file được J00 kiểm lại, sáu J01/J02 SKIPPED, J03–J05 rebuild May rồi J06 đủ bốn kỳ. Cả 15 bảng có cùng count/digest trước–sau, gồm stable Dim keys và Fact/Mart mọi tháng; source identity toàn baseline giữ nguyên. Audit được thêm run mới. Mã/cột/thứ tự digest ghi trong runbook. Không gọi nhánh skip là đã thử replacement.\n\nDimension thực đo: dw.dim_month = 9 dòng, dw.dim_agency = 521 dòng, dw.dim_action_category = 53 dòng. Unknown key=0; nhãn dẫn xuất PARTIAL, riêng 28 khóa Agency–tháng TV2 đã duyệt nhãn EHRI là REVIEWED_TV2; Agency Unknown = 0 dòng trên 12 file. Các tháng hiệu lực ngoài bốn kỳ vẫn có Dimension; không cắt event.\n\n**Bàn giao TV4:** [workforce_g3.dump](../handoff/TV3_G3/workforce_g3.dump), [SHA-256](../handoff/TV3_G3/workforce_g3.dump.sha256) và [lệnh restore](../handoff/TV3_G3/README.md) đã có trong repo; ba Dimension và hai Mart; [bằng chứng chuyển/restore](../evidence/TV3_week3/06_transfer_restore.txt) ghi SHA-256, 9/493/53/486/340 dòng và KPI cả bốn kỳ. Đã so toàn bộ nội dung bảng sau restore trên PostgreSQL 18 cùng máy; Windows và Power BI chưa chạy. Raw/config và dump cục bộ không commit; ngoại lệ đúng bản aggregate G3 đã kiểm trong handoff/TV3_G3/.\n\n**Kiểm thử lỗi:** fixture QA kiểm file thiếu, checksum/version/hash thay dưới cùng tên, schema không hỗ trợ, lỗi COPY giữa transaction, rollback và audit FAIL; model chặn count != 1 và giữ Mart cũ. Test mới phát hiện thay đổi trường nghiệp vụ dù tổng không đổi. Không sửa raw thật; replacement thành công với file republish thật NOT_TESTED.\n\nGiữ nguyên byte của 20 báo cáo G2. CSV G3 ở reports/week3; QA riêng dùng --report-dir .qa/TV5_G3/<run>. [Run manifest](week3/run_manifest.json) ghi code/inventory SHA-256 và thời gian; lượt full chạy trên working tree có hash mã chính xác để đối chiếu commit sau.\n\n**Nhận xét:** phần TV3 có đủ dữ liệu, code, log, SQL và lệnh replay để gửi review. Chưa có căn cứ ghi G3 DONE/PASS: TV4 còn duyệt catalog/grain/nhận Mart và TV5 còn kết luận độc lập. Chi tiết và owner trong [danh sách còn mở](TV3_week3_open_items.csv). Các ID G3-Dxx là mục theo dõi nội bộ, không phải số issue GitHub.\n\nTracker L3-10…13 và H07 chỉ chuyển REVIEW; 100% là tự báo phần kỹ thuật đã nộp, kết quả review vẫn CHUA_REVIEW và nghiệm thu vẫn 0. TV1 điền lịch/chốt G3. [Hồ sơ bằng chứng](../evidence/TV3_week3/) có regression, full run, SQL và restore; người nhận tự ghi actual và phạm vi đã chạy, không chép kết luận TV3 thành QA độc lập.\n\n[Nhận xét lại theo từng mục kế hoạch](../evidence/TV3_week3/10_final_review.md) đối chiếu T01–T09, L3-10…13, H07 và các giới hạn còn mở trước khi đẩy repo.\n"
+      "sha256": "4ce867928b665f7d778c85f94e9dd3eb3c596923fb79ee07f7b3263d3537982c",
+      "text": "# Bàn giao tuần 3 của TV3\n\n**REVIEW phần kỹ thuật TV3; G3 chưa được nghiệm thu.** Đã nạp thật đủ 12 Parquet tháng 03–06/2025, build ba Fact và hai Mart theo grain tháng/cơ quan. Mô hình vẫn PROPOSED chờ TV4; Windows/PBIX/SQL–DAX và QA độc lập chờ TV4/TV5.\n\nNhánh `tv3/g3-full-pipeline` kế thừa G2 commit `3b30235`, PR G2 #43 chưa merge tại lúc tạo nhánh. [Runbook G3](../docs/TV3_week3_runbook.md), [quyết định mô hình](../docs/TV3_g3_model_review.md) và [sơ đồ](../diagrams/10_g3_full_pipeline.svg) ghi scope/dependency. Kế hoạch nguồn: Ke_hoach_Tuan_3_TV3_Nhom13.docx, phiên bản 1.0 ngày 23/11/2026.\n\n| Task | Trạng thái | Sản phẩm thực chạy |\n| --- | --- | --- |\n| L3-10 | REVIEW | 12 file Source=Staging=ODS; [counts](week3/07_file_counts.csv), [audit](week3/07_load_log.csv), [before–after](week3/07_before_after.csv) |\n| L3-11 | REVIEW thực thi; model PROPOSED | 3 Fact, khóa/FK/time roles, [catalog quan sát](week3/08_dimension_observed.csv), [quality checks](week3/09_quality_checks.csv) |\n| L3-12 | REVIEW tháng/cơ quan | Workforce Mart 510 nhóm và flows Mart 361 nhóm đủ bốn kỳ; Mart category (D2) 1697 nhóm; Mart K10 104 dòng; [KPI SQL](week3/05_kpi_monthly.csv); nghề/địa điểm/cấp bậc chờ TV2 audit |\n| L3-13 | REVIEW tự kiểm | [J06](week3/07_reconciliation.csv), [rerun May](week3/TV3_week3_rerun_results.csv), [failure tests](../evidence/TV3_week3/02_source_regression.txt); TV5 độc lập chờ xác nhận |\n\n| Tháng | Employment | Accessions | Separations | K02 | K08 |\n| --- | ---: | ---: | ---: | ---: | ---: |\n| 202503 | 2289192 | 4862 | 22061 | NULL | -17199 |\n| 202504 | 2271969 | 7153 | 24088 | -17223 | -16935 |\n| 202505 | 2255056 | 8813 | 26415 | -16913 | -17602 |\n| 202506 | 2241780 | 9954 | 19947 | -13276 | -9993 |\n\nTổng dòng Fact: Employment 9,057,997; Accessions 30,782; Separations 92,511. Tổng 9,181,290 bản ghi qua các kỳ, không phải số người duy nhất.\n\n**Kiểm chứng:** 84 J06 PASS + 12 DAX PENDING; 152 kiểm raw/ODS, ordinal, time role và FK PASS. Giữ 593 event khác kỳ (269 Accessions, 324 Separations), riêng May 107. PK/UNIQUE/FK đều validated; lookup không nhân/mất dòng. [Chất lượng theo file và Unknown](week3/09_source_quality.csv) ghi số thực đo.\n\n**Rerun May thật:** ba file được J00 kiểm lại, sáu J01/J02 SKIPPED, J03–J05 rebuild May rồi J06 đủ bốn kỳ. Cả 17 bảng có cùng count/digest trước–sau, gồm stable Dim keys và Fact/Mart mọi tháng; source identity toàn baseline giữ nguyên. Audit được thêm run mới. Mã/cột/thứ tự digest ghi trong runbook. Không gọi nhánh skip là đã thử replacement.\n\nDimension thực đo: dw.dim_month = 9 dòng, dw.dim_agency = 521 dòng, dw.dim_action_category = 53 dòng. Unknown key=0; nhãn dẫn xuất PARTIAL, riêng 28 khóa Agency–tháng TV2 đã duyệt nhãn EHRI là REVIEWED_TV2; Agency Unknown = 0 dòng trên 12 file. Các tháng hiệu lực ngoài bốn kỳ vẫn có Dimension; không cắt event.\n\n**Bàn giao TV4:** [workforce_g3.dump](../handoff/TV3_G3/workforce_g3.dump), [SHA-256](../handoff/TV3_G3/workforce_g3.dump.sha256) và [lệnh restore](../handoff/TV3_G3/README.md) đã có trong repo; ba Dimension và hai Mart; [bằng chứng chuyển/restore](../evidence/TV3_week3/06_transfer_restore.txt) ghi SHA-256, 9/493/53/486/340 dòng và KPI cả bốn kỳ. Đã so toàn bộ nội dung bảng sau restore trên PostgreSQL 18 cùng máy; Windows và Power BI chưa chạy. Raw/config và dump cục bộ không commit; ngoại lệ đúng bản aggregate G3 đã kiểm trong handoff/TV3_G3/.\n\n**Kiểm thử lỗi:** fixture QA kiểm file thiếu, checksum/version/hash thay dưới cùng tên, schema không hỗ trợ, lỗi COPY giữa transaction, rollback và audit FAIL; model chặn count != 1 và giữ Mart cũ. Test mới phát hiện thay đổi trường nghiệp vụ dù tổng không đổi. Không sửa raw thật; replacement thành công với file republish thật NOT_TESTED.\n\nGiữ nguyên byte của 20 báo cáo G2. CSV G3 ở reports/week3; QA riêng dùng --report-dir .qa/TV5_G3/<run>. [Run manifest](week3/run_manifest.json) ghi code/inventory SHA-256 và thời gian; lượt full chạy trên working tree có hash mã chính xác để đối chiếu commit sau.\n\n**Nhận xét:** phần TV3 có đủ dữ liệu, code, log, SQL và lệnh replay để gửi review. Chưa có căn cứ ghi G3 DONE/PASS: TV4 còn duyệt catalog/grain/nhận Mart và TV5 còn kết luận độc lập. Chi tiết và owner trong [danh sách còn mở](TV3_week3_open_items.csv). Các ID G3-Dxx là mục theo dõi nội bộ, không phải số issue GitHub.\n\nTracker L3-10…13 và H07 chỉ chuyển REVIEW; 100% là tự báo phần kỹ thuật đã nộp, kết quả review vẫn CHUA_REVIEW và nghiệm thu vẫn 0. TV1 điền lịch/chốt G3. [Hồ sơ bằng chứng](../evidence/TV3_week3/) có regression, full run, SQL và restore; người nhận tự ghi actual và phạm vi đã chạy, không chép kết luận TV3 thành QA độc lập.\n\n[Nhận xét lại theo từng mục kế hoạch](../evidence/TV3_week3/10_final_review.md) đối chiếu T01–T09, L3-10…13, H07 và các giới hạn còn mở trước khi đẩy repo.\n"
     },
     {
       "id": "recon",
       "title": "Đối soát SQL/DAX G3",
       "path": "reports/week3/07_reconciliation.csv",
       "meaning": "Phân biệt PASS SQL do TV3 chạy và DAX còn PENDING.",
-      "sha256": "8f9aef8299ad97719440970cb527e13d236f52a6cf24b9bfe0980fb1dc02c4ed",
-      "text": "family,report_month,file_id,check,expected,actual,status,reviewer,test_id,input_version,layer_table,grain_filter,delta,evidence,tested_at\nemployment,202503,1,active_loaded_sources,1,1,PASS,TV3; PENDING TV5,T01/T02/T05,v4:75f9cb39d89600f61d8469749f60c5e84a9bf1d53d53f8c40369f6f65c0d4058,active_loaded_sources,employment/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202503,2,active_loaded_sources,1,1,PASS,TV3; PENDING TV5,T01/T02/T05,v5:71b9eee724556594cc11c284ade80200aff9a8cccb2b722e795c8d750c9b5245,active_loaded_sources,accessions/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202503,3,active_loaded_sources,1,1,PASS,TV3; PENDING TV5,T01/T02/T05,v5:060843bfc41a3cf8dfb36f254e25e303fb912563253ff7cf78ec956aa505701a,active_loaded_sources,separations/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202503,1,staging_rows,2289192,2289192,PASS,TV3; PENDING TV5,T01/T02/T05,v4:75f9cb39d89600f61d8469749f60c5e84a9bf1d53d53f8c40369f6f65c0d4058,staging_rows,employment/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202503,1,ods_rows,2289192,2289192,PASS,TV3; PENDING TV5,T01/T02/T05,v4:75f9cb39d89600f61d8469749f60c5e84a9bf1d53d53f8c40369f6f65c0d4058,ods_rows,employment/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202503,1,dw_rows,2289192,2289192,PASS,TV3; PENDING TV5,T01/T02/T05,v4:75f9cb39d89600f61d8469749f60c5e84a9bf1d53d53f8c40369f6f65c0d4058,dw_rows,employment/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202503,1,ods_fact_lineage_differences,0,0,PASS,TV3; PENDING TV5,T01/T02/T05,v4:75f9cb39d89600f61d8469749f60c5e84a9bf1d53d53f8c40369f6f65c0d4058,ods_fact_lineage_differences,employment/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202503,1,fact_measure,2289192,2289192,PASS,TV3; PENDING TV5,T01/T02/T05,v4:75f9cb39d89600f61d8469749f60c5e84a9bf1d53d53f8c40369f6f65c0d4058,fact_measure,employment/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202503,1,mart_measure,2289192,2289192,PASS,TV3; PENDING TV5,T01/T02/T05,v4:75f9cb39d89600f61d8469749f60c5e84a9bf1d53d53f8c40369f6f65c0d4058,mart_measure,employment/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202503,1,powerbi_dax,2289192,,PENDING,PENDING TV4/TV5,T09,v4:75f9cb39d89600f61d8469749f60c5e84a9bf1d53d53f8c40369f6f65c0d4058,powerbi_dax,employment/report_month=202503/active LOADED,,monthly/202503/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202503,2,staging_rows,4862,4862,PASS,TV3; PENDING TV5,T01/T02/T05,v5:71b9eee724556594cc11c284ade80200aff9a8cccb2b722e795c8d750c9b5245,staging_rows,accessions/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202503,2,ods_rows,4862,4862,PASS,TV3; PENDING TV5,T01/T02/T05,v5:71b9eee724556594cc11c284ade80200aff9a8cccb2b722e795c8d750c9b5245,ods_rows,accessions/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202503,2,dw_rows,4862,4862,PASS,TV3; PENDING TV5,T01/T02/T05,v5:71b9eee724556594cc11c284ade80200aff9a8cccb2b722e795c8d750c9b5245,dw_rows,accessions/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202503,2,ods_fact_lineage_differences,0,0,PASS,TV3; PENDING TV5,T01/T02/T05,v5:71b9eee724556594cc11c284ade80200aff9a8cccb2b722e795c8d750c9b5245,ods_fact_lineage_differences,accessions/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202503,2,fact_measure,4862,4862,PASS,TV3; PENDING TV5,T01/T02/T05,v5:71b9eee724556594cc11c284ade80200aff9a8cccb2b722e795c8d750c9b5245,fact_measure,accessions/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202503,2,mart_measure,4862,4862,PASS,TV3; PENDING TV5,T01/T02/T05,v5:71b9eee724556594cc11c284ade80200aff9a8cccb2b722e795c8d750c9b5245,mart_measure,accessions/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202503,2,powerbi_dax,4862,,PENDING,PENDING TV4/TV5,T09,v5:71b9eee724556594cc11c284ade80200aff9a8cccb2b722e795c8d750c9b5245,powerbi_dax,accessions/report_month=202503/active LOADED,,monthly/202503/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202503,3,staging_rows,22061,22061,PASS,TV3; PENDING TV5,T01/T02/T05,v5:060843bfc41a3cf8dfb36f254e25e303fb912563253ff7cf78ec956aa505701a,staging_rows,separations/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202503,3,ods_rows,22061,22061,PASS,TV3; PENDING TV5,T01/T02/T05,v5:060843bfc41a3cf8dfb36f254e25e303fb912563253ff7cf78ec956aa505701a,ods_rows,separations/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202503,3,dw_rows,22061,22061,PASS,TV3; PENDING TV5,T01/T02/T05,v5:060843bfc41a3cf8dfb36f254e25e303fb912563253ff7cf78ec956aa505701a,dw_rows,separations/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202503,3,ods_fact_lineage_differences,0,0,PASS,TV3; PENDING TV5,T01/T02/T05,v5:060843bfc41a3cf8dfb36f254e25e303fb912563253ff7cf78ec956aa505701a,ods_fact_lineage_differences,separations/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202503,3,fact_measure,22061,22061,PASS,TV3; PENDING TV5,T01/T02/T05,v5:060843bfc41a3cf8dfb36f254e25e303fb912563253ff7cf78ec956aa505701a,fact_measure,separations/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202503,3,mart_measure,22061,22061,PASS,TV3; PENDING TV5,T01/T02/T05,v5:060843bfc41a3cf8dfb36f254e25e303fb912563253ff7cf78ec956aa505701a,mart_measure,separations/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202503,3,powerbi_dax,22061,,PENDING,PENDING TV4/TV5,T09,v5:060843bfc41a3cf8dfb36f254e25e303fb912563253ff7cf78ec956aa505701a,powerbi_dax,separations/report_month=202503/active LOADED,,monthly/202503/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202504,4,active_loaded_sources,1,1,PASS,TV3; PENDING TV5,T01/T02/T05,v4:d0bfcf7158fbd552469ec2f8df84cb0ec12c51578e6c571aa21d7c32fe203e72,active_loaded_sources,employment/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202504,5,active_loaded_sources,1,1,PASS,TV3; PENDING TV5,T01/T02/T05,v5:933b33c65b2553867efce924cfe87696ba5152c25d0861b5f1cb085481da72fa,active_loaded_sources,accessions/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202504,6,active_loaded_sources,1,1,PASS,TV3; PENDING TV5,T01/T02/T05,v5:b34e3a68ddd28c912f8bcbd961b3da914d6ca7e94ed20523b364f929bf9c0c5c,active_loaded_sources,separations/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202504,4,staging_rows,2271969,2271969,PASS,TV3; PENDING TV5,T01/T02/T05,v4:d0bfcf7158fbd552469ec2f8df84cb0ec12c51578e6c571aa21d7c32fe203e72,staging_rows,employment/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202504,4,ods_rows,2271969,2271969,PASS,TV3; PENDING TV5,T01/T02/T05,v4:d0bfcf7158fbd552469ec2f8df84cb0ec12c51578e6c571aa21d7c32fe203e72,ods_rows,employment/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202504,4,dw_rows,2271969,2271969,PASS,TV3; PENDING TV5,T01/T02/T05,v4:d0bfcf7158fbd552469ec2f8df84cb0ec12c51578e6c571aa21d7c32fe203e72,dw_rows,employment/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202504,4,ods_fact_lineage_differences,0,0,PASS,TV3; PENDING TV5,T01/T02/T05,v4:d0bfcf7158fbd552469ec2f8df84cb0ec12c51578e6c571aa21d7c32fe203e72,ods_fact_lineage_differences,employment/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202504,4,fact_measure,2271969,2271969,PASS,TV3; PENDING TV5,T01/T02/T05,v4:d0bfcf7158fbd552469ec2f8df84cb0ec12c51578e6c571aa21d7c32fe203e72,fact_measure,employment/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202504,4,mart_measure,2271969,2271969,PASS,TV3; PENDING TV5,T01/T02/T05,v4:d0bfcf7158fbd552469ec2f8df84cb0ec12c51578e6c571aa21d7c32fe203e72,mart_measure,employment/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202504,4,powerbi_dax,2271969,,PENDING,PENDING TV4/TV5,T09,v4:d0bfcf7158fbd552469ec2f8df84cb0ec12c51578e6c571aa21d7c32fe203e72,powerbi_dax,employment/report_month=202504/active LOADED,,monthly/202504/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202504,5,staging_rows,7153,7153,PASS,TV3; PENDING TV5,T01/T02/T05,v5:933b33c65b2553867efce924cfe87696ba5152c25d0861b5f1cb085481da72fa,staging_rows,accessions/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202504,5,ods_rows,7153,7153,PASS,TV3; PENDING TV5,T01/T02/T05,v5:933b33c65b2553867efce924cfe87696ba5152c25d0861b5f1cb085481da72fa,ods_rows,accessions/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202504,5,dw_rows,7153,7153,PASS,TV3; PENDING TV5,T01/T02/T05,v5:933b33c65b2553867efce924cfe87696ba5152c25d0861b5f1cb085481da72fa,dw_rows,accessions/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202504,5,ods_fact_lineage_differences,0,0,PASS,TV3; PENDING TV5,T01/T02/T05,v5:933b33c65b2553867efce924cfe87696ba5152c25d0861b5f1cb085481da72fa,ods_fact_lineage_differences,accessions/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202504,5,fact_measure,7153,7153,PASS,TV3; PENDING TV5,T01/T02/T05,v5:933b33c65b2553867efce924cfe87696ba5152c25d0861b5f1cb085481da72fa,fact_measure,accessions/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202504,5,mart_measure,7153,7153,PASS,TV3; PENDING TV5,T01/T02/T05,v5:933b33c65b2553867efce924cfe87696ba5152c25d0861b5f1cb085481da72fa,mart_measure,accessions/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202504,5,powerbi_dax,7153,,PENDING,PENDING TV4/TV5,T09,v5:933b33c65b2553867efce924cfe87696ba5152c25d0861b5f1cb085481da72fa,powerbi_dax,accessions/report_month=202504/active LOADED,,monthly/202504/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202504,6,staging_rows,24088,24088,PASS,TV3; PENDING TV5,T01/T02/T05,v5:b34e3a68ddd28c912f8bcbd961b3da914d6ca7e94ed20523b364f929bf9c0c5c,staging_rows,separations/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202504,6,ods_rows,24088,24088,PASS,TV3; PENDING TV5,T01/T02/T05,v5:b34e3a68ddd28c912f8bcbd961b3da914d6ca7e94ed20523b364f929bf9c0c5c,ods_rows,separations/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202504,6,dw_rows,24088,24088,PASS,TV3; PENDING TV5,T01/T02/T05,v5:b34e3a68ddd28c912f8bcbd961b3da914d6ca7e94ed20523b364f929bf9c0c5c,dw_rows,separations/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202504,6,ods_fact_lineage_differences,0,0,PASS,TV3; PENDING TV5,T01/T02/T05,v5:b34e3a68ddd28c912f8bcbd961b3da914d6ca7e94ed20523b364f929bf9c0c5c,ods_fact_lineage_differences,separations/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202504,6,fact_measure,24088,24088,PASS,TV3; PENDING TV5,T01/T02/T05,v5:b34e3a68ddd28c912f8bcbd961b3da914d6ca7e94ed20523b364f929bf9c0c5c,fact_measure,separations/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202504,6,mart_measure,24088,24088,PASS,TV3; PENDING TV5,T01/T02/T05,v5:b34e3a68ddd28c912f8bcbd961b3da914d6ca7e94ed20523b364f929bf9c0c5c,mart_measure,separations/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202504,6,powerbi_dax,24088,,PENDING,PENDING TV4/TV5,T09,v5:b34e3a68ddd28c912f8bcbd961b3da914d6ca7e94ed20523b364f929bf9c0c5c,powerbi_dax,separations/report_month=202504/active LOADED,,monthly/202504/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202505,7,active_loaded_sources,1,1,PASS,TV3; PENDING TV5,T01/T02/T05,v4:85b6acf57897fc3ee2b707cc680c0e28dc0237d4458b91e35e4fd2ba9e9c7933,active_loaded_sources,employment/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202505,8,active_loaded_sources,1,1,PASS,TV3; PENDING TV5,T01/T02/T05,v5:a5fdde8b4cec21d42f7381540aa243401797809b2efad6cddbd562d03fe99c4d,active_loaded_sources,accessions/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202505,9,active_loaded_sources,1,1,PASS,TV3; PENDING TV5,T01/T02/T05,v5:fdff45b1db43d8f76fb49a41950c46c2386f687c85326eb70281401370f891e0,active_loaded_sources,separations/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202505,7,staging_rows,2255056,2255056,PASS,TV3; PENDING TV5,T01/T02/T05,v4:85b6acf57897fc3ee2b707cc680c0e28dc0237d4458b91e35e4fd2ba9e9c7933,staging_rows,employment/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202505,7,ods_rows,2255056,2255056,PASS,TV3; PENDING TV5,T01/T02/T05,v4:85b6acf57897fc3ee2b707cc680c0e28dc0237d4458b91e35e4fd2ba9e9c7933,ods_rows,employment/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202505,7,dw_rows,2255056,2255056,PASS,TV3; PENDING TV5,T01/T02/T05,v4:85b6acf57897fc3ee2b707cc680c0e28dc0237d4458b91e35e4fd2ba9e9c7933,dw_rows,employment/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202505,7,ods_fact_lineage_differences,0,0,PASS,TV3; PENDING TV5,T01/T02/T05,v4:85b6acf57897fc3ee2b707cc680c0e28dc0237d4458b91e35e4fd2ba9e9c7933,ods_fact_lineage_differences,employment/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202505,7,fact_measure,2255056,2255056,PASS,TV3; PENDING TV5,T01/T02/T05,v4:85b6acf57897fc3ee2b707cc680c0e28dc0237d4458b91e35e4fd2ba9e9c7933,fact_measure,employment/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202505,7,mart_measure,2255056,2255056,PASS,TV3; PENDING TV5,T01/T02/T05,v4:85b6acf57897fc3ee2b707cc680c0e28dc0237d4458b91e35e4fd2ba9e9c7933,mart_measure,employment/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202505,7,powerbi_dax,2255056,,PENDING,PENDING TV4/TV5,T09,v4:85b6acf57897fc3ee2b707cc680c0e28dc0237d4458b91e35e4fd2ba9e9c7933,powerbi_dax,employment/report_month=202505/active LOADED,,monthly/202505/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202505,8,staging_rows,8813,8813,PASS,TV3; PENDING TV5,T01/T02/T05,v5:a5fdde8b4cec21d42f7381540aa243401797809b2efad6cddbd562d03fe99c4d,staging_rows,accessions/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202505,8,ods_rows,8813,8813,PASS,TV3; PENDING TV5,T01/T02/T05,v5:a5fdde8b4cec21d42f7381540aa243401797809b2efad6cddbd562d03fe99c4d,ods_rows,accessions/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202505,8,dw_rows,8813,8813,PASS,TV3; PENDING TV5,T01/T02/T05,v5:a5fdde8b4cec21d42f7381540aa243401797809b2efad6cddbd562d03fe99c4d,dw_rows,accessions/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202505,8,ods_fact_lineage_differences,0,0,PASS,TV3; PENDING TV5,T01/T02/T05,v5:a5fdde8b4cec21d42f7381540aa243401797809b2efad6cddbd562d03fe99c4d,ods_fact_lineage_differences,accessions/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202505,8,fact_measure,8813,8813,PASS,TV3; PENDING TV5,T01/T02/T05,v5:a5fdde8b4cec21d42f7381540aa243401797809b2efad6cddbd562d03fe99c4d,fact_measure,accessions/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202505,8,mart_measure,8813,8813,PASS,TV3; PENDING TV5,T01/T02/T05,v5:a5fdde8b4cec21d42f7381540aa243401797809b2efad6cddbd562d03fe99c4d,mart_measure,accessions/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202505,8,powerbi_dax,8813,,PENDING,PENDING TV4/TV5,T09,v5:a5fdde8b4cec21d42f7381540aa243401797809b2efad6cddbd562d03fe99c4d,powerbi_dax,accessions/report_month=202505/active LOADED,,monthly/202505/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202505,9,staging_rows,26415,26415,PASS,TV3; PENDING TV5,T01/T02/T05,v5:fdff45b1db43d8f76fb49a41950c46c2386f687c85326eb70281401370f891e0,staging_rows,separations/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202505,9,ods_rows,26415,26415,PASS,TV3; PENDING TV5,T01/T02/T05,v5:fdff45b1db43d8f76fb49a41950c46c2386f687c85326eb70281401370f891e0,ods_rows,separations/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202505,9,dw_rows,26415,26415,PASS,TV3; PENDING TV5,T01/T02/T05,v5:fdff45b1db43d8f76fb49a41950c46c2386f687c85326eb70281401370f891e0,dw_rows,separations/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202505,9,ods_fact_lineage_differences,0,0,PASS,TV3; PENDING TV5,T01/T02/T05,v5:fdff45b1db43d8f76fb49a41950c46c2386f687c85326eb70281401370f891e0,ods_fact_lineage_differences,separations/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202505,9,fact_measure,26415,26415,PASS,TV3; PENDING TV5,T01/T02/T05,v5:fdff45b1db43d8f76fb49a41950c46c2386f687c85326eb70281401370f891e0,fact_measure,separations/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202505,9,mart_measure,26415,26415,PASS,TV3; PENDING TV5,T01/T02/T05,v5:fdff45b1db43d8f76fb49a41950c46c2386f687c85326eb70281401370f891e0,mart_measure,separations/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202505,9,powerbi_dax,26415,,PENDING,PENDING TV4/TV5,T09,v5:fdff45b1db43d8f76fb49a41950c46c2386f687c85326eb70281401370f891e0,powerbi_dax,separations/report_month=202505/active LOADED,,monthly/202505/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202506,10,active_loaded_sources,1,1,PASS,TV3; PENDING TV5,T01/T02/T05,v4:7175959b3a5fdf059baf80597699a16f3e15a4038414f78399cb543852161fd4,active_loaded_sources,employment/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202506,11,active_loaded_sources,1,1,PASS,TV3; PENDING TV5,T01/T02/T05,v5:7e8456a8b5b8313d5e1763ca5cd685ed7521148c3086298283da900d971ccfab,active_loaded_sources,accessions/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202506,12,active_loaded_sources,1,1,PASS,TV3; PENDING TV5,T01/T02/T05,v5:ae9a452de467c9e144236743b533d1dbc5fc81f3b6f345bce14f94eb76cf423e,active_loaded_sources,separations/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202506,10,staging_rows,2241780,2241780,PASS,TV3; PENDING TV5,T01/T02/T05,v4:7175959b3a5fdf059baf80597699a16f3e15a4038414f78399cb543852161fd4,staging_rows,employment/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202506,10,ods_rows,2241780,2241780,PASS,TV3; PENDING TV5,T01/T02/T05,v4:7175959b3a5fdf059baf80597699a16f3e15a4038414f78399cb543852161fd4,ods_rows,employment/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202506,10,dw_rows,2241780,2241780,PASS,TV3; PENDING TV5,T01/T02/T05,v4:7175959b3a5fdf059baf80597699a16f3e15a4038414f78399cb543852161fd4,dw_rows,employment/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202506,10,ods_fact_lineage_differences,0,0,PASS,TV3; PENDING TV5,T01/T02/T05,v4:7175959b3a5fdf059baf80597699a16f3e15a4038414f78399cb543852161fd4,ods_fact_lineage_differences,employment/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202506,10,fact_measure,2241780,2241780,PASS,TV3; PENDING TV5,T01/T02/T05,v4:7175959b3a5fdf059baf80597699a16f3e15a4038414f78399cb543852161fd4,fact_measure,employment/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202506,10,mart_measure,2241780,2241780,PASS,TV3; PENDING TV5,T01/T02/T05,v4:7175959b3a5fdf059baf80597699a16f3e15a4038414f78399cb543852161fd4,mart_measure,employment/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nemployment,202506,10,powerbi_dax,2241780,,PENDING,PENDING TV4/TV5,T09,v4:7175959b3a5fdf059baf80597699a16f3e15a4038414f78399cb543852161fd4,powerbi_dax,employment/report_month=202506/active LOADED,,monthly/202506/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202506,11,staging_rows,9954,9954,PASS,TV3; PENDING TV5,T01/T02/T05,v5:7e8456a8b5b8313d5e1763ca5cd685ed7521148c3086298283da900d971ccfab,staging_rows,accessions/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202506,11,ods_rows,9954,9954,PASS,TV3; PENDING TV5,T01/T02/T05,v5:7e8456a8b5b8313d5e1763ca5cd685ed7521148c3086298283da900d971ccfab,ods_rows,accessions/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202506,11,dw_rows,9954,9954,PASS,TV3; PENDING TV5,T01/T02/T05,v5:7e8456a8b5b8313d5e1763ca5cd685ed7521148c3086298283da900d971ccfab,dw_rows,accessions/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202506,11,ods_fact_lineage_differences,0,0,PASS,TV3; PENDING TV5,T01/T02/T05,v5:7e8456a8b5b8313d5e1763ca5cd685ed7521148c3086298283da900d971ccfab,ods_fact_lineage_differences,accessions/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202506,11,fact_measure,9954,9954,PASS,TV3; PENDING TV5,T01/T02/T05,v5:7e8456a8b5b8313d5e1763ca5cd685ed7521148c3086298283da900d971ccfab,fact_measure,accessions/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202506,11,mart_measure,9954,9954,PASS,TV3; PENDING TV5,T01/T02/T05,v5:7e8456a8b5b8313d5e1763ca5cd685ed7521148c3086298283da900d971ccfab,mart_measure,accessions/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\naccessions,202506,11,powerbi_dax,9954,,PENDING,PENDING TV4/TV5,T09,v5:7e8456a8b5b8313d5e1763ca5cd685ed7521148c3086298283da900d971ccfab,powerbi_dax,accessions/report_month=202506/active LOADED,,monthly/202506/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202506,12,staging_rows,19947,19947,PASS,TV3; PENDING TV5,T01/T02/T05,v5:ae9a452de467c9e144236743b533d1dbc5fc81f3b6f345bce14f94eb76cf423e,staging_rows,separations/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202506,12,ods_rows,19947,19947,PASS,TV3; PENDING TV5,T01/T02/T05,v5:ae9a452de467c9e144236743b533d1dbc5fc81f3b6f345bce14f94eb76cf423e,ods_rows,separations/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202506,12,dw_rows,19947,19947,PASS,TV3; PENDING TV5,T01/T02/T05,v5:ae9a452de467c9e144236743b533d1dbc5fc81f3b6f345bce14f94eb76cf423e,dw_rows,separations/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202506,12,ods_fact_lineage_differences,0,0,PASS,TV3; PENDING TV5,T01/T02/T05,v5:ae9a452de467c9e144236743b533d1dbc5fc81f3b6f345bce14f94eb76cf423e,ods_fact_lineage_differences,separations/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202506,12,fact_measure,19947,19947,PASS,TV3; PENDING TV5,T01/T02/T05,v5:ae9a452de467c9e144236743b533d1dbc5fc81f3b6f345bce14f94eb76cf423e,fact_measure,separations/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202506,12,mart_measure,19947,19947,PASS,TV3; PENDING TV5,T01/T02/T05,v5:ae9a452de467c9e144236743b533d1dbc5fc81f3b6f345bce14f94eb76cf423e,mart_measure,separations/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\nseparations,202506,12,powerbi_dax,19947,,PENDING,PENDING TV4/TV5,T09,v5:ae9a452de467c9e144236743b533d1dbc5fc81f3b6f345bce14f94eb76cf423e,powerbi_dax,separations/report_month=202506/active LOADED,,monthly/202506/07_reconciliation.csv,2026-11-27T13:19:40.100204+00:00\n"
+      "sha256": "f81c7a39e09a397e445084dea994e4f20172421379d931ef4eb3ac7eed21a505",
+      "text": "family,report_month,file_id,check,expected,actual,status,reviewer,test_id,input_version,layer_table,grain_filter,delta,evidence,tested_at\nemployment,202503,1,active_loaded_sources,1,1,PASS,TV3; PENDING TV5,T01/T02/T05,v4:75f9cb39d89600f61d8469749f60c5e84a9bf1d53d53f8c40369f6f65c0d4058,active_loaded_sources,employment/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202503,2,active_loaded_sources,1,1,PASS,TV3; PENDING TV5,T01/T02/T05,v5:71b9eee724556594cc11c284ade80200aff9a8cccb2b722e795c8d750c9b5245,active_loaded_sources,accessions/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202503,3,active_loaded_sources,1,1,PASS,TV3; PENDING TV5,T01/T02/T05,v5:060843bfc41a3cf8dfb36f254e25e303fb912563253ff7cf78ec956aa505701a,active_loaded_sources,separations/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202503,1,staging_rows,2289192,2289192,PASS,TV3; PENDING TV5,T01/T02/T05,v4:75f9cb39d89600f61d8469749f60c5e84a9bf1d53d53f8c40369f6f65c0d4058,staging_rows,employment/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202503,1,ods_rows,2289192,2289192,PASS,TV3; PENDING TV5,T01/T02/T05,v4:75f9cb39d89600f61d8469749f60c5e84a9bf1d53d53f8c40369f6f65c0d4058,ods_rows,employment/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202503,1,dw_rows,2289192,2289192,PASS,TV3; PENDING TV5,T01/T02/T05,v4:75f9cb39d89600f61d8469749f60c5e84a9bf1d53d53f8c40369f6f65c0d4058,dw_rows,employment/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202503,1,ods_fact_lineage_differences,0,0,PASS,TV3; PENDING TV5,T01/T02/T05,v4:75f9cb39d89600f61d8469749f60c5e84a9bf1d53d53f8c40369f6f65c0d4058,ods_fact_lineage_differences,employment/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202503,1,fact_measure,2289192,2289192,PASS,TV3; PENDING TV5,T01/T02/T05,v4:75f9cb39d89600f61d8469749f60c5e84a9bf1d53d53f8c40369f6f65c0d4058,fact_measure,employment/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202503,1,mart_measure,2289192,2289192,PASS,TV3; PENDING TV5,T01/T02/T05,v4:75f9cb39d89600f61d8469749f60c5e84a9bf1d53d53f8c40369f6f65c0d4058,mart_measure,employment/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202503,1,powerbi_dax,2289192,,PENDING,PENDING TV4/TV5,T09,v4:75f9cb39d89600f61d8469749f60c5e84a9bf1d53d53f8c40369f6f65c0d4058,powerbi_dax,employment/report_month=202503/active LOADED,,monthly/202503/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202503,2,staging_rows,4862,4862,PASS,TV3; PENDING TV5,T01/T02/T05,v5:71b9eee724556594cc11c284ade80200aff9a8cccb2b722e795c8d750c9b5245,staging_rows,accessions/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202503,2,ods_rows,4862,4862,PASS,TV3; PENDING TV5,T01/T02/T05,v5:71b9eee724556594cc11c284ade80200aff9a8cccb2b722e795c8d750c9b5245,ods_rows,accessions/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202503,2,dw_rows,4862,4862,PASS,TV3; PENDING TV5,T01/T02/T05,v5:71b9eee724556594cc11c284ade80200aff9a8cccb2b722e795c8d750c9b5245,dw_rows,accessions/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202503,2,ods_fact_lineage_differences,0,0,PASS,TV3; PENDING TV5,T01/T02/T05,v5:71b9eee724556594cc11c284ade80200aff9a8cccb2b722e795c8d750c9b5245,ods_fact_lineage_differences,accessions/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202503,2,fact_measure,4862,4862,PASS,TV3; PENDING TV5,T01/T02/T05,v5:71b9eee724556594cc11c284ade80200aff9a8cccb2b722e795c8d750c9b5245,fact_measure,accessions/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202503,2,mart_measure,4862,4862,PASS,TV3; PENDING TV5,T01/T02/T05,v5:71b9eee724556594cc11c284ade80200aff9a8cccb2b722e795c8d750c9b5245,mart_measure,accessions/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202503,2,powerbi_dax,4862,,PENDING,PENDING TV4/TV5,T09,v5:71b9eee724556594cc11c284ade80200aff9a8cccb2b722e795c8d750c9b5245,powerbi_dax,accessions/report_month=202503/active LOADED,,monthly/202503/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202503,3,staging_rows,22061,22061,PASS,TV3; PENDING TV5,T01/T02/T05,v5:060843bfc41a3cf8dfb36f254e25e303fb912563253ff7cf78ec956aa505701a,staging_rows,separations/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202503,3,ods_rows,22061,22061,PASS,TV3; PENDING TV5,T01/T02/T05,v5:060843bfc41a3cf8dfb36f254e25e303fb912563253ff7cf78ec956aa505701a,ods_rows,separations/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202503,3,dw_rows,22061,22061,PASS,TV3; PENDING TV5,T01/T02/T05,v5:060843bfc41a3cf8dfb36f254e25e303fb912563253ff7cf78ec956aa505701a,dw_rows,separations/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202503,3,ods_fact_lineage_differences,0,0,PASS,TV3; PENDING TV5,T01/T02/T05,v5:060843bfc41a3cf8dfb36f254e25e303fb912563253ff7cf78ec956aa505701a,ods_fact_lineage_differences,separations/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202503,3,fact_measure,22061,22061,PASS,TV3; PENDING TV5,T01/T02/T05,v5:060843bfc41a3cf8dfb36f254e25e303fb912563253ff7cf78ec956aa505701a,fact_measure,separations/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202503,3,mart_measure,22061,22061,PASS,TV3; PENDING TV5,T01/T02/T05,v5:060843bfc41a3cf8dfb36f254e25e303fb912563253ff7cf78ec956aa505701a,mart_measure,separations/report_month=202503/active LOADED,0,monthly/202503/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202503,3,powerbi_dax,22061,,PENDING,PENDING TV4/TV5,T09,v5:060843bfc41a3cf8dfb36f254e25e303fb912563253ff7cf78ec956aa505701a,powerbi_dax,separations/report_month=202503/active LOADED,,monthly/202503/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202504,4,active_loaded_sources,1,1,PASS,TV3; PENDING TV5,T01/T02/T05,v4:d0bfcf7158fbd552469ec2f8df84cb0ec12c51578e6c571aa21d7c32fe203e72,active_loaded_sources,employment/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202504,5,active_loaded_sources,1,1,PASS,TV3; PENDING TV5,T01/T02/T05,v5:933b33c65b2553867efce924cfe87696ba5152c25d0861b5f1cb085481da72fa,active_loaded_sources,accessions/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202504,6,active_loaded_sources,1,1,PASS,TV3; PENDING TV5,T01/T02/T05,v5:b34e3a68ddd28c912f8bcbd961b3da914d6ca7e94ed20523b364f929bf9c0c5c,active_loaded_sources,separations/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202504,4,staging_rows,2271969,2271969,PASS,TV3; PENDING TV5,T01/T02/T05,v4:d0bfcf7158fbd552469ec2f8df84cb0ec12c51578e6c571aa21d7c32fe203e72,staging_rows,employment/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202504,4,ods_rows,2271969,2271969,PASS,TV3; PENDING TV5,T01/T02/T05,v4:d0bfcf7158fbd552469ec2f8df84cb0ec12c51578e6c571aa21d7c32fe203e72,ods_rows,employment/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202504,4,dw_rows,2271969,2271969,PASS,TV3; PENDING TV5,T01/T02/T05,v4:d0bfcf7158fbd552469ec2f8df84cb0ec12c51578e6c571aa21d7c32fe203e72,dw_rows,employment/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202504,4,ods_fact_lineage_differences,0,0,PASS,TV3; PENDING TV5,T01/T02/T05,v4:d0bfcf7158fbd552469ec2f8df84cb0ec12c51578e6c571aa21d7c32fe203e72,ods_fact_lineage_differences,employment/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202504,4,fact_measure,2271969,2271969,PASS,TV3; PENDING TV5,T01/T02/T05,v4:d0bfcf7158fbd552469ec2f8df84cb0ec12c51578e6c571aa21d7c32fe203e72,fact_measure,employment/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202504,4,mart_measure,2271969,2271969,PASS,TV3; PENDING TV5,T01/T02/T05,v4:d0bfcf7158fbd552469ec2f8df84cb0ec12c51578e6c571aa21d7c32fe203e72,mart_measure,employment/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202504,4,powerbi_dax,2271969,,PENDING,PENDING TV4/TV5,T09,v4:d0bfcf7158fbd552469ec2f8df84cb0ec12c51578e6c571aa21d7c32fe203e72,powerbi_dax,employment/report_month=202504/active LOADED,,monthly/202504/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202504,5,staging_rows,7153,7153,PASS,TV3; PENDING TV5,T01/T02/T05,v5:933b33c65b2553867efce924cfe87696ba5152c25d0861b5f1cb085481da72fa,staging_rows,accessions/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202504,5,ods_rows,7153,7153,PASS,TV3; PENDING TV5,T01/T02/T05,v5:933b33c65b2553867efce924cfe87696ba5152c25d0861b5f1cb085481da72fa,ods_rows,accessions/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202504,5,dw_rows,7153,7153,PASS,TV3; PENDING TV5,T01/T02/T05,v5:933b33c65b2553867efce924cfe87696ba5152c25d0861b5f1cb085481da72fa,dw_rows,accessions/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202504,5,ods_fact_lineage_differences,0,0,PASS,TV3; PENDING TV5,T01/T02/T05,v5:933b33c65b2553867efce924cfe87696ba5152c25d0861b5f1cb085481da72fa,ods_fact_lineage_differences,accessions/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202504,5,fact_measure,7153,7153,PASS,TV3; PENDING TV5,T01/T02/T05,v5:933b33c65b2553867efce924cfe87696ba5152c25d0861b5f1cb085481da72fa,fact_measure,accessions/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202504,5,mart_measure,7153,7153,PASS,TV3; PENDING TV5,T01/T02/T05,v5:933b33c65b2553867efce924cfe87696ba5152c25d0861b5f1cb085481da72fa,mart_measure,accessions/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202504,5,powerbi_dax,7153,,PENDING,PENDING TV4/TV5,T09,v5:933b33c65b2553867efce924cfe87696ba5152c25d0861b5f1cb085481da72fa,powerbi_dax,accessions/report_month=202504/active LOADED,,monthly/202504/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202504,6,staging_rows,24088,24088,PASS,TV3; PENDING TV5,T01/T02/T05,v5:b34e3a68ddd28c912f8bcbd961b3da914d6ca7e94ed20523b364f929bf9c0c5c,staging_rows,separations/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202504,6,ods_rows,24088,24088,PASS,TV3; PENDING TV5,T01/T02/T05,v5:b34e3a68ddd28c912f8bcbd961b3da914d6ca7e94ed20523b364f929bf9c0c5c,ods_rows,separations/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202504,6,dw_rows,24088,24088,PASS,TV3; PENDING TV5,T01/T02/T05,v5:b34e3a68ddd28c912f8bcbd961b3da914d6ca7e94ed20523b364f929bf9c0c5c,dw_rows,separations/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202504,6,ods_fact_lineage_differences,0,0,PASS,TV3; PENDING TV5,T01/T02/T05,v5:b34e3a68ddd28c912f8bcbd961b3da914d6ca7e94ed20523b364f929bf9c0c5c,ods_fact_lineage_differences,separations/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202504,6,fact_measure,24088,24088,PASS,TV3; PENDING TV5,T01/T02/T05,v5:b34e3a68ddd28c912f8bcbd961b3da914d6ca7e94ed20523b364f929bf9c0c5c,fact_measure,separations/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202504,6,mart_measure,24088,24088,PASS,TV3; PENDING TV5,T01/T02/T05,v5:b34e3a68ddd28c912f8bcbd961b3da914d6ca7e94ed20523b364f929bf9c0c5c,mart_measure,separations/report_month=202504/active LOADED,0,monthly/202504/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202504,6,powerbi_dax,24088,,PENDING,PENDING TV4/TV5,T09,v5:b34e3a68ddd28c912f8bcbd961b3da914d6ca7e94ed20523b364f929bf9c0c5c,powerbi_dax,separations/report_month=202504/active LOADED,,monthly/202504/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202505,7,active_loaded_sources,1,1,PASS,TV3; PENDING TV5,T01/T02/T05,v4:85b6acf57897fc3ee2b707cc680c0e28dc0237d4458b91e35e4fd2ba9e9c7933,active_loaded_sources,employment/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202505,8,active_loaded_sources,1,1,PASS,TV3; PENDING TV5,T01/T02/T05,v5:a5fdde8b4cec21d42f7381540aa243401797809b2efad6cddbd562d03fe99c4d,active_loaded_sources,accessions/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202505,9,active_loaded_sources,1,1,PASS,TV3; PENDING TV5,T01/T02/T05,v5:fdff45b1db43d8f76fb49a41950c46c2386f687c85326eb70281401370f891e0,active_loaded_sources,separations/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202505,7,staging_rows,2255056,2255056,PASS,TV3; PENDING TV5,T01/T02/T05,v4:85b6acf57897fc3ee2b707cc680c0e28dc0237d4458b91e35e4fd2ba9e9c7933,staging_rows,employment/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202505,7,ods_rows,2255056,2255056,PASS,TV3; PENDING TV5,T01/T02/T05,v4:85b6acf57897fc3ee2b707cc680c0e28dc0237d4458b91e35e4fd2ba9e9c7933,ods_rows,employment/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202505,7,dw_rows,2255056,2255056,PASS,TV3; PENDING TV5,T01/T02/T05,v4:85b6acf57897fc3ee2b707cc680c0e28dc0237d4458b91e35e4fd2ba9e9c7933,dw_rows,employment/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202505,7,ods_fact_lineage_differences,0,0,PASS,TV3; PENDING TV5,T01/T02/T05,v4:85b6acf57897fc3ee2b707cc680c0e28dc0237d4458b91e35e4fd2ba9e9c7933,ods_fact_lineage_differences,employment/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202505,7,fact_measure,2255056,2255056,PASS,TV3; PENDING TV5,T01/T02/T05,v4:85b6acf57897fc3ee2b707cc680c0e28dc0237d4458b91e35e4fd2ba9e9c7933,fact_measure,employment/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202505,7,mart_measure,2255056,2255056,PASS,TV3; PENDING TV5,T01/T02/T05,v4:85b6acf57897fc3ee2b707cc680c0e28dc0237d4458b91e35e4fd2ba9e9c7933,mart_measure,employment/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202505,7,powerbi_dax,2255056,,PENDING,PENDING TV4/TV5,T09,v4:85b6acf57897fc3ee2b707cc680c0e28dc0237d4458b91e35e4fd2ba9e9c7933,powerbi_dax,employment/report_month=202505/active LOADED,,monthly/202505/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202505,8,staging_rows,8813,8813,PASS,TV3; PENDING TV5,T01/T02/T05,v5:a5fdde8b4cec21d42f7381540aa243401797809b2efad6cddbd562d03fe99c4d,staging_rows,accessions/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202505,8,ods_rows,8813,8813,PASS,TV3; PENDING TV5,T01/T02/T05,v5:a5fdde8b4cec21d42f7381540aa243401797809b2efad6cddbd562d03fe99c4d,ods_rows,accessions/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202505,8,dw_rows,8813,8813,PASS,TV3; PENDING TV5,T01/T02/T05,v5:a5fdde8b4cec21d42f7381540aa243401797809b2efad6cddbd562d03fe99c4d,dw_rows,accessions/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202505,8,ods_fact_lineage_differences,0,0,PASS,TV3; PENDING TV5,T01/T02/T05,v5:a5fdde8b4cec21d42f7381540aa243401797809b2efad6cddbd562d03fe99c4d,ods_fact_lineage_differences,accessions/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202505,8,fact_measure,8813,8813,PASS,TV3; PENDING TV5,T01/T02/T05,v5:a5fdde8b4cec21d42f7381540aa243401797809b2efad6cddbd562d03fe99c4d,fact_measure,accessions/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202505,8,mart_measure,8813,8813,PASS,TV3; PENDING TV5,T01/T02/T05,v5:a5fdde8b4cec21d42f7381540aa243401797809b2efad6cddbd562d03fe99c4d,mart_measure,accessions/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202505,8,powerbi_dax,8813,,PENDING,PENDING TV4/TV5,T09,v5:a5fdde8b4cec21d42f7381540aa243401797809b2efad6cddbd562d03fe99c4d,powerbi_dax,accessions/report_month=202505/active LOADED,,monthly/202505/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202505,9,staging_rows,26415,26415,PASS,TV3; PENDING TV5,T01/T02/T05,v5:fdff45b1db43d8f76fb49a41950c46c2386f687c85326eb70281401370f891e0,staging_rows,separations/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202505,9,ods_rows,26415,26415,PASS,TV3; PENDING TV5,T01/T02/T05,v5:fdff45b1db43d8f76fb49a41950c46c2386f687c85326eb70281401370f891e0,ods_rows,separations/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202505,9,dw_rows,26415,26415,PASS,TV3; PENDING TV5,T01/T02/T05,v5:fdff45b1db43d8f76fb49a41950c46c2386f687c85326eb70281401370f891e0,dw_rows,separations/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202505,9,ods_fact_lineage_differences,0,0,PASS,TV3; PENDING TV5,T01/T02/T05,v5:fdff45b1db43d8f76fb49a41950c46c2386f687c85326eb70281401370f891e0,ods_fact_lineage_differences,separations/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202505,9,fact_measure,26415,26415,PASS,TV3; PENDING TV5,T01/T02/T05,v5:fdff45b1db43d8f76fb49a41950c46c2386f687c85326eb70281401370f891e0,fact_measure,separations/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202505,9,mart_measure,26415,26415,PASS,TV3; PENDING TV5,T01/T02/T05,v5:fdff45b1db43d8f76fb49a41950c46c2386f687c85326eb70281401370f891e0,mart_measure,separations/report_month=202505/active LOADED,0,monthly/202505/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202505,9,powerbi_dax,26415,,PENDING,PENDING TV4/TV5,T09,v5:fdff45b1db43d8f76fb49a41950c46c2386f687c85326eb70281401370f891e0,powerbi_dax,separations/report_month=202505/active LOADED,,monthly/202505/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202506,10,active_loaded_sources,1,1,PASS,TV3; PENDING TV5,T01/T02/T05,v4:7175959b3a5fdf059baf80597699a16f3e15a4038414f78399cb543852161fd4,active_loaded_sources,employment/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202506,11,active_loaded_sources,1,1,PASS,TV3; PENDING TV5,T01/T02/T05,v5:7e8456a8b5b8313d5e1763ca5cd685ed7521148c3086298283da900d971ccfab,active_loaded_sources,accessions/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202506,12,active_loaded_sources,1,1,PASS,TV3; PENDING TV5,T01/T02/T05,v5:ae9a452de467c9e144236743b533d1dbc5fc81f3b6f345bce14f94eb76cf423e,active_loaded_sources,separations/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202506,10,staging_rows,2241780,2241780,PASS,TV3; PENDING TV5,T01/T02/T05,v4:7175959b3a5fdf059baf80597699a16f3e15a4038414f78399cb543852161fd4,staging_rows,employment/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202506,10,ods_rows,2241780,2241780,PASS,TV3; PENDING TV5,T01/T02/T05,v4:7175959b3a5fdf059baf80597699a16f3e15a4038414f78399cb543852161fd4,ods_rows,employment/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202506,10,dw_rows,2241780,2241780,PASS,TV3; PENDING TV5,T01/T02/T05,v4:7175959b3a5fdf059baf80597699a16f3e15a4038414f78399cb543852161fd4,dw_rows,employment/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202506,10,ods_fact_lineage_differences,0,0,PASS,TV3; PENDING TV5,T01/T02/T05,v4:7175959b3a5fdf059baf80597699a16f3e15a4038414f78399cb543852161fd4,ods_fact_lineage_differences,employment/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202506,10,fact_measure,2241780,2241780,PASS,TV3; PENDING TV5,T01/T02/T05,v4:7175959b3a5fdf059baf80597699a16f3e15a4038414f78399cb543852161fd4,fact_measure,employment/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202506,10,mart_measure,2241780,2241780,PASS,TV3; PENDING TV5,T01/T02/T05,v4:7175959b3a5fdf059baf80597699a16f3e15a4038414f78399cb543852161fd4,mart_measure,employment/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nemployment,202506,10,powerbi_dax,2241780,,PENDING,PENDING TV4/TV5,T09,v4:7175959b3a5fdf059baf80597699a16f3e15a4038414f78399cb543852161fd4,powerbi_dax,employment/report_month=202506/active LOADED,,monthly/202506/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202506,11,staging_rows,9954,9954,PASS,TV3; PENDING TV5,T01/T02/T05,v5:7e8456a8b5b8313d5e1763ca5cd685ed7521148c3086298283da900d971ccfab,staging_rows,accessions/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202506,11,ods_rows,9954,9954,PASS,TV3; PENDING TV5,T01/T02/T05,v5:7e8456a8b5b8313d5e1763ca5cd685ed7521148c3086298283da900d971ccfab,ods_rows,accessions/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202506,11,dw_rows,9954,9954,PASS,TV3; PENDING TV5,T01/T02/T05,v5:7e8456a8b5b8313d5e1763ca5cd685ed7521148c3086298283da900d971ccfab,dw_rows,accessions/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202506,11,ods_fact_lineage_differences,0,0,PASS,TV3; PENDING TV5,T01/T02/T05,v5:7e8456a8b5b8313d5e1763ca5cd685ed7521148c3086298283da900d971ccfab,ods_fact_lineage_differences,accessions/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202506,11,fact_measure,9954,9954,PASS,TV3; PENDING TV5,T01/T02/T05,v5:7e8456a8b5b8313d5e1763ca5cd685ed7521148c3086298283da900d971ccfab,fact_measure,accessions/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202506,11,mart_measure,9954,9954,PASS,TV3; PENDING TV5,T01/T02/T05,v5:7e8456a8b5b8313d5e1763ca5cd685ed7521148c3086298283da900d971ccfab,mart_measure,accessions/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\naccessions,202506,11,powerbi_dax,9954,,PENDING,PENDING TV4/TV5,T09,v5:7e8456a8b5b8313d5e1763ca5cd685ed7521148c3086298283da900d971ccfab,powerbi_dax,accessions/report_month=202506/active LOADED,,monthly/202506/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202506,12,staging_rows,19947,19947,PASS,TV3; PENDING TV5,T01/T02/T05,v5:ae9a452de467c9e144236743b533d1dbc5fc81f3b6f345bce14f94eb76cf423e,staging_rows,separations/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202506,12,ods_rows,19947,19947,PASS,TV3; PENDING TV5,T01/T02/T05,v5:ae9a452de467c9e144236743b533d1dbc5fc81f3b6f345bce14f94eb76cf423e,ods_rows,separations/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202506,12,dw_rows,19947,19947,PASS,TV3; PENDING TV5,T01/T02/T05,v5:ae9a452de467c9e144236743b533d1dbc5fc81f3b6f345bce14f94eb76cf423e,dw_rows,separations/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202506,12,ods_fact_lineage_differences,0,0,PASS,TV3; PENDING TV5,T01/T02/T05,v5:ae9a452de467c9e144236743b533d1dbc5fc81f3b6f345bce14f94eb76cf423e,ods_fact_lineage_differences,separations/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202506,12,fact_measure,19947,19947,PASS,TV3; PENDING TV5,T01/T02/T05,v5:ae9a452de467c9e144236743b533d1dbc5fc81f3b6f345bce14f94eb76cf423e,fact_measure,separations/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202506,12,mart_measure,19947,19947,PASS,TV3; PENDING TV5,T01/T02/T05,v5:ae9a452de467c9e144236743b533d1dbc5fc81f3b6f345bce14f94eb76cf423e,mart_measure,separations/report_month=202506/active LOADED,0,monthly/202506/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\nseparations,202506,12,powerbi_dax,19947,,PENDING,PENDING TV4/TV5,T09,v5:ae9a452de467c9e144236743b533d1dbc5fc81f3b6f345bce14f94eb76cf423e,powerbi_dax,separations/report_month=202506/active LOADED,,monthly/202506/07_reconciliation.csv,2026-11-27T14:12:07.319676+00:00\n"
     },
     {
       "id": "rerun",
       "title": "Rerun tháng 05",
       "path": "reports/week3/TV3_week3_rerun_results.csv",
       "meaning": "TV3; PENDING independent TV5 trên các dòng kết quả.",
-      "sha256": "af304bef2bf2268dbb76c462446da03f3da862c6a514332437c6108b4dc33f8d",
-      "text": "test_id,table,expected_rows,actual_rows,expected,actual,delta,status,scope,reviewer,tested_at\nT06,raw_meta.source_file,12,12,d9a9761b296e15ab0ebb64be00e7c07cad355a9ad15c182e874b9316703370b4,d9a9761b296e15ab0ebb64be00e7c07cad355a9ad15c182e874b9316703370b4,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T13:22:58.919589+00:00\nT06,staging.employment_record,9057997,9057997,4631bf930323f43d5295891e23074474b6c30bf07674bbe375bbcee503c27899,4631bf930323f43d5295891e23074474b6c30bf07674bbe375bbcee503c27899,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T13:22:58.919628+00:00\nT06,ods.ods_employment_record,9057997,9057997,4631bf930323f43d5295891e23074474b6c30bf07674bbe375bbcee503c27899,4631bf930323f43d5295891e23074474b6c30bf07674bbe375bbcee503c27899,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T13:22:58.919632+00:00\nT06,dw.fact_employment_snapshot,9057997,9057997,6f1768a8e5dcf13f115425dc1182c7760203a56ce0e6edcd82f63c5dbaab385f,6f1768a8e5dcf13f115425dc1182c7760203a56ce0e6edcd82f63c5dbaab385f,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T13:22:58.919637+00:00\nT06,staging.accessions_record,30782,30782,ae9e2d9850f50b1207f40413d43a4c81d9fd5f6daf8721db34ff22641ba7f309,ae9e2d9850f50b1207f40413d43a4c81d9fd5f6daf8721db34ff22641ba7f309,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T13:22:58.919639+00:00\nT06,ods.ods_accessions_record,30782,30782,ae9e2d9850f50b1207f40413d43a4c81d9fd5f6daf8721db34ff22641ba7f309,ae9e2d9850f50b1207f40413d43a4c81d9fd5f6daf8721db34ff22641ba7f309,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T13:22:58.919641+00:00\nT06,dw.fact_accessions,30782,30782,da97844645ea004f3cb0751d28d84cc4d28b65b06e4ece83388103f126ea7f46,da97844645ea004f3cb0751d28d84cc4d28b65b06e4ece83388103f126ea7f46,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T13:22:58.919642+00:00\nT06,staging.separations_record,92511,92511,57eeede4bf745f1df4f5a15d7d05304ac8df39cc5ab42b17e65fef52e0607696,57eeede4bf745f1df4f5a15d7d05304ac8df39cc5ab42b17e65fef52e0607696,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T13:22:58.919644+00:00\nT06,ods.ods_separations_record,92511,92511,57eeede4bf745f1df4f5a15d7d05304ac8df39cc5ab42b17e65fef52e0607696,57eeede4bf745f1df4f5a15d7d05304ac8df39cc5ab42b17e65fef52e0607696,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T13:22:58.919646+00:00\nT06,dw.fact_separations,92511,92511,39d69db00153fa3576498b50392019ba98313037711f46e36fd30e8390c8cb0d,39d69db00153fa3576498b50392019ba98313037711f46e36fd30e8390c8cb0d,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T13:22:58.919649+00:00\nT06,dw.dim_month,9,9,4e729881189952437967f146d7c976f1b4b031deda349f1b150b876185a4bdea,4e729881189952437967f146d7c976f1b4b031deda349f1b150b876185a4bdea,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T13:22:58.919655+00:00\nT06,dw.dim_agency,521,521,4ff328a9b01d030dcf35bc248daef67f850b3d32cc4371ff2b8001d005654e7f,4ff328a9b01d030dcf35bc248daef67f850b3d32cc4371ff2b8001d005654e7f,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T13:22:58.919657+00:00\nT06,dw.dim_action_category,53,53,405bd3b130ca87ae2653fbf240040fcae61b1cb6fa6905007fc1bc725d0b075a,405bd3b130ca87ae2653fbf240040fcae61b1cb6fa6905007fc1bc725d0b075a,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T13:22:58.919658+00:00\nT06,mart.workforce_monthly,510,510,c97b05b1a055571fc49cf73584c35e37733a9792fc60f1f083875611e7c5996e,c97b05b1a055571fc49cf73584c35e37733a9792fc60f1f083875611e7c5996e,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T13:22:58.919660+00:00\nT06,mart.personnel_flows_monthly,361,361,bd1f4d76712e6d36fb0a55f265cc22989c4973eebef5210deee64cff45d180bc,bd1f4d76712e6d36fb0a55f265cc22989c4973eebef5210deee64cff45d180bc,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T13:22:58.919662+00:00\n"
+      "sha256": "a44861aa65c2168a943d22e6554ae06228c840dcc8af0c512110cf57b1f4c75b",
+      "text": "test_id,table,expected_rows,actual_rows,expected,actual,delta,status,scope,reviewer,tested_at\nT06,raw_meta.source_file,12,12,d9a9761b296e15ab0ebb64be00e7c07cad355a9ad15c182e874b9316703370b4,d9a9761b296e15ab0ebb64be00e7c07cad355a9ad15c182e874b9316703370b4,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T14:15:26.398236+00:00\nT06,staging.employment_record,9057997,9057997,4631bf930323f43d5295891e23074474b6c30bf07674bbe375bbcee503c27899,4631bf930323f43d5295891e23074474b6c30bf07674bbe375bbcee503c27899,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T14:15:26.398274+00:00\nT06,ods.ods_employment_record,9057997,9057997,4631bf930323f43d5295891e23074474b6c30bf07674bbe375bbcee503c27899,4631bf930323f43d5295891e23074474b6c30bf07674bbe375bbcee503c27899,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T14:15:26.398278+00:00\nT06,dw.fact_employment_snapshot,9057997,9057997,6f1768a8e5dcf13f115425dc1182c7760203a56ce0e6edcd82f63c5dbaab385f,6f1768a8e5dcf13f115425dc1182c7760203a56ce0e6edcd82f63c5dbaab385f,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T14:15:26.398280+00:00\nT06,staging.accessions_record,30782,30782,ae9e2d9850f50b1207f40413d43a4c81d9fd5f6daf8721db34ff22641ba7f309,ae9e2d9850f50b1207f40413d43a4c81d9fd5f6daf8721db34ff22641ba7f309,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T14:15:26.398282+00:00\nT06,ods.ods_accessions_record,30782,30782,ae9e2d9850f50b1207f40413d43a4c81d9fd5f6daf8721db34ff22641ba7f309,ae9e2d9850f50b1207f40413d43a4c81d9fd5f6daf8721db34ff22641ba7f309,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T14:15:26.398284+00:00\nT06,dw.fact_accessions,30782,30782,da97844645ea004f3cb0751d28d84cc4d28b65b06e4ece83388103f126ea7f46,da97844645ea004f3cb0751d28d84cc4d28b65b06e4ece83388103f126ea7f46,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T14:15:26.398286+00:00\nT06,staging.separations_record,92511,92511,57eeede4bf745f1df4f5a15d7d05304ac8df39cc5ab42b17e65fef52e0607696,57eeede4bf745f1df4f5a15d7d05304ac8df39cc5ab42b17e65fef52e0607696,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T14:15:26.398288+00:00\nT06,ods.ods_separations_record,92511,92511,57eeede4bf745f1df4f5a15d7d05304ac8df39cc5ab42b17e65fef52e0607696,57eeede4bf745f1df4f5a15d7d05304ac8df39cc5ab42b17e65fef52e0607696,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T14:15:26.398289+00:00\nT06,dw.fact_separations,92511,92511,39d69db00153fa3576498b50392019ba98313037711f46e36fd30e8390c8cb0d,39d69db00153fa3576498b50392019ba98313037711f46e36fd30e8390c8cb0d,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T14:15:26.398291+00:00\nT06,dw.dim_month,9,9,4e729881189952437967f146d7c976f1b4b031deda349f1b150b876185a4bdea,4e729881189952437967f146d7c976f1b4b031deda349f1b150b876185a4bdea,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T14:15:26.398295+00:00\nT06,dw.dim_agency,521,521,4ff328a9b01d030dcf35bc248daef67f850b3d32cc4371ff2b8001d005654e7f,4ff328a9b01d030dcf35bc248daef67f850b3d32cc4371ff2b8001d005654e7f,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T14:15:26.398296+00:00\nT06,dw.dim_action_category,53,53,405bd3b130ca87ae2653fbf240040fcae61b1cb6fa6905007fc1bc725d0b075a,405bd3b130ca87ae2653fbf240040fcae61b1cb6fa6905007fc1bc725d0b075a,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T14:15:26.398301+00:00\nT06,mart.workforce_monthly,510,510,c97b05b1a055571fc49cf73584c35e37733a9792fc60f1f083875611e7c5996e,c97b05b1a055571fc49cf73584c35e37733a9792fc60f1f083875611e7c5996e,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T14:15:26.398302+00:00\nT06,mart.personnel_flows_monthly,361,361,bd1f4d76712e6d36fb0a55f265cc22989c4973eebef5210deee64cff45d180bc,bd1f4d76712e6d36fb0a55f265cc22989c4973eebef5210deee64cff45d180bc,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T14:15:26.398304+00:00\nT06,mart.personnel_flows_category_monthly,1697,1697,10ac79b21eba12783dcf0700ed62664bda0bf7c17dec8438b1c8e0baa6683b3d,10ac79b21eba12783dcf0700ed62664bda0bf7c17dec8438b1c8e0baa6683b3d,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T14:15:26.398305+00:00\nT06,mart.dq_coverage_monthly,104,104,e26df76b612f3394382ae5cab28fd70d16cbcb30fd3e7d9d12fbc9d7920dd385,e26df76b612f3394382ae5cab28fd70d16cbcb30fd3e7d9d12fbc9d7920dd385,0,PASS,all persisted months; source identities and all model business columns,TV3; PENDING independent TV5,2026-11-27T14:15:26.398306+00:00\n"
     },
     {
       "id": "open",
@@ -3721,12 +3721,36 @@ window.PROGRESS_DATA = {
       "meaning": "G3-D05 chờ TV5 replay và ký kết quả; G3-D06 replacement thật NOT_TESTED.",
       "sha256": "7775a6bb2c1e97f581801b09017cc62fac1fd2ccc02cd28e8613245c32cff6a9",
       "text": "id,owner,status,item,task_id,needed_by\nG3-D01,TV1,OPEN_DEPENDENCY,G2 #43 superseded by TV1 integration branch tv1/g3-integration (TV3 commits kept); close #43 after merge,G2/G3,Trước merge/nghiệm thu G3\nG3-D02,TV4,BLOCKED,\"Approve bus matrix, Dimension catalog, grain and Unknown/time roles\",L3-11 / L4-07..09,Trước duyệt Dimension/grain và nghiệm thu G3\nG3-D03,TV4/TV3,BLOCKED,Occupation/location/grade/category Mart extensions require agreed grain; current Marts month/agency,L3-12 / L4-07..09,Trước mở rộng Mart ngoài tháng/cơ quan\nG3-D04,TV4,NOT_RUN_WINDOWS,\"Receive private full-period dump, refresh PBIX, compare total and actual agency filter with SQL\",H07 / T09,Trước xác nhận TV4 nhận Mart và nghiệm thu G3\nG3-D05,TV5,BLOCKED_ACCEPTANCE,Replay full 12 files and May rerun; sign actual SQL-DAX/QA results,L3-13 / L5-07..09,Trước nghiệm thu G3\nG3-D06,TV2/TV3,NOT_TESTED,Successful replacement with real republish source unavailable; mismatch rejection and skip tested,T08,Trước bật replacement; cần republish thật\nG3-D07,TV2/TV4,PARTIAL_REFERENCE,\"Agency labels PARTIAL or REVIEWED_TV2 (TV2 EHRI label review applied, agency Unknown = 0); HOLD_ORG_SCOPE subelements stay out; official verification pending\",L3-11 / T03,Trước kết luận theo agency/category\n"
+    },
+    {
+      "id": "upstream-review",
+      "title": "Kết quả TV5 kiểm tuần 1 của TV2 và TV3",
+      "path": "reports/TV5_upstream_week1_review.md",
+      "meaning": "8/9 đầu việc đạt QA. L2-02 thiếu bản lưu Duty Stations; TV2 bổ sung. Kết quả QA riêng với nghiệm thu DONE của TV1.",
+      "text": "# TV5 kiểm các đầu việc tuần 1 của TV2 và TV3\n\n**Chốt 29/11/2026:** Codex xác minh và nghiệm thu 8 task PASS trong phạm vi tuần 1 theo yêu cầu trực tiếp TV1. L2-02 giữ DOING/FAIL. [Quyết định](../evidence/TV5_week1/final_review_20261129/decision.json), [bảng chốt issue](TV5_status_review_20261129.md). Các mô tả quy trình trước chốt bên dưới là lịch sử kiểm kỹ thuật; trạng thái cuối theo CSV/quyết định và tracker đã đồng bộ.\n\n**Ngày kiểm: 29/11/2026. Kết quả: 8/9 task ĐẠT QA, 1/9 CHƯA ĐẠT (L2-02).**\nNgười thực hiện: TV5 — Codex kiểm theo yêu cầu người dùng. Không ghi thay xác nhận cá nhân của TV1, TV2, TV3 hay TV4.\n\n## Cách đọc kết quả\n\n- ĐẠT là đủ điều kiện kiểm của TV5 trong phạm vi đầu việc tuần 1. Không phải toàn bộ tiêu chí C03/C04/C06/C07 đã đạt.\n- Tracker: cập nhật Q=PASS/FAIL, R ghi rõ kiểm bằng Codex; việc đạt giữ REVIEW chờ TV1 chốt DONE. Việc thiếu đầu ra giữ DOING/FAIL. Cột N tự báo và cột J phân công được giữ nguyên.\n- L2-04/L3-04 được kiểm phối hợp theo kế hoạch thực thi; không thay quyết định của reviewer chính đã phân công trong tracker.\n- Công bố công khai tiếp tục hoãn theo người dùng, không phải nguyên nhân chưa đạt trong đợt kiểm này.\n\n## Kết quả theo đầu việc\n\n| Task | Owner | Kết quả TV5 | Kết luận / việc tiếp |\n|---|---|---|---|\n| L2-01 | TV2 | ĐẠT | Đủ 12 file, 9.181.290 dòng. SHA-256, schema và số đo khớp; hai file prototype TV3 thuộc baseline. Đã nghiệm thu phạm vi tuần 1 theo yêu cầu TV1; tiếp tục các phần tuần sau trong giới hạn đã nêu. |\n| L2-02 | TV2 | CHƯA ĐẠT | Đã có định nghĩa FWD và ZIP EHRI Current/Past. Duty Stations mới có URL/NEED_VERIFY, chưa tìm thấy bản gốc/bản chụp và provenance của dữ liệu đã tải. TV2 lưu bản export/bản chụp Duty Stations và cập nhật manifest: URL, ngày lấy, file, SHA-256, phạm vi áp dụng; TV5 kiểm lại. |\n| L2-03 | TV2 | ĐẠT | 64/64 mục khớp dữ liệu. Đã kiểm lại 61 locator định nghĩa FWD và 3 hợp đồng report_month; NULL/rỗng/REDACTED được tách riêng. Đã nghiệm thu phạm vi tuần 1 theo yêu cầu TV1; tiếp tục các phần tuần sau trong giới hạn đã nêu. |\n| L2-04 | TV2 | ĐẠT | ERD có PK (file_id, source_row_ordinal), lineage file 1:N, ba grain riêng; ba quan hệ lookup nét đứt/PARTIAL, không nối cá nhân xuyên họ. Đã nghiệm thu phạm vi tuần 1 theo yêu cầu TV1; tiếp tục các phần tuần sau trong giới hạn đã nêu. |\n| L2-05 | TV2 | ĐẠT | Đủ năm nhánh; các ví dụ 0301/GS/AC/SC tồn tại. Số 43 Accessions lệch tháng và 24.088 Separations khớp nguồn tháng 04. Sơ đồ tách ranh giới bàn giao. Đã nghiệm thu phạm vi tuần 1 theo yêu cầu TV1; tiếp tục các phần tuần sau trong giới hạn đã nêu. |\n| L3-01 | TV3 | ĐẠT | Cài đúng requirements, pip check đạt. Chạy SQL tạo đủ 7 schema hai lần trong cụm QA riêng; cấu hình mẫu dùng placeholder. Đã nghiệm thu phạm vi tuần 1 theo yêu cầu TV1; tiếp tục các phần tuần sau trong giới hạn đã nêu. |\n| L3-02 | TV3 | ĐẠT | Nạp 7.153 Accessions, 50.000 Employment và 24.088 Separations. Đối soát 5.348.476 ô, 0 lệch. Rerun, chặn checksum sai và rollback sau COPY đều đạt. Đã nghiệm thu phạm vi tuần 1 theo yêu cầu TV1; tiếp tục các phần tuần sau trong giới hạn đã nêu. |\n| L3-03 | TV3 | ĐẠT | Có kiến trúc và gói chuyển DB. Bằng chứng TV4 tuần 2 xác nhận Windows workforce_g2_tv4 tại localhost:5432, hash dump khớp, 5 bảng và SELECT 3 KPI đúng. Đã nghiệm thu phạm vi tuần 1 theo yêu cầu TV1; tiếp tục các phần tuần sau trong giới hạn đã nêu. |\n| L3-04 | TV3 | ĐẠT | Bản G2 ngày 21/11 đã có đầu vào TV2 và trạng thái từng quan hệ. Hai bộ thống kê khóa mẫu đã được TV5 tính lại khớp. DDL không áp FK nghiệp vụ ref chưa xác minh. Đã nghiệm thu phạm vi tuần 1 theo yêu cầu TV1; tiếp tục các phần tuần sau trong giới hạn đã nêu. |\n\n## Bằng chứng đã chạy\n\n- Nguồn: quét lại độc lập đủ 12 Parquet, 9.181.290 dòng; 6.848/6.848 phép đối chiếu PASS, không sửa raw. [Kết quả](../evidence/TV5_week1/upstream_review_20261129/source_replay/summary.json).\n- Dictionary: 64 mục đối chiếu dữ liệu, 61 định nghĩa tại đúng locator trong FWD và 3 metadata report_month. [Locator](../evidence/TV5_week1/upstream_review_20261129/definition_locator_checks.csv).\n- PostgreSQL: môi trường QA riêng PostgreSQL 17.12 Homebrew/Python 3.12.14, cài đúng requirements; 32/32 kiểm tra đạt. Nạp ba nguồn tháng 04 với Employment giới hạn 50.000 dòng. 5.348.476 ô nguồn–DB khớp, giữ NULL/rỗng/REDACTED/mã số 0 đầu. Chạy lại không tăng dòng; checksum sai bị từ chối; lỗi cố ý sau COPY dữ liệu thật rollback về đúng trạng thái đã commit. [Kết quả](../evidence/TV5_week1/upstream_review_20261129/database_replay.json).\n- Kết nối Windows: đã xem ba ảnh TV4 trong evidence/TV4_week2, kiểm SHA-256 dump đúng 837729db8c478d0cd8a08fa7aebb0b1154f67fbfeeeff7e31483ab0a48b3bcfa. 5 bảng có 3/123/14/114/88 dòng; K01/K06/K07 là 2.271.969/7.153/24.088. [Hồ sơ TV4](../docs/11_mvp_k01_result.md).\n- Luồng nguồn đối chiếu trang chính thức [OPM Data Sources](https://data.opm.gov/resources/data-sources), truy cập 29/11/2026. [Duty Stations](https://data.opm.gov/data-standards/duty-stations) có chức năng Export; chưa thấy bản lưu đã tải trong gói reference TV2. Đây là yêu cầu lưu bản gốc của task, không phải lỗi dữ liệu nguồn.\n\n## Phần chưa đạt và người xử lý\n\n**L2-02 — TV2:** lưu bản export/bản chụp Duty Stations; ghi URL, ngày lấy, đường dẫn, SHA-256 và kỳ áp dụng/giới hạn trong reference_manifest.csv. TV5 kiểm lại tính toàn vẹn và phạm vi. Không coi danh sách hiện tại là bộ mã lịch sử đã VERIFIED.\n**Giới hạn đã biết QA-W1-002 vẫn mở:** các miền mã lịch sử chưa đầy đủ. Việc này tiếp tục ảnh hưởng nghiệm thu quan hệ/coverage/hierarchy ở tuần 2, không làm mất kết quả inventory hoặc định nghĩa đã kiểm.\n\n## Chi tiết phạm vi và tiêu chuẩn\n\n### L2-01 — Inventory và checksum 12 Parquet\n\n- Tiêu chuẩn: Đủ 12 file, đúng phiên bản, rows/columns/bytes/schema/hash; prototype TV3 cùng baseline.\n- Kết quả: **ĐẠT**. Đủ 12 file, 9.181.290 dòng. SHA-256, schema và số đo khớp; hai file prototype TV3 thuộc baseline.\n- Phạm vi: Không xác nhận độ đầy đủ của bảng mã lịch sử hoặc pipeline DB.\n- Tiếp theo: Đã nghiệm thu phạm vi tuần 1 theo yêu cầu TV1; tiếp tục các phần tuần sau trong giới hạn đã nêu.\n- Sản phẩm: `docs/03_source_inventory.csv`, `data/manifest/sha256.txt`\n- Bằng chứng: `evidence/TV5_week1/upstream_review_20261129/source_replay/summary.json`, `reports/TV5_upstream_week1_review.md`\n\n### L2-02 — Tài liệu OPM và bản gốc có provenance\n\n- Tiêu chuẩn: Có FWD Dictionary, nguồn EHRI Current/Past và Duty Stations đã lưu bản gốc/bản chụp; có URL, ngày lấy, phạm vi và giới hạn.\n- Kết quả: **CHƯA ĐẠT**. Đã có định nghĩa FWD và ZIP EHRI Current/Past. Duty Stations mới có URL/NEED_VERIFY, chưa tìm thấy bản gốc/bản chụp và provenance của dữ liệu đã tải.\n- Phạm vi: Thiếu bản chụp là thiếu đầu ra lưu trữ của task. Các miền mã lịch sử PARTIAL là giới hạn riêng, không tự coi bảng mã hiện tại đúng kỳ 03–06/2025.\n- Tiếp theo: TV2 lưu bản export/bản chụp Duty Stations và cập nhật manifest: URL, ngày lấy, file, SHA-256, phạm vi áp dụng; TV5 kiểm lại.\n- Sản phẩm: `data/reference/README.md`, `data/reference/reference_manifest.csv`\n- Bằng chứng: `evidence/TV5_week1/upstream_review_20261129/source_documents_checks.csv`, `reports/TV5_upstream_week1_review.md`\n\n### L2-03 — Data Dictionary và nghĩa trường\n\n- Tiêu chuẩn: 64 mục dataset–field: ví dụ thực, dtype, mẫu số, missing/REDACTED và định nghĩa; report_month được nhận diện là metadata dẫn xuất.\n- Kết quả: **ĐẠT**. 64/64 mục khớp dữ liệu. Đã kiểm lại 61 locator định nghĩa FWD và 3 hợp đồng report_month; NULL/rỗng/REDACTED được tách riêng.\n- Phạm vi: Đạt định nghĩa và đo chất lượng; không nâng business FK hoặc miền mã lịch sử lên VERIFIED.\n- Tiếp theo: Đã nghiệm thu phạm vi tuần 1 theo yêu cầu TV1; tiếp tục các phần tuần sau trong giới hạn đã nêu.\n- Sản phẩm: `docs/03_data_dictionary.csv`\n- Bằng chứng: `evidence/TV5_week1/upstream_review_20261129/definition_locator_checks.csv`, `evidence/TV5_week1/upstream_review_20261129/source_replay/dictionary_data_review.csv`, `reports/TV5_upstream_week1_review.md`\n\n### L2-04 — ERD nguồn v0/v1 và PK/FK dự kiến\n\n- Tiêu chuẩn: source_file + ba bảng record, PK kỹ thuật và grain tách biệt; lookup chưa xác minh phải PARTIAL/nét đứt; không có employee_id giả.\n- Kết quả: **ĐẠT**. ERD có PK (file_id, source_row_ordinal), lineage file 1:N, ba grain riêng; ba quan hệ lookup nét đứt/PARTIAL, không nối cá nhân xuyên họ.\n- Phạm vi: Review phối hợp theo kế hoạch thực thi. Reviewer chính trong tracker vẫn TV1; đây là PASS thiết kế tuần 1, không phải PASS toàn bộ C04 hoặc FK DB.\n- Tiếp theo: Đã nghiệm thu phạm vi tuần 1 theo yêu cầu TV1; tiếp tục các phần tuần sau trong giới hạn đã nêu.\n- Sản phẩm: `diagrams/04_relational_source_erd.drawio`, `docs/04_source_model_handoff.md`\n- Bằng chứng: `evidence/TV5_week1/upstream_review_20261129/source_documents_checks.csv`, `reports/TV5_upstream_week1_review.md`\n\n### L2-05 — Taxonomy và luồng dữ liệu nguồn\n\n- Tiêu chuẩn: Đủ năm nhánh, ví dụ truy được về file/tháng thật; phân biệt quy trình OPM với pipeline nhóm và nhãn dữ liệu trên mũi tên.\n- Kết quả: **ĐẠT**. Đủ năm nhánh; các ví dụ 0301/GS/AC/SC tồn tại. Số 43 Accessions lệch tháng và 24.088 Separations khớp nguồn tháng 04. Sơ đồ tách ranh giới bàn giao.\n- Phạm vi: Không nghiệm thu EDA chuyên sâu hoặc mô hình DW từ kết quả này.\n- Tiếp theo: Đã nghiệm thu phạm vi tuần 1 theo yêu cầu TV1; tiếp tục các phần tuần sau trong giới hạn đã nêu.\n- Sản phẩm: `docs/03_taxonomy.md`, `diagrams/03_opm_source_flow.drawio`\n- Bằng chứng: `evidence/TV5_week1/upstream_review_20261129/source_documents_checks.csv`, `reports/TV5_upstream_week1_review.md`\n\n### L3-01 — Môi trường PostgreSQL và cấu hình mẫu\n\n- Tiêu chuẩn: Dependencies cài được, cấu hình mẫu không chứa mật khẩu; kết nối được và tạo đủ bảy schema, chạy lại an toàn.\n- Kết quả: **ĐẠT**. Cài đúng requirements, pip check đạt. Chạy SQL tạo đủ 7 schema hai lần trong cụm QA riêng; cấu hình mẫu dùng placeholder.\n- Phạm vi: Kiểm trực tiếp trên macOS/PostgreSQL 17.12. Không tuyên bố vừa cài lại trên Windows hay tái tạo chính xác máy TV3.\n- Tiếp theo: Đã nghiệm thu phạm vi tuần 1 theo yêu cầu TV1; tiếp tục các phần tuần sau trong giới hạn đã nêu.\n- Sản phẩm: `docs/06_environment_setup.md`, `configs/.env.example`, `sql/01_create_schemas.sql`, `requirements.txt`\n- Bằng chứng: `evidence/TV5_week1/upstream_review_20261129/database_replay.json`, `evidence/TV5_week1/upstream_review_20261129/environment_dependencies.txt`, `reports/TV5_upstream_week1_review.md`\n\n### L3-02 — Prototype ingest, đối soát và chạy lại\n\n- Tiêu chuẩn: Nạp dữ liệu thật đúng hash, row count, ordinal, kiểu text; chạy lại không tăng dòng; lỗi phải giữ trạng thái đã commit.\n- Kết quả: **ĐẠT**. Nạp 7.153 Accessions, 50.000 Employment và 24.088 Separations. Đối soát 5.348.476 ô, 0 lệch. Rerun, chặn checksum sai và rollback sau COPY đều đạt.\n- Phạm vi: Employment chỉ kiểm 50.000 dòng đầu. Không dùng kết quả mẫu để nhận toàn kỳ hoặc toàn bộ pipeline.\n- Tiếp theo: Đã nghiệm thu phạm vi tuần 1 theo yêu cầu TV1; tiếp tục các phần tuần sau trong giới hạn đã nêu.\n- Sản phẩm: `etl/prototype_ingest.py`, `reports/TV3_week1_prototype_results.md`\n- Bằng chứng: `evidence/TV5_week1/upstream_review_20261129/database_replay.json`, `evidence/TV5_week1/upstream_review_20261129/prototype_load_log.csv`, `reports/TV5_upstream_week1_review.md`\n\n### L3-03 — Kiến trúc và phương án TV4 kết nối\n\n- Tiêu chuẩn: Có file storage/ETL/DB/BI, địa chỉ vận hành và xác nhận TV4 restore/kết nối/SELECT hoặc bằng chứng lỗi.\n- Kết quả: **ĐẠT**. Có kiến trúc và gói chuyển DB. Bằng chứng TV4 tuần 2 xác nhận Windows workforce_g2_tv4 tại localhost:5432, hash dump khớp, 5 bảng và SELECT 3 KPI đúng.\n- Phạm vi: Đã mở và xem ba ảnh Windows, đối chiếu hash dump hiện có. Đây là review bằng chứng đã bàn giao, không phải TV5 vừa điều khiển Windows, và không nghiệm thu SQL–DAX.\n- Tiếp theo: Đã nghiệm thu phạm vi tuần 1 theo yêu cầu TV1; tiếp tục các phần tuần sau trong giới hạn đã nêu.\n- Sản phẩm: `diagrams/06_architecture_components.drawio`, `docs/06_environment_setup.md`, `handoff/TV3_G2/README.md`\n- Bằng chứng: `docs/11_mvp_k01_result.md`, `evidence/TV4_week2/01_checksum_restore.png`, `evidence/TV4_week2/02_row_counts.png`, `evidence/TV4_week2/03_sql_kpi.png`, `reports/TV5_upstream_week1_review.md`\n\n### L3-04 — Phản biện PK/FK và ERD TV2\n\n- Tiêu chuẩn: Biên bản theo từng quan hệ, phiên bản đầu vào rõ, phân biệt khóa kỹ thuật với business lookup; không áp FK chưa xác minh.\n- Kết quả: **ĐẠT**. Bản G2 ngày 21/11 đã có đầu vào TV2 và trạng thái từng quan hệ. Hai bộ thống kê khóa mẫu đã được TV5 tính lại khớp. DDL không áp FK nghiệp vụ ref chưa xác minh.\n- Phạm vi: Reviewer phối hợp theo kế hoạch thực thi, không đổi cột phân công J. Không nâng PARTIAL/UNSUPPORTED hay tự nhận toàn bộ C04.\n- Tiếp theo: Đã nghiệm thu phạm vi tuần 1 theo yêu cầu TV1; tiếp tục các phần tuần sau trong giới hạn đã nêu.\n- Sản phẩm: `docs/TV3_week1_erd_review.md`, `docs/04_relationship_audit.csv`\n- Bằng chứng: `evidence/TV5_week1/upstream_review_20261129/database_replay_checks.csv`, `evidence/TV5_week1/upstream_review_20261129/source_documents_checks.csv`, `reports/TV5_upstream_week1_review.md`\n\n## Tái lập\n\n`tests/tv5_upstream_week1_review.py source` chạy source scan trong shadow workspace. `database --config <QA config>` cần cụm PostgreSQL riêng có database workforce_dw. Không dùng configs/.env hay database vận hành của nhóm cho replay.\nSau chạy, `tests/build_tv5_upstream_week1_report.py` tổng hợp kết quả và chặn nếu có lỗi khác chưa xử lý. `--reuse-source-replay` chỉ kiểm lại tài liệu bằng source replay mới của chính đợt này, không tự tạo kết quả source PASS.\n",
+      "sha256": "7e7a3c025b6eb6a9c217ddd05f760a01570fa1e67456b66864ecfaa3beaf7336"
+    },
+    {
+      "id": "upstream-source-checks",
+      "title": "Chi tiết kiểm nguồn và tài liệu",
+      "path": "evidence/TV5_week1/upstream_review_20261129/source_documents_checks.csv",
+      "meaning": "8/9 đầu việc đạt QA. L2-02 thiếu bản lưu Duty Stations; TV2 bổ sung. Kết quả QA riêng với nghiệm thu DONE của TV1.",
+      "text": "task_id,check,expected,actual,result,evidence,reviewer\nL2-01,Independent full scan exits successfully,0,0,PASS,source_command.txt,TV5 — Codex kiểm theo yêu cầu người dùng\nL2-01,12 files and all measurement checks pass,\"[12, 9181290, 6848, 0]\",\"[12, 9181290, 6848, 0]\",PASS,source_replay/summary.json,TV5 — Codex kiểm theo yêu cầu người dùng\nL2-01,TV3 prototype hashes belong to the same TV2 baseline,true,true,PASS,source_replay/inventory_crosscheck.csv; reports/TV3_week1_load_log.csv,TV5 — Codex kiểm theo yêu cầu người dùng\nL2-03,Every dictionary row passes measured examples/types/denominators/quality,64,64,PASS,source_replay/dictionary_data_review.csv,TV5 — Codex kiểm theo yêu cầu người dùng\nL2-03,61 official definition locators and 3 derived month contracts,64,64,PASS,definition_locator_checks.csv,TV5 — Codex kiểm theo yêu cầu người dùng\nL2-02,\"References identify official URL, access date, scope and honest status\",true,true,PASS,data/reference/reference_manifest.csv,TV5 — Codex kiểm theo yêu cầu người dùng\nL2-02,Original EHRI Current/Past tables are retained,true,true,PASS,data/reference/source/ehri_agency_subelement_20261121.zip,TV5 — Codex kiểm theo yêu cầu người dùng\nL2-02,Downloaded Duty Stations original/snapshot with provenance is retained,true,false,FAIL,data/reference/reference_manifest.csv (DUTY); data/reference/source/,TV5 — Codex kiểm theo yêu cầu người dùng\nL2-02,Incomplete historical domains are explicitly PARTIAL/UNSUPPORTED,true,true,PASS,data/reference/verified_codebook_manifest.csv,TV5 — Codex kiểm theo yêu cầu người dùng\nL2-04,\"emp: file lineage, technical composite PK and separate grain\",true,true,PASS,diagrams/04_relational_source_erd.drawio (v1),TV5 — Codex kiểm theo yêu cầu người dùng\nL2-04,\"acc: file lineage, technical composite PK and separate grain\",true,true,PASS,diagrams/04_relational_source_erd.drawio (v1),TV5 — Codex kiểm theo yêu cầu người dùng\nL2-04,\"sep: file lineage, technical composite PK and separate grain\",true,true,PASS,diagrams/04_relational_source_erd.drawio (v1),TV5 — Codex kiểm theo yêu cầu người dùng\nL2-04,Candidate lookup relationships are dashed and labelled PARTIAL,true,true,PASS,diagrams/04_relational_source_erd.drawio (v1),TV5 — Codex kiểm theo yêu cầu người dùng\nL2-04,No invented employee key or record-to-record family join,true,true,PASS,diagrams/04_relational_source_erd.drawio (v1),TV5 — Codex kiểm theo yêu cầu người dùng\nL2-05,Taxonomy includes all five branches with file/month examples,true,true,PASS,docs/03_taxonomy.md,TV5 — Codex kiểm theo yêu cầu người dùng\nL2-05,Taxonomy example employment.occupational_series_code=0301 exists in April raw,true,true,PASS,employment_202504_v4.parquet: 109661 observed rows,TV5 — Codex kiểm theo yêu cầu người dùng\nL2-05,Taxonomy example employment.pay_plan_code=GS exists in April raw,true,true,PASS,employment_202504_v4.parquet: 1501819 observed rows,TV5 — Codex kiểm theo yêu cầu người dùng\nL2-05,Taxonomy example accessions.accession_category_code=AC exists in April raw,true,true,PASS,accessions_202504_v5.parquet: 3899 observed rows,TV5 — Codex kiểm theo yêu cầu người dùng\nL2-05,Taxonomy example separations.separation_category_code=SC exists in April raw,true,true,PASS,separations_202504_v5.parquet: 8806 observed rows,TV5 — Codex kiểm theo yêu cầu người dùng\nL2-05,\"43 April accessions with different effective month and 24,088 separations\",\"[43, 24088]\",\"[43, 24088]\",PASS,source_replay/inventory_crosscheck.csv,TV5 — Codex kiểm theo yêu cầu người dùng\nL2-05,Source flow arrows label data and distinguish group pipeline,true,true,PASS,diagrams/03_opm_source_flow.drawio,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-03,\"Architecture identifies files, ETL, PostgreSQL and Windows Power BI\",true,true,PASS,diagrams/06_architecture_components.drawio,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-03,TV4 confirmed Windows restore/SELECT with matching dump checksum and screenshots,true,true,PASS,docs/11_mvp_k01_result.md; evidence/TV4_week2/01_checksum_restore.png; 02_row_counts.png; 03_sql_kpi.png (visually reviewed),TV5 — Codex kiểm theo yêu cầu người dùng\nL3-04,Latest ERD review supersedes old missing-input blocker,true,true,PASS,docs/TV3_week1_erd_review.md,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-04,Review identifies each relationship and unverified/unsupported limits,true,true,PASS,docs/TV3_week1_erd_review.md,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-04,Source/ODS DDL does not impose unverified business reference FKs,true,true,PASS,sql/00_raw_ref_ods_ddl.sql (static review only; no G2 acceptance),TV5 — Codex kiểm theo yêu cầu người dùng\nALL,Raw sources and submitted profiling inputs remain byte-identical,true,true,PASS,protected_inputs.json,TV5 — Codex kiểm theo yêu cầu người dùng\n",
+      "sha256": "b9ee7f1fba7a05a0d77c483c50d2b28a478895b4c6b02385a64bce1b1db2a06f"
+    },
+    {
+      "id": "upstream-db-checks",
+      "title": "Chi tiết 32 kiểm tra PostgreSQL",
+      "path": "evidence/TV5_week1/upstream_review_20261129/database_replay_checks.csv",
+      "meaning": "8/9 đầu việc đạt QA. L2-02 thiếu bản lưu Duty Stations; TV2 bổ sung. Kết quả QA riêng với nghiệm thu DONE của TV1.",
+      "text": "task_id,check,expected,actual,result,evidence,reviewer\nL3-01,environment_dependencies,0,0,PASS,environment_dependencies.txt,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-01,environment_schemas_1,0,0,PASS,environment_schemas_1.txt,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-01,environment_schemas_2,0,0,PASS,environment_schemas_2.txt,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-01,All seven documented schemas exist,\"[\"\"audit\"\", \"\"dw\"\", \"\"mart\"\", \"\"ods\"\", \"\"raw_meta\"\", \"\"ref\"\", \"\"staging\"\"]\",\"[\"\"audit\"\", \"\"dw\"\", \"\"mart\"\", \"\"ods\"\", \"\"raw_meta\"\", \"\"ref\"\", \"\"staging\"\"]\",PASS,,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-01,Example configuration has placeholders and no embedded password,true,true,PASS,,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-02,load_accessions,0,0,PASS,load_accessions.txt,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-02,\"accessions: count, unique ordinal, bounds, checksum\",\"[7153, 7153, 1, 7153, 0]\",\"[7153, 7153, 1, 7153, 0]\",PASS,,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-02,accessions: all raw fields are preserved as text,\"[[\"\"accession_category\"\", \"\"text\"\"], [\"\"accession_category_code\"\", \"\"text\"\"], [\"\"age_bracket\"\", \"\"text\"\"], [\"\"agency\"\", \"\"text\"\"], [\"\"agency_code\"\", \"\"text\"\"], [\"\"agency_subelement\"\", \"\"text\"\"], [\"\"agency_subelement_code\"\", \"\"text\"\"], [\"\"annualized_adjusted_basic_pay\"\", \"\"text\"\"], [\"\"appointment_not_to_exceed_date\"\", \"\"text\"\"], [\"\"appointment_type\"\", \"\"text\"\"], [\"\"appointment_type_code\"\", \"\"text\"\"], [\"\"bargaining_unit\"\", \"\"text\"\"], [\"\"bargaining_unit_code\"\", \"\"text\"\"], [\"\"bargaining_unit_status\"\", \"\"text\"\"], [\"\"cfo_act_agency_indicator\"\", \"\"text\"\"], [\"\"consolidated_statistical_area\"\", \"\"text\"\"], [\"\"consolidated_statistical_area_code\"\", \"\"text\"\"], [\"\"core_based_statistical_area\"\", \"\"text\"\"], [\"\"core_based_statistical_area_code\"\", \"\"text\"\"], [\"\"count\"\", \"\"text\"\"], [\"\"department\"\", \"\"text\"\"], [\"\"department_code\"\", \"\"text\"\"], [\"\"duty_station_city\"\", \"\"text\"\"], [\"\"duty_station_code\"\", \"\"text\"\"], [\"\"duty_station_country\"\", \"\"text\"\"], [\"\"duty_station_country_code\"\", \"\"text\"\"], [\"\"duty_station_county\"\", \"\"text\"\"], [\"\"duty_station_county_code\"\", \"\"text\"\"], [\"\"duty_station_state\"\", \"\"text\"\"], [\"\"duty_station_state_abbreviation\"\", \"\"text\"\"], [\"\"duty_station_state_country_territory_code\"\", \"\"text\"\"], [\"\"education_level\"\", \"\"text\"\"], [\"\"education_level_bracket\"\", \"\"text\"\"], [\"\"education_level_code\"\", \"\"text\"\"], [\"\"flsa_category\"\", \"\"text\"\"], [\"\"flsa_category_code\"\", \"\"text\"\"], [\"\"grade\"\", \"\"text\"\"], [\"\"length_of_service_years\"\", \"\"text\"\"], [\"\"locality_pay_area\"\", \"\"text\"\"], [\"\"locality_pay_area_code\"\", \"\"text\"\"], [\"\"nsftp_indicator\"\", \"\"text\"\"], [\"\"occupational_category\"\", \"\"text\"\"], [\"\"occupational_category_code\"\", \"\"text\"\"], [\"\"occupational_group\"\", \"\"text\"\"], [\"\"occupational_group_code\"\", \"\"text\"\"], [\"\"occupational_series\"\", \"\"text\"\"], [\"\"occupational_series_code\"\", \"\"text\"\"], [\"\"pathways_group\"\", \"\"text\"\"], [\"\"pay_basis\"\", \"\"text\"\"], [\"\"pay_basis_code\"\", \"\"text\"\"], [\"\"pay_plan\"\", \"\"text\"\"], [\"\"pay_plan_code\"\", \"\"text\"\"], [\"\"personnel_action_effective_date_yyyymm\"\", \"\"text\"\"], [\"\"personnel_office_identifier_code\"\", \"\"text\"\"], [\"\"position_occupied\"\", \"\"text\"\"], [\"\"position_occupied_code\"\", \"\"text\"\"], [\"\"service_computation_date_leave\"\", \"\"text\"\"], [\"\"stem_occupation\"\", \"\"text\"\"], [\"\"stem_occupation_type\"\", \"\"text\"\"], [\"\"step_or_rate_type\"\", \"\"text\"\"], [\"\"step_or_rate_type_code\"\", \"\"text\"\"], [\"\"supervisory_status\"\", \"\"text\"\"], [\"\"supervisory_status_code\"\", \"\"text\"\"], [\"\"tenure\"\", \"\"text\"\"], [\"\"tenure_code\"\", \"\"text\"\"], [\"\"veteran_indicator\"\", \"\"text\"\"], [\"\"work_schedule\"\", \"\"text\"\"], [\"\"work_schedule_code\"\", \"\"text\"\"]]\",\"[[\"\"accession_category\"\", \"\"text\"\"], [\"\"accession_category_code\"\", \"\"text\"\"], [\"\"age_bracket\"\", \"\"text\"\"], [\"\"agency\"\", \"\"text\"\"], [\"\"agency_code\"\", \"\"text\"\"], [\"\"agency_subelement\"\", \"\"text\"\"], [\"\"agency_subelement_code\"\", \"\"text\"\"], [\"\"annualized_adjusted_basic_pay\"\", \"\"text\"\"], [\"\"appointment_not_to_exceed_date\"\", \"\"text\"\"], [\"\"appointment_type\"\", \"\"text\"\"], [\"\"appointment_type_code\"\", \"\"text\"\"], [\"\"bargaining_unit\"\", \"\"text\"\"], [\"\"bargaining_unit_code\"\", \"\"text\"\"], [\"\"bargaining_unit_status\"\", \"\"text\"\"], [\"\"cfo_act_agency_indicator\"\", \"\"text\"\"], [\"\"consolidated_statistical_area\"\", \"\"text\"\"], [\"\"consolidated_statistical_area_code\"\", \"\"text\"\"], [\"\"core_based_statistical_area\"\", \"\"text\"\"], [\"\"core_based_statistical_area_code\"\", \"\"text\"\"], [\"\"count\"\", \"\"text\"\"], [\"\"department\"\", \"\"text\"\"], [\"\"department_code\"\", \"\"text\"\"], [\"\"duty_station_city\"\", \"\"text\"\"], [\"\"duty_station_code\"\", \"\"text\"\"], [\"\"duty_station_country\"\", \"\"text\"\"], [\"\"duty_station_country_code\"\", \"\"text\"\"], [\"\"duty_station_county\"\", \"\"text\"\"], [\"\"duty_station_county_code\"\", \"\"text\"\"], [\"\"duty_station_state\"\", \"\"text\"\"], [\"\"duty_station_state_abbreviation\"\", \"\"text\"\"], [\"\"duty_station_state_country_territory_code\"\", \"\"text\"\"], [\"\"education_level\"\", \"\"text\"\"], [\"\"education_level_bracket\"\", \"\"text\"\"], [\"\"education_level_code\"\", \"\"text\"\"], [\"\"flsa_category\"\", \"\"text\"\"], [\"\"flsa_category_code\"\", \"\"text\"\"], [\"\"grade\"\", \"\"text\"\"], [\"\"length_of_service_years\"\", \"\"text\"\"], [\"\"locality_pay_area\"\", \"\"text\"\"], [\"\"locality_pay_area_code\"\", \"\"text\"\"], [\"\"nsftp_indicator\"\", \"\"text\"\"], [\"\"occupational_category\"\", \"\"text\"\"], [\"\"occupational_category_code\"\", \"\"text\"\"], [\"\"occupational_group\"\", \"\"text\"\"], [\"\"occupational_group_code\"\", \"\"text\"\"], [\"\"occupational_series\"\", \"\"text\"\"], [\"\"occupational_series_code\"\", \"\"text\"\"], [\"\"pathways_group\"\", \"\"text\"\"], [\"\"pay_basis\"\", \"\"text\"\"], [\"\"pay_basis_code\"\", \"\"text\"\"], [\"\"pay_plan\"\", \"\"text\"\"], [\"\"pay_plan_code\"\", \"\"text\"\"], [\"\"personnel_action_effective_date_yyyymm\"\", \"\"text\"\"], [\"\"personnel_office_identifier_code\"\", \"\"text\"\"], [\"\"position_occupied\"\", \"\"text\"\"], [\"\"position_occupied_code\"\", \"\"text\"\"], [\"\"service_computation_date_leave\"\", \"\"text\"\"], [\"\"stem_occupation\"\", \"\"text\"\"], [\"\"stem_occupation_type\"\", \"\"text\"\"], [\"\"step_or_rate_type\"\", \"\"text\"\"], [\"\"step_or_rate_type_code\"\", \"\"text\"\"], [\"\"supervisory_status\"\", \"\"text\"\"], [\"\"supervisory_status_code\"\", \"\"text\"\"], [\"\"tenure\"\", \"\"text\"\"], [\"\"tenure_code\"\", \"\"text\"\"], [\"\"veteran_indicator\"\", \"\"text\"\"], [\"\"work_schedule\"\", \"\"text\"\"], [\"\"work_schedule_code\"\", \"\"text\"\"]]\",PASS,,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-02,accessions: every loaded source cell equals Parquet,0,0,PASS,\"486404 source cells compared; special cases {'REDACTED': 51992, 'NULL': 13273, 'LEADING_ZERO': 30540}\",TV5 — Codex kiểm theo yêu cầu người dùng\nL3-04,accessions: independently reproduce candidate-key review sample counts,\"[54, 265, 2593, 55, 20]\",\"[54, 265, 2593, 55, 20]\",PASS,docs/TV3_week1_erd_review.md (historical sample scope),TV5 — Codex kiểm theo yêu cầu người dùng\nL3-02,sql_checks_accessions,0,0,PASS,sql_checks_accessions.txt,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-02,key_profile_accessions,0,0,PASS,key_profile_accessions.txt,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-02,load_employment,0,0,PASS,load_employment.txt,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-02,\"employment: count, unique ordinal, bounds, checksum\",\"[50000, 50000, 1, 50000, 0]\",\"[50000, 50000, 1, 50000, 0]\",PASS,,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-02,employment: all raw fields are preserved as text,\"[[\"\"age_bracket\"\", \"\"text\"\"], [\"\"agency\"\", \"\"text\"\"], [\"\"agency_code\"\", \"\"text\"\"], [\"\"agency_subelement\"\", \"\"text\"\"], [\"\"agency_subelement_code\"\", \"\"text\"\"], [\"\"annualized_adjusted_basic_pay\"\", \"\"text\"\"], [\"\"appointment_type\"\", \"\"text\"\"], [\"\"appointment_type_code\"\", \"\"text\"\"], [\"\"bargaining_unit\"\", \"\"text\"\"], [\"\"bargaining_unit_code\"\", \"\"text\"\"], [\"\"bargaining_unit_status\"\", \"\"text\"\"], [\"\"cfo_act_agency_indicator\"\", \"\"text\"\"], [\"\"consolidated_statistical_area\"\", \"\"text\"\"], [\"\"consolidated_statistical_area_code\"\", \"\"text\"\"], [\"\"core_based_statistical_area\"\", \"\"text\"\"], [\"\"core_based_statistical_area_code\"\", \"\"text\"\"], [\"\"count\"\", \"\"text\"\"], [\"\"department\"\", \"\"text\"\"], [\"\"department_code\"\", \"\"text\"\"], [\"\"duty_station_city\"\", \"\"text\"\"], [\"\"duty_station_code\"\", \"\"text\"\"], [\"\"duty_station_country\"\", \"\"text\"\"], [\"\"duty_station_country_code\"\", \"\"text\"\"], [\"\"duty_station_county\"\", \"\"text\"\"], [\"\"duty_station_county_code\"\", \"\"text\"\"], [\"\"duty_station_state\"\", \"\"text\"\"], [\"\"duty_station_state_abbreviation\"\", \"\"text\"\"], [\"\"duty_station_state_country_territory_code\"\", \"\"text\"\"], [\"\"education_level\"\", \"\"text\"\"], [\"\"education_level_bracket\"\", \"\"text\"\"], [\"\"education_level_code\"\", \"\"text\"\"], [\"\"flsa_category\"\", \"\"text\"\"], [\"\"flsa_category_code\"\", \"\"text\"\"], [\"\"grade\"\", \"\"text\"\"], [\"\"length_of_service_years\"\", \"\"text\"\"], [\"\"locality_pay_area\"\", \"\"text\"\"], [\"\"locality_pay_area_code\"\", \"\"text\"\"], [\"\"nsftp_indicator\"\", \"\"text\"\"], [\"\"occupational_category\"\", \"\"text\"\"], [\"\"occupational_category_code\"\", \"\"text\"\"], [\"\"occupational_group\"\", \"\"text\"\"], [\"\"occupational_group_code\"\", \"\"text\"\"], [\"\"occupational_series\"\", \"\"text\"\"], [\"\"occupational_series_code\"\", \"\"text\"\"], [\"\"pay_basis\"\", \"\"text\"\"], [\"\"pay_basis_code\"\", \"\"text\"\"], [\"\"pay_plan\"\", \"\"text\"\"], [\"\"pay_plan_code\"\", \"\"text\"\"], [\"\"personnel_office_identifier_code\"\", \"\"text\"\"], [\"\"position_occupied\"\", \"\"text\"\"], [\"\"position_occupied_code\"\", \"\"text\"\"], [\"\"service_computation_date_leave\"\", \"\"text\"\"], [\"\"snapshot_yyyymm\"\", \"\"text\"\"], [\"\"stem_occupation\"\", \"\"text\"\"], [\"\"stem_occupation_type\"\", \"\"text\"\"], [\"\"step_or_rate_type\"\", \"\"text\"\"], [\"\"step_or_rate_type_code\"\", \"\"text\"\"], [\"\"supervisory_status\"\", \"\"text\"\"], [\"\"supervisory_status_code\"\", \"\"text\"\"], [\"\"tenure\"\", \"\"text\"\"], [\"\"tenure_code\"\", \"\"text\"\"], [\"\"veteran_indicator\"\", \"\"text\"\"], [\"\"work_schedule\"\", \"\"text\"\"], [\"\"work_schedule_code\"\", \"\"text\"\"]]\",\"[[\"\"age_bracket\"\", \"\"text\"\"], [\"\"agency\"\", \"\"text\"\"], [\"\"agency_code\"\", \"\"text\"\"], [\"\"agency_subelement\"\", \"\"text\"\"], [\"\"agency_subelement_code\"\", \"\"text\"\"], [\"\"annualized_adjusted_basic_pay\"\", \"\"text\"\"], [\"\"appointment_type\"\", \"\"text\"\"], [\"\"appointment_type_code\"\", \"\"text\"\"], [\"\"bargaining_unit\"\", \"\"text\"\"], [\"\"bargaining_unit_code\"\", \"\"text\"\"], [\"\"bargaining_unit_status\"\", \"\"text\"\"], [\"\"cfo_act_agency_indicator\"\", \"\"text\"\"], [\"\"consolidated_statistical_area\"\", \"\"text\"\"], [\"\"consolidated_statistical_area_code\"\", \"\"text\"\"], [\"\"core_based_statistical_area\"\", \"\"text\"\"], [\"\"core_based_statistical_area_code\"\", \"\"text\"\"], [\"\"count\"\", \"\"text\"\"], [\"\"department\"\", \"\"text\"\"], [\"\"department_code\"\", \"\"text\"\"], [\"\"duty_station_city\"\", \"\"text\"\"], [\"\"duty_station_code\"\", \"\"text\"\"], [\"\"duty_station_country\"\", \"\"text\"\"], [\"\"duty_station_country_code\"\", \"\"text\"\"], [\"\"duty_station_county\"\", \"\"text\"\"], [\"\"duty_station_county_code\"\", \"\"text\"\"], [\"\"duty_station_state\"\", \"\"text\"\"], [\"\"duty_station_state_abbreviation\"\", \"\"text\"\"], [\"\"duty_station_state_country_territory_code\"\", \"\"text\"\"], [\"\"education_level\"\", \"\"text\"\"], [\"\"education_level_bracket\"\", \"\"text\"\"], [\"\"education_level_code\"\", \"\"text\"\"], [\"\"flsa_category\"\", \"\"text\"\"], [\"\"flsa_category_code\"\", \"\"text\"\"], [\"\"grade\"\", \"\"text\"\"], [\"\"length_of_service_years\"\", \"\"text\"\"], [\"\"locality_pay_area\"\", \"\"text\"\"], [\"\"locality_pay_area_code\"\", \"\"text\"\"], [\"\"nsftp_indicator\"\", \"\"text\"\"], [\"\"occupational_category\"\", \"\"text\"\"], [\"\"occupational_category_code\"\", \"\"text\"\"], [\"\"occupational_group\"\", \"\"text\"\"], [\"\"occupational_group_code\"\", \"\"text\"\"], [\"\"occupational_series\"\", \"\"text\"\"], [\"\"occupational_series_code\"\", \"\"text\"\"], [\"\"pay_basis\"\", \"\"text\"\"], [\"\"pay_basis_code\"\", \"\"text\"\"], [\"\"pay_plan\"\", \"\"text\"\"], [\"\"pay_plan_code\"\", \"\"text\"\"], [\"\"personnel_office_identifier_code\"\", \"\"text\"\"], [\"\"position_occupied\"\", \"\"text\"\"], [\"\"position_occupied_code\"\", \"\"text\"\"], [\"\"service_computation_date_leave\"\", \"\"text\"\"], [\"\"snapshot_yyyymm\"\", \"\"text\"\"], [\"\"stem_occupation\"\", \"\"text\"\"], [\"\"stem_occupation_type\"\", \"\"text\"\"], [\"\"step_or_rate_type\"\", \"\"text\"\"], [\"\"step_or_rate_type_code\"\", \"\"text\"\"], [\"\"supervisory_status\"\", \"\"text\"\"], [\"\"supervisory_status_code\"\", \"\"text\"\"], [\"\"tenure\"\", \"\"text\"\"], [\"\"tenure_code\"\", \"\"text\"\"], [\"\"veteran_indicator\"\", \"\"text\"\"], [\"\"work_schedule\"\", \"\"text\"\"], [\"\"work_schedule_code\"\", \"\"text\"\"]]\",PASS,,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-02,employment: every loaded source cell equals Parquet,0,0,PASS,\"3200000 source cells compared; special cases {'LEADING_ZERO': 202417, 'REDACTED': 320196, 'NULL': 3018}\",TV5 — Codex kiểm theo yêu cầu người dùng\nL3-04,employment: independently reproduce candidate-key review sample counts,\"[31, 426, 16004, 55, 0]\",\"[31, 426, 16004, 55, 0]\",PASS,docs/TV3_week1_erd_review.md (historical sample scope),TV5 — Codex kiểm theo yêu cầu người dùng\nL3-02,sql_checks_employment,0,0,PASS,sql_checks_employment.txt,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-02,key_profile_employment,0,0,PASS,key_profile_employment.txt,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-02,load_separations,0,0,PASS,load_separations.txt,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-02,\"separations: count, unique ordinal, bounds, checksum\",\"[24088, 24088, 1, 24088, 0]\",\"[24088, 24088, 1, 24088, 0]\",PASS,,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-02,separations: all raw fields are preserved as text,\"[[\"\"age_bracket\"\", \"\"text\"\"], [\"\"agency\"\", \"\"text\"\"], [\"\"agency_code\"\", \"\"text\"\"], [\"\"agency_subelement\"\", \"\"text\"\"], [\"\"agency_subelement_code\"\", \"\"text\"\"], [\"\"annualized_adjusted_basic_pay\"\", \"\"text\"\"], [\"\"appointment_not_to_exceed_date\"\", \"\"text\"\"], [\"\"appointment_type\"\", \"\"text\"\"], [\"\"appointment_type_code\"\", \"\"text\"\"], [\"\"bargaining_unit\"\", \"\"text\"\"], [\"\"bargaining_unit_code\"\", \"\"text\"\"], [\"\"bargaining_unit_status\"\", \"\"text\"\"], [\"\"cfo_act_agency_indicator\"\", \"\"text\"\"], [\"\"consolidated_statistical_area\"\", \"\"text\"\"], [\"\"consolidated_statistical_area_code\"\", \"\"text\"\"], [\"\"core_based_statistical_area\"\", \"\"text\"\"], [\"\"core_based_statistical_area_code\"\", \"\"text\"\"], [\"\"count\"\", \"\"text\"\"], [\"\"department\"\", \"\"text\"\"], [\"\"department_code\"\", \"\"text\"\"], [\"\"drp_indicator\"\", \"\"text\"\"], [\"\"duty_station_city\"\", \"\"text\"\"], [\"\"duty_station_code\"\", \"\"text\"\"], [\"\"duty_station_country\"\", \"\"text\"\"], [\"\"duty_station_country_code\"\", \"\"text\"\"], [\"\"duty_station_county\"\", \"\"text\"\"], [\"\"duty_station_county_code\"\", \"\"text\"\"], [\"\"duty_station_state\"\", \"\"text\"\"], [\"\"duty_station_state_abbreviation\"\", \"\"text\"\"], [\"\"duty_station_state_country_territory_code\"\", \"\"text\"\"], [\"\"education_level\"\", \"\"text\"\"], [\"\"education_level_bracket\"\", \"\"text\"\"], [\"\"education_level_code\"\", \"\"text\"\"], [\"\"flsa_category\"\", \"\"text\"\"], [\"\"flsa_category_code\"\", \"\"text\"\"], [\"\"grade\"\", \"\"text\"\"], [\"\"length_of_service_years\"\", \"\"text\"\"], [\"\"locality_pay_area\"\", \"\"text\"\"], [\"\"locality_pay_area_code\"\", \"\"text\"\"], [\"\"nsftp_indicator\"\", \"\"text\"\"], [\"\"occupational_category\"\", \"\"text\"\"], [\"\"occupational_category_code\"\", \"\"text\"\"], [\"\"occupational_group\"\", \"\"text\"\"], [\"\"occupational_group_code\"\", \"\"text\"\"], [\"\"occupational_series\"\", \"\"text\"\"], [\"\"occupational_series_code\"\", \"\"text\"\"], [\"\"pathways_group\"\", \"\"text\"\"], [\"\"pay_basis\"\", \"\"text\"\"], [\"\"pay_basis_code\"\", \"\"text\"\"], [\"\"pay_plan\"\", \"\"text\"\"], [\"\"pay_plan_code\"\", \"\"text\"\"], [\"\"personnel_action_effective_date_yyyymm\"\", \"\"text\"\"], [\"\"personnel_office_identifier_code\"\", \"\"text\"\"], [\"\"position_occupied\"\", \"\"text\"\"], [\"\"position_occupied_code\"\", \"\"text\"\"], [\"\"separation_category\"\", \"\"text\"\"], [\"\"separation_category_code\"\", \"\"text\"\"], [\"\"service_computation_date_leave\"\", \"\"text\"\"], [\"\"stem_occupation\"\", \"\"text\"\"], [\"\"stem_occupation_type\"\", \"\"text\"\"], [\"\"step_or_rate_type\"\", \"\"text\"\"], [\"\"step_or_rate_type_code\"\", \"\"text\"\"], [\"\"supervisory_status\"\", \"\"text\"\"], [\"\"supervisory_status_code\"\", \"\"text\"\"], [\"\"tenure\"\", \"\"text\"\"], [\"\"tenure_code\"\", \"\"text\"\"], [\"\"veteran_indicator\"\", \"\"text\"\"], [\"\"work_schedule\"\", \"\"text\"\"], [\"\"work_schedule_code\"\", \"\"text\"\"]]\",\"[[\"\"age_bracket\"\", \"\"text\"\"], [\"\"agency\"\", \"\"text\"\"], [\"\"agency_code\"\", \"\"text\"\"], [\"\"agency_subelement\"\", \"\"text\"\"], [\"\"agency_subelement_code\"\", \"\"text\"\"], [\"\"annualized_adjusted_basic_pay\"\", \"\"text\"\"], [\"\"appointment_not_to_exceed_date\"\", \"\"text\"\"], [\"\"appointment_type\"\", \"\"text\"\"], [\"\"appointment_type_code\"\", \"\"text\"\"], [\"\"bargaining_unit\"\", \"\"text\"\"], [\"\"bargaining_unit_code\"\", \"\"text\"\"], [\"\"bargaining_unit_status\"\", \"\"text\"\"], [\"\"cfo_act_agency_indicator\"\", \"\"text\"\"], [\"\"consolidated_statistical_area\"\", \"\"text\"\"], [\"\"consolidated_statistical_area_code\"\", \"\"text\"\"], [\"\"core_based_statistical_area\"\", \"\"text\"\"], [\"\"core_based_statistical_area_code\"\", \"\"text\"\"], [\"\"count\"\", \"\"text\"\"], [\"\"department\"\", \"\"text\"\"], [\"\"department_code\"\", \"\"text\"\"], [\"\"drp_indicator\"\", \"\"text\"\"], [\"\"duty_station_city\"\", \"\"text\"\"], [\"\"duty_station_code\"\", \"\"text\"\"], [\"\"duty_station_country\"\", \"\"text\"\"], [\"\"duty_station_country_code\"\", \"\"text\"\"], [\"\"duty_station_county\"\", \"\"text\"\"], [\"\"duty_station_county_code\"\", \"\"text\"\"], [\"\"duty_station_state\"\", \"\"text\"\"], [\"\"duty_station_state_abbreviation\"\", \"\"text\"\"], [\"\"duty_station_state_country_territory_code\"\", \"\"text\"\"], [\"\"education_level\"\", \"\"text\"\"], [\"\"education_level_bracket\"\", \"\"text\"\"], [\"\"education_level_code\"\", \"\"text\"\"], [\"\"flsa_category\"\", \"\"text\"\"], [\"\"flsa_category_code\"\", \"\"text\"\"], [\"\"grade\"\", \"\"text\"\"], [\"\"length_of_service_years\"\", \"\"text\"\"], [\"\"locality_pay_area\"\", \"\"text\"\"], [\"\"locality_pay_area_code\"\", \"\"text\"\"], [\"\"nsftp_indicator\"\", \"\"text\"\"], [\"\"occupational_category\"\", \"\"text\"\"], [\"\"occupational_category_code\"\", \"\"text\"\"], [\"\"occupational_group\"\", \"\"text\"\"], [\"\"occupational_group_code\"\", \"\"text\"\"], [\"\"occupational_series\"\", \"\"text\"\"], [\"\"occupational_series_code\"\", \"\"text\"\"], [\"\"pathways_group\"\", \"\"text\"\"], [\"\"pay_basis\"\", \"\"text\"\"], [\"\"pay_basis_code\"\", \"\"text\"\"], [\"\"pay_plan\"\", \"\"text\"\"], [\"\"pay_plan_code\"\", \"\"text\"\"], [\"\"personnel_action_effective_date_yyyymm\"\", \"\"text\"\"], [\"\"personnel_office_identifier_code\"\", \"\"text\"\"], [\"\"position_occupied\"\", \"\"text\"\"], [\"\"position_occupied_code\"\", \"\"text\"\"], [\"\"separation_category\"\", \"\"text\"\"], [\"\"separation_category_code\"\", \"\"text\"\"], [\"\"service_computation_date_leave\"\", \"\"text\"\"], [\"\"stem_occupation\"\", \"\"text\"\"], [\"\"stem_occupation_type\"\", \"\"text\"\"], [\"\"step_or_rate_type\"\", \"\"text\"\"], [\"\"step_or_rate_type_code\"\", \"\"text\"\"], [\"\"supervisory_status\"\", \"\"text\"\"], [\"\"supervisory_status_code\"\", \"\"text\"\"], [\"\"tenure\"\", \"\"text\"\"], [\"\"tenure_code\"\", \"\"text\"\"], [\"\"veteran_indicator\"\", \"\"text\"\"], [\"\"work_schedule\"\", \"\"text\"\"], [\"\"work_schedule_code\"\", \"\"text\"\"]]\",PASS,,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-02,separations: every loaded source cell equals Parquet,0,0,PASS,\"1662072 source cells compared; special cases {'NULL': 47309, 'LEADING_ZERO': 92691, 'REDACTED': 126966}\",TV5 — Codex kiểm theo yêu cầu người dùng\nL3-02,sql_checks_separations,0,0,PASS,sql_checks_separations.txt,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-02,key_profile_separations,0,0,PASS,key_profile_separations.txt,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-02,rerun_accessions,0,0,PASS,rerun_accessions.txt,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-02,Successful rerun preserves all rows and values,\"[7153, \"\"ef98a42ce1370ae5062903ed5f1f3865\"\"]\",\"[7153, \"\"ef98a42ce1370ae5062903ed5f1f3865\"\"]\",PASS,,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-02,reject_wrong_checksum,1,1,PASS,reject_wrong_checksum.txt,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-02,Wrong checksum leaves previous committed target unchanged,\"[7153, \"\"ef98a42ce1370ae5062903ed5f1f3865\"\"]\",\"[7153, \"\"ef98a42ce1370ae5062903ed5f1f3865\"\"]\",PASS,,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-02,Injected post-COPY failure actually occurs,true,true,PASS,,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-02,Transaction rollback restores all previous committed rows,\"[7153, \"\"ef98a42ce1370ae5062903ed5f1f3865\"\"]\",\"[7153, \"\"ef98a42ce1370ae5062903ed5f1f3865\"\"]\",PASS,,TV5 — Codex kiểm theo yêu cầu người dùng\nL3-01,environment_final_tables,0,0,PASS,environment_final_tables.txt,TV5 — Codex kiểm theo yêu cầu người dùng\n",
+      "sha256": "dfe0cfa55fe4ebb69866397cd25d29216f111f33c4eb10e1c2e65dfb053af29a"
     }
   ],
   "upstreamStats": {
     "sqlPass": 84,
     "daxPending": 12,
-    "rerunPass": 15
+    "rerunPass": 17
   },
   "weeks": [
     {
@@ -3840,5 +3864,1346 @@ window.PROGRESS_DATA = {
     "confirmedBy": "TV1",
     "date": "2026-11-29",
     "source": "evidence/TV5_week1/TV1_acceptance_20261129.md"
+  },
+  "upstreamReview": {
+    "reviewedAt": "2026-11-29T20:03:38.458165+07:00",
+    "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng",
+    "report": "reports/TV5_upstream_week1_review.md",
+    "scope": "TV2 L2-01…L2-05 và TV3 L3-01…L3-04, chỉ phạm vi tuần 1.",
+    "passed": 8,
+    "failed": 1,
+    "total": 9,
+    "passedPercent": 88.88888888888889,
+    "taskAcceptance": "Tám task QA PASS đã chốt DONE theo yêu cầu TV1 trong phạm vi tuần 1; L2-02 DOING/FAIL. Không nâng kết quả thành nghiệm thu full pipeline. Phân công gốc giữ nguyên.",
+    "sourceChecks": {
+      "passed": 6848,
+      "failed": 0,
+      "rows": 9181290,
+      "files": 12
+    },
+    "databaseChecks": {
+      "passed": 32,
+      "failed": 0,
+      "cells": 5348476
+    },
+    "referenceIssue": "Thiếu bản lưu Duty Stations có provenance — TV2 bổ sung.",
+    "tasks": [
+      {
+        "id": "L2-01",
+        "row": 29,
+        "owner": "TV2",
+        "title": "Inventory và checksum 12 Parquet",
+        "result": "PASS",
+        "expected": "Đủ 12 file, đúng phiên bản, rows/columns/bytes/schema/hash; prototype TV3 cùng baseline.",
+        "finding": "Đủ 12 file, 9.181.290 dòng. SHA-256, schema và số đo khớp; hai file prototype TV3 thuộc baseline.",
+        "nextAction": "Đã nghiệm thu phạm vi tuần 1 theo yêu cầu TV1; tiếp tục các phần tuần sau trong giới hạn đã nêu.",
+        "products": [
+          "docs/03_source_inventory.csv",
+          "data/manifest/sha256.txt"
+        ],
+        "evidence": [
+          "evidence/TV5_week1/upstream_review_20261129/source_replay/summary.json",
+          "reports/TV5_upstream_week1_review.md"
+        ],
+        "limits": "Không xác nhận độ đầy đủ của bảng mã lịch sử hoặc pipeline DB.",
+        "formalStatus": "DONE / PASS · chốt theo yêu cầu TV1",
+        "rawCells": {
+          "A29": {
+            "value": "L2-01",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "B29": {
+            "value": "TV2",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "C29": {
+            "value": "Tuần 1",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "D29": {
+            "value": 1,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "E29": {
+            "value": 3,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "F29": {
+            "value": null,
+            "formula": "IF(Cai_dat!$B$5=\"\",\"\",Cai_dat!$B$5+E29-1)",
+            "formulaAttributes": {}
+          },
+          "G29": {
+            "value": "Tạo inventory 12 Parquet: family, year-month, version, size, rows, columns, SHA-256, schema hash; lưu nguyên trạng",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "H29": {
+            "value": "docs/03_source_inventory.csv, data/manifest/sha256.txt",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "I29": {
+            "value": "C03",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "J29": {
+            "value": "TV5",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "L29": {
+            "value": "P0",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "M29": {
+            "value": "DONE",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "N29": {
+            "value": 100,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "O29": {
+            "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/03_source_inventory.csv",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "P29": {
+            "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV5_status_review_20261129.md",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "Q29": {
+            "value": "PASS",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "R29": {
+            "value": "TV1 (Codex chốt theo yêu cầu)",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "S29": {
+            "value": 1,
+            "formula": null,
+            "formulaAttributes": {
+              "t": "shared",
+              "si": "0"
+            }
+          },
+          "T29": {
+            "value": "CHỜ NGÀY BẮT ĐẦU",
+            "formula": null,
+            "formulaAttributes": {
+              "t": "shared",
+              "ca": "1",
+              "si": "1"
+            }
+          },
+          "U29": {
+            "value": 46355,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "V29": {
+            "value": "Hạn mới theo T0=18/11/2026: 19/11. Số dòng/cột/byte khớp đo lại của TV1. Thiếu docs/03_source_inventory.csv có sha256/schema_hash/source_url và data/manifest/sha256.txt. Issue #7.\nĐồng bộ 29/11/2026: Đã nộp inventory 12 file, SHA-256 và schema hash trong PR #42 đã merge. TV5 đã kiểm nguồn tuần 1; chưa có xác nhận nghiệm thu riêng cho toàn bộ đầu việc này.\nChốt 29/11/2026: TV5 đã kiểm độc lập, Codex xác minh lại và chốt DONE/PASS theo yêu cầu TV1; issue #7. Chỉ nghiệm thu phạm vi tuần 1, không nâng thành PASS full G2/G3 hoặc miền mã lịch sử.",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "W29": {
+            "value": "Ghi rõ trong phân công",
+            "formula": null,
+            "formulaAttributes": null
+          }
+        },
+        "status": "DONE",
+        "selfProgress": 100,
+        "reviewerExpected": "TV5",
+        "checksCount": 3
+      },
+      {
+        "id": "L2-02",
+        "row": 30,
+        "owner": "TV2",
+        "title": "Tài liệu OPM và bản gốc có provenance",
+        "result": "FAIL",
+        "expected": "Có FWD Dictionary, nguồn EHRI Current/Past và Duty Stations đã lưu bản gốc/bản chụp; có URL, ngày lấy, phạm vi và giới hạn.",
+        "finding": "Đã có định nghĩa FWD và ZIP EHRI Current/Past. Duty Stations mới có URL/NEED_VERIFY, chưa tìm thấy bản gốc/bản chụp và provenance của dữ liệu đã tải.",
+        "nextAction": "TV2 lưu bản export/bản chụp Duty Stations và cập nhật manifest: URL, ngày lấy, file, SHA-256, phạm vi áp dụng; TV5 kiểm lại.",
+        "products": [
+          "data/reference/README.md",
+          "data/reference/reference_manifest.csv"
+        ],
+        "evidence": [
+          "evidence/TV5_week1/upstream_review_20261129/source_documents_checks.csv",
+          "reports/TV5_upstream_week1_review.md"
+        ],
+        "limits": "Thiếu bản chụp là thiếu đầu ra lưu trữ của task. Các miền mã lịch sử PARTIAL là giới hạn riêng, không tự coi bảng mã hiện tại đúng kỳ 03–06/2025.",
+        "formalStatus": "CẦN BỔ SUNG VÀ KIỂM LẠI",
+        "rawCells": {
+          "A30": {
+            "value": "L2-02",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "B30": {
+            "value": "TV2",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "C30": {
+            "value": "Tuần 1",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "D30": {
+            "value": 2,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "E30": {
+            "value": 5,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "F30": {
+            "value": null,
+            "formula": "IF(Cai_dat!$B$5=\"\",\"\",Cai_dat!$B$5+E30-1)",
+            "formulaAttributes": {}
+          },
+          "G30": {
+            "value": "Tải FWD Data Dictionary, EHRI Data Standards current/past values và Duty Stations, ghi URL, ngày tải, file bản gốc",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "H30": {
+            "value": "data/reference/README.md, nguồn tham chiếu có provenance; file tải không được lẫn dữ liệu giả",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "I30": {
+            "value": "C03",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "J30": {
+            "value": "TV5",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "L30": {
+            "value": "P0",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "M30": {
+            "value": "DOING",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "N30": {
+            "value": 0,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "O30": {
+            "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/data/reference/README.md",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "P30": {
+            "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV5_upstream_week1_review.md",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "Q30": {
+            "value": "FAIL",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "R30": {
+            "value": "TV5 — Codex kiểm theo yêu cầu người dùng",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "S30": {
+            "value": 0,
+            "formula": null,
+            "formulaAttributes": {
+              "t": "shared",
+              "si": "0"
+            }
+          },
+          "T30": {
+            "value": "CHỜ NGÀY BẮT ĐẦU",
+            "formula": null,
+            "formulaAttributes": {
+              "t": "shared",
+              "ca": "1",
+              "si": "1"
+            }
+          },
+          "U30": {
+            "value": 46355,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "V30": {
+            "value": "Hạn mới theo T0=18/11/2026: 20/11. Chỉ codebook phục vụ KPI/ERD; ghi FOUND/NEED_VERIFY/NOT_FOUND. Issue #8.\nĐồng bộ 29/11/2026: Đã có danh mục nguồn/provenance, FWD và EHRI current/past. Cần hoàn thiện kiểm phạm vi danh mục lịch sử Agency/action/Duty Stations; không coi mọi mã đã VERIFIED.\nChốt 29/11/2026: FAIL điều kiện lưu Duty Stations bản gốc/bản chụp có provenance; #8 giữ mở. TV2 bổ sung URL, ngày lấy, file/hash và phạm vi, TV5 kiểm lại.",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "W30": {
+            "value": "Ghi rõ trong phân công",
+            "formula": null,
+            "formulaAttributes": null
+          }
+        },
+        "status": "DOING",
+        "selfProgress": 0,
+        "reviewerExpected": "TV5",
+        "checksCount": 4
+      },
+      {
+        "id": "L2-03",
+        "row": 31,
+        "owner": "TV2",
+        "title": "Data Dictionary và nghĩa trường",
+        "result": "PASS",
+        "expected": "64 mục dataset–field: ví dụ thực, dtype, mẫu số, missing/REDACTED và định nghĩa; report_month được nhận diện là metadata dẫn xuất.",
+        "finding": "64/64 mục khớp dữ liệu. Đã kiểm lại 61 locator định nghĩa FWD và 3 hợp đồng report_month; NULL/rỗng/REDACTED được tách riêng.",
+        "nextAction": "Đã nghiệm thu phạm vi tuần 1 theo yêu cầu TV1; tiếp tục các phần tuần sau trong giới hạn đã nêu.",
+        "products": [
+          "docs/03_data_dictionary.csv"
+        ],
+        "evidence": [
+          "evidence/TV5_week1/upstream_review_20261129/definition_locator_checks.csv",
+          "evidence/TV5_week1/upstream_review_20261129/source_replay/dictionary_data_review.csv",
+          "reports/TV5_upstream_week1_review.md"
+        ],
+        "limits": "Đạt định nghĩa và đo chất lượng; không nâng business FK hoặc miền mã lịch sử lên VERIFIED.",
+        "formalStatus": "DONE / PASS · chốt theo yêu cầu TV1",
+        "rawCells": {
+          "A31": {
+            "value": "L2-03",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "B31": {
+            "value": "TV2",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "C31": {
+            "value": "Tuần 1",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "D31": {
+            "value": 3,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "E31": {
+            "value": 6,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "F31": {
+            "value": null,
+            "formula": "IF(Cai_dat!$B$5=\"\",\"\",Cai_dat!$B$5+E31-1)",
+            "formulaAttributes": {}
+          },
+          "G31": {
+            "value": "Tạo Data Dictionary từ schema thật: tối thiểu mã agency/department, occupation series/group, duty station, pay plan, grade, tháng, category; kiểm từng tên/định nghĩa",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "H31": {
+            "value": "docs/03_data_dictionary.csv, reviewer TV5",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "I31": {
+            "value": "C03",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "J31": {
+            "value": "TV5",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "K31": {
+            "value": "TV5",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "L31": {
+            "value": "P0",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "M31": {
+            "value": "DONE",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "N31": {
+            "value": 100,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "O31": {
+            "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/03_data_dictionary.csv",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "P31": {
+            "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV5_status_review_20261129.md",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "Q31": {
+            "value": "PASS",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "R31": {
+            "value": "TV1 (Codex chốt theo yêu cầu)",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "S31": {
+            "value": 1,
+            "formula": null,
+            "formulaAttributes": {
+              "t": "shared",
+              "si": "0"
+            }
+          },
+          "T31": {
+            "value": "CHỜ NGÀY BẮT ĐẦU",
+            "formula": null,
+            "formulaAttributes": {
+              "t": "shared",
+              "ca": "1",
+              "si": "1"
+            }
+          },
+          "U31": {
+            "value": 46355,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "V31": {
+            "value": "Hạn mới theo T0=18/11/2026: 20/11. Chưa xác minh codebook; cần docs/03_data_dictionary.csv đủ cột theo Kế hoạch mục 3. Issue #9.\nĐồng bộ 29/11/2026: Đã nộp Dictionary 64 mục, ví dụ thật, NULL/rỗng/REDACTED riêng; sửa 423 mã subelement rỗng. TV5 kiểm nguồn không thay cho duyệt mọi FK/miền mã lịch sử.\nChốt 29/11/2026: TV5 đã kiểm độc lập, Codex xác minh lại và chốt DONE/PASS theo yêu cầu TV1; issue #9. Chỉ nghiệm thu phạm vi tuần 1, không nâng thành PASS full G2/G3 hoặc miền mã lịch sử.",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "W31": {
+            "value": "Ghi rõ trong phân công",
+            "formula": null,
+            "formulaAttributes": null
+          }
+        },
+        "status": "DONE",
+        "selfProgress": 100,
+        "reviewerExpected": "TV5",
+        "checksCount": 2
+      },
+      {
+        "id": "L2-04",
+        "row": 32,
+        "owner": "TV2",
+        "title": "ERD nguồn v0/v1 và PK/FK dự kiến",
+        "result": "PASS",
+        "expected": "source_file + ba bảng record, PK kỹ thuật và grain tách biệt; lookup chưa xác minh phải PARTIAL/nét đứt; không có employee_id giả.",
+        "finding": "ERD có PK (file_id, source_row_ordinal), lineage file 1:N, ba grain riêng; ba quan hệ lookup nét đứt/PARTIAL, không nối cá nhân xuyên họ.",
+        "nextAction": "Đã nghiệm thu phạm vi tuần 1 theo yêu cầu TV1; tiếp tục các phần tuần sau trong giới hạn đã nêu.",
+        "products": [
+          "diagrams/04_relational_source_erd.drawio",
+          "docs/04_source_model_handoff.md"
+        ],
+        "evidence": [
+          "evidence/TV5_week1/upstream_review_20261129/source_documents_checks.csv",
+          "reports/TV5_upstream_week1_review.md"
+        ],
+        "limits": "Review phối hợp theo kế hoạch thực thi. Reviewer chính trong tracker vẫn TV1; đây là PASS thiết kế tuần 1, không phải PASS toàn bộ C04 hoặc FK DB.",
+        "formalStatus": "DONE / PASS · chốt theo yêu cầu TV1",
+        "rawCells": {
+          "A32": {
+            "value": "L2-04",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "B32": {
+            "value": "TV2",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "C32": {
+            "value": "Tuần 1",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "D32": {
+            "value": 5,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "E32": {
+            "value": 7,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "F32": {
+            "value": null,
+            "formula": "IF(Cai_dat!$B$5=\"\",\"\",Cai_dat!$B$5+E32-1)",
+            "formulaAttributes": {}
+          },
+          "G32": {
+            "value": "Phác ERD 3 bảng record, source_file và các bảng ref dự kiến; không vẽ FK nghiệp vụ chưa kiểm",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "H32": {
+            "value": "diagrams/04_relational_source_erd.drawio v0 cho TV1 gửi thầy",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "I32": {
+            "value": "C04",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "J32": {
+            "value": "TV1",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "K32": {
+            "value": "TV1",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "L32": {
+            "value": "P0",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "M32": {
+            "value": "DONE",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "N32": {
+            "value": 100,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "O32": {
+            "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/diagrams/04_relational_source_erd.drawio",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "P32": {
+            "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV5_status_review_20261129.md",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "Q32": {
+            "value": "PASS",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "R32": {
+            "value": "TV1 (Codex chốt theo yêu cầu)",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "S32": {
+            "value": 1,
+            "formula": null,
+            "formulaAttributes": {
+              "t": "shared",
+              "si": "0"
+            }
+          },
+          "T32": {
+            "value": "CHỜ NGÀY BẮT ĐẦU",
+            "formula": null,
+            "formulaAttributes": {
+              "t": "shared",
+              "ca": "1",
+              "si": "1"
+            }
+          },
+          "U32": {
+            "value": 46355,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "V32": {
+            "value": "Hạn mới theo T0=18/11/2026: 21/11. TV3 đang BLOCKED ở L3-04 chờ ERD v0. Issue #10.\nĐồng bộ 29/11/2026: Đã có ERD v0/v1; khóa file + ordinal, không employee_id. Quan hệ lookup chưa đủ căn cứ giữ PARTIAL; chấp thuận phương án của thầy không xác minh tự động các FK.\nChốt 29/11/2026: TV5 đã kiểm độc lập, Codex xác minh lại và chốt DONE/PASS theo yêu cầu TV1; issue #10. Chỉ nghiệm thu phạm vi tuần 1, không nâng thành PASS full G2/G3 hoặc miền mã lịch sử.",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "W32": {
+            "value": "Ghi rõ trong phân công",
+            "formula": null,
+            "formulaAttributes": null
+          }
+        },
+        "status": "DONE",
+        "selfProgress": 100,
+        "reviewerExpected": "TV1",
+        "checksCount": 5
+      },
+      {
+        "id": "L2-05",
+        "row": 33,
+        "owner": "TV2",
+        "title": "Taxonomy và luồng dữ liệu nguồn",
+        "result": "PASS",
+        "expected": "Đủ năm nhánh, ví dụ truy được về file/tháng thật; phân biệt quy trình OPM với pipeline nhóm và nhãn dữ liệu trên mũi tên.",
+        "finding": "Đủ năm nhánh; các ví dụ 0301/GS/AC/SC tồn tại. Số 43 Accessions lệch tháng và 24.088 Separations khớp nguồn tháng 04. Sơ đồ tách ranh giới bàn giao.",
+        "nextAction": "Đã nghiệm thu phạm vi tuần 1 theo yêu cầu TV1; tiếp tục các phần tuần sau trong giới hạn đã nêu.",
+        "products": [
+          "docs/03_taxonomy.md",
+          "diagrams/03_opm_source_flow.drawio"
+        ],
+        "evidence": [
+          "evidence/TV5_week1/upstream_review_20261129/source_documents_checks.csv",
+          "reports/TV5_upstream_week1_review.md"
+        ],
+        "limits": "Không nghiệm thu EDA chuyên sâu hoặc mô hình DW từ kết quả này.",
+        "formalStatus": "DONE / PASS · chốt theo yêu cầu TV1",
+        "rawCells": {
+          "A33": {
+            "value": "L2-05",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "B33": {
+            "value": "TV2",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "C33": {
+            "value": "Tuần 1",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "D33": {
+            "value": 6,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "E33": {
+            "value": 7,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "F33": {
+            "value": null,
+            "formula": "IF(Cai_dat!$B$5=\"\",\"\",Cai_dat!$B$5+E33-1)",
+            "formulaAttributes": {}
+          },
+          "G33": {
+            "value": "Viết taxonomy có ví dụ mã/giá trị từ dataset thật, data flow của nguồn theo tài liệu OPM; ghi mũi tên là dữ liệu, không phải hành động",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "H33": {
+            "value": "docs/03_taxonomy.md, diagrams/03_opm_source_flow.drawio",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "I33": {
+            "value": "C03",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "J33": {
+            "value": "TV5",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "L33": {
+            "value": "P0",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "M33": {
+            "value": "DONE",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "N33": {
+            "value": 100,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "O33": {
+            "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/03_taxonomy.md",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "P33": {
+            "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV5_status_review_20261129.md",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "Q33": {
+            "value": "PASS",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "R33": {
+            "value": "TV1 (Codex chốt theo yêu cầu)",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "S33": {
+            "value": 1,
+            "formula": null,
+            "formulaAttributes": {
+              "t": "shared",
+              "si": "0"
+            }
+          },
+          "T33": {
+            "value": "CHỜ NGÀY BẮT ĐẦU",
+            "formula": null,
+            "formulaAttributes": {
+              "t": "shared",
+              "ca": "1",
+              "si": "1"
+            }
+          },
+          "U33": {
+            "value": 46355,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "V33": {
+            "value": "Hạn mới theo T0=18/11/2026: 25/11; làm sau khi giao ERD v0. Issue #11.\nĐồng bộ 29/11/2026: Đã nộp taxonomy 5 nhánh, ví dụ nguồn và sơ đồ dòng công bố OPM; chờ TV1/TV5 review sản phẩm.\nChốt 29/11/2026: TV5 đã kiểm độc lập, Codex xác minh lại và chốt DONE/PASS theo yêu cầu TV1; issue #11. Chỉ nghiệm thu phạm vi tuần 1, không nâng thành PASS full G2/G3 hoặc miền mã lịch sử.",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "W33": {
+            "value": "Ghi rõ trong phân công",
+            "formula": null,
+            "formulaAttributes": null
+          }
+        },
+        "status": "DONE",
+        "selfProgress": 100,
+        "reviewerExpected": "TV5",
+        "checksCount": 7
+      },
+      {
+        "id": "L3-01",
+        "row": 47,
+        "owner": "TV3",
+        "title": "Môi trường PostgreSQL và cấu hình mẫu",
+        "result": "PASS",
+        "expected": "Dependencies cài được, cấu hình mẫu không chứa mật khẩu; kết nối được và tạo đủ bảy schema, chạy lại an toàn.",
+        "finding": "Cài đúng requirements, pip check đạt. Chạy SQL tạo đủ 7 schema hai lần trong cụm QA riêng; cấu hình mẫu dùng placeholder.",
+        "nextAction": "Đã nghiệm thu phạm vi tuần 1 theo yêu cầu TV1; tiếp tục các phần tuần sau trong giới hạn đã nêu.",
+        "products": [
+          "docs/06_environment_setup.md",
+          "configs/.env.example",
+          "sql/01_create_schemas.sql",
+          "requirements.txt"
+        ],
+        "evidence": [
+          "evidence/TV5_week1/upstream_review_20261129/database_replay.json",
+          "evidence/TV5_week1/upstream_review_20261129/environment_dependencies.txt",
+          "reports/TV5_upstream_week1_review.md"
+        ],
+        "limits": "Kiểm trực tiếp trên macOS/PostgreSQL 17.12. Không tuyên bố vừa cài lại trên Windows hay tái tạo chính xác máy TV3.",
+        "formalStatus": "DONE / PASS · chốt theo yêu cầu TV1",
+        "rawCells": {
+          "A47": {
+            "value": "L3-01",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "B47": {
+            "value": "TV3",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "C47": {
+            "value": "Tuần 1",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "D47": {
+            "value": 1,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "E47": {
+            "value": 3,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "F47": {
+            "value": null,
+            "formula": "IF(Cai_dat!$B$5=\"\",\"\",Cai_dat!$B$5+E47-1)",
+            "formulaAttributes": {}
+          },
+          "G47": {
+            "value": "Chọn DB chính (mặc định PostgreSQL), tạo cấu hình mẫu và tài liệu cách chạy trên Windows; không commit secrets",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "H47": {
+            "value": "configs/.env.example, docs/06_environment_setup.md",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "I47": {
+            "value": "C06",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "J47": {
+            "value": "TV5",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "L47": {
+            "value": "P0",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "M47": {
+            "value": "DONE",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "N47": {
+            "value": 100,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "O47": {
+            "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/configs/.env.example",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "P47": {
+            "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV5_status_review_20261129.md",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "Q47": {
+            "value": "PASS",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "R47": {
+            "value": "TV1 (Codex chốt theo yêu cầu)",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "S47": {
+            "value": 1,
+            "formula": null,
+            "formulaAttributes": {
+              "t": "shared",
+              "si": "2"
+            }
+          },
+          "T47": {
+            "value": "CHỜ NGÀY BẮT ĐẦU",
+            "formula": null,
+            "formulaAttributes": {
+              "t": "shared",
+              "ca": "1",
+              "si": "3"
+            }
+          },
+          "U47": {
+            "value": 46355,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "V47": {
+            "value": "PostgreSQL 18.7, 7 schema. Chờ TV5 chạy lại (hạn 19/11). Issue #21.\nĐồng bộ 29/11/2026: Đã nộp môi trường/cấu hình mẫu và hướng dẫn. Chờ review bàn giao, không đưa kết nối thật vào tracker.\nChốt 29/11/2026: TV5 đã kiểm độc lập, Codex xác minh lại và chốt DONE/PASS theo yêu cầu TV1; issue #21. Chỉ nghiệm thu phạm vi tuần 1, không nâng thành PASS full G2/G3 hoặc miền mã lịch sử.",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "W47": {
+            "value": "Ghi rõ trong phân công",
+            "formula": null,
+            "formulaAttributes": null
+          }
+        },
+        "status": "DONE",
+        "selfProgress": 100,
+        "reviewerExpected": "TV5",
+        "checksCount": 6
+      },
+      {
+        "id": "L3-02",
+        "row": 48,
+        "owner": "TV3",
+        "title": "Prototype ingest, đối soát và chạy lại",
+        "result": "PASS",
+        "expected": "Nạp dữ liệu thật đúng hash, row count, ordinal, kiểu text; chạy lại không tăng dòng; lỗi phải giữ trạng thái đã commit.",
+        "finding": "Nạp 7.153 Accessions, 50.000 Employment và 24.088 Separations. Đối soát 5.348.476 ô, 0 lệch. Rerun, chặn checksum sai và rollback sau COPY đều đạt.",
+        "nextAction": "Đã nghiệm thu phạm vi tuần 1 theo yêu cầu TV1; tiếp tục các phần tuần sau trong giới hạn đã nêu.",
+        "products": [
+          "etl/prototype_ingest.py",
+          "reports/TV3_week1_prototype_results.md"
+        ],
+        "evidence": [
+          "evidence/TV5_week1/upstream_review_20261129/database_replay.json",
+          "evidence/TV5_week1/upstream_review_20261129/prototype_load_log.csv",
+          "reports/TV5_upstream_week1_review.md"
+        ],
+        "limits": "Employment chỉ kiểm 50.000 dòng đầu. Không dùng kết quả mẫu để nhận toàn kỳ hoặc toàn bộ pipeline.",
+        "formalStatus": "DONE / PASS · chốt theo yêu cầu TV1",
+        "rawCells": {
+          "A48": {
+            "value": "L3-02",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "B48": {
+            "value": "TV3",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "C48": {
+            "value": "Tuần 1",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "D48": {
+            "value": 3,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "E48": {
+            "value": 5,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "F48": {
+            "value": null,
+            "formula": "IF(Cai_dat!$B$5=\"\",\"\",Cai_dat!$B$5+E48-1)",
+            "formulaAttributes": {}
+          },
+          "G48": {
+            "value": "Thử ingest 1 file Accessions + 1 phần Employment thực để kiểm tốc độ/kiểu và cách lấy source ordinal; không sinh bản ghi giả",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "H48": {
+            "value": "etl/prototype_ingest.py và log số dòng",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "I48": {
+            "value": "C07",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "J48": {
+            "value": "TV2 / TV5",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "L48": {
+            "value": "P0",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "M48": {
+            "value": "DONE",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "N48": {
+            "value": 100,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "O48": {
+            "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/etl/prototype_ingest.py",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "P48": {
+            "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV5_status_review_20261129.md",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "Q48": {
+            "value": "PASS",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "R48": {
+            "value": "TV1 (Codex chốt theo yêu cầu)",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "S48": {
+            "value": 1,
+            "formula": null,
+            "formulaAttributes": {
+              "t": "shared",
+              "si": "2"
+            }
+          },
+          "T48": {
+            "value": "CHỜ NGÀY BẮT ĐẦU",
+            "formula": null,
+            "formulaAttributes": {
+              "t": "shared",
+              "ca": "1",
+              "si": "3"
+            }
+          },
+          "U48": {
+            "value": 46355,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "V48": {
+            "value": "Accessions 202504 đủ 7.153; Employment mẫu 50.000. Checksum thuộc baseline (TV1 kiểm). Kế hoạch bổ sung: nạp Separations 202504 = 24.088 trước 20/11. Issue #22.\nĐồng bộ 29/11/2026: Đã nạp prototype Accessions và phần Employment, có đếm dòng/log và kiểm lỗi; chờ review độc lập.\nChốt 29/11/2026: TV5 đã kiểm độc lập, Codex xác minh lại và chốt DONE/PASS theo yêu cầu TV1; issue #22. Chỉ nghiệm thu phạm vi tuần 1, không nâng thành PASS full G2/G3 hoặc miền mã lịch sử.",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "W48": {
+            "value": "Ghi rõ trong phân công",
+            "formula": null,
+            "formulaAttributes": null
+          }
+        },
+        "status": "DONE",
+        "selfProgress": 100,
+        "reviewerExpected": "TV2 / TV5",
+        "checksCount": 24
+      },
+      {
+        "id": "L3-03",
+        "row": 49,
+        "owner": "TV3",
+        "title": "Kiến trúc và phương án TV4 kết nối",
+        "result": "PASS",
+        "expected": "Có file storage/ETL/DB/BI, địa chỉ vận hành và xác nhận TV4 restore/kết nối/SELECT hoặc bằng chứng lỗi.",
+        "finding": "Có kiến trúc và gói chuyển DB. Bằng chứng TV4 tuần 2 xác nhận Windows workforce_g2_tv4 tại localhost:5432, hash dump khớp, 5 bảng và SELECT 3 KPI đúng.",
+        "nextAction": "Đã nghiệm thu phạm vi tuần 1 theo yêu cầu TV1; tiếp tục các phần tuần sau trong giới hạn đã nêu.",
+        "products": [
+          "diagrams/06_architecture_components.drawio",
+          "docs/06_environment_setup.md",
+          "handoff/TV3_G2/README.md"
+        ],
+        "evidence": [
+          "docs/11_mvp_k01_result.md",
+          "evidence/TV4_week2/01_checksum_restore.png",
+          "evidence/TV4_week2/02_row_counts.png",
+          "evidence/TV4_week2/03_sql_kpi.png",
+          "reports/TV5_upstream_week1_review.md"
+        ],
+        "limits": "Đã mở và xem ba ảnh Windows, đối chiếu hash dump hiện có. Đây là review bằng chứng đã bàn giao, không phải TV5 vừa điều khiển Windows, và không nghiệm thu SQL–DAX.",
+        "formalStatus": "DONE / PASS · chốt theo yêu cầu TV1",
+        "rawCells": {
+          "A49": {
+            "value": "L3-03",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "B49": {
+            "value": "TV3",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "C49": {
+            "value": "Tuần 1",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "D49": {
+            "value": 5,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "E49": {
+            "value": 7,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "F49": {
+            "value": null,
+            "formula": "IF(Cai_dat!$B$5=\"\",\"\",Cai_dat!$B$5+E49-1)",
+            "formulaAttributes": {}
+          },
+          "G49": {
+            "value": "Vẽ kiến trúc thành phần sơ bộ có DB, file storage, ETL, BI; ghi chính xác máy chạy DB và cách TV4 kết nối",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "H49": {
+            "value": "diagrams/06_architecture_components.drawio v0",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "I49": {
+            "value": "C06",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "J49": {
+            "value": "TV5",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "K49": {
+            "value": "TV4",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "L49": {
+            "value": "P0",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "M49": {
+            "value": "DONE",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "N49": {
+            "value": 100,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "O49": {
+            "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/diagrams/06_architecture_components.drawio",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "P49": {
+            "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV5_status_review_20261129.md",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "Q49": {
+            "value": "PASS",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "R49": {
+            "value": "TV1 (Codex chốt theo yêu cầu)",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "S49": {
+            "value": 1,
+            "formula": null,
+            "formulaAttributes": {
+              "t": "shared",
+              "si": "2"
+            }
+          },
+          "T49": {
+            "value": "CHỜ NGÀY BẮT ĐẦU",
+            "formula": null,
+            "formulaAttributes": {
+              "t": "shared",
+              "ca": "1",
+              "si": "3"
+            }
+          },
+          "U49": {
+            "value": 46355,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "V49": {
+            "value": "Chờ TV4 tự kết nối và chạy SELECT (hạn 20/11). Issue #23.\nĐồng bộ 29/11/2026: Đã có sơ đồ kiến trúc và cách kết nối/nhận dữ liệu; bản cập nhật tích hợp xem runbook G3.\nChốt 29/11/2026: TV5 đã kiểm độc lập, Codex xác minh lại và chốt DONE/PASS theo yêu cầu TV1; issue #23. Chỉ nghiệm thu phạm vi tuần 1, không nâng thành PASS full G2/G3 hoặc miền mã lịch sử.",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "W49": {
+            "value": "Ghi rõ trong phân công",
+            "formula": null,
+            "formulaAttributes": null
+          }
+        },
+        "status": "DONE",
+        "selfProgress": 100,
+        "reviewerExpected": "TV5",
+        "checksCount": 2
+      },
+      {
+        "id": "L3-04",
+        "row": 50,
+        "owner": "TV3",
+        "title": "Phản biện PK/FK và ERD TV2",
+        "result": "PASS",
+        "expected": "Biên bản theo từng quan hệ, phiên bản đầu vào rõ, phân biệt khóa kỹ thuật với business lookup; không áp FK chưa xác minh.",
+        "finding": "Bản G2 ngày 21/11 đã có đầu vào TV2 và trạng thái từng quan hệ. Hai bộ thống kê khóa mẫu đã được TV5 tính lại khớp. DDL không áp FK nghiệp vụ ref chưa xác minh.",
+        "nextAction": "Đã nghiệm thu phạm vi tuần 1 theo yêu cầu TV1; tiếp tục các phần tuần sau trong giới hạn đã nêu.",
+        "products": [
+          "docs/TV3_week1_erd_review.md",
+          "docs/04_relationship_audit.csv"
+        ],
+        "evidence": [
+          "evidence/TV5_week1/upstream_review_20261129/database_replay_checks.csv",
+          "evidence/TV5_week1/upstream_review_20261129/source_documents_checks.csv",
+          "reports/TV5_upstream_week1_review.md"
+        ],
+        "limits": "Reviewer phối hợp theo kế hoạch thực thi, không đổi cột phân công J. Không nâng PARTIAL/UNSUPPORTED hay tự nhận toàn bộ C04.",
+        "formalStatus": "DONE / PASS · chốt theo yêu cầu TV1",
+        "rawCells": {
+          "A50": {
+            "value": "L3-04",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "B50": {
+            "value": "TV3",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "C50": {
+            "value": "Tuần 1",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "D50": {
+            "value": 7,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "E50": {
+            "value": 7,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "F50": {
+            "value": null,
+            "formula": "IF(Cai_dat!$B$5=\"\",\"\",Cai_dat!$B$5+E50-1)",
+            "formulaAttributes": {}
+          },
+          "G50": {
+            "value": "Xem ERD TV2 và phản biện PK/FK; cảnh báo điểm code không duy nhất hoặc hierarchy không có chứng cứ",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "H50": {
+            "value": "review trên 04_relationship_audit.csv",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "I50": {
+            "value": "C04",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "J50": {
+            "value": "TV2 / TV1",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "K50": {
+            "value": "TV2",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "L50": {
+            "value": "P0",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "M50": {
+            "value": "DONE",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "N50": {
+            "value": 100,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "O50": {
+            "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/TV3_week1_erd_review.md",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "P50": {
+            "value": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV5_status_review_20261129.md",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "Q50": {
+            "value": "PASS",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "R50": {
+            "value": "TV1 (Codex chốt theo yêu cầu)",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "S50": {
+            "value": 1,
+            "formula": null,
+            "formulaAttributes": {
+              "t": "shared",
+              "si": "2"
+            }
+          },
+          "T50": {
+            "value": "CHỜ NGÀY BẮT ĐẦU",
+            "formula": null,
+            "formulaAttributes": {
+              "t": "shared",
+              "ca": "1",
+              "si": "3"
+            }
+          },
+          "U50": {
+            "value": 46355,
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "V50": {
+            "value": "Chờ TV2: ERD v0 (#10) và audit L2-06 (#16), dự kiến 21/11. Issue #24.\nĐồng bộ 29/11/2026: Đã nhận ERD/audit TV2 và cập nhật review G2. Gỡ BLOCKED cũ do chờ ERD; còn chờ duyệt các miền mã PARTIAL, chưa nghiệm thu chính thức.\nChốt 29/11/2026: TV5 đã kiểm độc lập, Codex xác minh lại và chốt DONE/PASS theo yêu cầu TV1; issue #24. Chỉ nghiệm thu phạm vi tuần 1, không nâng thành PASS full G2/G3 hoặc miền mã lịch sử.",
+            "formula": null,
+            "formulaAttributes": null
+          },
+          "W50": {
+            "value": "Ghi rõ trong phân công",
+            "formula": null,
+            "formulaAttributes": null
+          }
+        },
+        "status": "DONE",
+        "selfProgress": 100,
+        "reviewerExpected": "TV2 / TV1",
+        "checksCount": 5
+      }
+    ]
   }
 };

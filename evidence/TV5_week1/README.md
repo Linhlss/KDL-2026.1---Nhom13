@@ -6,6 +6,8 @@ Ngày cập nhật 2026-11-29T11:26:49.152048+07:00. Lượt đo nguồn: **run_
 
 ## Bằng chứng đã chạy
 
+**Bổ sung kiểm TV2/TV3 ngày 29/11:** [báo cáo QA](../../reports/TV5_upstream_week1_review.md), [kết quả 9 task](upstream_review_20261129/results.json), [source replay độc lập](upstream_review_20261129/source_replay/summary.json), [32 kiểm PostgreSQL](upstream_review_20261129/database_replay.json), [kiểm bảo toàn tracker](upstream_review_20261129/tracker_preservation.json). 8 task đạt QA, L2-02 thiếu bản lưu Duty Stations. Không thay xác nhận DONE của TV1 hoặc tự hoàn thành các task TV5 tuần 2–3.
+
 | File | Nội dung |
 |---|---|
 | [run_20261129_week1_audit/command_output.txt](run_20261129_week1_audit/command_output.txt) | Lệnh, Python/PyArrow/OS, thời gian và output mỗi file |
@@ -36,3 +38,7 @@ Scanner không import mã TV1/TV2/TV3, không tải lại raw baseline, không s
 ## Review kỹ thuật sau bàn giao
 
 [Kết quả review và lượt chạy lại tách biệt](../../reports/TV5_week1_technical_review.md): L5-01/L5-02 PASS trong phạm vi tuần 1; 12 điều kiện review và 6.848 phép đo tái lập đều đạt. TV1 đã xác nhận hai task; tracker ghi DONE/PASS. L5-03 hoãn và chưa PASS.
+
+## Chốt và đồng bộ cuối 29/11/2026
+
+[Kết luận toàn bộ việc TV5](../../reports/TV5_status_review_20261129.md), [nguồn ủy quyền và phạm vi](final_review_20261129/decision.json), [kiểm bảo toàn tracker](final_review_20261129/tracker_sync.json). Tám task upstream được nghiệm thu theo yêu cầu TV1; không cộng thành task chính TV5.

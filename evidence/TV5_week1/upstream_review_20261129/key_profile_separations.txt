@@ -1,0 +1,9 @@
+          field           | rows_profiled | null_or_blank | redacted | distinct_codes | codes_without_label | codes_with_multiple_labels 
+--------------------------+---------------+---------------+----------+----------------+---------------------+----------------------------
+ agency_code              |         24088 |             0 |        0 |             86 |                   0 |                          0
+ duty_station_code        |         24088 |             0 |     6329 |           2910 |                  64 |                          0
+ occupational_series_code |         24088 |           256 |        0 |            489 |                   0 |                          0
+ pay_plan_code            |         24088 |           257 |        0 |            116 |                   0 |                          1
+(4 rows)
+
+

@@ -1,0 +1,324 @@
+{
+  "phase": "source_documents",
+  "started_at": "2026-11-29T19:59:49.779010+07:00",
+  "completed_at": "2026-11-29T19:59:51.173230+07:00",
+  "python": "3.12.14",
+  "pyarrow": "26.0.1",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng",
+  "checks": [
+    {
+      "task_id": "L2-01",
+      "check": "Independent full scan exits successfully",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS",
+      "evidence": "source_command.txt",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L2-01",
+      "check": "12 files and all measurement checks pass",
+      "expected": [
+        12,
+        9181290,
+        6848,
+        0
+      ],
+      "actual": [
+        12,
+        9181290,
+        6848,
+        0
+      ],
+      "result": "PASS",
+      "evidence": "source_replay/summary.json",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L2-01",
+      "check": "TV3 prototype hashes belong to the same TV2 baseline",
+      "expected": true,
+      "actual": true,
+      "result": "PASS",
+      "evidence": "source_replay/inventory_crosscheck.csv; reports/TV3_week1_load_log.csv",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L2-03",
+      "check": "Every dictionary row passes measured examples/types/denominators/quality",
+      "expected": 64,
+      "actual": 64,
+      "result": "PASS",
+      "evidence": "source_replay/dictionary_data_review.csv",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L2-03",
+      "check": "61 official definition locators and 3 derived month contracts",
+      "expected": 64,
+      "actual": 64,
+      "result": "PASS",
+      "evidence": "definition_locator_checks.csv",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L2-02",
+      "check": "References identify official URL, access date, scope and honest status",
+      "expected": true,
+      "actual": true,
+      "result": "PASS",
+      "evidence": "data/reference/reference_manifest.csv",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L2-02",
+      "check": "Original EHRI Current/Past tables are retained",
+      "expected": true,
+      "actual": true,
+      "result": "PASS",
+      "evidence": "data/reference/source/ehri_agency_subelement_20261121.zip",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L2-02",
+      "check": "Downloaded Duty Stations original/snapshot with provenance is retained",
+      "expected": true,
+      "actual": false,
+      "result": "FAIL",
+      "evidence": "data/reference/reference_manifest.csv (DUTY); data/reference/source/",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L2-02",
+      "check": "Incomplete historical domains are explicitly PARTIAL/UNSUPPORTED",
+      "expected": true,
+      "actual": true,
+      "result": "PASS",
+      "evidence": "data/reference/verified_codebook_manifest.csv",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L2-04",
+      "check": "emp: file lineage, technical composite PK and separate grain",
+      "expected": true,
+      "actual": true,
+      "result": "PASS",
+      "evidence": "diagrams/04_relational_source_erd.drawio (v1)",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L2-04",
+      "check": "acc: file lineage, technical composite PK and separate grain",
+      "expected": true,
+      "actual": true,
+      "result": "PASS",
+      "evidence": "diagrams/04_relational_source_erd.drawio (v1)",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L2-04",
+      "check": "sep: file lineage, technical composite PK and separate grain",
+      "expected": true,
+      "actual": true,
+      "result": "PASS",
+      "evidence": "diagrams/04_relational_source_erd.drawio (v1)",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L2-04",
+      "check": "Candidate lookup relationships are dashed and labelled PARTIAL",
+      "expected": true,
+      "actual": true,
+      "result": "PASS",
+      "evidence": "diagrams/04_relational_source_erd.drawio (v1)",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L2-04",
+      "check": "No invented employee key or record-to-record family join",
+      "expected": true,
+      "actual": true,
+      "result": "PASS",
+      "evidence": "diagrams/04_relational_source_erd.drawio (v1)",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L2-05",
+      "check": "Taxonomy includes all five branches with file/month examples",
+      "expected": true,
+      "actual": true,
+      "result": "PASS",
+      "evidence": "docs/03_taxonomy.md",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L2-05",
+      "check": "Taxonomy example employment.occupational_series_code=0301 exists in April raw",
+      "expected": true,
+      "actual": true,
+      "result": "PASS",
+      "evidence": "employment_202504_v4.parquet: 109661 observed rows",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L2-05",
+      "check": "Taxonomy example employment.pay_plan_code=GS exists in April raw",
+      "expected": true,
+      "actual": true,
+      "result": "PASS",
+      "evidence": "employment_202504_v4.parquet: 1501819 observed rows",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L2-05",
+      "check": "Taxonomy example accessions.accession_category_code=AC exists in April raw",
+      "expected": true,
+      "actual": true,
+      "result": "PASS",
+      "evidence": "accessions_202504_v5.parquet: 3899 observed rows",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L2-05",
+      "check": "Taxonomy example separations.separation_category_code=SC exists in April raw",
+      "expected": true,
+      "actual": true,
+      "result": "PASS",
+      "evidence": "separations_202504_v5.parquet: 8806 observed rows",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L2-05",
+      "check": "43 April accessions with different effective month and 24,088 separations",
+      "expected": [
+        43,
+        24088
+      ],
+      "actual": [
+        43,
+        24088
+      ],
+      "result": "PASS",
+      "evidence": "source_replay/inventory_crosscheck.csv",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L2-05",
+      "check": "Source flow arrows label data and distinguish group pipeline",
+      "expected": true,
+      "actual": true,
+      "result": "PASS",
+      "evidence": "diagrams/03_opm_source_flow.drawio",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-03",
+      "check": "Architecture identifies files, ETL, PostgreSQL and Windows Power BI",
+      "expected": true,
+      "actual": true,
+      "result": "PASS",
+      "evidence": "diagrams/06_architecture_components.drawio",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-03",
+      "check": "TV4 confirmed Windows restore/SELECT with matching dump checksum and screenshots",
+      "expected": true,
+      "actual": true,
+      "result": "PASS",
+      "evidence": "docs/11_mvp_k01_result.md; evidence/TV4_week2/01_checksum_restore.png; 02_row_counts.png; 03_sql_kpi.png (visually reviewed)",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-04",
+      "check": "Latest ERD review supersedes old missing-input blocker",
+      "expected": true,
+      "actual": true,
+      "result": "PASS",
+      "evidence": "docs/TV3_week1_erd_review.md",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-04",
+      "check": "Review identifies each relationship and unverified/unsupported limits",
+      "expected": true,
+      "actual": true,
+      "result": "PASS",
+      "evidence": "docs/TV3_week1_erd_review.md",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-04",
+      "check": "Source/ODS DDL does not impose unverified business reference FKs",
+      "expected": true,
+      "actual": true,
+      "result": "PASS",
+      "evidence": "sql/00_raw_ref_ods_ddl.sql (static review only; no G2 acceptance)",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "ALL",
+      "check": "Raw sources and submitted profiling inputs remain byte-identical",
+      "expected": true,
+      "actual": true,
+      "result": "PASS",
+      "evidence": "protected_inputs.json",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    }
+  ],
+  "source_summary": {
+    "run_id": "source_replay",
+    "started_at": "2026-11-29T19:23:23.787578+07:00",
+    "completed_at": "2026-11-29T19:23:53.361266+07:00",
+    "duration_seconds": 29.574,
+    "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+    "pyarrow": "26.0.1",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "command": [
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/.qa/tv5_upstream_week1/source_workspace/tests/tv5_source_audit.py",
+      "--raw",
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/Group13_HR_Management_Dataset",
+      "--run-id",
+      "source_replay"
+    ],
+    "raw_root": "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/Group13_HR_Management_Dataset",
+    "files": 12,
+    "rows": 9181290,
+    "bytes": 301504795,
+    "family_rows": {
+      "employment": 9057997,
+      "accessions": 30782,
+      "separations": 92511
+    },
+    "differing_month_rows": {
+      "employment": 0,
+      "accessions": 269,
+      "separations": 324
+    },
+    "profile_rows": 804,
+    "dictionary_rows": 64,
+    "check_count": 6848,
+    "pass_count": 6848,
+    "fail_count": 0,
+    "measurement_status": "PASS",
+    "scope": "Source Parquet and comparison to team reports only; no database/Power BI, historical reference-code validity or formal acceptance tested.",
+    "input_sha256": {
+      "docs/03_source_inventory.csv": "02e46c60625e57502d423e17ebdbe95d52bca6cf32c208e735ebcd1c58556588",
+      "data/manifest/sha256.txt": "029f72c1a3398db33ed5b3eda34836f4e0519725463f744095c2c725a07eea3b",
+      "docs/03_data_dictionary.csv": "edba5ffe2acebf07732c45332390cae9cb7b421ac866861d5bcdd9c26478378c",
+      "evidence/TV1_week2/baseline_crosscheck.csv": "e0766e6cd3f219173c027f46a55b9d72faf4695b39b71cd7891a4a2f9751ea49",
+      "evidence/TV2_week1/TV2_Data_Quality_Phan_Tich_V1/file_summary.csv": "1d1c1809c37cf44f8c09b1bbdc9acd7054f32d9d508a6fad59dee988e7b22853",
+      "evidence/TV2_week1/TV2_Data_Quality_Phan_Tich_V1/column_profile.csv": "5950fa11ef97c965469a4e1df178bc49493924e0f99edfa71977bf6bd6ebe0e0",
+      "evidence/TV2_week1/TV2_Data_Quality_Phan_Tich_V1/column_quality_aggregated.csv": "cb5ec721e141ecd6d62b44db521fe52c4ea1e3fab7938b6ea9c7dc988d14f5da",
+      "tests/tv5_source_audit.py": "a60a670d1e8f9f5fdfea520c2e0b7930a8ce379e115e9567c5ea22aa964bcf38"
+    }
+  },
+  "tv4_screenshot_sha256": {
+    "01_checksum_restore.png": "5abc6af353da6c47f13f1b0267a4673d12e9ae306a89885fe600aadc74106d33",
+    "02_row_counts.png": "60a56b10d0ef0fc6c984bc0f0928950536f509304f051be79784deefd6cec70a",
+    "03_sql_kpi.png": "8128384b54246c76347fbaa7fcc484833a3980aa4f83319837f1343ea8aa1011"
+  },
+  "dump_sha256": "837729db8c478d0cd8a08fa7aebb0b1154f67fbfeeeff7e31483ab0a48b3bcfa",
+  "task_scope": "Week-1 inventory/definitions/design/QA handoff only. TV4 Windows restore evidence reviewed; no independent SQL-DAX, full G2/G3 or business FK acceptance."
+}

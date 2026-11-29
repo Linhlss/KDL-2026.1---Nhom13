@@ -95,11 +95,28 @@ def main():
         require(all(tasks[q]['status']=='DONE' and tasks[q]['reviewResult']=='PASS' and tasks[q]['selfProgress']==100 and tasks[q]['acceptedComputed']==1 and tasks[q]['confirmer']=='TV1' for q in approval['tasks']),'Confirmed tasks are DONE/PASS with TV1 and matching computed acceptance')
         preservation=json.loads((EV/'acceptance_tracker_preservation.json').read_text())
         require(not preservation['unexpected'] and preservation['formula_texts_preserved'] and preservation['styles_preserved'] and preservation['feature_counts_preserved'],'Acceptance update preserves unrelated cells, native formulas, styles and features')
-        require(preservation['after_sha256']==sha(ROOT/dash['source']),'Acceptance preservation report matches the delivered workbook')
+        current_sha=sha(ROOT/dash['source'])
+        upstream_preservation=EV/'upstream_review_20261129/tracker_preservation.json'
+        final_sync=EV/'final_review_20261129/tracker_sync.json'
+        if final_sync.is_file():
+            final=json.loads(final_sync.read_text())
+            require(final['after_sha256']==current_sha,'Final authorized tracker sync matches the delivered workbook hash')
+            require(not final['unexpected'] and final['sheet_order_preserved'] and final['native_features_preserved'] and final['formula_texts_preserved'],'Final Google Sheets sync preserves unrelated values, existing formulas and native workbook features')
+        elif preservation['after_sha256']!=current_sha and upstream_preservation.is_file():
+            later=json.loads(upstream_preservation.read_text())
+            require(later['before_sha256']==preservation['after_sha256'] and later['after_sha256']==current_sha,'Authorized upstream-review edit continues the acceptance workbook hash chain')
+            expected_rows={29,30,31,32,33,47,48,49,50}
+            expected_cells={f'{col}{row}' for row in expected_rows for col in 'MOPQRUV'}
+            require(not later['unexpected'] and set(later['allowed_cells'])==expected_cells and all(r['sheet']=='92_nhiem_vu' and r['cell'] in expected_cells for r in later['changes']),'Later edit is confined to review fields of the nine authorized TV2/TV3 week-1 tasks')
+            require(later['sheet_order_preserved'] and later['native_validation_filter_merge_pane_cf_preserved'] and later['self_report_and_assigned_reviewers_preserved'] and not later['formula_errors'],'Later edit preserves native tracker features, self-reports, assigned reviewers and formulas')
+        else:
+            require(preservation['after_sha256']==current_sha,'Acceptance preservation report matches the delivered workbook')
     else:
         require(all(tasks[q]['status']=='REVIEW' and tasks[q]['selfProgress']==100 and tasks[q]['acceptedComputed']==0 and tasks[q]['confirmer'] is None for q in ('L5-01','L5-02')),'L5-01/L5-02 submitted 100%, formal acceptance remains pending')
     require(tasks['L5-03']['effectiveStatus']=='DEFERRED','Dashboard records publication as deferred, not a blocker')
-    require(all(tasks[f'L5-{n:02}']['selfProgress']==0 and tasks[f'L5-{n:02}']['status']=='TODO' for n in range(4,10)),'Week 2–3 tasks remain untouched and unexecuted')
+    final_decision=EV/'final_review_20261129/decision.json'
+    partial=set(json.loads(final_decision.read_text())['partial_tv5_tasks']) if final_decision.is_file() else set()
+    require(all(tasks[f'L5-{n:02}']['selfProgress']==0 and tasks[f'L5-{n:02}']['status']==('DOING' if f'L5-{n:02}' in partial else 'TODO') and not tasks[f'L5-{n:02}']['acceptedComputed'] for n in range(4,10)),'Partial prototype/ERD reviews do not falsely accept full week-2/3 work')
     # Check all local Markdown hyperlinks in the authored handoff documents,
     # ignoring external URLs and fragment anchors; future artifacts are plain text.
     for name in [p for p in required if p.endswith('.md')]:
