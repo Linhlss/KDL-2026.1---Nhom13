@@ -1,6 +1,6 @@
 # EDA bổ sung TV2 · C05
 
-Phạm vi là 12 Parquet baseline 03–06/2025. Hai bảng chéo dùng riêng Employment 202504. Đơn vị phân tích là bản ghi snapshot hoặc lượt hành động công bố.
+Phạm vi là 12 Parquet baseline 03–06/2025. Các bảng chéo dùng riêng Employment 202504. Đơn vị phân tích là bản ghi snapshot hoặc lượt hành động công bố.
 
 ## Bảy chiều chất lượng
 
@@ -35,12 +35,13 @@ So sánh MoM mô tả phạm vi bốn kỳ. Employment giảm trong bốn snapsh
 
 ## Liên hệ giữa biến phân loại
 
-Mỗi trục giữ 10 mã có tần suất biên cao nhất, gom các mã còn lại vào Other. Bản ghi thiếu hoặc REDACTED ở một trong hai trục được tính vào số loại khỏi bảng chéo. Grade dùng cặp Pay Plan + Grade để giữ ngữ cảnh. Kiểm expected count trước khi đọc p-value.
+Mỗi trục giữ 10 mã có tần suất biên cao nhất, gom các mã còn lại vào Other. Bản ghi thiếu hoặc REDACTED ở một trong hai trục được tính vào số loại khỏi bảng chéo. Grade dùng cặp Pay Plan + Grade để giữ ngữ cảnh. Location lấy từ duty_station_state công bố. Kiểm expected count trước khi đọc p-value.
 
 | Bảng | N | Loại | Kích thước | χ² | df | Cramér’s V | E nhỏ nhất | Ô E < 5 | p |
 |---|---:|---:|---|---:|---:|---:|---:|---:|---|
 | [agency_occupation](05_crosstab_agency_occupation.csv) | 2,271,969 | 0 | 11 × 11 | 1395108.20 | 100 | 0.2478 | 1682.74 | 0 | < 1e-300 |
 | [occupation_grade](05_crosstab_occupation_grade.csv) | 2,267,274 | 4,695 | 11 × 11 | 1641894.90 | 100 | 0.2691 | 911.79 | 0 | < 1e-300 |
+| [agency_location](05_crosstab_agency_location.csv) | 1,208,824 | 1,063,145 | 11 × 11 | 578343.32 | 100 | 0.2187 | 1061.25 | 0 | < 1e-300 |
 
 V mô tả độ liên hệ trong các nhóm đã gom của snapshot này. Với dữ liệu toàn snapshot và cỡ N lớn, p-value dùng để minh họa phương pháp. Bốn kỳ chỉ đủ mô tả biến động ngắn hạn.
 

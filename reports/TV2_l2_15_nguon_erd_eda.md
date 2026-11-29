@@ -40,11 +40,14 @@ K01 giảm qua bốn snapshot và K06 tăng theo kỳ báo cáo. K07 cao nhất 
 
 ## Liên hệ giữa biến phân loại
 
-Dùng Employment tháng 04. Mỗi trục giữ 10 mã có tần suất biên cao nhất, gom phần còn lại vào Other và ghi số dòng bị loại vì thiếu giá trị ở một trong hai trục. Grade dùng cặp Pay Plan + Grade. Cách tính cho bảng chéo gồm `Eij = tổng hàng i × tổng cột j / N`, `χ² = Σ (Oij − Eij)² / Eij` và `V = √[χ² / (N × min(r − 1, c − 1))]`. Cả hai bảng có 11 hàng và 11 cột, nên bậc tự do là 100. [Phương pháp EDA](05_eda_findings.md) · [Ví dụ tính tay](05_categorical_method_example.md)
+Dùng Employment tháng 04. Mỗi trục giữ 10 mã có tần suất biên cao nhất, gom phần còn lại vào Other và ghi số dòng bị loại vì thiếu giá trị ở một trong hai trục. Grade dùng cặp Pay Plan + Grade. Cách tính cho bảng chéo gồm `Eij = tổng hàng i × tổng cột j / N`, `χ² = Σ (Oij − Eij)² / Eij` và `V = √[χ² / (N × min(r − 1, c − 1))]`. Cả ba bảng có 11 hàng và 11 cột, nên bậc tự do là 100. [Phương pháp EDA](05_eda_findings.md) · [Ví dụ tính tay](05_categorical_method_example.md)
 
 | Bảng chéo | Dòng dùng | Dòng loại | χ² | Cramér’s V | E nhỏ nhất |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Agency × Occupational Series | 2.271.969 | 0 | 1.395.108,20 | 0,2478 | 1.682,74 |
 | Occupational Series × Pay Plan/Grade | 2.267.274 | 4.695 | 1.641.894,90 | 0,2691 | 911,79 |
+| Agency × Duty Station State | 1.208.824 | 1.063.145 | 578.343,32 | 0,2187 | 1.061,25 |
+
+Bảng Agency × Location dùng trường công bố `duty_station_state`. Có 46,79% số dòng thiếu giá trị hợp lệ ở một trong hai trục, nên kết quả chỉ đại diện cho phần quan sát được. [Bảng chéo địa điểm](05_crosstab_agency_location.csv)
 
 V mô tả mức liên hệ trong snapshot với cách gom nhóm đã chọn. Với cỡ dữ liệu lớn, đọc V cùng bảng chéo và phân bố từng nhóm. Kết quả mô tả quan sát trong baseline và chưa cho phép suy luận quan hệ nhân quả hoặc tính mùa vụ. [Agency × Occupational Series](05_crosstab_agency_occupation.csv) · [Occupational Series × Pay Plan/Grade](05_crosstab_occupation_grade.csv)
