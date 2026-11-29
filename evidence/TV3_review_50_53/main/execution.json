@@ -1,0 +1,79 @@
+{
+  "mode": "main",
+  "database": "tv3_review50_20261129_901536",
+  "code_root": "/private/tmp/tv3-review-main",
+  "code_commit": "c372e7edc6b1593c1e291e7079468d75f4823860",
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "operator": "TV3 / TrTung208; Codex-assisted",
+  "started_at": "2026-11-29T14:23:16.280910+00:00",
+  "status": "SUCCESS",
+  "commands": [
+    {
+      "label": "g2_source_checks",
+      "argv": [
+        "/Users/tranthanhtung/Documents/Study hard/Kho du\u031b\u0303 lie\u0323\u0302u /KDL-2026.1---Nhom13-main/repo-git/.venv/bin/python",
+        "tests/g2_source_checks.py",
+        "--config",
+        "/Users/tranthanhtung/Documents/Study hard/Kho du\u031b\u0303 lie\u0323\u0302u /KDL-2026.1---Nhom13-main/repo-git/configs/.env.g3.local"
+      ],
+      "exit_code": 0,
+      "seconds": 0.734
+    },
+    {
+      "label": "g2_model_checks",
+      "argv": [
+        "/Users/tranthanhtung/Documents/Study hard/Kho du\u031b\u0303 lie\u0323\u0302u /KDL-2026.1---Nhom13-main/repo-git/.venv/bin/python",
+        "tests/g2_model_checks.py",
+        "--config",
+        "/Users/tranthanhtung/Documents/Study hard/Kho du\u031b\u0303 lie\u0323\u0302u /KDL-2026.1---Nhom13-main/repo-git/configs/.env.g3.local"
+      ],
+      "exit_code": 0,
+      "seconds": 0.374
+    },
+    {
+      "label": "g2_replay_checks",
+      "argv": [
+        "/Users/tranthanhtung/Documents/Study hard/Kho du\u031b\u0303 lie\u0323\u0302u /KDL-2026.1---Nhom13-main/repo-git/.venv/bin/python",
+        "tests/g2_replay_checks.py",
+        "--config",
+        "/Users/tranthanhtung/Documents/Study hard/Kho du\u031b\u0303 lie\u0323\u0302u /KDL-2026.1---Nhom13-main/repo-git/configs/.env.g3.local"
+      ],
+      "exit_code": 0,
+      "seconds": 3.23
+    },
+    {
+      "label": "g3_full_checks",
+      "argv": [
+        "/Users/tranthanhtung/Documents/Study hard/Kho du\u031b\u0303 lie\u0323\u0302u /KDL-2026.1---Nhom13-main/repo-git/.venv/bin/python",
+        "tests/g3_full_checks.py",
+        "--config",
+        "/Users/tranthanhtung/Documents/Study hard/Kho du\u031b\u0303 lie\u0323\u0302u /KDL-2026.1---Nhom13-main/repo-git/configs/.env.g3.local"
+      ],
+      "exit_code": 0,
+      "seconds": 0.6
+    },
+    {
+      "label": "full_pipeline",
+      "argv": [
+        "/Users/tranthanhtung/Documents/Study hard/Kho du\u031b\u0303 lie\u0323\u0302u /KDL-2026.1---Nhom13-main/repo-git/.venv/bin/python",
+        "-u",
+        "etl/g3_pipeline.py",
+        "--config",
+        "/Users/tranthanhtung/Documents/Study hard/Kho du\u031b\u0303 lie\u0323\u0302u /KDL-2026.1---Nhom13-main/repo-git/configs/.env.g3.local",
+        "--database",
+        "tv3_review50_20261129_901536",
+        "--raw-dir",
+        "/Users/tranthanhtung/Documents/Study hard/Kho du\u031b\u0303 lie\u0323\u0302u /KDL-2026.1---Nhom13-main/repo-git/data/raw",
+        "--report-dir",
+        "/Users/tranthanhtung/Documents/Study hard/Kho du\u031b\u0303 lie\u0323\u0302u /KDL-2026.1---Nhom13-main/repo-git/.qa/TV3_review_50_53/main/reports",
+        "--verify-rerun",
+        "--quality-check"
+      ],
+      "exit_code": 0,
+      "seconds": 1598.448
+    }
+  ],
+  "postgres_version": "PostgreSQL 18.7 (Postgres.app) on aarch64-apple-darwin23.6.0, compiled by Apple clang version 15.0.0 (clang-1500.3.9.4), 64-bit",
+  "finished_at": "2026-11-29T14:49:59.793087+00:00"
+}
