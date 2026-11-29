@@ -1,0 +1,111 @@
+{
+  "recorded_date": "2026-11-29",
+  "repository": "Linhlss/KDL-2026.1---Nhom13",
+  "review_commit": "5ee4d27bf4c87038dd2aed699d9e17b4aa18f1c3",
+  "closed": [
+    {
+      "issue": 7,
+      "task": "L2-01",
+      "state": "closed",
+      "state_reason": "completed",
+      "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/7"
+    },
+    {
+      "issue": 9,
+      "task": "L2-03",
+      "state": "closed",
+      "state_reason": "completed",
+      "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/9"
+    },
+    {
+      "issue": 10,
+      "task": "L2-04",
+      "state": "closed",
+      "state_reason": "completed",
+      "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/10"
+    },
+    {
+      "issue": 11,
+      "task": "L2-05",
+      "state": "closed",
+      "state_reason": "completed",
+      "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/11"
+    },
+    {
+      "issue": 21,
+      "task": "L3-01",
+      "state": "closed",
+      "state_reason": "completed",
+      "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/21"
+    },
+    {
+      "issue": 22,
+      "task": "L3-02",
+      "state": "closed",
+      "state_reason": "completed",
+      "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/22"
+    },
+    {
+      "issue": 23,
+      "task": "L3-03",
+      "state": "closed",
+      "state_reason": "completed",
+      "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/23"
+    },
+    {
+      "issue": 24,
+      "task": "L3-04",
+      "state": "closed",
+      "state_reason": "completed",
+      "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/24"
+    },
+    {
+      "issue": 34,
+      "task": "L5-01",
+      "state": "closed",
+      "state_reason": "completed",
+      "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/34"
+    },
+    {
+      "issue": 35,
+      "task": "L5-02",
+      "state": "closed",
+      "state_reason": "completed",
+      "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/35"
+    }
+  ],
+  "open": [
+    {
+      "issue": 8,
+      "status": "DOING / FAIL",
+      "state": "open",
+      "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/8"
+    },
+    {
+      "issue": 36,
+      "status": "TODO — HOÃN, CHƯA KIỂM",
+      "state": "open",
+      "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/36"
+    },
+    {
+      "issue": 37,
+      "status": "DOING — MỚI KIỂM PROTOTYPE",
+      "state": "open",
+      "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/37"
+    },
+    {
+      "issue": 38,
+      "status": "DOING — ĐÃ KIỂM THIẾT KẾ/ KHÓA MẪU",
+      "state": "open",
+      "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/38"
+    },
+    {
+      "issue": 39,
+      "status": "TODO — CHƯA CÓ QA SQL–DAX ĐỘC LẬP",
+      "state": "open",
+      "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/39"
+    }
+  ],
+  "source": "Phản hồi GitHub connector sau mỗi lần cập nhật; không suy từ tracker."
+}
+

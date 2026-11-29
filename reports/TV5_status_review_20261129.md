@@ -37,7 +37,7 @@ Codex rà soát và chốt trong phạm vi được TV1 yêu cầu trực tiếp
 
 **#8 / L2-02 giữ DOING / FAIL:** TV2 cần lưu export/bản chụp Duty Stations và provenance gồm URL, ngày lấy, đường dẫn, SHA-256, phạm vi/kỳ áp dụng. TV5 kiểm lại sau khi bổ sung. R03 vẫn mở; R01 đã được thầy chấp thuận theo TV1.
 
-Trạng thái đóng thực tế phải đối chiếu [GitHub](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues) và hồ sơ đồng bộ cuối; bảng trên là kết luận đủ điều kiện, không thay cho phản hồi API GitHub.
+**Đã xác minh phản hồi GitHub:** cả 10 issue trong bảng đã CLOSED; #8/#36/#37/#38/#39 vẫn OPEN với kết luận cập nhật. [Bản ghi phản hồi đồng bộ](../evidence/TV5_week1/final_review_20261129/github_issue_sync.json).
 
 ## Tiến độ và bước tiếp
 

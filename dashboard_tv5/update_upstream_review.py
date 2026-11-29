@@ -24,7 +24,9 @@ def main():
         task['checksCount']=len(task.pop('checks'))
     data['upstreamReview']=review
     data['sourceSha256']=hashlib.sha256((ROOT/data['source']).read_bytes()).hexdigest()
-    selected=[('upstream-review','Kết quả TV5 kiểm tuần 1 của TV2 và TV3','reports/TV5_upstream_week1_review.md'),
+    selected=[('final-decisions','Kết luận toàn bộ TV5 và issue đã chốt','reports/TV5_status_review_20261129.md'),
+              ('issue-sync','10 issue đã đóng và 5 issue giữ mở','evidence/TV5_week1/final_review_20261129/github_issue_sync.json'),
+              ('upstream-review','Kết quả TV5 kiểm tuần 1 của TV2 và TV3','reports/TV5_upstream_week1_review.md'),
               ('upstream-source-checks','Chi tiết kiểm nguồn và tài liệu','evidence/TV5_week1/upstream_review_20261129/source_documents_checks.csv'),
               ('upstream-db-checks','Chi tiết 32 kiểm tra PostgreSQL','evidence/TV5_week1/upstream_review_20261129/database_replay_checks.csv')]
     old={r['id']:r for r in data['sources']}
