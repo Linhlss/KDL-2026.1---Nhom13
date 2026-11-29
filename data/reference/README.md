@@ -1,8 +1,14 @@
 # Nguồn định nghĩa và bảng mã TV2
 
-[Reference manifest](reference_manifest.csv) ghi URL, ngày truy cập, phạm vi và vị trí tra cứu. [FWD Data Dictionary](https://data.opm.gov/FWD%20Data%20Dictionary.xlsx) là workbook công khai của OPM. Sheet1 cung cấp định nghĩa, ví dụ và họ áp dụng. Dùng EHRI Current/Past Values để kiểm danh mục cùng khoảng hiệu lực. Duty Stations là danh sách đang công bố.
+[Reference manifest](reference_manifest.csv) ghi URL, ngày truy cập, phạm vi, vị trí tra cứu và SHA-256 khi có bản lưu. [FWD Data Dictionary](https://data.opm.gov/FWD%20Data%20Dictionary.xlsx) là workbook công khai của OPM. Sheet1 cung cấp định nghĩa, ví dụ và họ áp dụng. Dùng EHRI Current/Past Values để kiểm danh mục cùng khoảng hiệu lực.
 
 [Manifest kiểm chứng](verified_codebook_manifest.csv) ghi trạng thái theo quan hệ. Lookup dẫn xuất từ Parquet dùng để khảo sát code–label với TV3 và TV5. Chỉ đặt FK sau khi kiểm đủ bảng mã đúng kỳ, khóa trùng, orphan và số dòng sau lookup.
+
+## Duty Stations — bản xuất OPM ngày 29/11/2026
+
+Một lần bấm Export khi chưa lọc xuất cả hai sheet. [Workbook gốc](source/DutyStations_20261129.xlsx) chứa **43.161 dòng US** và **4.642 dòng Other**, khớp bộ đếm của OPM. Đã kiểm đủ 47.803 mã dài chín ký tự, duy nhất trên cả hai sheet. 5.371 mã bắt đầu bằng số 0 được lưu dưới dạng văn bản. SHA-256 của tệp nằm ở dòng `DUTY` trong [Reference manifest](reference_manifest.csv). [Trang Duty Stations của OPM](https://data.opm.gov/data-standards/duty-stations)
+
+Bản xuất phản ánh danh mục tại ngày lấy. Để xác minh khóa cho kỳ 03–06/2025 cần danh mục có khoảng hiệu lực tương ứng. Lookup `duty_station_code` cho kỳ này giữ `PARTIAL` theo [Manifest kiểm chứng](verified_codebook_manifest.csv).
 
 ## Bảng mã OPM dùng cho G2
 
