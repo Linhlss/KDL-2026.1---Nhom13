@@ -1,0 +1,62 @@
+{
+  "raw_meta.source_file": {
+    "rows": 12,
+    "sha256": "d9a9761b296e15ab0ebb64be00e7c07cad355a9ad15c182e874b9316703370b4"
+  },
+  "staging.employment_record": {
+    "rows": 9057997,
+    "sha256": "4631bf930323f43d5295891e23074474b6c30bf07674bbe375bbcee503c27899"
+  },
+  "ods.ods_employment_record": {
+    "rows": 9057997,
+    "sha256": "4631bf930323f43d5295891e23074474b6c30bf07674bbe375bbcee503c27899"
+  },
+  "dw.fact_employment_snapshot": {
+    "rows": 9057997,
+    "sha256": "2ba04672d67d8e8d15d5e9fc6ce23ea608a09aa8ab578c5a765668a28465aba2"
+  },
+  "staging.accessions_record": {
+    "rows": 30782,
+    "sha256": "ae9e2d9850f50b1207f40413d43a4c81d9fd5f6daf8721db34ff22641ba7f309"
+  },
+  "ods.ods_accessions_record": {
+    "rows": 30782,
+    "sha256": "ae9e2d9850f50b1207f40413d43a4c81d9fd5f6daf8721db34ff22641ba7f309"
+  },
+  "dw.fact_accessions": {
+    "rows": 30782,
+    "sha256": "78f5404ceb4849cc0bb3851f76cd9a00c36a900217d7cfbdbb1542287a56786f"
+  },
+  "staging.separations_record": {
+    "rows": 92511,
+    "sha256": "57eeede4bf745f1df4f5a15d7d05304ac8df39cc5ab42b17e65fef52e0607696"
+  },
+  "ods.ods_separations_record": {
+    "rows": 92511,
+    "sha256": "57eeede4bf745f1df4f5a15d7d05304ac8df39cc5ab42b17e65fef52e0607696"
+  },
+  "dw.fact_separations": {
+    "rows": 92511,
+    "sha256": "e27c2d8ff9925a8ba071fca49c8741127b709140b59c3d836ce186d8fae9f35d"
+  },
+  "dw.dim_month": {
+    "rows": 9,
+    "sha256": "4e729881189952437967f146d7c976f1b4b031deda349f1b150b876185a4bdea"
+  },
+  "dw.dim_agency": {
+    "rows": 521,
+    "sha256": "8067579f1d59cbfcdfa9d856232e229718b3b206e32d8c212a2324a1a9effb6b"
+  },
+  "dw.dim_action_category": {
+    "rows": 53,
+    "sha256": "c7ee6f001bb0cd501c505650fc902f051fd15e5a9d5e2598e591a0806e4a4228"
+  },
+  "mart.workforce_monthly": {
+    "rows": 510,
+    "sha256": "9bd09842bee514650e3d1e2a38ae50d63449f54249931902d99a445b809e53bf"
+  },
+  "mart.personnel_flows_monthly": {
+    "rows": 361,
+    "sha256": "9ca66a0762d38769cc8b411edda2d8fcb3784705c386d7709b338d080b29c973"
+  }
+}

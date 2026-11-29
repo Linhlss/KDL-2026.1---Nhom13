@@ -1,0 +1,13 @@
+PASS all five benign classes preserve reviewed UTF-8 labels and stable keys; HOLD/unreviewed/blank/NULL/duplicate stay Unknown; no Fact multiplication
+SUCCESS employment_202504_v5.parquet 2 rows
+SUCCESS accessions_202504_v5.parquet 2 rows
+SUCCESS separations_202504_v5.parquet 2 rows
+SUCCESS employment_202505_v5.parquet 2 rows
+SUCCESS accessions_202505_v5.parquet 2 rows
+SUCCESS separations_202505_v5.parquet 2 rows
+PASS J06 compares snapshot-month Employment=1 versus file rows=2; events use report month and retain different effective months
+PASS SQL07 FULL JOIN retains flows-only agencies with zero headcount
+PASS J06 rejects a corrupted Mart and transaction rollback preserves it
+PASS reference replacement rolls back the entire snapshot on duplicate keys
+PASS transfer DDL guard accepts aligned schema and rejects changed headcount type
+PASS all additional review probes; disposable databases and fixture files removed
