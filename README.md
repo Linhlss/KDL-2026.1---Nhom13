@@ -1,6 +1,10 @@
 # Federal Workforce Intelligence — Nhóm 13
 
-## Chốt review TV5 — 29/11/2026
+## Chốt PR #60, #61, #62 — 29/11/2026
+
+[Review chi tiết và bằng chứng](reports/PR_60_61_62_review_20261129.md): cả ba PR đã merge; #8, #50, #51, #53 được chốt theo đúng phạm vi. L2-02 đã bổ sung Duty Stations và được kiểm đạt, tổng tracker **16/92 task DONE (17,4%)**. #52/#54–#56 giữ REVIEW cho các điều kiện TV4/TV5 còn thiếu. Tracker trong repo đã cập nhật; Google Sheets chưa đồng bộ vì phiên này chưa có kết nối.
+
+## Lịch sử review TV5 trước PR #62 — 29/11/2026
 
 [Kết luận từng việc và issue](reports/TV5_status_review_20261129.md): L5-01/L5-02 đã nghiệm thu; L5-04/L5-05 đang làm tiếp sau kiểm prototype/ERD. Hồ sơ kiểm tuần 1 TV2/TV3 có 8/9 task đạt; L2-02 thiếu bản lưu Duty Stations. Tracker đã đồng bộ toàn nhóm, không tính kết quả này thành nghiệm thu full pipeline/SQL–DAX/public.
 

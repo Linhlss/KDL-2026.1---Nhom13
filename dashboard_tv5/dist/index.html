@@ -55,16 +55,16 @@
     </section>
 
     <section id="upstream-review" class="section-anchor upstream-section">
-      <div class="section-heading"><div><h2>Kiểm tuần 1 của TV2 và TV3</h2><p>Kết quả kiểm của TV5 theo từng task, gồm người xử lý và bằng chứng.</p></div><button class="button white" id="upstream-export">Tải kết quả QA</button></div>
+      <div class="section-heading"><div><h2>Kiểm tuần 1 của TV2 và TV3</h2><p>Hồ sơ TV5 ban đầu và kiểm bổ sung L2-02 của TV1/Codex sau PR #62.</p></div><button class="button white" id="upstream-export">Tải kết quả QA</button></div>
       <div class="upstream-summary" aria-label="Kết quả kiểm tuần 1">
-        <div><strong id="upstream-pass">8 / 9</strong><span>đầu việc đạt QA của TV5</span></div>
-        <div><strong id="upstream-fail">1</strong><span>cần TV2 bổ sung</span></div>
-        <p>Tám task đạt QA đã được chốt DONE theo yêu cầu TV1; L2-02 giữ DOING/FAIL. Không cộng các task upstream vào số task riêng của TV5.</p>
+        <div><strong id="upstream-pass">9 / 9</strong><span>đầu việc đạt trong phạm vi tuần 1</span></div>
+        <div><strong id="upstream-fail">0</strong><span>cần TV2 bổ sung</span></div>
+        <p>Chín task đã chốt DONE, gồm L2-02 được kiểm bổ sung sau PR #62. Không cộng các task upstream vào số task riêng của TV5.</p>
       </div>
-      <div class="upstream-issue"><div><strong>L2-02 chưa đạt: thiếu bản lưu Duty Stations</strong><p>TV2 cần lưu bản export/bản chụp có URL, ngày lấy, SHA-256 và phạm vi áp dụng. TV5 sẽ kiểm lại.</p></div><button class="text-button" data-upstream-task="L2-02">Xem việc cần bổ sung</button></div>
+      <div class="upstream-issue"><div><strong>L2-02 đã đạt: bản lưu Duty Stations được kiểm</strong><p>47.803 mã, checksum/provenance khớp. TV1 chốt qua Codex; mã lịch sử 2025 vẫn PARTIAL.</p></div><button class="text-button" data-upstream-task="L2-02">Xem kết quả kiểm bổ sung</button></div>
       <div class="task-panel">
         <div class="table-toolbar"><div class="week-tabs" role="group" aria-label="Lọc người bàn giao"><button class="selected" data-upstream-owner="all" aria-pressed="true">Tất cả</button><button data-upstream-owner="TV2" aria-pressed="false">TV2</button><button data-upstream-owner="TV3" aria-pressed="false">TV3</button></div><span id="upstream-count" class="count-label" aria-live="polite">9 đầu việc</span></div>
-        <div class="table-wrap"><table class="upstream-table"><thead><tr><th scope="col">Task / người làm</th><th scope="col">Kết quả TV5</th><th scope="col">Kết luận kiểm tra</th><th scope="col">Tiếp theo / người xử lý</th><th scope="col"><span class="sr-only">Chi tiết bằng chứng</span></th></tr></thead><tbody id="upstream-rows"></tbody></table></div>
+        <div class="table-wrap"><table class="upstream-table"><thead><tr><th scope="col">Task / người làm</th><th scope="col">Kết quả review</th><th scope="col">Kết luận kiểm tra</th><th scope="col">Tiếp theo / người xử lý</th><th scope="col"><span class="sr-only">Chi tiết bằng chứng</span></th></tr></thead><tbody id="upstream-rows"></tbody></table></div>
         <div class="table-footer"><span>9 task review của TV2/TV3 được theo dõi riêng với 9 nhiệm vụ chính của TV5.</span><button class="text-button" data-source="upstream-review">Đọc báo cáo QA đầy đủ</button></div>
       </div>
       <p class="chart-caption">6.848 phép đối chiếu nguồn PASS · 32 kiểm tra PostgreSQL PASS · 5.348.476 ô nguồn–DB khớp. L3-03 dùng bằng chứng Windows TV4 đã bàn giao; SQL–DAX và full pipeline tuần 2–3 chưa được nghiệm thu qua đợt này.</p>

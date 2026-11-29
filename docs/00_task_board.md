@@ -1,6 +1,12 @@
 # Bảng công việc và bàn giao G2 G3
 
-## Đồng bộ cuối 29/11/2026
+## Sau merge PR #60, #61, #62 — 29/11/2026
+
+[Kết luận review mới nhất](../reports/PR_60_61_62_review_20261129.md): backend và hồ sơ của cả ba PR đạt, đã merge. #8/L2-02 DONE/PASS sau khi kiểm Duty Stations; #50, #51 và #53 đã chốt. #52/#54–#56 giữ REVIEW vì còn xác nhận D2/K10, SQL–DAX, benchmark độc lập hoặc replay Windows. Không tự nghiệm thu full G3.
+
+Tracker repo: **16 DONE, 26 REVIEW, 14 DOING, 36 TODO**. Giữ cột N tự báo, J reviewer phân công và công thức. Google Sheets chưa đồng bộ do phiên hiện tại chưa có kết nối. Các đoạn dưới đây là lịch sử trước lượt review bổ sung; L2-02 không còn thiếu bản lưu Duty Stations.
+
+## Lịch sử đồng bộ trước PR #62 — 29/11/2026
 
 [Review TV5 và chốt issue](../reports/TV5_status_review_20261129.md): L5-01/L5-02 DONE/PASS; L5-04/L5-05 DOING vì mới kiểm prototype/ERD; L5-03 hoãn. Qua hồ sơ TV5, tám đầu việc tuần 1 TV2/TV3 được chốt; L2-02 thiếu bản lưu Duty Stations giữ FAIL. Tracker Google Sheets và workbook đã đồng bộ đủ 92 task: 15 DONE, 26 REVIEW, 15 DOING, 36 TODO. Các đoạn có ngày cũ dưới đây là lịch sử; trạng thái hiện tại theo tracker và mục này.
 

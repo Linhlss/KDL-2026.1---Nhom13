@@ -2,6 +2,8 @@
 from pathlib import Path
 import hashlib
 import json
+from datetime import datetime
+from zoneinfo import ZoneInfo
 from update_review import tracker_cells
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -13,6 +15,27 @@ def main():
     review=json.loads((ROOT/'evidence/TV5_week1/upstream_review_20261129/results.json').read_text())
     cells=tracker_cells(ROOT/data['source'])
     assert review['passed']==8 and review['failed']==1 and len(review['tasks'])==9
+    followup=ROOT/'evidence/PR_review_606162/acceptance.json'
+    if followup.is_file():
+        acceptance=json.loads(followup.read_text())
+        artifact=json.loads((followup.parent/'artifact_results.json').read_text())
+        assert acceptance['task_acceptance']=={'L2-02':'DONE/PASS'} and artifact['status']=='PASS'
+        assert artifact['duty_stations']['unique_codes']==47803
+        task=next(t for t in review['tasks'] if t['id']=='L2-02')
+        task['historicalResult']=task['result']
+        task['historicalFinding']=task['finding']
+        task.update(result='PASS',formalStatus='DONE · TV1 chốt qua Codex',
+                    finding='PR #62 đã bổ sung Duty Stations: 47.803 mã text duy nhất, SHA/provenance khớp. Codex kiểm độc lập theo yêu cầu TV1; thiếu sót lưu trữ đã khắc phục.',
+                    nextAction='Không cần làm lại L2-02; tiếp tục kiểm miền mã lịch sử 2025 còn PARTIAL.')
+        task['evidence'].append('reports/PR_60_61_62_review_20261129.md')
+        check=next(c for c in task['checks'] if c['result']=='FAIL')
+        check.update(actual=True,result='PASS',evidence='evidence/PR_review_606162/artifact_results.json',reviewer='Codex theo yêu cầu TV1; kiểm bổ sung PR #62')
+        review.update(historicalPassed=8,historicalFailed=1,passed=9,failed=0,passedPercent=100,
+                      historicalReviewedAt=review['reviewedAt'],reviewedAt=datetime.now(ZoneInfo('Asia/Ho_Chi_Minh')).isoformat(),
+                      reviewer='TV5/Codex: kiểm ban đầu; TV1/Codex: kiểm bổ sung L2-02',
+                      report='reports/PR_60_61_62_review_20261129.md',
+                      taskAcceptance='Chín task tuần 1 upstream đã chốt DONE; L2-02 chốt bổ sung sau PR #62. Không nghiệm thu full pipeline.',
+                      referenceIssue='Bản lưu Duty Stations đã kiểm đạt; hiệu lực mã lịch sử 2025 vẫn PARTIAL.')
     for task in review['tasks']:
         row=task['row']
         assert cells[f'A{row}']['value']==task['id']
@@ -32,7 +55,10 @@ def main():
     old={r['id']:r for r in data['sources']}
     for id,title,path in selected:
         file=ROOT/path
-        old[id]=dict(id=id,title=title,path=path,meaning='8/9 đầu việc đạt QA. L2-02 thiếu bản lưu Duty Stations; TV2 bổ sung. Kết quả QA riêng với nghiệm thu DONE của TV1.',text=file.read_text(),sha256=hashlib.sha256(file.read_bytes()).hexdigest())
+        old[id]=dict(id=id,title=title,path=path,meaning='Hồ sơ ban đầu 8/9 đạt. L2-02 được kiểm bổ sung và chốt sau PR #62; xem kết luận mới nhất.',text=file.read_text(),sha256=hashlib.sha256(file.read_bytes()).hexdigest())
+    if followup.is_file():
+        file=ROOT/'reports/PR_60_61_62_review_20261129.md'
+        old['pr-review-followup']=dict(id='pr-review-followup',title='Review PR #60/#61/#62 và chốt L2-02',path=str(file.relative_to(ROOT)),meaning='Kết luận hiện tại; giữ nguyên bằng chứng QA trước đó.',text=file.read_text(),sha256=hashlib.sha256(file.read_bytes()).hexdigest())
     data['sources']=list(old.values())
     text=json.dumps(data,ensure_ascii=False,indent=2)+'\n'
     (DIST/'data.json').write_text(text)

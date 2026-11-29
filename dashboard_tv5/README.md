@@ -1,6 +1,6 @@
 # Biểu đồ tiến độ TV5
 
-Dashboard có mục **Kiểm tuần 1 của TV2 và TV3**: 9 đầu việc, 8 đạt QA, L2-02 chưa đạt do thiếu bản lưu Duty Stations. Lọc TV2/TV3, mở bằng chứng từng task và tải CSV. Kết quả review được theo dõi riêng với 9 nhiệm vụ chính TV5; không tự cộng review vào phần trăm hoàn thành TV5.
+Dashboard có mục **Kiểm tuần 1 của TV2 và TV3**: 9 đầu việc đều đã chốt trong phạm vi tuần 1. Hồ sơ TV5 ban đầu đạt 8/9; L2-02 được TV1/Codex kiểm bổ sung sau PR #62. Lọc TV2/TV3, mở bằng chứng từng task và tải CSV. Kết quả review được theo dõi riêng với 9 nhiệm vụ chính TV5; không tự cộng review vào phần trăm hoàn thành TV5.
 
 Mở `dist/index.html` trong trình duyệt để xem bản chụp tiến độ, lọc tuần và đọc bằng chứng. Đây là biểu đồ tiến độ của nhóm; yêu cầu công bố báo cáo Power BI được theo dõi riêng.
 
@@ -20,4 +20,6 @@ python evidence/TV5_week1/update_manifest.py
 
 Lượt refresh thứ hai cập nhật nội dung kiểm tra hồ sơ sau khi verifier ghi kết quả. Việc xác nhận nghiệm thu phải có nguồn trực tiếp và đúng task; chương trình không tự tạo xác nhận của thành viên.
 
-Sau chốt cuối 29/11: 8 task upstream đạt chuyển DONE theo yêu cầu TV1; L2-02 DOING/FAIL. L5-04/L5-05 ghi DOING do mới kiểm prototype/ERD, không tăng số task TV5 được nghiệm thu. [Quyết định](../reports/TV5_status_review_20261129.md).
+Sau review PR #60/#61/#62 ngày 29/11: 9 task upstream DONE; L2-02 bổ sung Duty Stations đã kiểm đạt. L5-04/L5-05 ghi DOING do mới kiểm prototype/ERD, không tăng số task TV5 được nghiệm thu. [Quyết định](../reports/TV5_status_review_20261129.md).
+
+Bản dữ liệu trong repo đã cập nhật sau review PR. Bản website đang xuất bản và Google Sheets chưa được ghi là đã đồng bộ trong phiên này. [Kết luận và phạm vi](../reports/PR_60_61_62_review_20261129.md).

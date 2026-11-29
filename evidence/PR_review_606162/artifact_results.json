@@ -1,0 +1,135 @@
+{
+  "main_evidence": {
+    "j06": {
+      "PASS": 84,
+      "PENDING": 12
+    },
+    "quality_pass": 152,
+    "rerun_pass": 15,
+    "fact_counts": {
+      "employment": 9057997,
+      "accessions": 30782,
+      "separations": 92511
+    },
+    "code_hashes_verified": false
+  },
+  "pr60_evidence": {
+    "j06": {
+      "PASS": 84,
+      "PENDING": 12
+    },
+    "quality_pass": 152,
+    "rerun_pass": 17,
+    "fact_counts": {
+      "employment": 9057997,
+      "accessions": 30782,
+      "separations": 92511
+    },
+    "code_hashes_verified": true
+  },
+  "duty_stations": {
+    "sha256": "eb44e38e597b0f8e6798ad69462ebe22aef0649065f690c59d297d49737dc523",
+    "bytes": 2151113,
+    "sheet_counts": {
+      "US": 43161,
+      "Other": 4642
+    },
+    "unique_codes": 47803,
+    "leading_zero_codes": 5371,
+    "historical_2025_validity": "NOT_VERIFIED"
+  },
+  "benchmark_evidence": {
+    "measurements": 18,
+    "groups": 6,
+    "medians_recomputed": true,
+    "independent_tv5_replay": false
+  },
+  "dump_restore": {
+    "sha256": "3b467c0049ac56ba973ebea4952486d4052631cb71baf99d421c456c9b66dbd7",
+    "bytes": 53139,
+    "tables": {
+      "dw.dim_month": 9,
+      "dw.dim_agency": 521,
+      "dw.dim_action_category": 53,
+      "mart.workforce_monthly": 510,
+      "mart.personnel_flows_monthly": 361,
+      "mart.personnel_flows_category_monthly": 1697,
+      "mart.dq_coverage_monthly": 104
+    },
+    "monthly_headcount": [
+      [
+        202503,
+        "2289192"
+      ],
+      [
+        202504,
+        "2271969"
+      ],
+      [
+        202505,
+        "2255056"
+      ],
+      [
+        202506,
+        "2241780"
+      ]
+    ],
+    "category_totals": [
+      [
+        202503,
+        "accessions",
+        "4862"
+      ],
+      [
+        202503,
+        "separations",
+        "22061"
+      ],
+      [
+        202504,
+        "accessions",
+        "7153"
+      ],
+      [
+        202504,
+        "separations",
+        "24088"
+      ],
+      [
+        202505,
+        "accessions",
+        "8813"
+      ],
+      [
+        202505,
+        "separations",
+        "26415"
+      ],
+      [
+        202506,
+        "accessions",
+        "9954"
+      ],
+      [
+        202506,
+        "separations",
+        "19947"
+      ]
+    ],
+    "k10_counts": [
+      104,
+      2,
+      20
+    ]
+  },
+  "schema_restore": {
+    "sha256": "88b4cca03522d721510a5d2e80da6dc132a5012813098ab4ab8f888a5ce04f50",
+    "exit_code": 0
+  },
+  "existing_full_database": {
+    "sql08": "PASS",
+    "scope": "Read-only checks on retained PR60 full database; not a fresh 12-file ETL run",
+    "postgres": 170012
+  },
+  "status": "PASS"
+}

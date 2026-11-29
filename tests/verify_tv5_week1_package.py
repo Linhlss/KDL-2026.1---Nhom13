@@ -100,7 +100,13 @@ def main():
         final_sync=EV/'final_review_20261129/tracker_sync.json'
         if final_sync.is_file():
             final=json.loads(final_sync.read_text())
-            require(final['after_sha256']==current_sha,'Final authorized tracker sync matches the delivered workbook hash')
+            pr_sync=ROOT/'evidence/PR_review_606162/tracker_sync.json'
+            if pr_sync.is_file():
+                followup=json.loads(pr_sync.read_text())
+                require(final['after_sha256']==followup['before_sha256'] and followup['after_sha256']==current_sha,'PR review tracker update continues the authorized workbook hash chain')
+                require(not followup['unexpected'] and followup['formula_texts_preserved'] and followup['native_features_preserved'],'PR review tracker update preserves unrelated cells, formulas and native features')
+            else:
+                require(final['after_sha256']==current_sha,'Final authorized tracker sync matches the delivered workbook hash')
             require(not final['unexpected'] and final['sheet_order_preserved'] and final['native_features_preserved'] and final['formula_texts_preserved'],'Final Google Sheets sync preserves unrelated values, existing formulas and native workbook features')
         elif preservation['after_sha256']!=current_sha and upstream_preservation.is_file():
             later=json.loads(upstream_preservation.read_text())

@@ -1,5 +1,7 @@
 # Xác minh công việc TV5 và chốt issue — 29/11/2026
 
+> **Cập nhật sau bản ghi này:** [review PR #60/#61/#62](PR_60_61_62_review_20261129.md) đã kiểm đạt Duty Stations bổ sung, chốt L2-02/#8 DONE/PASS và nhận phần backend/review ETL. Những kết quả 8/9 và thiếu Duty Stations bên dưới là lịch sử trước PR #62; được giữ để truy vết, không phải trạng thái hiện tại.
+
 Codex rà soát và chốt trong phạm vi được TV1 yêu cầu trực tiếp. Hai task L5-01/L5-02 đã có xác nhận TV1 trước đó; không tạo chữ ký của thành viên khác. [Quyết định và nguồn ủy quyền](../evidence/TV5_week1/final_review_20261129/decision.json).
 
 ## Những gì TV5 đã làm

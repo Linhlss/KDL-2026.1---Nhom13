@@ -1,0 +1,140 @@
+TV5 WEEK-1 PACKAGE VERIFICATION
+2026-11-29T22:31:18.646856+07:00
+PASS Non-empty required file: tests/test_plan.md
+PASS Non-empty required file: tests/test_cases_q01_q15.csv
+PASS Non-empty required file: reports/11_criteria_readiness.md
+PASS Non-empty required file: reports/qa_acceptance_matrix.csv
+PASS Non-empty required file: reports/qa_issue_log.csv
+PASS Non-empty required file: reports/qa_tv2_profiling_review.md
+PASS Non-empty required file: reports/03_inventory_crosscheck.csv
+PASS Non-empty required file: reports/qa_dictionary_data_review.csv
+PASS Non-empty required file: reports/qa_dictionary_semantics_review.csv
+PASS Non-empty required file: reports/qa_powerbi_publish.md
+PASS Non-empty required file: tests/publication_precheck.md
+PASS Non-empty required file: reports/TV5_week1_summary.md
+PASS Non-empty required file: tests/tv5_source_audit.py
+PASS Non-empty required file: evidence/TV5_week1/README.md
+PASS Non-empty required file: evidence/TV5_week1/requirements-qa.txt
+PASS Non-empty required file: evidence/TV5_week1/reference/provenance.json
+PASS Non-empty required file: evidence/TV5_week1/reference/FWD_Data_Dictionary_20261129.xlsx
+PASS Non-empty required file: evidence/TV5_week1/tracker_update_preservation.json
+PASS LATEST_RUN points to unchanged summary
+PASS Check count reconciles to actual CSV rows
+PASS Unique check IDs
+PASS PASS count reconciles to CSV
+PASS Executed measurements have zero failures
+PASS Full scope: 12 files, 9,181,290 rows and 301,504,795 bytes
+PASS Family totals match baseline
+PASS 593 differing event months retained
+PASS Audit input/code unchanged: docs/03_source_inventory.csv
+PASS Audit input/code unchanged: data/manifest/sha256.txt
+PASS Audit input/code unchanged: docs/03_data_dictionary.csv
+PASS Audit input/code unchanged: evidence/TV1_week2/baseline_crosscheck.csv
+PASS Audit input/code unchanged: evidence/TV2_week1/TV2_Data_Quality_Phan_Tich_V1/file_summary.csv
+PASS Audit input/code unchanged: evidence/TV2_week1/TV2_Data_Quality_Phan_Tich_V1/column_profile.csv
+PASS Audit input/code unchanged: evidence/TV2_week1/TV2_Data_Quality_Phan_Tich_V1/column_quality_aggregated.csv
+PASS Audit input/code unchanged: tests/tv5_source_audit.py
+PASS Coverage is all 804 file-field profiles, without duplicates
+PASS 201 family-field profiles available
+PASS Summed per-file scanned rows
+PASS Every file count is numeric 1 and sum=counted rows
+PASS 12 before/after hashes and metadata prove raw immutability during scan
+PASS Current raw still matches audited hash: employment_202503_v4.parquet
+PASS Current raw still matches audited hash: employment_202504_v4.parquet
+PASS Current raw still matches audited hash: employment_202505_v4.parquet
+PASS Current raw still matches audited hash: employment_202506_v4.parquet
+PASS Current raw still matches audited hash: accessions_202503_v5.parquet
+PASS Current raw still matches audited hash: accessions_202504_v5.parquet
+PASS Current raw still matches audited hash: accessions_202505_v5.parquet
+PASS Current raw still matches audited hash: accessions_202506_v5.parquet
+PASS Current raw still matches audited hash: separations_202503_v5.parquet
+PASS Current raw still matches audited hash: separations_202504_v5.parquet
+PASS Current raw still matches audited hash: separations_202505_v5.parquet
+PASS Current raw still matches audited hash: separations_202506_v5.parquet
+PASS 64 distinct dictionary review entries
+PASS 61 raw definitions and 3 derived report-month contracts
+PASS All dictionary data measurements match
+PASS Official dictionary snapshot hash is preserved
+PASS Exact official worksheet locators for every raw definition
+PASS Exactly Q01–Q15, no missing or duplicate test
+PASS Every test has all mandatory fields, including actual/steps/owner/status/evidence
+PASS No unexecuted full-scope tests mislabeled PASS
+PASS Partial scopes are explicit for dictionary/domain, model, time and ETL
+PASS Publication deferred by current user instruction
+PASS Exactly C01–C11 with owners, criteria and evidence
+PASS Course criteria not falsely accepted from plan/source-only results
+PASS Issue log has complete owner/severity/expected/actual/reproduction/deadline/retest
+PASS Publication is not a week-1 FAIL or blocker
+PASS Tracker has no unrelated cell/formula changes across all original sheets
+PASS Tracker sheet order and native feature counts are preserved
+PASS Dashboard source hash matches current tracker
+PASS TV1 confirmation covers exactly two week-1 tasks
+PASS Confirmed tasks are DONE/PASS with TV1 and matching computed acceptance
+PASS Acceptance update preserves unrelated cells, native formulas, styles and features
+PASS PR review tracker update continues the authorized workbook hash chain
+PASS PR review tracker update preserves unrelated cells, formulas and native features
+PASS Final Google Sheets sync preserves unrelated values, existing formulas and native workbook features
+PASS Dashboard records publication as deferred, not a blocker
+PASS Partial prototype/ERD reviews do not falsely accept full week-2/3 work
+PASS Local handoff link resolves: tests/test_plan.md -> ../evidence/TV5_week1/TV1_acceptance_20261129.md
+PASS Local handoff link resolves: tests/test_plan.md -> test_cases_q01_q15.csv
+PASS Local handoff link resolves: tests/test_plan.md -> ../reports/qa_issue_log.csv
+PASS Local handoff link resolves: reports/11_criteria_readiness.md -> qa_acceptance_matrix.csv
+PASS Local handoff link resolves: reports/11_criteria_readiness.md -> ../evidence/TV5_week1/TV1_acceptance_20261129.md
+PASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/TV1_acceptance_20261129.md
+PASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/run_20261129_week1_audit/command_output.txt
+PASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/run_20261129_week1_audit/summary.json
+PASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/run_20261129_week1_audit/checks.csv
+PASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/run_20261129_week1_audit/column_profile.csv
+PASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/run_20261129_week1_audit/column_quality_aggregated.csv
+PASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/reference/provenance.json
+PASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> qa_dictionary_semantics_review.csv
+PASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> 03_inventory_crosscheck.csv
+PASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> qa_dictionary_data_review.csv
+PASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> qa_dictionary_semantics_review.csv
+PASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/run_20261129_week1_audit/raw_immutability.csv
+PASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> qa_issue_log.csv
+PASS Local handoff link resolves: reports/qa_tv2_profiling_review.md -> ../evidence/TV5_week1/TV1_acceptance_20261129.md
+PASS Local handoff link resolves: reports/qa_powerbi_publish.md -> ../tests/publication_precheck.md
+PASS Local handoff link resolves: reports/TV5_week1_summary.md -> ../evidence/TV5_week1/TV1_acceptance_20261129.md
+PASS Local handoff link resolves: reports/TV5_week1_summary.md -> ../evidence/TV5_week1/TV1_acceptance_20261129.md
+PASS Local handoff link resolves: reports/TV5_week1_summary.md -> TV5_week1_technical_review.md
+PASS Local handoff link resolves: reports/TV5_week1_summary.md -> ../tests/test_plan.md
+PASS Local handoff link resolves: reports/TV5_week1_summary.md -> ../tests/test_cases_q01_q15.csv
+PASS Local handoff link resolves: reports/TV5_week1_summary.md -> 11_criteria_readiness.md
+PASS Local handoff link resolves: reports/TV5_week1_summary.md -> qa_issue_log.csv
+PASS Local handoff link resolves: reports/TV5_week1_summary.md -> qa_tv2_profiling_review.md
+PASS Local handoff link resolves: reports/TV5_week1_summary.md -> 03_inventory_crosscheck.csv
+PASS Local handoff link resolves: reports/TV5_week1_summary.md -> qa_dictionary_semantics_review.csv
+PASS Local handoff link resolves: reports/TV5_week1_summary.md -> qa_powerbi_publish.md
+PASS Local handoff link resolves: reports/TV5_week1_summary.md -> ../tests/publication_precheck.md
+PASS Local handoff link resolves: reports/TV5_week1_summary.md -> ../evidence/TV5_week1/README.md
+PASS Local handoff link resolves: reports/TV5_week1_summary.md -> TV5_status_review_20261129.md
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> TV1_acceptance_20261129.md
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> ../../reports/TV5_upstream_week1_review.md
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> upstream_review_20261129/results.json
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> upstream_review_20261129/source_replay/summary.json
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> upstream_review_20261129/database_replay.json
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> upstream_review_20261129/tracker_preservation.json
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/command_output.txt
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/summary.json
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/inventory_crosscheck.csv
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/checks.csv
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/column_profile.csv
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/column_quality_aggregated.csv
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/dictionary_data_review.csv
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> run_20261129_week1_audit/raw_immutability.csv
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> reference/FWD_Data_Dictionary_20261129.xlsx
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> reference/provenance.json
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> reference/FWD_definitions_reviewed.csv
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> L1-03_review.md
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> requirements-qa.txt
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> ../../tests/test_plan.md
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> ../../reports/qa_powerbi_publish.md
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> ../../reports/TV5_week1_technical_review.md
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> ../../reports/TV5_status_review_20261129.md
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> final_review_20261129/decision.json
+PASS Local handoff link resolves: evidence/TV5_week1/README.md -> final_review_20261129/tracker_sync.json
+TOTAL 135; PASS 135; FAIL 0
+This validates retained evidence and handoff coverage, not formal human acceptance.
+
