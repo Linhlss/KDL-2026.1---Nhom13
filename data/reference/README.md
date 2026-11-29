@@ -32,3 +32,9 @@ Các phép đối chiếu chạy theo từng file. Audit dùng cuối tháng bá
 Trong 2.657 khóa–tháng, DuckDB nạp thử được 2.521 khóa `READY`. Có 131 khóa–tháng `REVIEW`, gồm 103 Subelement và 28 Agency. Có 5 khóa–tháng `UNKNOWN`, gồm mã `HU**` qua bốn tháng và một khóa–tháng có nhiều nhãn. LEFT JOIN Agency và Subelement giữ đủ 9.181.290 dòng trên 12 file. Audit theo danh mục EHRI xác định 1.339 bản ghi `HU**` thiếu khóa hoạt động và 0 khóa tham chiếu trùng tại cuối mỗi tháng. [Audit khóa](../../docs/04_relationship_audit.csv) · [Ngoại lệ khóa](../../evidence/TV2_week2/relationship_exceptions.csv)
 
 Chạy `python -B evidence/TV2_week2/audit_relationships.py <raw>` để tái tạo audit và lookup. Để tái tạo danh mục OPM theo kỳ, tải hai ZIP FedScope ở trên và chạy `python -B evidence/TV2_week2/prepare_opm_lookup.py accessions.zip separations.zip` từ thư mục gốc. Script lấy hai CSV gốc từ [bản chụp EHRI ngày 21/11/2026](source/ehri_agency_subelement_20261121.zip), kiểm SHA-256 của từng CSV trước khi ghi phạm vi `COMPLETE` và kiểm SHA-256 của hai ZIP FedScope. Có thể dùng `--agency-tables current.csv past.csv` với hai CSV có cùng SHA-256.
+
+## Quyết định nhãn Agency và ngoại lệ Subelement · 29/11/2026
+
+TV2 xác nhận cách dùng `proposed_display_label` cho 28 khóa Agency–tháng của bảy mã `TR`, `IN`, `NN`, `HU`, `FQ`, `AH`, `HB`. Cả 28 đều có phân loại `ABBREVIATION` trong bảng bàn giao. Nhãn hiển thị mang trạng thái `REVIEWED_TV2`. Phần xác minh danh mục Agency đầy đủ theo kỳ giữ `PARTIAL`.
+
+Giữ `HOLD_ORG_SCOPE` và để trống nhãn đề xuất cho `AF4F` và `ARE1` ở cả bốn tháng. Bảng EHRI xác nhận có mã hoạt động. Chứng cứ hiện có chưa đủ để xác nhận hai nhãn mô tả cùng phạm vi đơn vị. Chỉ duyệt khi có tài liệu ràng buộc đúng mã, đơn vị và kỳ 03–06/2025. [Bảng duyệt 131 khóa–tháng](../../evidence/TV2_week2/ehri_label_review_131.csv) · [Issue #17](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/17)
