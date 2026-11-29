@@ -28,7 +28,14 @@
   },
   "hosting": {
     "url": "https://nhom13-tv5-tien-do-tuan-1-3.linh-thao-0902.chatgpt.site",
-    "status": "AWAITING_APPROVAL_AFTER_AUTO_REVIEW_REJECTION",
-    "step": "Truyền credential tạm do Sites cấp vào source helper qua stdin bị automatic approval review từ chối; chưa xuất bản phiên bản mới, không đổi quyền truy cập."
+    "status": "SUCCEEDED",
+    "deployment_id": "appgdep_6b0c2567b9d48191a111cf7af4f8e4e4",
+    "version_id": "appgprj_6b0b056cd1588191b555de71033b0d8f~appgver_bb6a3ef626808191a5629bdfa63186bd",
+    "site_commit": "014de3f1da2053c0b2d9ad927276d365ef1b0057",
+    "verified_github_source_commit": "14ed16d9ae6b312d93d2ad74a4e43380fc39e2b4",
+    "audience": "owner-only; preserved by the private deployment operation",
+    "user_approval": "Cho phép xuất bản bản đã kiểm",
+    "published_at": "2026-11-29T13:15:31.697775+00:00",
+    "initial_auto_review_rejection_resolved_by_explicit_user_approval": true
   }
 }
