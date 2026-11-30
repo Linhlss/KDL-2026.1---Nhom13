@@ -134,3 +134,7 @@ TV1 yêu cầu đưa các kết quả đã kiểm trên bản riêng lên repo. 
 Số tháng 04/2025: headcount **2.271.969**, thay đổi tháng trước **−17.223**; Accessions **7.153**, Separations **24.088**, Event Difference **−16.935**. Hai chênh lệch là hai phép đo khác nhau.
 
 Google Sheets và website đang xuất bản chưa được cập nhật trong lần đưa kết quả lên repo. Bản snapshot dashboard trong repo đọc tracker mới. Công bố Power BI vẫn hoãn.
+
+## Đã đọc lại trên GitHub
+
+Main đã nhận commit `a511774`; 138 blob đã cập nhật và workbook tải lại từ GitHub khớp hoàn toàn với bản đã kiểm. #16/#20/#25/#26/#28/#30 đã CLOSED với nhãn DONE; #18/#29/#33 vẫn OPEN/REVIEW. Các issue tuần 1 đã đóng được đồng bộ nhãn DONE. [Kết quả đọc lại](../evidence/TV1_week2/publication_20261130/github_readback.json) · [Trạng thái issue sau cập nhật](../evidence/TV1_week2/publication_20261130/github_issue_sync.json).

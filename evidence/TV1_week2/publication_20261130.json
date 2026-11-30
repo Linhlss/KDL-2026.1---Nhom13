@@ -135,7 +135,12 @@
   "public": "DEFERRED",
   "googleSheetsUpdated": false,
   "publishedSiteUpdated": false,
-  "issuesToClose": [
+  "issuesKeptOpen": [
+    18,
+    29,
+    33
+  ],
+  "issuesClosed": [
     16,
     20,
     25,
@@ -143,9 +148,5 @@
     28,
     30
   ],
-  "issuesKeptOpen": [
-    18,
-    29,
-    33
-  ]
+  "githubSync": "VERIFIED"
 }
