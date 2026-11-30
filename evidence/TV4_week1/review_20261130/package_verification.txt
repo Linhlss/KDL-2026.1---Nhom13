@@ -139,4 +139,3 @@ PASS Local handoff link resolves: evidence/TV5_week1/README.md -> final_review_2
 PASS Local handoff link resolves: evidence/TV5_week1/README.md -> final_review_20261129/tracker_sync.json
 TOTAL 137; PASS 137; FAIL 0
 This validates retained evidence and handoff coverage, not formal human acceptance.
-
