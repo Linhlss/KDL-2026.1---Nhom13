@@ -1,0 +1,137 @@
+{
+  "before_sha256": "4777bb5bf6ed8640fd2f5fea1692dc2b51ac010337af1ae3d80f72ad4687b746",
+  "after_sha256": "759f9ca86a44cce3bae91bd735a529390ba3413dcf1fce0b7614a0627802eb3f",
+  "allowed_cells": {
+    "92_nhiem_vu": [
+      "M6",
+      "O6",
+      "P6",
+      "Q6",
+      "R6",
+      "U6",
+      "V6",
+      "U8",
+      "V8"
+    ]
+  },
+  "changes": [
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U8",
+      "before": [
+        "value",
+        46355.0
+      ],
+      "after": [
+        "value",
+        46356.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U6",
+      "before": [
+        "value",
+        46355.0
+      ],
+      "after": [
+        "value",
+        46356.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "Q6",
+      "before": [
+        "value",
+        "CHUA_REVIEW"
+      ],
+      "after": [
+        "value",
+        "PASS"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R6",
+      "before": null,
+      "after": [
+        "value",
+        "TV1 — Codex review theo yêu cầu 30/11/2026"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O6",
+      "before": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/00_scope_decisions.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/docs/00_scope_decisions.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V8",
+      "before": [
+        "value",
+        "Chờ TV5 review; 100M/thông báo học kỳ hiện hành chưa xác nhận.\nĐồng bộ 29/11/2026: Issue #3 đã đóng; TV5 nghiệm thu phần đối chiếu yêu cầu dùng bàn giao TV2. 100M = 100MB đã được thầy xác nhận qua TV1. Thông báo học kỳ/lịch nộp hiện hành còn mở ở #1; không suy rộng PASS cho phần này."
+      ],
+      "after": [
+        "value",
+        "L1-03 đã được TV5 chốt PASS phần đối chiếu workbook 20252 để giao TV2; 100M=100MB đã có xác nhận giảng viên qua TV1. 30/11/2026: phần theo dõi bổ sung thông báo học kỳ/hạn-kênh nộp chuyển từ #1 sang #64, vẫn TODO/NEED_CONFIRMATION, không coi là đã xác minh. Giữ nguyên nghiệm thu L1-03."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P6",
+      "before": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/1"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/L1_01_review_20261130.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V6",
+      "before": [
+        "value",
+        "TV4 review phạm vi; tên/ngày bắt đầu chưa điền.\nĐồng bộ 29/11/2026: Issue #1 vẫn mở. Cần cập nhật mô tả phạm vi/board đã cũ theo pipeline hiện có và bổ sung thông báo học kỳ/lịch nộp khi có bằng chứng; chưa nghiệm thu."
+      ],
+      "after": [
+        "value",
+        "30/11/2026: L1-01 DONE/PASS phạm vi/board sau review và cập nhật đúng sản phẩm hiện có, 4 Mart, lịch tương đối 39 ngày và khung tập trình bày 40 phút. #1 đóng. Thông báo học kỳ/hạn-kênh nộp/mốc lịch thực tế tiếp tục #64 TODO, chưa xác minh; không tự đặt ngày. Public vẫn hoãn."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M6",
+      "before": [
+        "value",
+        "REVIEW"
+      ],
+      "after": [
+        "value",
+        "DONE"
+      ]
+    }
+  ],
+  "unexpected": [],
+  "sheet_order_preserved": true,
+  "native_features_preserved": true,
+  "formula_texts_preserved": true,
+  "formula_errors": [],
+  "self_report_preserved": true,
+  "assigned_reviewers_preserved": true,
+  "administrative_followup": {
+    "issue": 64,
+    "status": "TODO_NEED_CONFIRMATION"
+  },
+  "publication_status": "DEFERRED_BY_USER_UNTIL_PROJECT_COMPLETE",
+  "google_sheets_status": "NOT_SYNCED_NO_CONNECTION"
+}

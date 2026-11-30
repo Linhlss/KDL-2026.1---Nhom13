@@ -106,7 +106,14 @@ def main():
                 tv4_sync=ROOT/'evidence/TV4_week1/review_20261130/tracker_sync.json'
                 if tv4_sync.is_file():
                     tv4=json.loads(tv4_sync.read_text())
-                    require(final['after_sha256']==followup['before_sha256'] and followup['after_sha256']==tv4['before_sha256'] and tv4['after_sha256']==current_sha,'TV4 week-1 review continues the authorized tracker hash chain')
+                    l1_sync=ROOT/'evidence/TV1_week1/L1_01_review_20261130/tracker_sync.json'
+                    if l1_sync.is_file():
+                        l1=json.loads(l1_sync.read_text())
+                        require(final['after_sha256']==followup['before_sha256'] and followup['after_sha256']==tv4['before_sha256'] and tv4['after_sha256']==l1['before_sha256'] and l1['after_sha256']==current_sha,'L1-01 review continues the authorized tracker hash chain')
+                        require(not l1['unexpected'] and l1['formula_texts_preserved'] and l1['native_features_preserved'] and l1['self_report_preserved'] and l1['assigned_reviewers_preserved'],'L1-01 review preserves unrelated cells, formulas/features, self-reports and assigned reviewers')
+                        require(l1['administrative_followup']=={'issue':64,'status':'TODO_NEED_CONFIRMATION'} and l1['publication_status']=='DEFERRED_BY_USER_UNTIL_PROJECT_COMPLETE','Closing L1-01 does not falsely complete official schedule verification or public publication')
+                    else:
+                        require(final['after_sha256']==followup['before_sha256'] and followup['after_sha256']==tv4['before_sha256'] and tv4['after_sha256']==current_sha,'TV4 week-1 review continues the authorized tracker hash chain')
                     require(not tv4['unexpected'] and tv4['formula_texts_preserved'] and tv4['native_features_preserved'] and tv4['self_report_preserved'] and tv4['assigned_reviewers_preserved'],'TV4 review changes only authorized acceptance fields and preserves formulas/features/self-reports')
                     require(tv4['publication_status']=='DEFERRED_BY_USER_UNTIL_PROJECT_COMPLETE','Accepting TV4 feasibility/design does not accept public publication')
                 else:

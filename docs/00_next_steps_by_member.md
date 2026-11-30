@@ -1,4 +1,6 @@
-# Việc tiếp theo của từng thành viên — theo thứ tự (cổng G2)
+# Lịch sử thứ tự giao việc G2 từ 18/11/2026
+
+**Lưu ý 30/11/2026:** đây là nhật ký kế hoạch cũ, không phải trạng thái hoặc hạn nộp hiện tại. Xem [board hiện hành](00_task_board.md) và tracker. T0=18/11 bên dưới chỉ là mốc giao gói việc, không tự thành ngày khởi động dự án. Thông báo/lịch chính thức chưa xác minh theo #64. Public vẫn hoãn đến khi dự án hoàn thiện; không dùng dòng “không có link → FAIL” trong lịch sử để chặn tuần 1.
 
 **Căn cứ:** [Kế hoạch thực thi TV2/TV3 phối hợp TV4/TV5](../Ke_hoach_thuc_thi_TV2_TV3_phoi_hop_TV4_TV5_Nhom13.md). Tiêu chuẩn PASS chi tiết của từng task nằm trong kế hoạch; file này chỉ nói **làm gì trước, làm gì sau, giao cho ai, hạn nào**.
 **T0 = 18/11/2026** (ngày kế hoạch lên `main`): T+24h = **19/11**, T+48h = **20/11**, T+72h = **21/11**, T+5 ngày = **23/11**, T+7 ngày (chốt G2) = **25/11**. TV1 sửa nếu ngày giao thực tế khác.

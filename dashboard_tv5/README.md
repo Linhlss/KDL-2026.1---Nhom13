@@ -1,5 +1,7 @@
 # Biểu đồ tiến độ TV5
 
+Sau review L1-01 ngày 30/11/2026: tracker nhóm **20/92 DONE**, tuần 1 **20/21 DONE**, còn L5-03 hoãn. Theo dõi thông báo/lịch chính thức #64 vẫn TODO; không suy tuần 1 được chốt thành C01–C11 hoặc public đã PASS. [Biên bản L1-01](../reports/L1_01_review_20261130.md). Snapshot repo cập nhật; Google Sheets và website đang xuất bản chưa đồng bộ trong phiên này.
+
 Cập nhật nguồn tracker 30/11/2026: TV4 được chốt 3 task tuần 1, tổng nhóm 19/92 DONE, tuần 1 19/21. Review TV4 không tăng số task riêng của TV5; L5-03 vẫn hoãn public đến khi dự án hoàn thiện. [Biên bản](../reports/TV4_week1_review_20261130.md). Snapshot trong repo được cập nhật; website đang xuất bản và Google Sheets chưa đồng bộ trong phiên này.
 
 Dashboard có mục **Kiểm tuần 1 của TV2 và TV3**: 9 đầu việc đều đã chốt trong phạm vi tuần 1. Hồ sơ TV5 ban đầu đạt 8/9; L2-02 được TV1/Codex kiểm bổ sung sau PR #62. Lọc TV2/TV3, mở bằng chứng từng task và tải CSV. Kết quả review được theo dõi riêng với 9 nhiệm vụ chính TV5; không tự cộng review vào phần trăm hoàn thành TV5.

@@ -1,6 +1,12 @@
 # Federal Workforce Intelligence — Nhóm 13
 
-## TV4 tuần 1 đã nghiệm thu — 30/11/2026
+## L1-01 đã nghiệm thu — 30/11/2026
+
+[Review phạm vi và board](reports/L1_01_review_20261130.md): đã cập nhật đúng 12 file/3 Fact/**4 Mart**, thiết kế D1–D3, vai trò, ưu tiên và lịch 39 ngày tương đối; có khung tập trình bày 40 phút. #1 chốt phạm vi/board; thông báo học kỳ, hạn/kênh nộp và mốc lịch thực tế **vẫn chưa xác minh**, tiếp tục tại [#64](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/64).
+
+Tracker repo: **20/92 DONE**, riêng tuần 1 **20/21 DONE**, còn L5-03 hoãn public. Không tự ghi 21/21 hoặc nghiệm thu toàn bộ G3/C01–C11. **Public vẫn hoãn đến khi dự án hoàn thiện**; Google Sheets/website đang xuất bản chưa được ghi là đã đồng bộ trong phiên này.
+
+## Lịch sử TV4 tuần 1 — trước review L1-01 ngày 30/11/2026
 
 [Review chi tiết và các điểm đã chỉnh](reports/TV4_week1_review_20261130.md): L4-01, L4-02, L4-03 DONE/PASS trong phạm vi thử khả năng công bố, thiết kế D1–D3 và bus matrix nháp. #12/#31/#32 được chốt; phần L4-04 tuần 2 chuyển [#63](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/63), vẫn DOING. Ba SVG hiện hành nằm trong đặc tả dashboard; PNG gốc giữ làm lịch sử.
 
@@ -22,15 +28,15 @@ L5-01 và L5-02 đã **DONE/PASS**, người xác nhận **TV1**, ghi nhận ng�
 
 Kho dữ liệu và Business Intelligence cho phân tích quy mô, cơ cấu và biến động nhân sự liên bang Hoa Kỳ. Môn MI4214; năm vai trò; kế hoạch 39 ngày từ ngày khởi động chưa chốt.
 
-**Hiện trạng (27/11/2026):** pipeline G2/G3 của TV3 đã có trên `main`, đi qua nhánh tích hợp của TV1 `tv1/g3-integration`. Nhánh này thay thế PR #43 và giữ nguyên commit của TV3.
-- **Dữ liệu:** đủ 12 Parquet tháng 03–06/2025 đi qua Staging/ODS → 3 Fact → 2 Mart; tổng 9.181.290 dòng khớp TV2.
+**Nền tảng kỹ thuật (cập nhật phạm vi 30/11/2026):** pipeline G2/G3 của TV3 đã có trên `main`, đi qua nhánh tích hợp của TV1 `tv1/g3-integration`. Nhánh này thay thế PR #43 và giữ nguyên commit của TV3.
+- **Dữ liệu:** đủ 12 Parquet tháng 03–06/2025 đi qua Staging/ODS → 3 Fact → 4 Mart; tổng 9.181.290 dòng khớp TV2.
 - **Kiểm tra:** J06 đối soát theo file, kiểm chất lượng trực tiếp từ Parquet, chạy lại tháng May cho dữ liệu không đổi.
 - **Lỗi Unknown đã sửa:** 7 cơ quan (Bộ Tài chính, Bộ Nội vụ, NASA, HUD…) trước đây bị đưa vào Unknown. Nay pipeline dùng kết quả duyệt nhãn của TV2, nên Agency Unknown của bốn kỳ bằng 0.
 - **Bàn giao cho TV4:** [dump G3 mới (aggregate, bốn kỳ, SHA-256 `3b467c00…`)](handoff/TV3_G3/README.md) để dựng dashboard. Dump có thêm Mart category cho D2 và Mart K10 (DQ coverage).
 - **Nhánh của TV2 đã gộp:** `codex/g2-alignment` (quy tắc trạng thái tra mã, audit K10).
 - **Benchmark L3-15:** [báo cáo](reports/TV3_week4_benchmark.md). Mart nhanh hơn Fact khoảng 6.400 lần, kết quả trùng khớp.
 - **Chi tiết:** [báo cáo tuần 3](reports/TV3_week3_summary.md), [runbook G3](docs/TV3_week3_runbook.md) và [giải trình các sửa đổi của TV1](docs/TV1_giai_trinh_tich_hop_G3.md).
-- **Trạng thái nghiệm thu:** mô hình vẫn **PROPOSED, chờ TV4** duyệt grain/bus matrix/catalog; SQL–DAX và QA độc lập **chờ TV4/TV5**. Chưa có nghiệm thu G3 DONE/PASS.
+- **Trạng thái nghiệm thu:** nhóm Dimension/bus matrix nháp đã được nhận ở L4-03; catalog/SCD còn DOING ở #63. SQL–DAX và QA độc lập vẫn chờ TV4/TV5; chưa có nghiệm thu G3 DONE/PASS.
 
 Lịch sử G2: pipeline ba nguồn tháng 04/2025 với K01/K06/K07 = 2.271.969 / 7.153 / 24.088, xem [báo cáo tuần 2](reports/TV3_week2_summary.md). Tiêu chuẩn cổng theo [Kế hoạch thực thi](Ke_hoach_thuc_thi_TV2_TV3_phoi_hop_TV4_TV5_Nhom13.md).
 
@@ -39,7 +45,7 @@ Lịch sử G2: pipeline ba nguồn tháng 04/2025 với K01/K06/K07 = 2.271.969
 - **G3 tuần 3:** đọc [runbook đầy đủ](docs/TV3_week3_runbook.md), [catalog/mô hình chờ duyệt](docs/TV3_g3_model_review.md) và [sơ đồ G3](diagrams/10_g3_full_pipeline.svg). Reviewer ghi vào `.qa/TV5_G3/<run>`; CSV G2 được giữ nguyên, CSV G3 ở `reports/week3/`.
 - **TV4 tuần 3:** nhận [dump G3 đủ bốn kỳ, SHA-256 và lệnh restore](handoff/TV3_G3/README.md), restore trên Windows, đối soát SQL–DAX và phản hồi PBIX/bus matrix/catalog.
 - **TV5:** dùng [hướng dẫn replay PowerShell](handoff/TV3_G2/TV5_REPLAY.md), database QA riêng và `--report-dir .qa/TV5_G2/<run>/reports`. Thư mục `.qa/` được Git bỏ qua; lưu actual/kết luận độc lập tại đây.
-- **Mọi thành viên (từ 18/11):** đọc [**Việc tiếp theo của từng thành viên — theo thứ tự**](docs/00_next_steps_by_member.md), tạo nhánh mới từ `main`.
+- **Mọi thành viên:** xem [board hiện hành](docs/00_task_board.md); [thứ tự giao việc từ 18/11](docs/00_next_steps_by_member.md) là lịch sử. Tạo nhánh mới từ `main` khi nhận việc tiếp.
 - **TV2:** đọc [TV2 bắt đầu từ đây](docs/00_handoff_tv1_tv2.md), sau đó nhận năm task L2-01–L2-05.
 - **TV4 và TV5:** đọc [yêu cầu dashboard D1–D3 và số cần đối soát](docs/02_requirements.md).
 - **Cả nhóm:** đọc [bài toán và dòng công việc](docs/01_business_scope.md), [phạm vi đã chọn](docs/00_scope_decisions.md) và [bảng công việc tuần 1](docs/00_task_board.md).
