@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-30",
+  "reviewer": "Codex theo ủy quyền TV1; hoàn thiện khung runner do TV5 cung cấp",
+  "base_commit": "64b7fcf391e9c29e3c6e90b8041c559c27185fb8",
+  "scope": "G2_REGRESSION_FIXTURES plus runner contract; not real-data or BI acceptance",
+  "environment": {
+    "python": "3.12.14",
+    "postgresql": "17.12 (Homebrew)",
+    "os": "macOS",
+    "dependencies": {
+      "psycopg": "3.3.9",
+      "psycopg-binary": "3.3.9",
+      "pyarrow": "26.0.1",
+      "python-dotenv": "1.2.4"
+    }
+  },
+  "runner_contract": {
+    "tests": 11,
+    "failures": 0,
+    "result": "PASS",
+    "evidence": "runner_contract.log"
+  },
+  "postgresql_regression": {
+    "groups": [
+      "source",
+      "model",
+      "replay"
+    ],
+    "groups_passed": 3,
+    "runner_exit_code": 0,
+    "result": "PASS",
+    "evidence": "qa_summary.csv"
+  },
+  "missing_config_cli": {
+    "expected_exit_code": 2,
+    "actual_exit_code": 2,
+    "all_groups": "NOT_RUN",
+    "executed_child_scripts": 0,
+    "result": "PASS_FOR_HANDLING",
+    "evidence": "missing_config_summary.csv"
+  },
+  "temporary_database_cleanup": {
+    "result": "PASS",
+    "new_leftover_database_names": []
+  },
+  "files_sha256": {
+    "tests/run_qa.py": "89299d7aa742a11d1686cdfa38eff6bd94a7ad7eb17fd1409d195368aaafbc99",
+    "tests/test_run_qa.py": "07078f88ae5f4bacfbc4b6ed6cc3f53f1a868a0950a435bef1d526262535f2e3",
+    "tests/README.md": "69e7e609cb3664d3f6ad8d147a60fea7fbf405b569146d174652e08b70411297",
+    "tests/evidence/run_qa_20261130/source.log": "81e3ac30bc6385085b0182402bcc54e4e50af4285c4de73d8334fc47fa403b8e",
+    "tests/evidence/run_qa_20261130/runner_contract.log": "46967e240ff801dde31ccac88637197c6fb97863e26122b8451b4ccaccbbeaaa",
+    "tests/evidence/run_qa_20261130/model.log": "19c4fa2fc544e878a19536f3c6e5aee5b528fa3ed4810e26432f253430e5decc",
+    "tests/evidence/run_qa_20261130/replay.log": "d43a190ffc476270fc76d1160bc8c1292bc70b71812ce26938ac17c533692696",
+    "tests/evidence/run_qa_20261130/qa_summary.csv": "e31656f43429eb2e14c991446ba88b42966f0b386d2e0f210e9c4f1264608d96",
+    "tests/evidence/run_qa_20261130/missing_config_summary.csv": "4947006ef931005bc0fa8bddefabf1fc66b17cc5f02f5c750e96e33f7325b735"
+  },
+  "not_evaluated": [
+    "Full 12-Parquet ETL on real data",
+    "Independent business PK/FK audit on the full source",
+    "PBIX refresh and DAX",
+    "SQL-DAX reconciliation",
+    "Public publication",
+    "Windows execution"
+  ],
+  "task_acceptance_changes": [],
+  "tracker_modified": false,
+  "config_contents_published": false
+}

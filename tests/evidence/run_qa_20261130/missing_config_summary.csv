@@ -1,0 +1,4 @@
+﻿check,script,scope,expected_exit_code,actual_exit_code,status,duration_seconds,log_file,detail
+source,tests/g2_source_checks.py,G2_REGRESSION_FIXTURES,0,,NOT_RUN,,,Preflight failed: QA config file is missing; create it locally or pass --config
+model,tests/g2_model_checks.py,G2_REGRESSION_FIXTURES,0,,NOT_RUN,,,Preflight failed: QA config file is missing; create it locally or pass --config
+replay,tests/g2_replay_checks.py,G2_REGRESSION_FIXTURES,0,,NOT_RUN,,,Preflight failed: QA config file is missing; create it locally or pass --config
