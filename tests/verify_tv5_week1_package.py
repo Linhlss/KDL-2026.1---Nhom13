@@ -109,7 +109,17 @@ def main():
                     l1_sync=ROOT/'evidence/TV1_week1/L1_01_review_20261130/tracker_sync.json'
                     if l1_sync.is_file():
                         l1=json.loads(l1_sync.read_text())
-                        require(final['after_sha256']==followup['before_sha256'] and followup['after_sha256']==tv4['before_sha256'] and tv4['after_sha256']==l1['before_sha256'] and l1['after_sha256']==current_sha,'L1-01 review continues the authorized tracker hash chain')
+                        publication_path=ROOT/'evidence/TV1_week2/publication_20261130_tracker_sync.json'
+                        expected_after=l1['after_sha256']
+                        if publication_path.is_file():
+                            publication=json.loads(publication_path.read_text())
+                            chain=publication['authorized_tracker_chain']
+                            require(publication['before_sha256']==expected_after and publication['after_sha256']==current_sha and chain[0]['before_sha256']==expected_after and chain[-1]['after_sha256']==current_sha and all(a['after_sha256']==b['before_sha256'] for a,b in zip(chain,chain[1:])),'Week-2 publication preserves the complete authorized tracker hash chain')
+                            require(not publication['unexpected'] and publication['formula_texts_preserved'] and publication['native_features_preserved'] and publication['self_report_preserved'] and publication['assigned_reviewers_preserved'],'Week-2 publication preserves native features, formulas, self-reports and assigned reviewers')
+                            expected_after=publication['before_sha256']
+                        else:
+                            require(expected_after==current_sha,'L1-01 snapshot still matches the delivered tracker')
+                        require(final['after_sha256']==followup['before_sha256'] and followup['after_sha256']==tv4['before_sha256'] and tv4['after_sha256']==l1['before_sha256'] and l1['after_sha256']==expected_after,'L1-01 review continues the authorized tracker hash chain')
                         require(not l1['unexpected'] and l1['formula_texts_preserved'] and l1['native_features_preserved'] and l1['self_report_preserved'] and l1['assigned_reviewers_preserved'],'L1-01 review preserves unrelated cells, formulas/features, self-reports and assigned reviewers')
                         require(l1['administrative_followup']=={'issue':64,'status':'TODO_NEED_CONFIRMATION'} and l1['publication_status']=='DEFERRED_BY_USER_UNTIL_PROJECT_COMPLETE','Closing L1-01 does not falsely complete official schedule verification or public publication')
                     else:

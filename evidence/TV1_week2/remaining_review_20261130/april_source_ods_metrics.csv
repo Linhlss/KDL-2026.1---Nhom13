@@ -1,0 +1,4 @@
+﻿family,sha256,source_rows,pay_null,pay_empty,pay_redacted,other_month,occupation_leading_zero,result
+employment,d0bfcf7158fbd552469ec2f8df84cb0ec12c51578e6c571aa21d7c32fe203e72,2271969,4547,0,1049466,0,1430757,PASS
+accessions,933b33c65b2553867efce924cfe87696ba5152c25d0861b5f1cb085481da72fa,7153,97,0,2594,43,4477,PASS
+separations,b34e3a68ddd28c912f8bcbd961b3da914d6ca7e94ed20523b364f929bf9c0c5c,24088,313,0,6355,61,16589,PASS

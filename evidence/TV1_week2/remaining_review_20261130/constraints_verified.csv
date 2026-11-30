@@ -1,0 +1,92 @@
+﻿schema,table,type,validated,definition
+audit,dq_issue,f,True,FOREIGN KEY (file_id) REFERENCES raw_meta.source_file(file_id)
+audit,dq_issue,f,True,FOREIGN KEY (run_id) REFERENCES audit.load_run(run_id)
+audit,dq_issue,p,True,PRIMARY KEY (issue_id)
+audit,load_run,c,True,"CHECK ((status = ANY (ARRAY['RUNNING'::text, 'SUCCESS'::text, 'SKIPPED'::text, 'FAIL'::text])))"
+audit,load_run,f,True,FOREIGN KEY (file_id) REFERENCES raw_meta.source_file(file_id)
+audit,load_run,p,True,PRIMARY KEY (run_id)
+audit,lookup_coverage_snapshot,c,True,CHECK (((lookup_status <> 'VERIFIED'::text) OR (reference_coverage = 'COMPLETE'::text)))
+audit,lookup_coverage_snapshot,c,True,CHECK (((matched_rows >= 0) AND (matched_rows <= eligible_rows)))
+audit,lookup_coverage_snapshot,c,True,CHECK (((reference_coverage = 'COMPLETE'::text) = (matched_rows IS NOT NULL)))
+audit,lookup_coverage_snapshot,c,True,CHECK ((eligible_rows >= 0))
+audit,lookup_coverage_snapshot,c,True,"CHECK ((lookup_status = ANY (ARRAY['VERIFIED'::text, 'PARTIAL'::text, 'UNSUPPORTED'::text])))"
+audit,lookup_coverage_snapshot,c,True,"CHECK ((reference_coverage = ANY (ARRAY['COMPLETE'::text, 'SAMPLE'::text, 'NOT_CHECKED'::text])))"
+audit,lookup_coverage_snapshot,p,True,"PRIMARY KEY (family, report_month, source_sha256, lookup_field)"
+dw,dim_action_category,c,True,"CHECK ((family = ANY (ARRAY['accessions'::text, 'separations'::text, 'unknown'::text])))"
+dw,dim_action_category,f,True,FOREIGN KEY (month_key) REFERENCES dw.dim_month(month_key)
+dw,dim_action_category,p,True,PRIMARY KEY (category_key)
+dw,dim_action_category,u,True,"UNIQUE (month_key, family, category_code)"
+dw,dim_agency,f,True,FOREIGN KEY (month_key) REFERENCES dw.dim_month(month_key)
+dw,dim_agency,p,True,PRIMARY KEY (agency_key)
+dw,dim_agency,u,True,"UNIQUE (month_key, agency_code)"
+dw,dim_month,c,True,CHECK (((month_key = 0) OR ((yyyymm ~ '^[0-9]{4}(0[1-9]|1[0-2])$'::text) AND (month_key = (yyyymm)::integer) AND (calendar_year = (month_key / 100)) AND (calendar_month = (month_key % 100)))))
+dw,dim_month,p,True,PRIMARY KEY (month_key)
+dw,dim_month,u,True,UNIQUE (yyyymm)
+dw,fact_accessions,c,True,CHECK ((count_value >= 0))
+dw,fact_accessions,f,True,FOREIGN KEY (agency_key) REFERENCES dw.dim_agency(agency_key)
+dw,fact_accessions,f,True,FOREIGN KEY (category_key) REFERENCES dw.dim_action_category(category_key)
+dw,fact_accessions,f,True,FOREIGN KEY (effective_month_key) REFERENCES dw.dim_month(month_key)
+dw,fact_accessions,f,True,"FOREIGN KEY (file_id, source_row_ordinal) REFERENCES ods.ods_accessions_record(file_id, source_row_ordinal)"
+dw,fact_accessions,f,True,FOREIGN KEY (report_month_key) REFERENCES dw.dim_month(month_key)
+dw,fact_accessions,p,True,"PRIMARY KEY (file_id, source_row_ordinal)"
+dw,fact_employment_snapshot,c,True,CHECK ((count_value >= 0))
+dw,fact_employment_snapshot,f,True,FOREIGN KEY (agency_key) REFERENCES dw.dim_agency(agency_key)
+dw,fact_employment_snapshot,f,True,"FOREIGN KEY (file_id, source_row_ordinal) REFERENCES ods.ods_employment_record(file_id, source_row_ordinal)"
+dw,fact_employment_snapshot,f,True,FOREIGN KEY (report_month_key) REFERENCES dw.dim_month(month_key)
+dw,fact_employment_snapshot,f,True,FOREIGN KEY (snapshot_month_key) REFERENCES dw.dim_month(month_key)
+dw,fact_employment_snapshot,p,True,"PRIMARY KEY (file_id, source_row_ordinal)"
+dw,fact_separations,c,True,CHECK ((count_value >= 0))
+dw,fact_separations,f,True,FOREIGN KEY (agency_key) REFERENCES dw.dim_agency(agency_key)
+dw,fact_separations,f,True,FOREIGN KEY (category_key) REFERENCES dw.dim_action_category(category_key)
+dw,fact_separations,f,True,FOREIGN KEY (effective_month_key) REFERENCES dw.dim_month(month_key)
+dw,fact_separations,f,True,"FOREIGN KEY (file_id, source_row_ordinal) REFERENCES ods.ods_separations_record(file_id, source_row_ordinal)"
+dw,fact_separations,f,True,FOREIGN KEY (report_month_key) REFERENCES dw.dim_month(month_key)
+dw,fact_separations,p,True,"PRIMARY KEY (file_id, source_row_ordinal)"
+mart,dq_coverage_monthly,c,True,CHECK ((eligible_rows >= 0))
+mart,dq_coverage_monthly,c,True,"CHECK ((family = ANY (ARRAY['employment'::text, 'accessions'::text, 'separations'::text])))"
+mart,dq_coverage_monthly,c,True,CHECK ((official_matched_rows >= 0))
+mart,dq_coverage_monthly,f,True,FOREIGN KEY (month_key) REFERENCES dw.dim_month(month_key)
+mart,dq_coverage_monthly,p,True,"PRIMARY KEY (month_key, family, lookup_field)"
+mart,personnel_flows_category_monthly,c,True,CHECK ((events >= 0))
+mart,personnel_flows_category_monthly,c,True,"CHECK ((family = ANY (ARRAY['accessions'::text, 'separations'::text])))"
+mart,personnel_flows_category_monthly,c,True,CHECK ((source_rows >= 0))
+mart,personnel_flows_category_monthly,f,True,FOREIGN KEY (agency_key) REFERENCES dw.dim_agency(agency_key)
+mart,personnel_flows_category_monthly,f,True,FOREIGN KEY (category_key) REFERENCES dw.dim_action_category(category_key)
+mart,personnel_flows_category_monthly,f,True,FOREIGN KEY (month_key) REFERENCES dw.dim_month(month_key)
+mart,personnel_flows_category_monthly,p,True,"PRIMARY KEY (month_key, agency_key, family, category_key)"
+mart,personnel_flows_monthly,c,True,CHECK ((accessions >= 0))
+mart,personnel_flows_monthly,c,True,CHECK ((separations >= 0))
+mart,personnel_flows_monthly,c,True,CHECK ((source_rows >= 0))
+mart,personnel_flows_monthly,f,True,FOREIGN KEY (agency_key) REFERENCES dw.dim_agency(agency_key)
+mart,personnel_flows_monthly,f,True,FOREIGN KEY (month_key) REFERENCES dw.dim_month(month_key)
+mart,personnel_flows_monthly,p,True,"PRIMARY KEY (month_key, agency_key)"
+mart,workforce_monthly,c,True,CHECK ((headcount >= 0))
+mart,workforce_monthly,c,True,CHECK ((source_rows >= 0))
+mart,workforce_monthly,f,True,FOREIGN KEY (agency_key) REFERENCES dw.dim_agency(agency_key)
+mart,workforce_monthly,f,True,FOREIGN KEY (month_key) REFERENCES dw.dim_month(month_key)
+mart,workforce_monthly,p,True,"PRIMARY KEY (month_key, agency_key)"
+ods,ods_accessions_record,c,True,CHECK ((source_row_ordinal > 0))
+ods,ods_accessions_record,f,True,FOREIGN KEY (file_id) REFERENCES raw_meta.source_file(file_id)
+ods,ods_accessions_record,p,True,"PRIMARY KEY (file_id, source_row_ordinal)"
+ods,ods_employment_record,c,True,CHECK ((source_row_ordinal > 0))
+ods,ods_employment_record,f,True,FOREIGN KEY (file_id) REFERENCES raw_meta.source_file(file_id)
+ods,ods_employment_record,p,True,"PRIMARY KEY (file_id, source_row_ordinal)"
+ods,ods_separations_record,c,True,CHECK ((source_row_ordinal > 0))
+ods,ods_separations_record,f,True,FOREIGN KEY (file_id) REFERENCES raw_meta.source_file(file_id)
+ods,ods_separations_record,p,True,"PRIMARY KEY (file_id, source_row_ordinal)"
+raw_meta,source_file,c,True,"CHECK ((family = ANY (ARRAY['employment'::text, 'accessions'::text, 'separations'::text])))"
+raw_meta,source_file,c,True,CHECK ((report_month ~ '^[0-9]{4}(0[1-9]|1[0-2])$'::text))
+raw_meta,source_file,c,True,"CHECK ((status = ANY (ARRAY['REGISTERED'::text, 'LOADED'::text])))"
+raw_meta,source_file,p,True,PRIMARY KEY (file_id)
+raw_meta,source_file,u,True,"UNIQUE (family, report_month)"
+raw_meta,source_file,u,True,UNIQUE (filename)
+raw_meta,source_file,u,True,UNIQUE (sha256)
+staging,accessions_record,c,True,CHECK ((source_row_ordinal > 0))
+staging,accessions_record,f,True,FOREIGN KEY (file_id) REFERENCES raw_meta.source_file(file_id)
+staging,accessions_record,p,True,"PRIMARY KEY (file_id, source_row_ordinal)"
+staging,employment_record,c,True,CHECK ((source_row_ordinal > 0))
+staging,employment_record,f,True,FOREIGN KEY (file_id) REFERENCES raw_meta.source_file(file_id)
+staging,employment_record,p,True,"PRIMARY KEY (file_id, source_row_ordinal)"
+staging,separations_record,c,True,CHECK ((source_row_ordinal > 0))
+staging,separations_record,f,True,FOREIGN KEY (file_id) REFERENCES raw_meta.source_file(file_id)
+staging,separations_record,p,True,"PRIMARY KEY (file_id, source_row_ordinal)"

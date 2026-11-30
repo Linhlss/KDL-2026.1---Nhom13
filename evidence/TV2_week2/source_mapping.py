@@ -1,4 +1,4 @@
-"""Build the TV2 source-to-target design from the dictionary and inventory."""
+"""Build mapping v1 against main ad9595c; official reference status stays separate."""
 from source_baseline import ROOT, TIME, read_csv, write_csv
 
 TABLES = {
@@ -8,6 +8,17 @@ TABLES = {
 }
 ACTION_RELATIONS = {"accessions": "accession_category", "separations": "separation_category"}
 MONTH_PATTERN = "^[0-9]{4}(0[1-9]|1[0-2])$"
+BENIGN_REVIEW = ("ABBREVIATION", "FORMATTING", "TEXT_VARIANT", "DOCUMENTED_RENAME",
+                 "APOSTROPHE_REPAIR")
+LOOKUP_POLICY = (
+    "Group ALL observed lookup rows by (relation, report_month, code) before eligibility; "
+    "require exactly one row and a nonblank, non-REDACTED raw code. Accept READY with "
+    "a nonblank original label, or REVIEW joined to ref.label_review on the same full key "
+    "with review_result in " + ", ".join(BENIGN_REVIEW) +
+    " and a nonblank proposed_display_label. HOLD_ORG_SCOPE, unreviewed, unknown review "
+    "classes, duplicate keys, NULL/blank labels and invalid codes stay Unknown key 0. "
+    "Join using exact raw code: preserve leading zeros and whitespace."
+)
 
 
 def fact_lineage_sql(ods, fact):
@@ -72,7 +83,7 @@ def typed_rows(family, ods, fact):
         ("manifest.report_month", "report_month", "Use the registered source file report month",
          f"SELECT o.file_id FROM ods.{ods} o JOIN raw_meta.source_file f USING (file_id) "
          "WHERE o.report_month IS DISTINCT FROM f.report_month", "Required", "report_month"),
-        ("count", "count_value", "Cast valid text to bigint and keep the source count",
+        ("count", "count_value", "Cast valid text to bigint and keep source count; invalid values remain NULL/DQ and block Fact publish unless every active row has count_value=1",
          f"SELECT file_id, source_row_ordinal FROM ods.{ods} WHERE count_value IS NULL",
          "NULL for invalid bigint", ""),
         (effective_source, "effective_month", "Carry source action month for event families",
@@ -130,20 +141,27 @@ def lookup_rows(family, ods, fact, relation, prefix, dimension):
         key: "generated identity",
         "month_key": "manifest.report_month",
         code: f"ref.derived_lookup.code ({raw})",
-        f"{prefix}_label": "ref.derived_lookup.label",
+        f"{prefix}_label": "READY: ref.derived_lookup.label; benign REVIEW: ref.label_review.proposed_display_label",
         "provenance": "ref.derived_lookup.provenance",
-        "verification_status": "PARTIAL",
+        "verification_status": "READY -> PARTIAL; benign REVIEW -> REVIEWED_TV2; not official VERIFIED",
     }
     if is_category:
         columns["family"] = f"ref.derived_lookup.relation ({relation})"
     for target, source in columns.items():
+        rule = LOOKUP_POLICY
+        if target == f"{prefix}_label":
+            rule += " Store original label for READY; reviewed proposed_display_label for accepted REVIEW."
+        elif target == "verification_status":
+            rule += " Store PARTIAL for READY, REVIEWED_TV2 for accepted REVIEW; neither promotes official K10 coverage."
+        elif target == "provenance":
+            rule += " Keep ref.derived_lookup.provenance for either accepted branch."
         yield row(family, source, "derived", "dw", dimension, target,
-                  "Load only a unique READY lookup by report month and code; reserve key 0",
-                  unique, lookup="DERIVED_LOOKUP; official coverage PARTIAL", nullable="Required", status="PARTIAL")
+                  rule, unique, lookup="DERIVED_LOOKUP + ref.label_review; official coverage assessed separately",
+                  nullable="Required", status="PARTIAL")
     source_table = f"FROM dw.{fact} f JOIN ods.{ods} o USING (file_id, source_row_ordinal)"
     family_mismatch = f" OR d.family IS DISTINCT FROM '{family}'" if is_category else ""
     for target, rule, check, nullable in (
-        (key, "LEFT JOIN month-scoped derived lookup; send unresolved rows to key 0",
+        (key, "LEFT JOIN the unique eligible READY or benign-reviewed lookup by report month and exact raw code; category also uses family. Preserve every source row and send unresolved rows to key 0",
          f"SELECT f.file_id, f.source_row_ordinal FROM dw.{fact} f LEFT JOIN dw.{dimension} d "
          f"ON f.{key}=d.{key} WHERE d.{key} IS NULL OR (f.{key} <> 0 AND "
          f"(d.month_key IS DISTINCT FROM f.report_month_key OR d.{code} IS DISTINCT FROM f.{code}{family_mismatch}))", "Required"),
@@ -170,16 +188,17 @@ def k10_rows(family):
         "lookup_field": ("relationship_audit.key_columns", "Keep the exact key columns used by the check"),
         "lookup_status": ("relationship_audit.status", "Keep the audit status for this scope"),
         "reference_coverage": ("relationship_audit.reference_coverage", "Distinguish complete, sampled and unchecked reference scope"),
-        "eligible_rows": ("relationship_audit.eligible_rows", "Count rows whose keys are present"),
+        "eligible_rows": ("relationship_audit.eligible_rows", "Count raw rows whose complete checked key is PRESENT: no NULL component, no btrim-empty component and no case-insensitive REDACTED component. Keep those excluded states separately"),
         "matched_rows": ("relationship_audit.reference_unique_matches",
-                         "Count eligible rows with exactly one official match. Use NULL if the reference is incomplete"),
+                         "Count eligible rows with exactly one official key valid for the checked period. NULL for SAMPLE/NOT_CHECKED; COMPLETE counts may exist under PARTIAL but cannot publish K10"),
         "coverage_pct": ("relationship_audit.k10_coverage_pct",
-                         "Divide 100 * matched_rows by eligible_rows. Use NULL if unverified or the denominator is zero"),
+                         "Use 100 * matched_rows / eligible_rows only for VERIFIED + COMPLETE + eligible_rows>0; otherwise NULL. audit.coverage_pct is 0..100; SQL/DAX K10 ratio is 0..1. Never substitute dw_matched_rows"),
     }
     validation = (
         "SELECT * FROM audit.fk_lookup_coverage WHERE matched_rows > eligible_rows "
         "OR (lookup_status = 'VERIFIED' AND eligible_rows > 0 AND coverage_pct IS NULL) "
         "OR (coverage_pct IS NOT NULL AND (lookup_status IS DISTINCT FROM 'VERIFIED' "
+        "OR reference_coverage IS DISTINCT FROM 'COMPLETE' "
         "OR eligible_rows IS NULL OR eligible_rows <= 0 OR matched_rows IS NULL "
         "OR ABS(coverage_pct - 100.0 * matched_rows / NULLIF(eligible_rows, 0)) > 0.000001))"
     )

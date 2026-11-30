@@ -1,5 +1,7 @@
 # L2-08 · Đối chiếu mapping và ERD với DDL G2
 
+> **Cập nhật bản riêng 30/11/2026:** Quy tắc mapping/KPI hiện hành trong gói này là [mapping v1](04_mapping_rules_v1.md) và [KPI v1](02_kpi_draft_notes.md). Phần đối chiếu G2 bên dưới được giữ làm lịch sử; các mô tả READY-only hoặc quyết định đang chờ ở phiên bản cũ không thay quy tắc READY + benign REVIEW hiện đã kiểm. Việc nhận nhãn vào Dim không nâng K10 thành VERIFIED. Bản riêng chưa cập nhật repo.
+
 **23/11/2026 · REVIEW.** Nhánh tích hợp dùng đầu vào TV2 tại `e23de2c` và cập nhật bàn giao TV3 tại `3b30235`. Phạm vi thực chạy G2 dùng ba file kỳ 04/2025. [PR TV3](https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/43) · [Issue L2-08](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/18)
 
 ## Kết quả sau đồng bộ

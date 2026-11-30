@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "accepted": 30,
+  "total": 92,
+  "week1": {
+    "accepted": 20,
+    "total": 21
+  },
+  "week2": {
+    "accepted": 10,
+    "total": 22
+  },
+  "members": [
+    {
+      "member": "TV1",
+      "total": 23,
+      "accepted": 7,
+      "percent": 30.434782608695652,
+      "statuses": {
+        "DONE": 7,
+        "DOING": 4,
+        "TODO": 12
+      }
+    },
+    {
+      "member": "TV2",
+      "total": 18,
+      "accepted": 9,
+      "percent": 50.0,
+      "statuses": {
+        "DONE": 9,
+        "DOING": 4,
+        "REVIEW": 2,
+        "TODO": 3
+      }
+    },
+    {
+      "member": "TV3",
+      "total": 18,
+      "accepted": 9,
+      "percent": 50.0,
+      "statuses": {
+        "DONE": 9,
+        "REVIEW": 7,
+        "TODO": 1,
+        "DOING": 1
+      }
+    },
+    {
+      "member": "TV4",
+      "total": 16,
+      "accepted": 3,
+      "percent": 18.75,
+      "statuses": {
+        "DONE": 3,
+        "DOING": 3,
+        "REVIEW": 3,
+        "TODO": 7
+      }
+    },
+    {
+      "member": "TV5",
+      "total": 17,
+      "accepted": 2,
+      "percent": 11.764705882352942,
+      "statuses": {
+        "DONE": 2,
+        "TODO": 13,
+        "DOING": 2
+      }
+    }
+  ],
+  "weeks": [
+    {
+      "week": "0,5 tuần cuối",
+      "total": 7,
+      "accepted": 0,
+      "statuses": {
+        "TODO": 6,
+        "DOING": 1
+      }
+    },
+    {
+      "week": "Tuần 1",
+      "total": 21,
+      "accepted": 20,
+      "statuses": {
+        "DONE": 20,
+        "TODO": 1
+      }
+    },
+    {
+      "week": "Tuần 2",
+      "total": 22,
+      "accepted": 10,
+      "statuses": {
+        "DOING": 8,
+        "DONE": 10,
+        "TODO": 2,
+        "REVIEW": 2
+      }
+    },
+    {
+      "week": "Tuần 3",
+      "total": 16,
+      "accepted": 0,
+      "statuses": {
+        "DOING": 5,
+        "TODO": 5,
+        "REVIEW": 6
+      }
+    },
+    {
+      "week": "Tuần 4",
+      "total": 15,
+      "accepted": 0,
+      "statuses": {
+        "TODO": 11,
+        "REVIEW": 4
+      }
+    },
+    {
+      "week": "Tuần 5",
+      "total": 11,
+      "accepted": 0,
+      "statuses": {
+        "TODO": 11
+      }
+    }
+  ],
+  "source": "Progress_Tracker_DW_BI_Nhom13_5_5_tuan.xlsx",
+  "sourceSha256": "d23e1f5b701be54eac0927f08c6fa3e763044341e13e41a4ec2a3a842a0602ab",
+  "reviewer": "Codex theo ủy quyền TV1",
+  "report": "reports/Week2_acceptance_20261130.md",
+  "public": "DEFERRED",
+  "googleSheetsUpdated": false,
+  "publishedSiteUpdated": false,
+  "issuesToClose": [
+    16,
+    20,
+    25,
+    26,
+    28,
+    30
+  ],
+  "issuesKeptOpen": [
+    18,
+    29,
+    33
+  ]
+}

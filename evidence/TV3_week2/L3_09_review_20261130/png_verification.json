@@ -1,0 +1,17 @@
+{
+  "result": "PASS",
+  "png_size": [
+    5200,
+    5440
+  ],
+  "source_xml_sha256": "baa716f92c191d25c0b9ca32495392d02c30bea3e1bfc6102f1d89b10b2cbfb0",
+  "embedded_xml_sha256": "baa716f92c191d25c0b9ca32495392d02c30bea3e1bfc6102f1d89b10b2cbfb0",
+  "png_sha256": "9876425c1bc8de30d37802e9f6af6bded32999f64e6967168e5e1cfafdc99276",
+  "png_bytes": 1365467,
+  "pixel_chunks_unchanged_by_xml_embedding": true,
+  "model_cells_verified": 43,
+  "label_and_vertex_geometry_match": true,
+  "edge_table_body_collisions": [],
+  "external_project_payload_transmitted": false,
+  "source_embedded_chunk": "tEXt mxfile, URI-encoded draw.io XML"
+}

@@ -1,0 +1,2 @@
+PASS current database source/Staging/ODS/Fact/Mart for all 3 April files
+PASS historical G2 dump restored; total/Unknown/AF SQL controls match TV4 evidence

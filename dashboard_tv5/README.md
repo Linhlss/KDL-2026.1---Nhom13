@@ -1,5 +1,9 @@
 # Biểu đồ tiến độ TV5
 
+**Snapshot hiện tại ngày 30/11/2026:** toàn nhóm 30/92 task được nghiệm thu, tuần 1 20/21, tuần 2 10/22. [Biên bản tuần 2](../reports/Week2_acceptance_20261130.md). Phần TV5 giữ 2/17 task toàn kế hoạch (2/9 trong ba tuần đầu); việc người khác được nhận không cộng vào tiến độ TV5. Chạy thêm `python dashboard_tv5/update_team_progress.py` sau khi cập nhật tracker để làm mới tiến độ nhóm và SVG. Google Sheets/website đang xuất bản chưa thay đổi; public Power BI vẫn hoãn.
+
+## Lịch sử các lần cập nhật
+
 Sau review L1-01 ngày 30/11/2026: tracker nhóm **20/92 DONE**, tuần 1 **20/21 DONE**, còn L5-03 hoãn. Theo dõi thông báo/lịch chính thức #64 vẫn TODO; không suy tuần 1 được chốt thành C01–C11 hoặc public đã PASS. [Biên bản L1-01](../reports/L1_01_review_20261130.md). Snapshot repo cập nhật; Google Sheets và website đang xuất bản chưa đồng bộ trong phiên này.
 
 Cập nhật nguồn tracker 30/11/2026: TV4 được chốt 3 task tuần 1, tổng nhóm 19/92 DONE, tuần 1 19/21. Review TV4 không tăng số task riêng của TV5; L5-03 vẫn hoãn public đến khi dự án hoàn thiện. [Biên bản](../reports/TV4_week1_review_20261130.md). Snapshot trong repo được cập nhật; website đang xuất bản và Google Sheets chưa đồng bộ trong phiên này.

@@ -1,6 +1,16 @@
 # Federal Workforce Intelligence — Nhóm 13
 
-## L1-01 đã nghiệm thu — 30/11/2026
+## Tiến độ hiện tại — 30/11/2026
+
+**30/92 task DONE/PASS (32,6%)**; tuần 1 **20/21**, tuần 2 **10/22**. Đã đưa các bản hoàn thiện KPI v1, mapping v1, audit/ERD/EDA, DDL/ETL/MVP backend và PNG L3-09 khớp draw.io/SQL lên repo. [Biên bản từng task](reports/Week2_acceptance_20261130.md) · [Tracker](Progress_Tracker_DW_BI_Nhom13_5_5_tuan.xlsx) · [Board](docs/00_task_board.md).
+
+Các issue đủ điều kiện được chốt: **#16, #20, #25, #26, #28, #30**. #18 và #29 còn điều kiện nhận bàn giao riêng; #33 giữ REVIEW do sơ đồ logic/PBIX chưa đạt điều kiện nghiệm thu. [Đối chiếu ID](docs/00_issue_tracker_crosswalk.csv). Không tính review này thành chữ ký cá nhân TV5 hoặc nghiệm thu full G2/G3.
+
+![Task đã nghiệm thu theo thành viên](diagrams/00_progress_20261130.svg)
+
+**Public Power BI tiếp tục hoãn đến khi dự án hoàn thiện.** Google Sheets và website đang xuất bản chưa đồng bộ trong lần đưa kết quả lên repo; snapshot dashboard trong repo đã cập nhật theo tracker.
+
+## Lịch sử chốt L1-01 — 30/11/2026
 
 [Review phạm vi và board](reports/L1_01_review_20261130.md): đã cập nhật đúng 12 file/3 Fact/**4 Mart**, thiết kế D1–D3, vai trò, ưu tiên và lịch 39 ngày tương đối; có khung tập trình bày 40 phút. #1 chốt phạm vi/board; thông báo học kỳ, hạn/kênh nộp và mốc lịch thực tế **vẫn chưa xác minh**, tiếp tục tại [#64](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/64).
 
@@ -49,7 +59,7 @@ Lịch sử G2: pipeline ba nguồn tháng 04/2025 với K01/K06/K07 = 2.271.969
 - **TV2:** đọc [TV2 bắt đầu từ đây](docs/00_handoff_tv1_tv2.md), sau đó nhận năm task L2-01–L2-05.
 - **TV4 và TV5:** đọc [yêu cầu dashboard D1–D3 và số cần đối soát](docs/02_requirements.md).
 - **Cả nhóm:** đọc [bài toán và dòng công việc](docs/01_business_scope.md), [phạm vi đã chọn](docs/00_scope_decisions.md) và [bảng công việc tuần 1](docs/00_task_board.md).
-- **Reviewer:** [đối chiếu yêu cầu thầy](docs/00_course_requirements.md), [mapping A01–A10](docs/01_touchpoint_mapping.csv), [KPI v0](docs/02_kpi_dictionary.csv) và [lưu ý kỳ đo](docs/02_kpi_draft_notes.md).
+- **Reviewer:** [đối chiếu yêu cầu thầy](docs/00_course_requirements.md), [mapping A01–A10](docs/01_touchpoint_mapping.csv), [KPI v1](docs/02_kpi_dictionary.csv) và [lưu ý kỳ đo](docs/02_kpi_draft_notes.md).
 
 ![Đóng góp của từng thành viên](diagrams/00_team_river.svg)
 

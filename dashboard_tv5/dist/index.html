@@ -28,7 +28,7 @@
   <div class="profile"><span class="avatar">MC</span><span><strong>Minh Châu</strong><small>Thành viên 5</small></span><span class="role-tag">TV5</span></div>
 </aside>
 <div class="page">
-  <header class="topbar"><div class="breadcrumb">DW & BI <span>/</span> Nhóm 13 <span>/</span> <strong>Tiến độ cá nhân</strong></div><div class="snapshot"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4m8-4v4M4 11h16"/></svg>29 tháng 11, 2026</div></header>
+  <header class="topbar"><div class="breadcrumb">DW & BI <span>/</span> Nhóm 13 <span>/</span> <strong>Tiến độ cá nhân</strong></div><div class="snapshot"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4m8-4v4M4 11h16"/></svg>30 tháng 11, 2026</div></header>
   <main id="main">
     <section id="overview" class="section-anchor">
       <div class="page-heading"><div><div class="eyebrow blue">BÁO CÁO THÀNH VIÊN 5</div><h1>Tiến độ của Minh Châu</h1><p>Đối chiếu 3 tuần đầu với bảng tiến độ và minh chứng đã bàn giao.</p></div><button class="button white" id="export-button"><svg viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></svg>Tải báo cáo CSV</button></div>
@@ -43,6 +43,12 @@
       <div class="section-heading"><h2>Mức hoàn thành theo tuần</h2><div class="metric-control" role="group" aria-label="Chọn cách xem tiến độ"><button data-metric="verified" aria-pressed="false">Đã kiểm chứng</button><button class="selected" data-metric="accepted" aria-pressed="true">Nghiệm thu</button><button data-metric="self" aria-pressed="false">Tự báo</button></div></div>
       <div class="week-grid" id="week-cards"></div>
       <p class="chart-caption" id="metric-caption">Nghiệm thu = nhiệm vụ đủ điều kiện PASS / 3 nhiệm vụ của tuần. Bấm vào tuần để lọc chi tiết.</p>
+    </section>
+
+    <section id="team-accepted-progress" class="section-anchor">
+      <div class="section-heading"><div><h2>Tiến độ nghiệm thu toàn nhóm</h2><p id="team-progress-caption"></p></div><button class="button white" data-source="week2-acceptance">Xem biên bản tuần 2</button></div>
+      <div class="task-panel"><div class="table-wrap"><table><thead><tr><th>Thành viên</th><th>Đã nghiệm thu</th><th>Tỷ lệ task</th><th>Tiến độ</th></tr></thead><tbody id="team-progress-rows"></tbody></table></div></div>
+      <p class="chart-caption">Dữ liệu cùng tracker; không cộng review hỗ trợ vào số task riêng TV5. Công bố Power BI tiếp tục hoãn.</p>
     </section>
 
     <section id="tasks" class="section-anchor tasks-section">

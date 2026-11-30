@@ -1,0 +1,8 @@
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+12 files, 9,181,290 rows
+64 dictionary rows; effective-month differences: 593
+140 relationship scopes, 3909 exception groups, 2657 derived code-month keys
+Matplotlib is building the font cache; this may take a moment.
+EDA 202504: 2,271,969 rows; two reconciled contingency tables
+PASS original notebook code executed end-to-end on real 12-file baseline in isolated copy
+{"csv_reports": 6, "cross_tables": 2, "cross_cells": 242, "manual_cell": "PASS"}

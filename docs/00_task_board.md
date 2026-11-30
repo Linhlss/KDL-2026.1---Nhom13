@@ -1,6 +1,6 @@
 # Bảng công việc và bàn giao Nhóm 13
 
-**Bản hiện hành sau review L1-01 ngày 30/11/2026.** [Phạm vi và quyết định](00_scope_decisions.md), [biên bản L1-01](../reports/L1_01_review_20261130.md). Lịch sử trước đó giữ nguyên nội dung tại [bản lưu board](history/00_task_board_before_L1_01_20261130.md), không dùng trạng thái cũ làm tiến độ hiện tại.
+**Bản hiện hành sau đồng bộ nghiệm thu tuần 2 ngày 30/11/2026.** [Kết luận và bằng chứng tuần 2](../reports/Week2_acceptance_20261130.md). [Phạm vi và quyết định](00_scope_decisions.md), [biên bản L1-01](../reports/L1_01_review_20261130.md). Lịch sử trước đó giữ nguyên nội dung tại [bản lưu board](history/00_task_board_before_L1_01_20261130.md), không dùng trạng thái cũ làm tiến độ hiện tại.
 
 ## 1. Tuần 1 đã được chốt đến đâu?
 
@@ -19,20 +19,24 @@
 
 | Thành viên | DONE | REVIEW | DOING | TODO |
 |---|---:|---:|---:|---:|
-| TV1 | 6 | 1 | 4 | 12 |
-| TV2 | 5 | 6 | 4 | 3 |
-| TV3 | 4 | 12 | 1 | 1 |
+| TV1 | 7 | 0 | 4 | 12 |
+| TV2 | 9 | 2 | 4 | 3 |
+| TV3 | 9 | 7 | 1 | 1 |
 | TV4 | 3 | 3 | 3 | 7 |
 | TV5 | 2 | 0 | 2 | 13 |
-| Tổng | **20** | **22** | **14** | **36** |
+| Tổng | **30** | **12** | **14** | **36** |
 
-Tổng 92 task; **20/92 DONE (21,7%)** là tỷ lệ task đã nghiệm thu, không phải ước lượng khối lượng công sức. Trạng thái và công thức gốc trong [tracker](../Progress_Tracker_DW_BI_Nhom13_5_5_tuan.xlsx) là chuẩn; giữ N tự báo, J reviewer phân công và ID task. Google Sheets/website đang xuất bản chưa được ghi là đã đồng bộ nếu phiên chưa có kết nối.
+Tổng 92 task; **30/92 DONE (32,6%)** là tỷ lệ task đã nghiệm thu, không phải ước lượng khối lượng công sức. Trạng thái và công thức gốc trong [tracker](../Progress_Tracker_DW_BI_Nhom13_5_5_tuan.xlsx) là chuẩn; giữ N tự báo, J reviewer phân công và ID task. Google Sheets/website đang xuất bản chưa được ghi là đã đồng bộ nếu phiên chưa có kết nối.
+
+Tuần 2: **10/22 DONE/PASS**. Mới nhận L1-08, L2-06/L2-08/L2-09/L2-10 và L3-05–L3-09. [Đối chiếu issue với ID tracker](00_issue_tracker_crosswalk.csv) phân biệt task đơn với issue gộp. #18 và #29 còn xác nhận nhận bàn giao; #33 còn sửa sơ đồ logic và bàn giao PBIX để kiểm. Không tự nghiệm thu L5-04/L5-05/L5-06.
+
+![Task đã nghiệm thu theo thành viên](../diagrams/00_progress_20261130.svg)
 
 ## 3. Luồng đang có và bàn giao tiếp
 
 | Luồng | Đã có | Việc tiếp theo / người nhận |
 |---|---|---|
-| TV1 đặt câu hỏi | Phạm vi, KPI nháp, mapping nghiệp vụ, năm vai trò và lịch 39 ngày tương đối | Giữ quyết định nhất quán; nhận thông báo học kỳ/hạn nộp tại #64; không tự điền ngày |
+| TV1 đặt câu hỏi | Phạm vi, KPI v1, mapping nghiệp vụ, năm vai trò và lịch 39 ngày tương đối | Giữ quyết định nhất quán; nhận thông báo học kỳ/hạn nộp tại #64; không tự điền ngày |
 | TV2 hiểu nguồn | 12 file, dictionary, ERD/taxonomy, audit; bản lưu tham chiếu đã bổ sung | Hỗ trợ TV3/TV4/TV5 về mã, kỳ đo, nhóm thiếu/REDACTED; miền mã lịch sử còn PARTIAL không tự VERIFIED |
 | TV3 xử lý và lưu trữ | Pipeline đủ 12 file/3 Fact/4 Mart; dump/schema/runbook và số SQL | Hỗ trợ [#52](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/52), [#54](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/54), [#55](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/55), [#56](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/56); độc lập QA và Windows end-to-end chưa xong |
 | TV4 trình bày | Thiết kế D1–D3/bus matrix nháp đã nhận; có MVP/ảnh Windows; đầu vào category đã nhận | L4-04 [#63](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/63) DOING; hoàn thiện D1–D3 và bảng SQL–DAX; PR48 vẫn review riêng |

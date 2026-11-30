@@ -1,5 +1,7 @@
 # Bàn giao mô hình nguồn TV2 · G2
 
+> **Cập nhật bản riêng 30/11/2026:** Quy tắc mapping/KPI hiện hành trong gói này là [mapping v1](04_mapping_rules_v1.md) và [KPI v1](02_kpi_draft_notes.md). Phần đối chiếu G2 bên dưới được giữ làm lịch sử; các mô tả READY-only hoặc quyết định đang chờ ở phiên bản cũ không thay quy tắc READY + benign REVIEW hiện đã kiểm. Việc nhận nhãn vào Dim không nâng K10 thành VERIFIED. Bản riêng chưa cập nhật repo.
+
 Trạng thái đề xuất là REVIEW. [ERD](../diagrams/04_relational_source_erd.drawio) có trang v1 bàn giao và v0 phác thảo. Mô hình nguồn quan hệ tái cấu trúc theo R01. Mỗi dòng giữ grain của file công bố. Vị trí dòng ODS bắt đầu từ 1 theo loader prototype. Khi kiểm nguồn, dùng vị trí DuckDB cộng 1.
 
 | Quan hệ | Bằng chứng | Trạng thái TV2 |

@@ -128,3 +128,17 @@
   $('#source-cards').innerHTML=data.sources.map(s=>`<button class="source-card" data-source="${s.id}"><span class="source-icon">${docIcon}</span><span><strong>${esc(s.title)}</strong><small>${esc(s.path)}</small></span><span class="source-more" aria-hidden="true">⋯</span></button>`).join('');
   renderWeeks();renderTasks();renderUpstream();
 })();
+
+function renderTeamProgress() {
+  const p = window.PROGRESS_DATA.teamProgress;
+  const caption = document.getElementById('team-progress-caption');
+  const body = document.getElementById('team-progress-rows');
+  if (!p || !caption || !body) return;
+  caption.textContent = `${p.accepted}/${p.total} task DONE/PASS · Tuần 1: ${p.week1.accepted}/${p.week1.total} · Tuần 2: ${p.week2.accepted}/${p.week2.total} · ${p.date}`;
+  body.replaceChildren(...p.members.map(m => {
+    const tr = document.createElement('tr');
+    for (const text of [m.member, `${m.accepted}/${m.total}`, `${m.percent.toFixed(1)}%`]) { const td = document.createElement('td'); td.textContent = text; tr.append(td); }
+    const td = document.createElement('td'); const progress = document.createElement('progress'); progress.max = m.total; progress.value = m.accepted; progress.setAttribute('aria-label', `${m.member}: ${m.accepted} trên ${m.total} task đã nghiệm thu`); td.append(progress); tr.append(td); return tr;
+  }));
+}
+renderTeamProgress();

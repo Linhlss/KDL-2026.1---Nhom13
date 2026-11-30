@@ -1,0 +1,125 @@
+{
+  "vertex_geometry_preserved": true,
+  "edge_endpoints_preserved": true,
+  "changed_cells": [
+    {
+      "id": "project",
+      "old_value": "NHÓM 13  /  TV3 G3  /  THÁNG 03–06 2025  /  CẬP NHẬT TV1 27/11/2026",
+      "new_value": "NHÓM 13  /  TV3 G3  /  THÁNG 03–06 2025  /  ĐỐI CHIẾU SQL 30/11/2026 · BẢN RIÊNG",
+      "old_style": "text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#235eaa;fontStyle=1;",
+      "new_style": "text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#235eaa;fontStyle=1;"
+    },
+    {
+      "id": "subtitle",
+      "old_value": "Khóa, grain, vai trò tháng và các bảng thực thi theo DDL TV3 · Thiết kế đề xuất chờ TV4 duyệt",
+      "new_value": "Đối chiếu DDL ad9595c · 3 Fact / 3 Dimension / 4 Mart · Phạm vi danh mục và nghiệm thu BI theo task riêng",
+      "old_style": "text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=21;fontColor=#52647a;fontStyle=0;",
+      "new_style": "text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=21;fontColor=#52647a;fontStyle=0;"
+    },
+    {
+      "id": "source_file",
+      "old_value": "<font style=\"font-size:15px\" color=\"#235eaa\"><b>FILE / VERSION</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>raw_meta.source_file</b></font><br><font style=\"font-size:20px\" color=\"#52647a\">PK file_id bigint<br>family · report_month · version<br>filename UNIQUE · sha256 UNIQUE<br>schema_hash · size_bytes · row_count<br>is_active · status</font>",
+      "new_value": "<font style=\"font-size:15px\" color=\"#235eaa\"><b>FILE / VERSION</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>raw_meta.source_file</b></font><br><font style=\"font-size:20px\" color=\"#52647a\">PK file_id bigint<br>family · report_month · version<br>filename UNIQUE · sha256 UNIQUE<br>UQ (family, report_month)<br>schema_hash · size_bytes · row_count<br>is_active · status</font>",
+      "old_style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;",
+      "new_style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;"
+    },
+    {
+      "id": "agency",
+      "old_value": "<font style=\"font-size:15px\" color=\"#235eaa\"><b>DERIVED LOOKUP THEO KỲ</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>dw.dim_agency</b></font><br><font style=\"font-size:20px\" color=\"#52647a\">PK agency_key bigint<br>FK month_key → dim_month<br>UQ (month_key, agency_code)<br>agency_label · provenance<br>verification_status = PARTIAL</font>",
+      "new_value": "<font style=\"font-size:15px\" color=\"#235eaa\"><b>DERIVED LOOKUP THEO KỲ</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>dw.dim_agency</b></font><br><font style=\"font-size:20px\" color=\"#52647a\">PK agency_key bigint<br>FK month_key → dim_month<br>UQ (month_key, agency_code)<br>agency_label · provenance<br>verification_status: PARTIAL / REVIEWED_TV2</font>",
+      "old_style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;",
+      "new_style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;"
+    },
+    {
+      "id": "category",
+      "old_value": "<font style=\"font-size:15px\" color=\"#235eaa\"><b>CATEGORY ACCESSIONS / SEPARATIONS</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>dw.dim_action_category</b></font><br><font style=\"font-size:19px\" color=\"#52647a\">PK category_key bigint<br>FK month_key → dim_month<br>UQ (month_key, family, category_code)<br>category_label · provenance<br>verification_status = PARTIAL</font>",
+      "new_value": "<font style=\"font-size:15px\" color=\"#235eaa\"><b>CATEGORY ACCESSIONS / SEPARATIONS</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>dw.dim_action_category</b></font><br><font style=\"font-size:19px\" color=\"#52647a\">PK category_key bigint<br>FK month_key → dim_month<br>UQ (month_key, family, category_code)<br>category_label · provenance<br>verification_status: PARTIAL / REVIEWED_TV2</font>",
+      "old_style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;",
+      "new_style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;"
+    },
+    {
+      "id": "fact_a",
+      "old_value": "<font style=\"font-size:15px\" color=\"#235eaa\"><b>GRAIN 1 FACT ROW / 1 SOURCE ROW</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>dw.fact_accessions</b></font><br><font style=\"font-size:19px\" color=\"#52647a\">PK (file_id, source_row_ordinal)<br>FK cùng khóa → ods_accessions_record<br>FK report_month_key → dim_month<br>FK effective_month_key → dim_month<br>FK agency_key → dim_agency<br>FK category_key → dim_action_category<br>agency / category code + lookup_state<br>count_value bigint · dq_flags text[]</font>",
+      "new_value": "<font style=\"font-size:15px\" color=\"#235eaa\"><b>GRAIN 1 FACT ROW / 1 SOURCE ROW</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>dw.fact_accessions</b></font><br><font style=\"font-size:19px\" color=\"#52647a\">PK (file_id, source_row_ordinal)<br>FK cùng khóa → ods_accessions_record<br>FK report_month_key → dim_month<br>FK effective_month_key → dim_month<br>FK agency_key → dim_agency<br>FK category_key → dim_action_category<br>agency_code · category_code<br>agency_lookup_state · category_lookup_state<br>count_value bigint · dq_flags text[]</font>",
+      "old_style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;",
+      "new_style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;"
+    },
+    {
+      "id": "fact_s",
+      "old_value": "<font style=\"font-size:15px\" color=\"#235eaa\"><b>GRAIN 1 FACT ROW / 1 SOURCE ROW</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>dw.fact_separations</b></font><br><font style=\"font-size:19px\" color=\"#52647a\">PK (file_id, source_row_ordinal)<br>FK cùng khóa → ods_separations_record<br>FK report_month_key → dim_month<br>FK effective_month_key → dim_month<br>FK agency_key → dim_agency<br>FK category_key → dim_action_category<br>agency / category code + lookup_state<br>count_value bigint · dq_flags text[]</font>",
+      "new_value": "<font style=\"font-size:15px\" color=\"#235eaa\"><b>GRAIN 1 FACT ROW / 1 SOURCE ROW</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>dw.fact_separations</b></font><br><font style=\"font-size:19px\" color=\"#52647a\">PK (file_id, source_row_ordinal)<br>FK cùng khóa → ods_separations_record<br>FK report_month_key → dim_month<br>FK effective_month_key → dim_month<br>FK agency_key → dim_agency<br>FK category_key → dim_action_category<br>agency_code · category_code<br>agency_lookup_state · category_lookup_state<br>count_value bigint · dq_flags text[]</font>",
+      "old_style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;",
+      "new_style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;"
+    },
+    {
+      "id": "fklegend",
+      "old_value": "Nét liền 1 → n theo FK, lineage ODS → Fact là 1 → 0..1. Nét đứt là tổng hợp. Trường raw đầy đủ nằm trong SQL DDL. Viền xanh lá: bảng thêm ngày 27/11/2026 (PR #49, #60).",
+      "new_value": "Nét liền: PK/FK vật lý; ODS → Fact: 1 → 0..1. Nét đứt: lookup / tổng hợp, không phải FK. Không nối Fact–Fact. Cột raw đầy đủ theo SQL; nhãn dùng được không tự nâng K10 thành VERIFIED.",
+      "old_style": "text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=20;fontColor=#52647a;fontStyle=0;",
+      "new_style": "text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=20;fontColor=#52647a;fontStyle=0;"
+    },
+    {
+      "id": "label_review",
+      "old_value": "<font style=\"font-size:15px\" color=\"#2e7d32\"><b>MỚI 27/11 · TV2 LABEL REVIEW</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>ref.label_review</b></font><br><font style=\"font-size:20px\" color=\"#52647a\">PK (relation, report_month, code)<br>review_result · proposed_display_label<br>REVIEW + kết quả lành tính → dim_agency<br>verification_status = REVIEWED_TV2<br>HOLD_ORG_SCOPE giữ Unknown</font>",
+      "new_value": "<font style=\"font-size:15px\" color=\"#2e7d32\"><b>MỚI 27/11 · TV2 LABEL REVIEW</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>ref.label_review</b></font><br><font style=\"font-size:20px\" color=\"#52647a\">PK (relation, report_month, code)<br>review_result · proposed_display_label<br>REVIEW + kết quả lành tính → Agency / Category<br>verification_status = REVIEWED_TV2<br>HOLD_ORG_SCOPE giữ Unknown</font>",
+      "old_style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#2e7d32;strokeWidth=3;fontFamily=Arial;",
+      "new_style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#2e7d32;strokeWidth=3;fontFamily=Arial;"
+    },
+    {
+      "id": "lookup_cov",
+      "old_value": "<font style=\"font-size:15px\" color=\"#2e7d32\"><b>MỚI 27/11 · TV2 K10 AUDIT</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>audit.lookup_coverage_snapshot</b></font><br><font style=\"font-size:20px\" color=\"#52647a\">PK (family, report_month, source_sha256, lookup_field)<br>lookup_status · reference_coverage<br>eligible_rows · matched_rows<br>VIEW audit.fk_lookup_coverage<br>= snapshot ⨝ source_file đang hoạt động</font>",
+      "new_value": "<font style=\"font-size:15px\" color=\"#2e7d32\"><b>MỚI 27/11 · TV2 K10 AUDIT</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>audit.lookup_coverage_snapshot</b></font><br><font style=\"font-size:20px\" color=\"#52647a\">PK (family, report_month, source_sha256, lookup_field)<br>lookup_status · reference_coverage<br>eligible_rows · matched_rows<br>VIEW audit.fk_lookup_coverage<br>= snapshot ⨝ source_file LOADED/active<br>filename + family + month + SHA-256 khớp</font>",
+      "old_style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#2e7d32;strokeWidth=3;fontFamily=Arial;",
+      "new_style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#2e7d32;strokeWidth=3;fontFamily=Arial;"
+    },
+    {
+      "id": "category_mart",
+      "old_value": "<font style=\"font-size:15px\" color=\"#2e7d32\"><b>MỚI 27/11 · GRAIN REPORT MONTH + AGENCY + FAMILY + CATEGORY</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>mart.personnel_flows_category_monthly</b></font><br><font style=\"font-size:20px\" color=\"#52647a\">PK (month_key, agency_key, family, category_key)<br>FK → dim_month, dim_agency, dim_action_category<br>events · source_rows bigint<br>aggregate từng event Fact rồi UNION ALL<br>key 0 nằm trong tổng (D2)</font>",
+      "new_value": "<font style=\"font-size:15px\" color=\"#2e7d32\"><b>MỚI 27/11 · GRAIN REPORT MONTH + AGENCY + FAMILY + CATEGORY</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>mart.personnel_flows_category_monthly</b></font><br><font style=\"font-size:20px\" color=\"#52647a\">PK (month_key, agency_key, family, category_key)<br>FK → dim_month, dim_agency, dim_action_category<br>agency_code · agency_label<br>category_code · category_label<br>events · source_rows bigint<br>aggregate từng event Fact rồi UNION ALL<br>key 0 nằm trong tổng (D2)</font>",
+      "old_style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#2e7d32;strokeWidth=3;fontFamily=Arial;",
+      "new_style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#2e7d32;strokeWidth=3;fontFamily=Arial;"
+    },
+    {
+      "id": "dq_mart",
+      "old_value": "<font style=\"font-size:15px\" color=\"#2e7d32\"><b>MỚI 27/11 · GRAIN MONTH + FAMILY + FIELD</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>mart.dq_coverage_monthly</b></font><br><font style=\"font-size:20px\" color=\"#52647a\">PK (month_key, family, lookup_field)<br>FK month_key → dim_month<br>official_matched_rows · official_coverage_pct<br>(chỉ khi VERIFIED/COMPLETE)<br>dw_total/matched/unknown/null/empty/redacted (K10)</font>",
+      "new_value": "<font style=\"font-size:15px\" color=\"#2e7d32\"><b>MỚI 27/11 · GRAIN MONTH + FAMILY + FIELD</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>mart.dq_coverage_monthly</b></font><br><font style=\"font-size:20px\" color=\"#52647a\">PK (month_key, family, lookup_field)<br>FK month_key → dim_month<br>lookup_status · reference_coverage<br>eligible_rows · official_matched_rows<br>official_coverage_pct: 0–100, VERIFIED/COMPLETE<br>dw_total_rows · dw_matched_rows<br>dw_unknown_rows · dw_null_rows<br>dw_empty_rows · dw_redacted_rows</font>",
+      "old_style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#2e7d32;strokeWidth=3;fontFamily=Arial;",
+      "new_style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#2e7d32;strokeWidth=3;fontFamily=Arial;"
+    },
+    {
+      "id": "rev_agency",
+      "old_value": null,
+      "new_value": null,
+      "old_style": "edgeStyle=orthogonalEdgeStyle;strokeColor=#2e7d32;strokeWidth=2;endArrow=block;dashed=1;",
+      "new_style": "edgeStyle=none;strokeColor=#2e7d32;strokeWidth=2;endArrow=block;dashed=1;exitX=0;exitY=0.35;entryX=0.5;entryY=0;"
+    },
+    {
+      "id": "acc_cat",
+      "old_value": null,
+      "new_value": null,
+      "old_style": "edgeStyle=orthogonalEdgeStyle;strokeColor=#2e7d32;strokeWidth=2;endArrow=block;dashed=1;",
+      "new_style": "edgeStyle=none;strokeColor=#2e7d32;strokeWidth=2;endArrow=block;dashed=1;exitX=0.45;exitY=1;entryX=0.3;entryY=0;"
+    },
+    {
+      "id": "sep_cat",
+      "old_value": null,
+      "new_value": null,
+      "old_style": "edgeStyle=orthogonalEdgeStyle;strokeColor=#2e7d32;strokeWidth=2;endArrow=block;dashed=1;",
+      "new_style": "edgeStyle=none;strokeColor=#2e7d32;strokeWidth=2;endArrow=block;dashed=1;exitX=1;exitY=0.95;entryX=0.75;entryY=0;"
+    },
+    {
+      "id": "cov_dq",
+      "old_value": null,
+      "new_value": null,
+      "old_style": "edgeStyle=orthogonalEdgeStyle;strokeColor=#2e7d32;strokeWidth=2;endArrow=block;dashed=1;",
+      "new_style": "edgeStyle=none;strokeColor=#2e7d32;strokeWidth=2;endArrow=block;dashed=1;exitX=0.5;exitY=1;entryX=0.5;entryY=1;"
+    },
+    {
+      "id": "facts_dq",
+      "old_value": null,
+      "new_value": "dw_*: 3 Fact",
+      "old_style": "edgeStyle=orthogonalEdgeStyle;strokeColor=#2e7d32;strokeWidth=2;endArrow=block;dashed=1;",
+      "new_style": "edgeStyle=none;strokeColor=#2e7d32;strokeWidth=2;endArrow=block;dashed=1;exitX=1;exitY=0.7;entryX=1;entryY=0.7272727272727273;fontSize=16;fontFamily=Arial;labelBackgroundColor=#f7f9fc;"
+    }
+  ]
+}

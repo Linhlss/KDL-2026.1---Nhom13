@@ -1,0 +1,77 @@
+{
+  "result": "PASS",
+  "task": "L2-10",
+  "source_commit": "ad9595c965cfd723ee2868e5156a68bc1ab8c2a4",
+  "notebook_source_sha256": "2c4d2e1ebb00d0c588bc813469775b27a602e93e5160c56af084f667d5747015",
+  "executed_code_cells": 2,
+  "outputs": 9,
+  "source_code_unchanged": true,
+  "baseline_files": 12,
+  "baseline_rows": 9181290,
+  "reports_compared": [
+    {
+      "report": "05_data_quality.csv",
+      "rows": 12,
+      "result": "PASS"
+    },
+    {
+      "report": "05_code_distribution.csv",
+      "rows": 562,
+      "result": "PASS"
+    },
+    {
+      "report": "05_monthly_records.csv",
+      "rows": 12,
+      "result": "PASS"
+    },
+    {
+      "report": "05_pay_histogram.csv",
+      "rows": 13,
+      "result": "PASS"
+    },
+    {
+      "report": "05_crosstab_agency_occupation.csv",
+      "rows": 121,
+      "result": "PASS"
+    },
+    {
+      "report": "05_crosstab_occupation_grade.csv",
+      "rows": 121,
+      "result": "PASS"
+    }
+  ],
+  "cross_tables": [
+    {
+      "table": "agency_occupation",
+      "n": 2271969,
+      "cells": 121,
+      "chi_square": "1395108.202647655487383938245",
+      "cramers_v": "0.2478008235730747316590068932",
+      "result": "PASS"
+    },
+    {
+      "table": "occupation_grade",
+      "n": 2267274,
+      "cells": 121,
+      "chi_square": "1641894.904068158439428345355",
+      "cramers_v": "0.2691043224339753547221125514",
+      "result": "PASS"
+    }
+  ],
+  "manual_cell": {
+    "agency": "VA",
+    "occupation": "0301",
+    "observed": 9765,
+    "row_total": 471620,
+    "column_total": 109661,
+    "n": 2271969,
+    "expected": "22763.65602699684722810918635",
+    "chi_component": "7422.580024394816112900214259"
+  },
+  "figures": [
+    "agency_pareto.svg",
+    "pay_histogram.svg",
+    "monthly_records.svg"
+  ],
+  "limits": "Reviewer replay evidence only; not a claim TV5 personally ran the notebook or L2-11 slide was delivered."
+}

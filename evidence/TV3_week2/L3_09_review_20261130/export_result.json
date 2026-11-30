@@ -1,0 +1,20 @@
+{
+  "renderer": "Local mxGraph XML codec and browser renderer; source geometry/styles decoded, not redrawn",
+  "rendererVersion": "4.2.2",
+  "librarySource": "https://jgraph.github.io/mxgraph/javascript/mxClient.min.js",
+  "librarySha256": "776997760826fa8352f3935ebe5a7be90337bc33972861530f160f47948ea43f",
+  "documentation": "https://jgraph.github.io/mxgraph/docs/manual.html",
+  "sourceSha256": "baa716f92c191d25c0b9ca32495392d02c30bea3e1bfc6102f1d89b10b2cbfb0",
+  "width": 5200,
+  "height": 5440,
+  "scale": 2,
+  "bytes": 1318451,
+  "vertices": 22,
+  "edges": 21,
+  "externalRequestsBlocked": true,
+  "requests": [
+    "http://127.0.0.1:55170/",
+    "http://127.0.0.1:55170/mxClient.min.js"
+  ],
+  "blocked": []
+}

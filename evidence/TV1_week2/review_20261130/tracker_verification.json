@@ -1,0 +1,638 @@
+{
+  "source_sha256": "759f9ca86a44cce3bae91bd735a529390ba3413dcf1fce0b7614a0627802eb3f",
+  "output_sha256": "f32b44c22495f895355a129e8e877db7ec63fd24e3568d0852500884d003679c",
+  "review_date": "2026-11-30",
+  "changed_cells": [
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O36",
+      "before": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/diagrams/04_relational_source_erd.drawio"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/ad9595c965cfd723ee2868e5156a68bc1ab8c2a4/diagrams/04_relational_source_erd.drawio"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O37",
+      "before": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/04_source_to_target_mapping.csv"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/ad9595c965cfd723ee2868e5156a68bc1ab8c2a4/docs/04_source_to_target_mapping.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U36",
+      "before": [
+        "value",
+        46355.0
+      ],
+      "after": [
+        "value",
+        46356.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R34",
+      "before": null,
+      "after": [
+        "value",
+        "Codex (TV1 ủy quyền)"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V37",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 23/11. Kế hoạch đánh số mapping là L2-08. Issue #18.\nĐồng bộ 29/11/2026: Đã nộp mapping từng trường và đối chiếu tên/kiểu/NULL với DDL G2; phân biệt report/effective/snapshot month. Chờ TV3/TV4 xác nhận theo schema cuối."
+      ],
+      "after": [
+        "value",
+        "Chưa PASS: 228 dòng/50 cột DW và 127 SQL hợp lệ, nhưng 32 dòng dựng Dim vẫn ghi READY-only. ETL đã nhận benign REVIEW từ ref.label_review và gắn REVIEWED_TV2 (28 Agency). TV2 cần đồng bộ quy tắc/nhãn/kiểm ngoại lệ với bản bàn giao hiện tại."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P34",
+      "before": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/evidence/TV2_week2/relationship_exceptions.csv"
+      ],
+      "after": [
+        "value",
+        "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/outputs/TV1_week2_review_20261130/Bien_ban_review_4_task_tuan2_20261130.html#L2-06"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U13",
+      "before": [
+        "value",
+        46355.0
+      ],
+      "after": [
+        "value",
+        46356.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O13",
+      "before": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/02_kpi_dictionary.csv"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/ad9595c965cfd723ee2868e5156a68bc1ab8c2a4/docs/02_kpi_dictionary.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V13",
+      "before": [
+        "value",
+        "Đồng bộ 29/11/2026: Đã có định nghĩa K01–K10 dùng triển khai. Chờ nhóm chốt/review; định nghĩa tồn tại không có nghĩa K05/K09 đã chạy được trong BI."
+      ],
+      "after": [
+        "value",
+        "Review 30/11: K01–K09 đúng hướng; chưa PASS bản chốt. K10 còn giao TV2 xác định eligible/phạm vi, chưa hợp nhất VERIFIED/COMPLETE và tách dw_* vào dictionary hiện hành. Cần TV1/TV4 chốt bản cuối; không yêu cầu K05/K09 đã chạy."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "Q36",
+      "before": [
+        "value",
+        "CHUA_REVIEW"
+      ],
+      "after": [
+        "value",
+        "PASS"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P37",
+      "before": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/04_g2_ddl_comparison.csv"
+      ],
+      "after": [
+        "value",
+        "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/outputs/TV1_week2_review_20261130/Bien_ban_review_4_task_tuan2_20261130.html#L2-09"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M34",
+      "before": [
+        "value",
+        "REVIEW"
+      ],
+      "after": [
+        "value",
+        "DONE"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R36",
+      "before": null,
+      "after": [
+        "value",
+        "Codex (TV1 ủy quyền)"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P13",
+      "before": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/02_kpi_draft_notes.md"
+      ],
+      "after": [
+        "value",
+        "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/outputs/TV1_week2_review_20261130/Bien_ban_review_4_task_tuan2_20261130.html#L1-08"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O34",
+      "before": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/04_relationship_audit.csv"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/ad9595c965cfd723ee2868e5156a68bc1ab8c2a4/docs/04_relationship_audit.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R13",
+      "before": null,
+      "after": [
+        "value",
+        "Codex (TV1 ủy quyền)"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M36",
+      "before": [
+        "value",
+        "REVIEW"
+      ],
+      "after": [
+        "value",
+        "DONE"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V34",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 21/11. Quét đủ 4 kỳ, COUNT(DISTINCT) chính xác, không chỉ top 10. Issue #16.\nĐồng bộ 29/11/2026: Đã audit 140 phạm vi/bốn kỳ; ghi rõ ngoại lệ mã HU**, 423 subelement rỗng và miền mã PARTIAL. Chờ review độc lập; không suy ra mọi FK hợp lệ."
+      ],
+      "after": [
+        "value",
+        "PASS audit 30/11 qua Codex theo ủy quyền TV1: 12 file/9.181.290 dòng; 140 phạm vi, 3.780 ô tái lập và 104 phạm vi kiểm độc lập khớp. Giữ 122 PARTIAL/16 UNSUPPORTED/2 VERIFIED; không xác nhận mọi FK, không hoàn tất L5-05."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P36",
+      "before": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/04_g2_ddl_review.md"
+      ],
+      "after": [
+        "value",
+        "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/outputs/TV1_week2_review_20261130/Bien_ban_review_4_task_tuan2_20261130.html#L2-08"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "Q34",
+      "before": [
+        "value",
+        "CHUA_REVIEW"
+      ],
+      "after": [
+        "value",
+        "PASS"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U37",
+      "before": [
+        "value",
+        46355.0
+      ],
+      "after": [
+        "value",
+        46356.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U34",
+      "before": [
+        "value",
+        46355.0
+      ],
+      "after": [
+        "value",
+        46356.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R37",
+      "before": null,
+      "after": [
+        "value",
+        "Codex (TV1 ủy quyền)"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "Q13",
+      "before": [
+        "value",
+        "CHUA_REVIEW"
+      ],
+      "after": [
+        "value",
+        "FAIL"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V36",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 23/11 (ERD v1). Kế hoạch gộp với mapping thành L2-08. Issue #18.\nĐồng bộ 29/11/2026: Đã nộp ERD v1 và đối chiếu DDL G2; quan hệ chưa kiểm được chú thích. Chờ chốt mô hình chung và review TV3/TV5."
+      ],
+      "after": [
+        "value",
+        "PASS ERD nguồn v1 30/11 qua Codex/TV1: tên ODS, PK/FK kỹ thuật và 1:N khớp DDL; lookup ứng viên dùng nét đứt PARTIAL, không có employee_id/Fact–Fact. Chỉ PASS ERD nguồn; #18 còn mapping/handoff nên chưa đủ điều kiện đóng."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "Q37",
+      "before": [
+        "value",
+        "CHUA_REVIEW"
+      ],
+      "after": [
+        "value",
+        "FAIL"
+      ]
+    }
+  ],
+  "all_other_cell_values_and_formulas_preserved": true,
+  "sheet_order_preserved": true,
+  "native_feature_checks": [
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "feature": "mergeCells",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "feature": "dataValidations",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "feature": "conditionalFormatting",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "feature": "autoFilter",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "feature": "tableParts",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "feature": "cols",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "feature": "pane",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "feature": "mergeCells",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "feature": "dataValidations",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "feature": "conditionalFormatting",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "feature": "autoFilter",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "feature": "tableParts",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "feature": "cols",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "feature": "pane",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "feature": "mergeCells",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "feature": "dataValidations",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "feature": "conditionalFormatting",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "feature": "autoFilter",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "feature": "tableParts",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "feature": "cols",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "feature": "pane",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet4.xml",
+      "feature": "mergeCells",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet4.xml",
+      "feature": "dataValidations",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet4.xml",
+      "feature": "conditionalFormatting",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet4.xml",
+      "feature": "autoFilter",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet4.xml",
+      "feature": "tableParts",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet4.xml",
+      "feature": "cols",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet4.xml",
+      "feature": "pane",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet5.xml",
+      "feature": "mergeCells",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet5.xml",
+      "feature": "dataValidations",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet5.xml",
+      "feature": "conditionalFormatting",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet5.xml",
+      "feature": "autoFilter",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet5.xml",
+      "feature": "tableParts",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet5.xml",
+      "feature": "cols",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet5.xml",
+      "feature": "pane",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet6.xml",
+      "feature": "mergeCells",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet6.xml",
+      "feature": "dataValidations",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet6.xml",
+      "feature": "conditionalFormatting",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet6.xml",
+      "feature": "autoFilter",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet6.xml",
+      "feature": "tableParts",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet6.xml",
+      "feature": "cols",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet6.xml",
+      "feature": "pane",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet7.xml",
+      "feature": "mergeCells",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet7.xml",
+      "feature": "dataValidations",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet7.xml",
+      "feature": "conditionalFormatting",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet7.xml",
+      "feature": "autoFilter",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet7.xml",
+      "feature": "tableParts",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet7.xml",
+      "feature": "cols",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet7.xml",
+      "feature": "pane",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet8.xml",
+      "feature": "mergeCells",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet8.xml",
+      "feature": "dataValidations",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet8.xml",
+      "feature": "conditionalFormatting",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet8.xml",
+      "feature": "autoFilter",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet8.xml",
+      "feature": "tableParts",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet8.xml",
+      "feature": "cols",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet8.xml",
+      "feature": "pane",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet9.xml",
+      "feature": "mergeCells",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet9.xml",
+      "feature": "dataValidations",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet9.xml",
+      "feature": "conditionalFormatting",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet9.xml",
+      "feature": "autoFilter",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet9.xml",
+      "feature": "tableParts",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet9.xml",
+      "feature": "cols",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet9.xml",
+      "feature": "pane",
+      "equal": true
+    }
+  ],
+  "accepted_task_caches": {
+    "L1-08": 0,
+    "L2-06": 1,
+    "L2-08": 1,
+    "L2-09": 0
+  },
+  "repository_unchanged": true,
+  "reference_checkout_unchanged": true,
+  "github_modified": false,
+  "google_sheets_modified": false,
+  "final_path": "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/outputs/TV1_week2_review_20261130/Progress_Tracker_DW_BI_Nhom13_5_5_tuan_REVIEW_TV1_20261130.xlsx",
+  "unrelated_zip_parts_byte_identical": true
+}
