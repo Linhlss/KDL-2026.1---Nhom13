@@ -2,6 +2,8 @@
 
 `run_qa.py` gom ba bộ regression G2 đã có, lưu log và tổng hợp kết quả theo từng lượt. Khung ban đầu do TV5 cung cấp; bản này được Codex hoàn thiện và kiểm theo yêu cầu TV1.
 
+**TV5 chạy trên Windows: [bắt đầu từ hướng dẫn lấy code mới, chạy kiểm và gửi bằng chứng](TV5_WINDOWS_QA.md).** Hướng dẫn dùng bản clone QA riêng và có mẫu kết quả gửi TV1.
+
 ## Phạm vi
 
 | Nhóm | Script | Nội dung |

@@ -1,6 +1,8 @@
 # TV5 replay G2 trên Windows · chờ QA độc lập
 
-Chạy từ thư mục gốc repo trên nhánh `tv3/g2-pipeline`. TV5 dùng PostgreSQL 18, Python 3.12 và **database QA mới riêng**, không dùng database bàn giao tổng hợp của TV4 hoặc database làm việc của TV3. [Gói TV4](README.md) dùng dump gồm năm bảng; replay dưới đây cần ba Parquet thật để tạo toàn bộ Staging/ODS/DW/Mart/audit.
+Chạy từ thư mục gốc repo của bản `main` hiện hành và ghi lại commit thực tế; không chuyển về nhánh `tv3/g2-pipeline` cũ. TV5 dùng PostgreSQL 18, Python 3.12 và **database QA mới riêng**, không dùng database bàn giao tổng hợp của TV4 hoặc database làm việc của TV3. [Gói TV4](README.md) dùng dump gồm năm bảng; replay dưới đây cần ba Parquet thật để tạo toàn bộ Staging/ODS/DW/Mart/audit.
+
+Nếu chưa xác nhận bộ chạy trên Windows, làm trước theo [hướng dẫn QA Windows của TV5](../../tests/TV5_WINDOWS_QA.md). Ba nhóm regression bằng fixture và lượt replay Parquet thật dưới đây có phạm vi nghiệm thu riêng.
 
 Các kết quả TV3 đã lưu là đầu vào review. TV5 ghi môi trường, actual và kết luận riêng; bằng chứng Windows, SQL–DAX và kết luận QA vẫn chờ TV4/TV5 thực hiện.
 
