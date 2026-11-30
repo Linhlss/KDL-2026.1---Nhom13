@@ -1,0 +1,38 @@
+{
+  "recorded_date": "2026-11-30",
+  "requested_by": "TV1",
+  "reviewer": "Codex theo yêu cầu TV1",
+  "authorization": "Review 3 task tuần 1 TV4; đạt thì đóng issue/cập nhật tracker; public hoãn đến khi hoàn thiện dự án.",
+  "accepted_tasks": {
+    "L4-01": {
+      "row": 65,
+      "result": "DONE/PASS_FEASIBILITY"
+    },
+    "L4-02": {
+      "row": 66,
+      "result": "DONE/PASS_DESIGN"
+    },
+    "L4-03": {
+      "row": 67,
+      "result": "DONE/PASS_DRAFT_BUS_MATRIX"
+    }
+  },
+  "issues_to_close": [
+    12,
+    31,
+    32
+  ],
+  "remaining_task": {
+    "id": "L4-04",
+    "issue": 63,
+    "status": "DOING"
+  },
+  "publication": {
+    "task": "L5-03",
+    "issue": 36,
+    "status": "DEFERRED_BY_USER_UNTIL_PROJECT_COMPLETE",
+    "accepted": false
+  },
+  "report": "reports/TV4_week1_review_20261130.md",
+  "limits": "No new Power BI runtime/public test; no full G3/SQL-DAX/catalog acceptance; no signatures fabricated for other members."
+}

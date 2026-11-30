@@ -1,87 +1,74 @@
-# Bus matrix v0 (L4-03)
+# Bus matrix — thiết kế tuần 1 đã review (L4-03)
 
-**Task:** L4-03 — Owner: TV4 — Review: TV3, TV1
-**Trạng thái:** REVIEW (bản nháp v0; chưa nghiệm thu)
-**Nguồn thiết kế:** `sql/03_dw_ddl.sql` và `docs/TV3_g2_model_decisions.md` (nhánh `tv3/g2-pipeline`, PR #43); audit TV2 (PR #42).
-**Phạm vi dữ liệu hiện có:** tháng 04/2025. Chưa có đủ 4 tháng trong DW G2.
+**Owner sản phẩm gốc:** TV4. **Trạng thái:** DONE/PASS bản nhóm Dimension và ma trận nháp tuần 1, TV1 chốt qua Codex ngày 30/11/2026. Kế thừa thiết kế TV4 trong main và phản hồi ở #32; đã chỉnh K09, phạm vi Mart và các mô tả cũ. Không tạo xác nhận cá nhân mới của TV2/TV3/TV5.
 
-## 1. Grain của từng Fact
+**Nguồn đối chiếu:** [DDL DW](../sql/03_dw_ddl.sql), [DDL Mart](../sql/04_create_marts.sql), [quy tắc lookup đã tích hợp](04_g2_ddl_review.md), [audit TV2](04_relationship_audit.csv) và [bằng chứng restore dump](../evidence/PR_review_606162/artifact_results.json). Phạm vi G3 hiện tại: bốn kỳ 03–06/2025, 3 Fact, 3 Dimension và 4 Mart.
 
-| Fact | Grain (một dòng Fact là gì) | Measure | Loại cộng dồn |
+## 1. Một dòng Fact là gì?
+
+| Fact | Grain và khóa truy vết | Measure | Vai trò tháng mặc định |
 |---|---|---|---|
-| `dw.fact_employment_snapshot` | 1 dòng nguồn trong file Employment. Khóa `(file_id, source_row_ordinal)` | `count_value` | **Bán cộng dồn.** Cộng theo agency trong một snapshot; không cộng qua các tháng |
-| `dw.fact_accessions` | 1 dòng nguồn trong file Accessions | `count_value` | Cộng dồn được |
-| `dw.fact_separations` | 1 dòng nguồn trong file Separations | `count_value` | Cộng dồn được |
+| `dw.fact_employment_snapshot` | Một dòng nguồn Employment; PK `(file_id, source_row_ordinal)` trỏ đúng dòng ODS | `count_value`; cộng theo cơ quan trong một kỳ, không cộng qua các snapshot thành số người | `snapshot_month_key` |
+| `dw.fact_accessions` | Một dòng nguồn Accessions; cùng dạng PK và FK về ODS | `count_value`, đơn vị lượt | `report_month_key` |
+| `dw.fact_separations` | Một dòng nguồn Separations; cùng dạng PK và FK về ODS | `count_value`, đơn vị lượt | `report_month_key` |
 
-Ghi chú:
-- Mỗi dòng Fact trỏ về đúng một dòng ODS qua `(file_id, source_row_ordinal)`, nên truy vết được từng dòng.
-- Nguồn **không có mã nhân viên**: không đếm người duy nhất, không nối Fact với Fact.
-- K02 (thay đổi headcount, từ hai snapshot) khác K08 (Accessions − Separations, đơn vị "lượt"). Không gộp hai khái niệm.
+Không có employee_id và không nối lịch sử cá nhân. Không nối Fact–Fact. Các measure được tổng hợp riêng rồi so qua đúng tháng và mã cơ quan.
 
-## 2. Bus matrix
+## 2. Ma trận Fact × Dimension tại DW
 
-| Dimension / vai trò | `fact_employment_snapshot` | `fact_accessions` | `fact_separations` |
+| Dimension / vai trò | Employment | Accessions | Separations |
 |---|---|---|---|
-| `dim_month` — **snapshot** | ✔ `snapshot_month_key` (mặc định, dùng cho K01) | – | – |
-| `dim_month` — **report** | ✔ `report_month_key` (truy vết kỳ file) | ✔ `report_month_key` (**mặc định**, K06/K07) | ✔ `report_month_key` (**mặc định**) |
-| `dim_month` — **effective** | – | ✔ `effective_month_key` (quan hệ không hoạt động; dùng `USERELATIONSHIP`) | ✔ `effective_month_key` (quan hệ không hoạt động) |
-| `dim_agency` | ✔ `agency_key` | ✔ `agency_key` | ✔ `agency_key` |
-| `dim_action_category` (family = accessions) | – | ✔ `category_key` | – |
-| `dim_action_category` (family = separations) | – | – | ✔ `category_key` |
+| `dim_month`, snapshot | `snapshot_month_key` mặc định | Không | Không |
+| `dim_month`, report | `report_month_key`, truy vết file | `report_month_key` mặc định | `report_month_key` mặc định |
+| `dim_month`, effective | Không | `effective_month_key` | `effective_month_key` |
+| `dim_agency` | `agency_key` | `agency_key` | `agency_key` |
+| `dim_action_category` | Không | `category_key`, family accessions | `category_key`, family separations |
 
-Quy tắc dùng chung:
-1. Các Fact chỉ so sánh với nhau qua Dimension chung (tháng, agency). Không có quan hệ Fact–Fact.
-2. `dim_month` và `dim_agency` là Dimension chung (conformed) giữa cả ba Fact.
-3. Báo cáo mặc định theo `report_month`. Xem theo `effective_month` chỉ khi người dùng chọn, kèm ghi chú: có dòng sự kiện với tháng hiệu lực khác tháng của file (tháng 04: 43 Accessions và 61 Separations; toàn bộ 4 tháng: 593 dòng theo audit TV2).
-4. Trong Power BI, một quan hệ `dim_month` → Fact đặt hoạt động (snapshot cho Employment, report cho hai Fact sự kiện); các vai trò còn lại là quan hệ không hoạt động hoặc bản sao `dim_month` theo vai trò.
-5. Dimension `dim_action_category` nối Fact sự kiện, luôn lọc theo `family` tương ứng để không lẫn Accessions với Separations.
+Đây là FK vật lý ở DW. “Quan hệ active/inactive” là cấu hình Power BI, không phải trạng thái FK PostgreSQL. Bản Power BI hiện dùng Mart nên không có slicer tháng hiệu lực; chỉ dùng USERELATIONSHIP hoặc bảng tháng theo vai trò khi thực sự nạp các Fact/bảng phục vụ tương ứng và được kiểm riêng.
 
-## 3. Ánh xạ KPI và Fact
+## 3. Nhóm Dimension, khóa và giới hạn
 
-| KPI | Fact | Dimension dùng |
+| Nhóm | Khóa tự nhiên / khóa kỹ thuật | Quy tắc được nhận cho bản nháp |
 |---|---|---|
-| K01 Headcount | employment | month (snapshot), agency |
-| K02, K03 Thay đổi, MoM % | employment | month (snapshot, tháng liền trước) |
-| K04, K05 Tỷ trọng agency, nhóm | employment | month, agency |
-| K06 Accessions | accessions | month (report), agency, category |
-| K07 Separations | separations | month (report), agency, category |
-| K08 Chênh lệch sự kiện | accessions + separations | month (report), agency (qua Dimension chung) |
-| K09 Xếp hạng đóng góp | employment (hoặc hai Fact sự kiện) | agency |
-| K10 Độ phủ chất lượng dữ liệu | cả ba | `agency_lookup_state`, `category_lookup_state`, `dq_flags` |
+| Thời gian `dim_month` | `yyyymm` / `month_key` | Ba vai trò tách riêng. Calendar year → calendar month có căn cứ; giữ key 0 và các tháng hiệu lực ngoài bốn kỳ. Slicer báo cáo chỉ cho 202503–202506 |
+| Tổ chức `dim_agency` | UNIQUE `(month_key, agency_code)` / `agency_key` | Key thay theo tháng; so/lọc qua nhiều kỳ bằng **agency_code**. Nhãn có thể thay, không dùng nhãn hoặc key riêng tháng để nối hai snapshot. Chưa vẽ hierarchy agency–subelement–department |
+| Hành động `dim_action_category` | UNIQUE `(month_key, family, category_code)` / `category_key` | Tách family; key 0 Unknown. Nhóm theo family và category_code/nhãn đã đối chiếu, không dùng key riêng tháng để so nhiều kỳ |
+| Nghề, địa điểm, pay plan + grade | Chưa có Dimension trong DW/Mart hiện tại | Giữ trạng thái chưa triển khai, chờ audit và chốt L4-04. Grade đơn lẻ không là FK; không biến REDACTED thành 0 |
 
-## 4. Ranh giới của bản v0
+Nguồn danh mục và độ chắc chắn vẫn ghi riêng: có nhãn dẫn xuất PARTIAL và một số nhãn REVIEWED_TV2 đã duyệt khác cách viết; chưa có căn cứ gọi mọi mã là VERIFIED. Chấp thuận phương án ERD của thầy không xác minh thay các khóa này.
 
-- Chưa có chiều nghề, địa điểm, grade, pay plan trong DW G2. TV3 sẽ thêm khi audit đủ căn cứ. Xem `08_dimension_catalog.csv` (dòng `NOT_IN_G2`).
-- `grade` không dùng một mình (UNSUPPORTED); khi có sẽ dùng cặp `pay_plan` + `grade`.
-- `duty_station` khoảng 46% REDACTED nên không đưa vào slicer chính.
-- Trạng thái của agency và category là `PARTIAL` do lookup tham chiếu chưa READY.
+[Nhóm Dimension chỉnh sửa được](../diagrams/08_dimension_groups.drawio) trình bày các nhóm trên. Catalog v0 và mô hình logic là đầu vào cho **L4-04/L4-05 còn tiếp tục**, không được chốt hoàn tất từ review L4-03.
 
-## 5. Kết quả duyệt thiết kế TV4 (gửi TV3)
+## 4. Ma trận Dimension × Mart trong Power BI
 
-| Hạng mục TV3 đề xuất | Kết luận TV4 | Điều kiện / ghi chú |
+| Mart | Grain | Month | Agency | Category |
+|---|---|---|---|---|
+| `workforce_monthly` | Tháng snapshot × agency | `month_key` | `agency_key` | Không |
+| `personnel_flows_monthly` | Tháng báo cáo × agency | `month_key` | `agency_key` | Không |
+| `personnel_flows_category_monthly` | Tháng báo cáo × agency × family × category | `month_key` | `agency_key` | `category_key` |
+| `dq_coverage_monthly` | Tháng × family × lookup_field | `month_key` | Không | Không |
+
+Tám quan hệ 1:* Single từ Dimension đến Mart: bốn Month, ba Agency, một Category. Không nối các Mart với nhau. K10 không có khóa agency/category nên không nhận hai bộ lọc đó. Không giả định filter category sẽ tác động flows Mart không có category_key.
+
+Dump `3b467c00…` đã được kiểm restore: Dim 9/521/53; Mart 510/361/1.697/104 dòng. Đây là số đo của dump cụ thể, không phải hằng số của thiết kế. Baseline hiện có Agency/Category Unknown = 0 dòng; key 0 vẫn giữ trong Dimension, và fixture chứng minh Unknown không bị loại khỏi tổng category.
+
+## 5. KPI nối vào mô hình nào?
+
+| KPI | Nguồn nghiệp vụ / bảng phục vụ | Điều kiện |
 |---|---|---|
-| Grain: 1 dòng nguồn = 1 dòng Fact | Đồng ý | Giữ khóa truy vết; không nối Fact–Fact |
-| Key 0 = Unknown (agency, category, month) | Đồng ý có điều kiện | Dashboard phải hiện nhóm Unknown và ghi số dòng; tháng 04 có 206.687 / 1.591 / 1.936 dòng Employment / Accessions / Separations ở agency Unknown |
-| 3 vai trò thời gian (snapshot, report, effective) | Đồng ý | Mặc định report; effective qua `USERELATIONSHIP` |
-| Một `dim_action_category` có cột `family` | Đồng ý | Spec D2 sửa theo bảng này; luôn lọc theo `family` |
-| `dim_agency` theo từng tháng (UNIQUE `month_key`, `agency_code`) | **Cần xem lại** | Cùng một agency có `agency_key` khác nhau mỗi tháng. So sánh nhiều tháng (K02, K03) phải dùng `agency_code`. Đề nghị TV3 cân nhắc thêm Dimension agency ổn định qua các tháng |
-| Mart: `workforce_monthly`, `personnel_flows_monthly` | Đồng ý để dựng MVP | Đối soát K01/K06/K07 tháng 04 trên Windows trước khi chốt |
-| Dữ liệu mới có tháng 04/2025 | **Cần bổ sung** | D1 và D3 cần đủ các tháng; hỏi TV3 lịch nạp 03, 05, 06 |
+| K01, K02, K03 | Employment / workforce Mart | Một snapshot; K02/K03 so tháng lịch liền trước, thiếu kỳ thì BLANK |
+| K04 | Employment / workforce Mart, agency | Mẫu số bỏ đúng filter agency, giữ các filter nền khác |
+| K05 | Employment theo chiều nhóm | Chưa bật vì Mart chưa có nghề/địa điểm/pay plan + grade |
+| K06, K07, K08 | Hai event Fact tổng hợp riêng / flows hoặc category Mart | Đơn vị lượt, mặc định tháng báo cáo; K08 không bằng K02 và không giải thích nguyên nhân K02 |
+| K09 | **Chỉ hai snapshot Employment** / workforce Mart | Tạm ẩn; chờ quy tắc nhóm vắng kỳ/Unknown và đối soát tổng đóng góp. Không lấy từ Accessions/Separations |
+| K10 | Audit theo file/trường / dq_coverage Mart | Tỷ lệ chính thức chỉ VERIFIED/COMPLETE, eligible 0 hoặc chưa xác minh thì BLANK. dw_* là kết quả lookup DW riêng |
 
-Chưa có mục nào được ghi PASS; việc chốt G2 phụ thuộc kết quả restore, kết nối Power BI và đối soát SQL–DAX của TV4/TV5.
+Ví dụ tháng 04: K01 2.271.969; K02 −17.223 người; K06/K07 7.153/24.088; K08 −16.935 lượt. Khác nhau đúng nghĩa nghiệp vụ. Với AF, so cùng agency_code: 171.750 → 170.447, chênh −1.303.
 
-## 6. Sản phẩm liên quan (L4-03/L4-04)
+## 6. Phạm vi chốt và bàn giao tiếp
 
-| Sản phẩm | Nội dung |
-|---|---|
-| `docs/08_dimension_catalog.csv` | Danh mục theo cặp Fact–Dimension: `Fact, grain, Dim, natural_key, hierarchy, role_month, verified_status, unknown_rule, source_field` |
-| `docs/08_dimension_columns.csv` | Chi tiết cột của từng Dimension (kiểu dữ liệu, nguồn, cách xử lý Unknown) |
-| `diagrams/08_dimension_groups.drawio` | Nhóm Dimension: thời gian, tổ chức, hành động nhân sự; phần chưa có trong G2 |
-| `diagrams/09_dw_logical.drawio` | Mô hình logic: 3 Fact, 3 Dimension, vai trò tháng và khóa nối |
+L4-03 nhận bản **nhóm Dimension và bus matrix nháp** để TV3/TV4 dùng chung. Codex đối chiếu các tên bảng/cột/khóa với DDL main theo yêu cầu TV1, giữ giới hạn từ audit TV2 và phản hồi TV4 đã có. [Biên bản](../reports/TV4_week1_review_20261130.md) ghi phát hiện và cách sửa.
 
-## 7. Việc còn lại
+L4-04 vẫn DOING: catalog/chi tiết source_field, quyết định SCD, quan hệ chưa đủ bằng chứng và phối hợp TV2/TV3 cần chốt ở issue tách từ #32. Không gọi thiết kế khóa theo tháng hiện tại là SCD2 khi chưa có quyết định. L4-05, nghiệm thu PBIX, SQL–DAX, full G3 và public chưa được hoàn thành từ bản review này.
 
-- [ ] TV3 phản hồi các mục "Cần xem lại / Cần bổ sung"
-- [ ] TV1 review
-- [ ] Cập nhật `10_dashboard_specs.md` mục 4 theo tên bảng và cột trong tài liệu này
-- [ ] Cập nhật sau khi TV4 restore DB và nối Power BI (L4-05/L4-06)
+Public và kiểm ẩn danh **hoãn đến khi toàn bộ dự án hoàn thiện**, giữ L5-03/#36 chưa kiểm/PASS.

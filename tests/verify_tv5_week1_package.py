@@ -103,7 +103,14 @@ def main():
             pr_sync=ROOT/'evidence/PR_review_606162/tracker_sync.json'
             if pr_sync.is_file():
                 followup=json.loads(pr_sync.read_text())
-                require(final['after_sha256']==followup['before_sha256'] and followup['after_sha256']==current_sha,'PR review tracker update continues the authorized workbook hash chain')
+                tv4_sync=ROOT/'evidence/TV4_week1/review_20261130/tracker_sync.json'
+                if tv4_sync.is_file():
+                    tv4=json.loads(tv4_sync.read_text())
+                    require(final['after_sha256']==followup['before_sha256'] and followup['after_sha256']==tv4['before_sha256'] and tv4['after_sha256']==current_sha,'TV4 week-1 review continues the authorized tracker hash chain')
+                    require(not tv4['unexpected'] and tv4['formula_texts_preserved'] and tv4['native_features_preserved'] and tv4['self_report_preserved'] and tv4['assigned_reviewers_preserved'],'TV4 review changes only authorized acceptance fields and preserves formulas/features/self-reports')
+                    require(tv4['publication_status']=='DEFERRED_BY_USER_UNTIL_PROJECT_COMPLETE','Accepting TV4 feasibility/design does not accept public publication')
+                else:
+                    require(final['after_sha256']==followup['before_sha256'] and followup['after_sha256']==current_sha,'PR review tracker update continues the authorized workbook hash chain')
                 require(not followup['unexpected'] and followup['formula_texts_preserved'] and followup['native_features_preserved'],'PR review tracker update preserves unrelated cells, formulas and native features')
             else:
                 require(final['after_sha256']==current_sha,'Final authorized tracker sync matches the delivered workbook hash')

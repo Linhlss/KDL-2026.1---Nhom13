@@ -1,11 +1,11 @@
 # Đặc tả ba dashboard D1 / D2 / D3 (L4-02)
 
 **Task:** L4-02 (issue #31) — Owner: TV4 — Reviewer: TV1 — Người nhận tiếp: TV1, TV3
-**Phiên bản:** v0.2, ngày 22/11/2026 (mục 4 theo DDL/Mart thật của TV3, PR #43; trước đó v0.1 theo PR #42)
-**Trạng thái:** REVIEW (chờ TV1 xác nhận; chưa PASS)
-**Đầu vào đã dùng:** `docs/02_kpi_dictionary.csv` (K01–K10), `docs/01_business_scope.md`, số tổng hợp từ `evidence/TV2_week1/TV2_Data_Quality_Phan_Tich_V1/` (profiling v1 của TV2), và bàn giao G2 của TV2 trên nhánh `tv2/g2-source-model` (PR #42, chưa merge): `docs/04_relationship_audit.csv`, `docs/04_source_model_handoff.md`, `reports/05_eda_findings.md`. Các đầu vào của TV2 đang ở trạng thái REVIEW, chưa PASS.
+**Phiên bản:** v0.3, review 30/11/2026, bám DDL main sau PR #60. Kế thừa thiết kế và ba wireframe TV4 v0.2; các PNG cũ giữ để truy vết, SVG ở mục 5–7 là bản đã chỉnh khi review.
+**Trạng thái:** DONE/PASS thiết kế tuần 1 sau review và chỉnh rõ phạm vi ngày 30/11/2026; TV1 chốt qua Codex. Chưa nghiệm thu các dashboard chạy thật hoặc SQL–DAX.
+**Đầu vào lịch sử của bản TV4 v0.2:** `docs/02_kpi_dictionary.csv` (K01–K10), `docs/01_business_scope.md`, số tổng hợp từ `evidence/TV2_week1/TV2_Data_Quality_Phan_Tich_V1/` (profiling v1 của TV2), và bàn giao G2 của TV2 trên nhánh `tv2/g2-source-model` (PR #42, chưa merge): `docs/04_relationship_audit.csv`, `docs/04_source_model_handoff.md`, `reports/05_eda_findings.md`. Các đầu vào của TV2 đang ở trạng thái REVIEW, chưa PASS.
 
-> **Cách đọc tài liệu này.** Tên bảng, tên cột trong mô hình, DAX và SQL là **thiết kế dự kiến**. Chúng được chốt ở L4-03/L4-04 (bus matrix, Dimension catalog) và L4-05/L4-06 (kết nối Mart MVP). Mọi con số dùng làm ví dụ là **tổng kiểm từ profiling TV2 trên file Parquet**, chưa phải kết quả database, ETL hay Power BI. Chỗ nào chưa có số thật thì để `[điền sau khi chạy]`, không viết trước kết luận.
+> **Cách đọc tài liệu này.** Tên bảng, tên cột trong mô hình, DAX và SQL là **thiết kế dự kiến**. Chúng được chốt ở L4-03/L4-04 (bus matrix, Dimension catalog) và L4-05/L4-06 (kết nối Mart MVP). Mọi con số dùng làm ví dụ là **tổng kiểm từ profiling TV2 trên file Parquet**, chưa phải kết quả database, ETL hay Power BI của bản thiết kế gốc. Số kiểm DB hiện có được dẫn riêng qua SQL và biên bản G3; không coi wireframe là ảnh dashboard đã chạy. Chỗ nào chưa có số thật thì để `[điền sau khi chạy]`, không viết trước kết luận.
 
 ---
 
@@ -53,12 +53,12 @@ Lấy từ `docs/02_kpi_dictionary.csv` (v0). Số ví dụ là tổng kiểm t�
 | K02 | Headcount Change | người | D1, D3 | K01(t) − K01(t−1), cùng phạm vi lọc | −17.223 | Thiếu kỳ trước: BLANK |
 | K03 | Headcount MoM | % | D1, D3 | K02 / K01(t−1) | −0,75% | Mẫu số 0 hoặc thiếu: BLANK |
 | K04 | Agency Share | % | D1 | HC cơ quan / HC mọi cơ quan, cùng kỳ | VA ≈ 20,76% | Mẫu số bỏ lọc cơ quan, giữ các lọc khác |
-| K05 | Group Share | % | D1 | HC nhóm / HC mọi nhóm cùng chiều và kỳ | [điền sau khi chạy] | Chỉ dùng chiều đã được TV2 xác minh |
+| K05 | Group Share | % | D1, phần dự kiến | HC nhóm / HC mọi nhóm cùng chiều và kỳ | Chưa bật | Chưa có chiều nghề/địa điểm/cấp bậc trong Mart hiện tại |
 | K06 | Accessions Count | lượt | D2 | Số bản ghi Accessions của kỳ báo cáo đã chọn | 7.153 | Không suy ra "tuyển mới" |
 | K07 | Separations Count | lượt | D2 | Số bản ghi Separations của kỳ báo cáo đã chọn | 24.088 | Không suy ra "tự nguyện" |
 | K08 | Event Difference | lượt | D2 | K06 − K07, cùng kỳ báo cáo | −16.935 | Không gọi là net headcount |
-| K09 | Growth/Decline Contribution | người | D3 | Xếp hạng HC nhóm(t) − HC nhóm(t−1) | [điền sau khi chạy] | Nhóm vắng một kỳ phải phân biệt với nhóm bằng 0 |
-| K10 | DQ Coverage | % | D1–D3 (chú thích) | Bản ghi tra mã thành công / bản ghi đủ điều kiện | chưa tính | Chờ audit khóa (L2-06) |
+| K09 | Growth/Decline Contribution | người | D3, phần dự kiến | Xếp hạng HC nhóm(t) − HC nhóm(t−1), chỉ Employment | Tạm ẩn | Chỉ bật khi xử lý nhóm vắng kỳ/Unknown và đối soát tổng bằng K02 |
+| K10 | DQ Coverage | % | D1–D3 (chú thích) | Khớp đúng một khóa tham chiếu chính thức / eligible theo file và trường | 04/2025: BLANK | Chỉ VERIFIED/COMPLETE; eligible 0: BLANK. Cột dw_* không phải tỷ lệ chính thức |
 
 Số tổng kiểm dùng cho đối soát (đối chiếu `monthly_trends.csv`, TV2):
 
@@ -71,33 +71,25 @@ Số tổng kiểm dùng cho đối soát (đối chiếu `monthly_trends.csv`, 
 
 ## 4. Quy ước chung cho mô hình, định dạng và trình bày
 
-### 4.1. Mô hình (theo DDL và Mart của TV3, PR #43; bus matrix ở `docs/09_bus_matrix.md`)
+### 4.1. Phạm vi được duyệt theo DDL main sau PR #60
 
-Nguồn của Power BI cho MVP là bản database chuyển của TV3, chỉ gồm các Dimension và hai bảng Mart. Ba bảng Fact chi tiết không nằm trong bản chuyển.
+Power BI nhận **ba Dimension và bốn Mart** trong [dump G3](../handoff/TV3_G3/README.md), SHA-256 `3b467c00…`. Ba Fact chi tiết ở DW phục vụ đối soát; không nằm trong dump Power BI.
 
-| Thành phần | Tên thật | Grain / ghi chú | Có trong DB chuyển |
-|---|---|---|---|
-| Mart | `mart.workforce_monthly` | Tháng snapshot + agency. Cột: `month_key`, `agency_key`, `agency_code`, `agency_label`, `headcount`, `source_rows` | Có |
-| Mart | `mart.personnel_flows_monthly` | Tháng báo cáo + agency. Cột: `month_key`, `agency_key`, `agency_code`, `agency_label`, `accessions`, `separations`, `net_actions`, `source_rows` | Có |
-| Dimension | `dw.dim_month` | `month_key`, `yyyymm`, `calendar_year`, `calendar_month`; key 0 = Unknown | Có |
-| Dimension | `dw.dim_agency` | Mỗi (tháng, mã agency) một `agency_key`; key 0 = Unknown; nhãn trạng thái PARTIAL | Có |
-| Dimension | `dw.dim_action_category` | Có cột `family` (accessions / separations / unknown); thay cho hai Dimension category riêng | Có |
-| Fact | `dw.fact_employment_snapshot` | Một dòng nguồn Employment; `count_value`, `snapshot_month_key`, `report_month_key` | Không (chỉ qua Mart) |
-| Fact | `dw.fact_accessions`, `dw.fact_separations` | Một dòng nguồn; `report_month_key`, `effective_month_key`, `category_key` | Không (chỉ qua Mart) |
-| Dimension (vai trò phụ) | bản sao `dim_month` tên `dim_effective_month` | Chỉ dùng khi nạp Fact sự kiện (quan hệ không active, `USERELATIONSHIP`) | Chưa dùng được với Mart |
-| Chiều chưa có | pay_plan + grade, duty_station, occupation | Xem `NOT_IN_G2` trong `docs/08_dimension_catalog.csv`; grade chỉ dùng như cặp với pay_plan, `duty_station` ~46% REDACTED nên không làm slicer chính | Không |
+| Bảng | Grain / vai trò | Dùng ở |
+|---|---|---|
+| `mart.workforce_monthly` | Tháng snapshot × agency; `headcount` | D1, D3; K01–K04 |
+| `mart.personnel_flows_monthly` | Tháng báo cáo × agency; Accessions/Separations/hiệu lượt | D2; K06–K08 toàn category |
+| `mart.personnel_flows_category_monthly` | Tháng báo cáo × agency × family × category; `events` | D2 theo loại hành động |
+| `mart.dq_coverage_monthly` | Tháng × family × lookup_field | K10 chính thức và chú thích chất lượng; dw_* hiển thị riêng |
+| `dw.dim_month` | `month_key`; năm → tháng | Chung; slicer chỉ 202503–202506, không xóa các tháng hiệu lực khác khỏi Dimension |
+| `dw.dim_agency` | UNIQUE `(month_key, agency_code)`; key 0 Unknown | Chung; so giữa kỳ phải dùng **agency_code**, không dùng key riêng tháng hoặc nhãn có thể đổi |
+| `dw.dim_action_category` | UNIQUE `(month_key, family, category_code)` | Chỉ category Mart; luôn tách family |
 
-Quan hệ trong Power BI: một chiều (Dimension → bảng Mart), không dùng many-to-many hay bi-directional nếu gây đếm đôi.
-Ví dụ cho MVP: `dim_month[month_key]` → `workforce_monthly[month_key]` và → `personnel_flows_monthly[month_key]`. Hai bảng Mart không nối với nhau; chúng chỉ gặp nhau qua `dim_month` (và `agency_code` khi cần).
+Tám quan hệ Single từ Dimension đến Mart: Month nối bốn Mart; Agency nối workforce/flows/category; Category nối category Mart. Không nối Mart–Mart. K10 không có agency_key, không bị lọc cơ quan/category và phải ghi rõ phạm vi này.
 
-**Giới hạn của Mart đối với dashboard:**
-- Mart có grain tháng + agency, nên **không có category và không có tháng hiệu lực**. Biểu đồ theo loại hành động và góc nhìn theo `effective_month` ở D2 chưa làm được trên Mart; cần nạp Fact sự kiện hoặc thêm Mart mới (hỏi TV3).
-- `dim_agency` có `agency_key` khác nhau theo từng tháng. Khi so sánh nhiều tháng (K02, K03, D3), nhóm và lọc theo `agency_code`, không theo `agency_key`.
-- Dòng agency Unknown (key 0) chiếm khá nhiều: tháng 04/2025 có 206.687 dòng Employment, 1.591 Accessions, 1.936 Separations. Hiển thị nhóm này riêng, không ẩn đi.
+Employment mặc định **tháng snapshot**; event mặc định **tháng báo cáo**. Tháng hiệu lực có trong Fact nhưng **chưa có trong Mart bàn giao**, không bật slicer/góc nhìn hiệu lực trong bản hiện tại. Nghề, địa điểm, pay plan + grade và các hierarchy chưa xác minh đều chưa bật. Không dùng grade đơn lẻ làm FK.
 
-### 4.1.1. Tên schema và bảng đã có trong repo
-
-Schema do TV3 tạo (`sql/01_create_schemas.sql`): `raw_meta`, `staging`, `ref`, `ods`, `dw`, `mart`, `audit`. Mỗi dòng Fact mang `file_id` và `source_row_ordinal` để truy vết về ODS. Báo cáo Power BI chỉ nối vào `mart` và các Dimension `dw.dim_*`, **không** nối vào `ods`, `staging` hay `raw_meta`. Tên cột ở mục này lấy từ `sql/03_dw_ddl.sql` và `sql/04_create_marts.sql` (nhánh `tv3/g2-pipeline`); các bảng còn **PROPOSED** cho đến khi TV4 hoàn tất duyệt (L4-03/04) và G2 được chốt.
+Key 0 vẫn được giữ trong tổng. Baseline của dump mới không còn dòng Agency/Category Unknown; đây không phải quy tắc loại Unknown cho kỳ mới. Không đổi nhãn dẫn xuất PARTIAL/REVIEWED_TV2 thành VERIFIED.
 
 ### 4.2. Định dạng hiển thị
 
@@ -133,27 +125,11 @@ Schema do TV3 tạo (`sql/01_create_schemas.sql`): `raw_meta`, `staging`, `ref`,
 | Slicer | Tháng; Cơ quan; Nghề nghiệp (chỉ khi `verified`); Cấp bậc (theo pay plan + grade). Địa điểm **không** đưa vào slicer chính vì `REDACTED` khoảng 46% |
 | Nguồn | `fact_employment_snapshot` |
 
-### 5.2. Bố cục (wireframe)
+### 5.2. Bố cục đã duyệt
 
-```
-+------------------------------------------------------------------------------+
-| [D1 Workforce Overview]  [D2 Personnel Flows]  [D3 Workforce Changes]        |
-+--------------+---------------------------------------------------------------+
-| Bộ lọc       |  [K01 Headcount tháng 04/2025]  [K02 Thay đổi]  [K03 MoM %]  |
-| - Tháng      |       2.271.969 người           −17.223 người      −0,75%     |
-| - Cơ quan    +---------------------------------------------------------------+
-| - Nghề nghiệp|  Đường: headcount theo từng tháng (03→06)   | Cột: Top 10     |
-| - Cấp bậc    |  (mỗi điểm là một snapshot, không cộng)      | cơ quan theo HC |
-|  [Xóa lọc]   |                                              | + K04 tỷ trọng  |
-|              +---------------------------------------------+-----------------+
-|              |  Cột xếp chồng 100%: cơ cấu theo nghề nghiệp / cấp bậc (K05),  |
-|              |  có nhóm Unknown/REDACTED riêng                                 |
-+--------------+---------------------------------------------------------------+
-| Cách đọc: mỗi cột/điểm là một snapshot; không cộng các tháng.  Last refresh  |
-+------------------------------------------------------------------------------+
-```
+![Wireframe D1 đã chỉnh khi review](../diagrams/10_wireframe_D1.svg)
 
-Ghi chú: bản đồ địa lý đã **bỏ khỏi bố cục** (mục 2.1). Nếu TV2 sau này xác minh được ánh xạ địa điểm đủ tin cậy thì mới thêm lại.
+Đây là bản phác thiết kế. Các giá trị minh họa đã đối chiếu số nguồn; ảnh không phải dashboard Power BI đã chạy. PNG v0 của TV4 được giữ trong `diagrams/` làm lịch sử; ưu tiên SVG này khi triển khai.
 
 ### 5.3. Biểu đồ và tương tác
 
@@ -162,85 +138,26 @@ Ghi chú: bản đồ địa lý đã **bỏ khỏi bố cục** (mục 2.1). N�
 | Card KPI | Card | K01, K02, K03 | K03 có định dạng điều kiện (mục 8) |
 | Xu hướng 4 kỳ | Đường (line) | K01 theo `dim_month` | Chỉ nhận xét ngắn hạn; không dự báo |
 | Top cơ quan | Cột ngang (bar), top 10 | K01 theo `dim_agency`; nhãn K04 | Có nhóm "Khác" nếu cần mẫu số đủ |
-| Cơ cấu | Cột xếp chồng 100% | K05 theo nghề nghiệp hoặc cấp bậc (pay plan + grade) | Giữ nhóm Unknown/REDACTED, ví dụ `pay_plan` NULL (366 bản ghi tháng 03) |
+| Cơ cấu nâng cao | Cột xếp chồng 100% (chưa bật) | K05 | Chờ chiều phục vụ/audit; bản hiện tại chỉ có cơ cấu agency K04 |
 | Bản đồ | (bỏ) | | **Chưa khả thi:** `duty_station` bị `REDACTED` khoảng 46% mỗi kỳ và có khoảng 17.000 mã; chỉ làm lại khi có ánh xạ địa điểm được TV2 xác minh |
 | Drill-down | Hierarchy cơ quan → ... | | **Chỉ khi** có quan hệ cha–con chính thức |
 
 **Tooltip:** "Headcount = số bản ghi Employment của một snapshot (cuối tháng). Không cộng các tháng. Một bản ghi không đồng nghĩa một người duy nhất qua các tháng."
 
-### 5.4. DAX dự kiến
+### 5.4. DAX dự kiến và bộ lọc
 
 ```dax
--- K01: headcount của tháng đang chọn (semi-additive: luôn lấy một tháng)
-Headcount =
-VAR m = MAX ( dim_month[month_key] )
-RETURN
-    CALCULATE ( SUM ( workforce_monthly[headcount] ), dim_month[month_key] = m )
-
--- Tháng liền trước có trong dữ liệu (bỏ lọc tháng để tìm)
-Prev Month Key =
-VAR m = MAX ( dim_month[month_key] )
-RETURN
-    CALCULATE ( MAX ( dim_month[month_key] ), ALL ( dim_month ), dim_month[month_key] < m )
-
-Headcount Prev =
-VAR pm = [Prev Month Key]
-RETURN
-    IF ( ISBLANK ( pm ), BLANK (),
-         CALCULATE ( SUM ( workforce_monthly[headcount] ), dim_month[month_key] = pm ) )
-
--- K02
-Headcount Change =
-IF ( ISBLANK ( [Headcount Prev] ), BLANK (), [Headcount] - [Headcount Prev] )
-
--- K03 (DIVIDE trả BLANK khi mẫu số 0 hoặc BLANK)
+Headcount = IF ( HASONEVALUE ( dim_month[month_key] ), SUM ( workforce_monthly[headcount] ), BLANK () )
+Headcount Change = IF ( ISBLANK ( [Headcount] ) || ISBLANK ( [Headcount Prev] ), BLANK (), [Headcount] - [Headcount Prev] )
 Headcount MoM % = DIVIDE ( [Headcount Change], [Headcount Prev] )
-
--- K04: tỷ trọng cơ quan, mẫu số bỏ lọc cơ quan, giữ các lọc còn lại
-Agency Share % =
-DIVIDE ( [Headcount], CALCULATE ( [Headcount], REMOVEFILTERS ( dim_agency ) ) )
+Agency Share = DIVIDE ( [Headcount], CALCULATE ( [Headcount], REMOVEFILTERS ( dim_agency ) ) )
 ```
 
-K05 dùng cùng mẫu với K04, thay `dim_agency` bằng chiều đang hiển thị (nghề nghiệp hoặc cấp bậc theo pay plan + grade) và chỉ dùng khi chiều đó `verified`. Chiều địa điểm không dùng cho K05 vì `REDACTED` khoảng 46%.
+`Headcount Prev` tìm **tháng lịch liền trước**, bỏ lọc Month hiện tại, giữ tập `agency_code` đã chọn rồi đo SUM headcount. Thiếu kỳ đó phải BLANK, không nhảy qua khoảng trống đến kỳ cũ hơn. Chỉ lọc agency bằng mã ổn định. DAX trên là đặc tả; triển khai và nghiệm thu chạy thật thuộc các task tuần sau, chưa PASS trong L4-02.
 
-**Lưu ý:** ẩn dòng Total của bảng theo tháng, vì `Headcount` ở dòng Total trả về kỳ cuối chứ không phải tổng các tháng.
+### 5.5. SQL đối chiếu
 
-### 5.5. SQL đối chiếu (PostgreSQL, dự kiến)
-
-```sql
--- K01: headcount theo tháng
-SELECT m.month_key, SUM(f.count_value) AS headcount
-FROM dw.fact_employment_snapshot f
-JOIN dw.dim_month m ON m.month_key = f.snapshot_month_key
-WHERE m.month_key = 202504
-GROUP BY m.month_key;
-
--- K02/K03: so với tháng liền trước (không lọc thêm nên cùng phạm vi)
-WITH hc AS (
-  SELECT snapshot_month_key AS month_key, SUM(count_value) AS headcount
-  FROM dw.fact_employment_snapshot
-  GROUP BY snapshot_month_key
-)
-SELECT cur.month_key,
-       cur.headcount,
-       cur.headcount - prev.headcount AS change,
-       ROUND(100.0 * (cur.headcount - prev.headcount) / NULLIF(prev.headcount, 0), 4) AS mom_pct
-FROM hc cur
-LEFT JOIN hc prev ON prev.month_key = (SELECT MAX(month_key) FROM hc WHERE month_key < cur.month_key)
-ORDER BY cur.month_key;
-
--- K04: tỷ trọng cơ quan trong tháng 04
-SELECT a.agency_code,
-       SUM(f.count_value) AS headcount,
-       ROUND(100.0 * SUM(f.count_value) / SUM(SUM(f.count_value)) OVER (), 4) AS share_pct
-FROM dw.fact_employment_snapshot f
-JOIN dw.dim_agency a ON a.agency_key = f.agency_key
-WHERE f.snapshot_month_key = 202504
-GROUP BY a.agency_code
-ORDER BY headcount DESC;
-```
-
-Đối chiếu thêm với TV2: tổng `SUM(count_value)` phải khớp số dòng nguồn (trường `count` đều bằng 1 trong 12 file) và cột `source_rows` của Mart. SQL tham chiếu chính thức của TV3 nằm ở `sql/05_g2_kpi.sql` (K01/K06/K07 trên Mart).
+Dùng [SQL KPI G3](../sql/07_g3_kpi.sql) và [SQL tham chiếu dashboard](../sql/08_dashboard_reference.sql), cùng tháng và agency_code với DAX. K01/K02/K03 lấy workforce; K04 bỏ đúng bộ lọc agency ở mẫu số và giữ kỳ. Kiểm 202504 toàn bộ: 2.271.969, −17.223 và khoảng −0,75%; 202503 K02/K03 phải BLANK. Ca một agency AF: 171.750 → 170.447, chênh −1.303. SQL tham chiếu đã có; TV5 vẫn phải đối soát DAX thật.
 
 ### 5.6. Câu chuyện dự kiến (storytelling)
 
@@ -266,27 +183,15 @@ ORDER BY headcount DESC;
 | Persona | Cán bộ theo dõi biến động nhân sự, cần biết lượt tiếp nhận/rời cơ quan theo kỳ và theo loại |
 | Câu hỏi quản trị | (1) Mỗi kỳ có bao nhiêu lượt Accessions và Separations? (2) Loại hành động nào chiếm nhiều nhất? (3) Cơ quan nào phát sinh nhiều lượt nhất? |
 | KPI | K06, K07, K08 (và chú thích K10 nếu có) |
-| Kỳ thời gian | `report_month` mặc định. Tháng hiệu lực là góc nhìn phụ, phải ghi nhãn |
+| Kỳ thời gian | `report_month` mặc định. Tháng hiệu lực là phần dự kiến, chưa bật vì Mart không có trường này |
 | Slicer | Tháng báo cáo; Cơ quan; Loại Accessions; Loại Separations |
 | Nguồn | `fact_accessions`, `fact_separations` (hai Fact riêng, không nối với nhau) |
 
-### 6.2. Bố cục (wireframe)
+### 6.2. Bố cục đã duyệt
 
-```
-+------------------------------------------------------------------------------+
-| [D1]  [D2 Personnel Flows]  [D3]                                             |
-+--------------+---------------------------------------------------------------+
-| SLICER       |  [K06 Accessions]   [K07 Separations]   [K08 Chênh lệch lượt] |
-| - Tháng BC   |      7.153 lượt        24.088 lượt          −16.935 lượt      |
-| - Cơ quan    +---------------------------------------------------------------+
-| - Loại Acc.  |  Cột ghép theo tháng báo cáo:      | Cột ngang: Top category   |
-| - Loại Sep.  |  Accessions vs Separations         | theo loại hành động       |
-|  [Xóa lọc]   +------------------------------------+---------------------------+
-|              |  Bảng/Cột: Top cơ quan theo lượt Accessions và Separations     |
-+--------------+---------------------------------------------------------------+
-| Cách đọc: đây là LƯỢT hành động, không phải thay đổi headcount. Last refresh |
-+------------------------------------------------------------------------------+
-```
+![Wireframe D2 đã chỉnh khi review](../diagrams/10_wireframe_D2.svg)
+
+Đây là bản phác thiết kế. Các giá trị minh họa đã đối chiếu số nguồn; ảnh không phải dashboard Power BI đã chạy. PNG v0 của TV4 được giữ trong `diagrams/` làm lịch sử; ưu tiên SVG này khi triển khai.
 
 ### 6.3. Biểu đồ và tương tác
 
@@ -303,44 +208,16 @@ ORDER BY headcount DESC;
 ### 6.4. DAX dự kiến
 
 ```dax
--- K06: personnel_flows_monthly nối dim_month theo tháng báo cáo
-Accessions = SUM ( personnel_flows_monthly[accessions] )
-
--- K07
-Separations = SUM ( personnel_flows_monthly[separations] )
-
--- K08: tính từng Fact rồi trừ, không nối Fact với Fact.
--- Cả hai measure cùng bị lọc bởi dim_month và dim_agency dùng chung.
-Event Difference =
-IF ( ISBLANK ( [Accessions] ) && ISBLANK ( [Separations] ),
-     BLANK (),
-     [Accessions] - [Separations] )
-
--- Góc nhìn phụ theo tháng hiệu lực
-Accessions by Effective Month =
-CALCULATE ( [Accessions], USERELATIONSHIP ( fact_accessions[effective_month_key], dim_effective_month[month_key] ) )
--- Chỉ làm được khi nạp fact_accessions; Mart hiện không có effective_month
+Accessions = CALCULATE ( SUM ( personnel_flows_category_monthly[events] ), personnel_flows_category_monthly[family] = "accessions" )
+Separations = CALCULATE ( SUM ( personnel_flows_category_monthly[events] ), personnel_flows_category_monthly[family] = "separations" )
+Event Difference = IF ( ISBLANK ( [Accessions] ) && ISBLANK ( [Separations] ), BLANK (), [Accessions] - [Separations] )
 ```
 
-`Accessions` và `Separations` phải dùng các Dimension dùng chung. Loại hành động nằm trong `dim_action_category` (cột `family`): luôn lọc đúng `family` (accessions hoặc separations) và ghi rõ slicer nào ảnh hưởng measure nào. Mart chưa có category, nên slicer này chỉ dùng được khi nạp Fact sự kiện.
+Trong biểu đồ theo category phải lọc family tương ứng, dùng mã/nhãn category ổn định giữa tháng, không chọn category_key riêng một kỳ rồi dùng cho nhiều kỳ. Hai selector loại Accessions/Separations phải được cấu hình tương tác đúng phía; ghi rõ card nào bị lọc. Khi không lọc category, tổng phải bằng flows Mart và K06/K07. Không bật measure tháng hiệu lực khi model chỉ có Mart tháng báo cáo. Chưa nghiệm thu DAX thực thi ở task thiết kế này.
 
-### 6.5. SQL đối chiếu (PostgreSQL, dự kiến)
+### 6.5. SQL đối chiếu
 
-```sql
--- K06, K07 theo tháng báo cáo, tính riêng từng nguồn rồi đặt cạnh nhau
-SELECT m.month_key,
-       COALESCE(a.cnt, 0) AS accessions,
-       COALESCE(s.cnt, 0) AS separations,
-       COALESCE(a.cnt, 0) - COALESCE(s.cnt, 0) AS event_difference
-FROM dw.dim_month m
-LEFT JOIN (SELECT report_month_key, SUM(count_value) AS cnt FROM dw.fact_accessions  GROUP BY 1) a
-       ON a.report_month_key = m.month_key
-LEFT JOIN (SELECT report_month_key, SUM(count_value) AS cnt FROM dw.fact_separations GROUP BY 1) s
-       ON s.report_month_key = m.month_key
-ORDER BY m.month_key;
-```
-
-Hai truy vấn con gộp riêng rồi nối theo **tháng** (Dimension), không nối từng dòng hai Fact với nhau. Với báo cáo hiển thị 0 hay BLANK cho kỳ không có dữ liệu, thống nhất với TV5: trong DAX là BLANK, trong SQL đối chiếu dùng `COALESCE` chỉ để so sánh, ghi chú rõ.
+[SQL tham chiếu](../sql/08_dashboard_reference.sql) và [bảng category](../reports/week4/sql_reference/K06_K07_CATEGORY.csv) tách family, nhóm theo tháng báo cáo và category. Tổng theo category phải quay về 7.153 Accessions / 24.088 Separations tháng 04; K08 −16.935 lượt. Giữ key 0 trong tổng. Thiếu dữ liệu không tự biến thành 0 bằng COALESCE; cần phân biệt tháng không có dữ liệu với zero đã được xác nhận.
 
 ### 6.6. Câu chuyện dự kiến
 
@@ -365,88 +242,47 @@ Hai truy vấn con gộp riêng rồi nối theo **tháng** (Dimension), không 
 |---|---|
 | Persona | Chuyên viên HR analytics, cần so sánh hai snapshot và đi sâu vào nhóm đóng góp nhiều nhất |
 | Câu hỏi quản trị | (1) Nhóm (cơ quan, nghề nghiệp, cấp bậc) nào đóng góp nhiều nhất vào mức tăng/giảm giữa hai kỳ? (2) Cấu trúc nhóm thay đổi thế nào? (3) Nơi nào cần điều tra thêm? |
-| KPI | K02, K03, K09 (kèm K01 làm nền) |
+| KPI | K01 hai kỳ, K02, K03; K09 tạm ẩn |
 | Kỳ thời gian | `snapshot_yyyymm`, kỳ hiện tại và kỳ liền trước (cùng định nghĩa) |
-| Slicer | Tháng hiện tại; Cơ quan; Nghề nghiệp (chỉ khi `verified`); Cấp bậc (theo pay plan + grade) |
+| Slicer | Tháng snapshot hiện tại và agency_code. Nghề/cấp bậc chưa bật |
 | Nguồn | `fact_employment_snapshot` |
 
-### 7.2. Bố cục (wireframe)
+### 7.2. Bố cục đã duyệt
 
-```
-+------------------------------------------------------------------------------+
-| [D1]  [D2]  [D3 Workforce Changes]                                           |
-+--------------+---------------------------------------------------------------+
-| SLICER       |  [K02 Thay đổi tổng]   [K03 MoM %]   [Số nhóm tăng | giảm]     |
-| - Tháng      +---------------------------------------------------------------+
-| - Cơ quan    |  Thanh: Top 10 nhóm TĂNG   | Thanh: Top 10 nhóm GIẢM          |
-| - Nghề nghiệp|  (K09, người)              | (K09, người)                     |
-| - Cấp bậc    +----------------------------+----------------------------------+
-|  [Xóa lọc]   |  Heatmap: cơ quan x nghề nghiệp/cấp bậc, giá trị = K02         |
-|              |  Bảng xếp hạng thay đổi (màu/biểu tượng theo ngưỡng, mục 8)    |
-|              |  Drill-through: chuột phải một cơ quan -> trang chi tiết nhóm  |
-+--------------+---------------------------------------------------------------+
-| Cách đọc: so hai snapshot, không giải thích nguyên nhân.  Last refresh       |
-+------------------------------------------------------------------------------+
-```
+![Wireframe D3 đã chỉnh khi review](../diagrams/10_wireframe_D3.svg)
+
+Đây là bản phác thiết kế. Các giá trị minh họa đã đối chiếu số nguồn; ảnh không phải dashboard Power BI đã chạy. PNG v0 của TV4 được giữ trong `diagrams/` làm lịch sử; ưu tiên SVG này khi triển khai.
 
 ### 7.3. Biểu đồ và tương tác
 
 | Thành phần | Loại biểu đồ | Đo | Ghi chú |
 |---|---|---|---|
 | Card KPI | Card | K02, K03 | |
-| Top tăng/giảm | Hai cột ngang | K09 | Phải xử lý nhóm chỉ có ở một kỳ (không coi là 0 một cách ngầm) |
+| Top tăng/giảm | Hai cột ngang, tạm ẩn | K09 chỉ Employment | Chờ xử lý nhóm vắng kỳ và đối soát đầy đủ tổng đóng góp |
 | Heatmap | Matrix với định dạng điều kiện | K02 theo cơ quan x nghề nghiệp/cấp bậc | Chỉ dùng chiều `verified` |
-| Bảng xếp hạng | Bảng | K09, K03 theo nhóm | Có biểu tượng/màu theo ngưỡng minh họa |
-| Drill-through | Trang chi tiết | Một cơ quan -> nghề nghiệp -> cấp bậc | **Ít nhất một** drill-through |
+| Bảng hai kỳ | Bảng | HC kỳ trước, HC kỳ này, K02/K03 theo agency_code | Nhóm thiếu một kỳ: BLANK và trạng thái thiếu, không xếp hạng |
+| Drill-through | Trang chi tiết cơ quan | Một agency_code → chuỗi snapshot của cơ quan đó | Thiết kế dự kiến, không khẳng định hierarchy nghề/cấp bậc chưa có |
 | Roll-up/Drill-down | Hierarchy | | Chỉ khi hierarchy có thật |
 
 **Tooltip:** "Thay đổi là hiệu hai snapshot cùng phạm vi lọc. Không cho biết nguyên nhân (không có lịch sử từng nhân viên)."
 
 ### 7.4. DAX dự kiến
 
-```dax
--- K09: đóng góp của từng nhóm (tái dùng Headcount Change của D1 trong ngữ cảnh nhóm)
-Contribution = [Headcount Change]
+Tái dùng `Headcount`, `Headcount Prev`, `Headcount Change`, `Headcount MoM %` của D1 trong ngữ cảnh **agency_code**. Không lấy Accessions/Separations để tính K09. Nếu một agency thiếu dữ liệu ở một kỳ, để BLANK và hiện trạng thái, chưa suy thành 0. K09 và RANKX chưa bật cho đến khi quy tắc nhóm vắng kỳ/Unknown và kiểm tổng đóng góp đã được nghiệm thu.
 
--- Xếp hạng nhóm tăng nhiều nhất = 1 (ALLSELECTED giữ lọc người dùng)
-Rank Increase =
-RANKX ( ALLSELECTED ( dim_agency[agency_code] ), [Contribution], , DESC, DENSE )
-
-Rank Decrease =
-RANKX ( ALLSELECTED ( dim_agency[agency_code] ), [Contribution], , ASC, DENSE )
-
--- Nhóm có mặt ở một kỳ nhưng vắng ở kỳ kia: kiểm riêng, không đổi ngầm thành 0
-Group Present Both Months =
-VAR cur = [Headcount]
-VAR prv = [Headcount Prev]
-RETURN IF ( NOT ISBLANK ( cur ) && NOT ISBLANK ( prv ), 1, 0 )
-```
-
-### 7.5. SQL đối chiếu (PostgreSQL, dự kiến)
+### 7.5. SQL đối chiếu thiết kế D3
 
 ```sql
--- K09: thay đổi theo cơ quan giữa 202503 và 202504
-WITH c AS (
-  SELECT a.agency_code, SUM(f.count_value) AS hc
-  FROM dw.fact_employment_snapshot f
-  JOIN dw.dim_agency a ON a.agency_key = f.agency_key
-  WHERE f.snapshot_month_key = 202504
-  GROUP BY a.agency_code
-), p AS (
-  SELECT a.agency_code, SUM(f.count_value) AS hc
-  FROM dw.fact_employment_snapshot f
-  JOIN dw.dim_agency a ON a.agency_key = f.agency_key
-  WHERE f.snapshot_month_key = 202503
-  GROUP BY a.agency_code
-)
-SELECT COALESCE(c.agency_code, p.agency_code) AS agency_code,
-       c.hc AS hc_cur, p.hc AS hc_prev,
-       COALESCE(c.hc,0) - COALESCE(p.hc,0) AS change
-FROM c FULL OUTER JOIN p ON c.agency_code = p.agency_code
-ORDER BY change;
+WITH c AS (SELECT agency_code, SUM(headcount) hc FROM mart.workforce_monthly WHERE month_key=202504 GROUP BY 1),
+     p AS (SELECT agency_code, SUM(headcount) hc FROM mart.workforce_monthly WHERE month_key=202503 GROUP BY 1)
+SELECT COALESCE(c.agency_code,p.agency_code) agency_code,
+       p.hc hc_prev, c.hc hc_cur,
+       CASE WHEN p.hc IS NOT NULL AND c.hc IS NOT NULL THEN c.hc-p.hc END change,
+       CASE WHEN p.hc IS NULL OR c.hc IS NULL THEN 'MISSING_ONE_PERIOD' ELSE 'BOTH_PERIODS' END period_status
+FROM c FULL JOIN p ON c.agency_code=p.agency_code;
 ```
 
-Kiểm điều kiện: nếu các nhóm rời nhau và bao phủ toàn bộ, tổng cột `change` phải bằng K02 của toàn hệ thống (−17.223 cho 04/2025).
+COALESCE chỉ ghép **mã cơ quan**, không đổi headcount thiếu thành 0. Chỉ bật K09 khi nhóm đã được xác minh là rời nhau, bao phủ đủ và tổng đóng góp về K02; nếu còn nhóm thiếu kỳ thì ghi phần chưa đối soát, không tuyên bố đã khớp toàn bộ.
 
 ### 7.6. Câu chuyện dự kiến
 
@@ -455,7 +291,7 @@ Kiểm điều kiện: nếu các nhóm rời nhau và bao phủ toàn bộ, t�
 | Bối cảnh/quyết định | Chuyên viên HR analytics cần xác định nơi tập trung mức giảm để quyết định phân tích tiếp |
 | Câu hỏi | Nhóm nào đóng góp nhiều nhất vào mức giảm headcount từ 03 sang 04/2025? |
 | Bộ lọc | Tháng = 202504; lần lượt lọc theo cơ quan lớn nhất, rồi nghề nghiệp và cấp bậc nếu `verified` |
-| Chỉ số/biểu đồ | K02, K09; hai biểu đồ top tăng/giảm; heatmap; drill-through |
+| Chỉ số/biểu đồ | K01 hai kỳ, K02/K03 và bảng agency hai kỳ; K09/heatmap là phần chờ |
 | So sánh | Snapshot hiện tại và kỳ trước |
 | Insight | `[điền sau khi chạy: nhóm đóng góp nhiều nhất, số người, tỷ lệ so với tổng thay đổi]` |
 | Đề xuất / câu hỏi tiếp | Nhóm nào cần xem thêm ở kỳ sau; không khẳng định nguyên nhân từ dữ liệu chưa đo |
@@ -500,7 +336,7 @@ Báo cáo trong tài liệu thuyết minh: các trường hợp BLANK, mẫu s�
 
 ## 9. Bộ test đối soát SQL–DAX (đề xuất, ít nhất 10)
 
-Chuẩn "ít nhất 10 test" là chuẩn nhóm tự đặt. Giá trị kỳ vọng lấy từ profiling TV2 (REVIEW), TV5 sẽ kiểm độc lập trước khi PASS. Nguồn đối soát ghi trong `reports/dashboard_kpi_reconciliation.csv` sau khi có pipeline.
+Chuẩn "ít nhất 10 test" là chuẩn nhóm tự đặt. Giá trị kỳ vọng lấy từ profiling TV2 (REVIEW), TV5 sẽ kiểm độc lập trước khi PASS. Nguồn đối soát ghi trong `reports/week4/sql_dax_reference.csv` sau khi có pipeline.
 
 | Mã | KPI | Bộ lọc | Kỳ vọng (từ profiling TV2) | Ghi chú |
 |---|---|---|---:|---|
@@ -516,39 +352,32 @@ Chuẩn "ít nhất 10 test" là chuẩn nhóm tự đặt. Giá trị kỳ vọ
 | T10 | K08 | 202504 | −16.935 | Không bằng K02 |
 | T11 | K08 | 202506 | −9.993 | 9.954 − 19.947 |
 | T12 | K06 | Cơ quan `IN`, 202504 | 1.553 | Top cơ quan Accessions tháng 04 theo profiling |
-| T13 | Tổng nhóm | Tổng thay đổi theo cơ quan 03→04 | −17.223 | Các nhóm rời nhau, cộng về K02 |
-| T14 | K01 | Không chọn tháng (không lọc) | Không phải 9.057.997 | Phải trả đúng một kỳ hoặc BLANK, không cộng bốn tháng |
+| T13 | Tổng nhóm, trước khi bật K09 | Tổng thay đổi theo cơ quan 03→04 | −17.223 nếu đủ phạm vi | Chưa PASS: phải xử lý nhóm vắng kỳ, không tự đặt 0 |
+| T14 | K01 | Không chọn tháng hoặc chọn nhiều tháng | BLANK | Không cộng bốn snapshot |
 
-## 10. Phụ thuộc và câu hỏi còn mở
+## 10. Phần chưa bật và phụ thuộc còn lại
 
-| Chủ đề | Cần từ ai | Ảnh hưởng | Hạn dự kiến |
-|---|---|---|---|
-| Danh sách trường/mã `verified` (cơ quan, nghề nghiệp, cấp bậc, category) | TV2 | Audit G2 đã bàn giao (PR #42, REVIEW): các quan hệ đang **PARTIAL**, Grade **UNSUPPORTED**; cần TV3/TV5 review và đối chiếu danh mục lịch sử | Theo PR #42 |
-| Ánh xạ địa điểm đủ tin cậy (để làm lại bản đồ D1, chiều địa điểm) | TV2 | `duty_station` bị `REDACTED` khoảng 46%; chưa có ánh xạ | Chưa có hạn |
-| Tên bảng/cột thật trong DW | TV3 (và bus matrix của TV4) | Đã có trong PR #43 (PROPOSED) và đã áp dụng vào mục 4; cập nhật nếu TV3 đổi DDL | Theo PR #43 |
-| Phương án TV4 kết nối PostgreSQL | TV3 (L3-03) | Làm `.pbix` MVP | 19–20/11 |
-| Ngưỡng cảnh báo | TV1 xác nhận | Mục 8 | Khi review |
-| Chọn locale hiển thị số (dấu chấm hay phẩy) | Cả nhóm | Mục 4.2 | Khi dựng D1 |
-| Phương án công bố | TV1 hỏi thầy | Trang public (R02 bị chặn Publish to web) | Theo `docs/10_publish_feasibility.md` |
+| Nội dung | Trạng thái và người xử lý |
+|---|---|
+| K05, nghề/địa điểm/cấp bậc, hierarchy | Chưa có chiều phục vụ trong Mart; TV2/TV3/TV4 chốt tại L4-04 và các task triển khai. Không cản nghiệm thu bản thiết kế tối thiểu tháng/agency |
+| K09 | Tạm ẩn đến khi xử lý nhóm vắng kỳ/Unknown và TV5 kiểm tổng |
+| K10 và SQL–DAX | Backend đã có; nghiệm thu hiển thị/đối soát độc lập tại #52/#54/#39, không chốt trong L4-02 |
+| Thiết kế logic/catalog, SCD | Chốt riêng L4-04/L4-05; không gọi month-scoped Dimension là SCD2 khi chưa có quyết định |
+| Public | **Hoãn đến khi dự án hoàn thiện**, TV1 tái xác nhận 30/11/2026. #36 vẫn chưa kiểm/PASS |
 
-## 11. Điều kiện PASS cho L4-02 (để TV1 review)
+## 11. Kết luận nghiệm thu L4-02
 
-- [ ] Mỗi trang D1/D2/D3 có persona, câu hỏi, KPI, kỳ thời gian, slicer, chart, drill, tooltip, DAX dự kiến, SQL đối chiếu, câu chuyện
-- [ ] Không có chỗ nào cộng nhiều snapshot thành headcount
-- [ ] Không có chỗ nào nối Fact với Fact; K08 tính từng Fact rồi so sánh
-- [ ] K08 không bị gọi là thay đổi headcount
-- [ ] Ba wireframe đã vẽ và xuất ảnh (xem mục 12)
-- [ ] TV1 xác nhận cả ba trang trả lời được câu hỏi nghiệp vụ (ghi tên, nhận xét, PASS/FAIL trong issue #31)
+- [x] Mỗi trang có persona, câu hỏi, KPI, kỳ đo, bộ lọc, cách đọc, biểu đồ, tương tác và hướng đối soát.
+- [x] D1 đọc một snapshot; D2 đọc lượt theo tháng báo cáo; D3 so hai snapshot.
+- [x] Ba SVG đã sửa rõ phạm vi hiện tại; không bật slicer chưa có Dim/Mart, không dùng chân trang snapshot cho D2.
+- [x] Không nối Fact–Fact; K08 khác K02; K09 chỉ Employment và đang ẩn.
+- [x] TV1 chốt qua Codex theo yêu cầu ngày 30/11/2026, sau các chỉnh sửa được liệt kê trong [biên bản review](../reports/TV4_week1_review_20261130.md).
 
-## 12. Wireframe dạng ảnh (việc còn lại của TV4)
+Đạt **thiết kế tuần 1**; không phải nghiệm thu PBIX, DAX chạy thật, ba dashboard cuối hoặc công bố.
 
-Các sơ đồ ASCII ở mục 5.2, 6.2, 7.2 là bản phác. TV4 vẽ lại ba trang bằng draw.io, Figma hoặc trang trống trong Power BI Desktop, xuất PNG và đặt vào `docs/img/` (hoặc `diagrams/`):
+## 12. Bản vẽ và lịch sử
 
-- `docs/img/10_wireframe_D1.png`
-- `docs/img/10_wireframe_D2.png`
-- `docs/img/10_wireframe_D3.png`
-
-Sau đó chèn vào tài liệu bằng `![D1](img/10_wireframe_D1.png)` ở đầu mục 5, 6, 7.
+Bản dùng triển khai: [D1 SVG](../diagrams/10_wireframe_D1.svg), [D2 SVG](../diagrams/10_wireframe_D2.svg), [D3 SVG](../diagrams/10_wireframe_D3.svg). PNG gốc do TV4 nộp giữ nguyên trong `diagrams/`; các phần nghề/cấp bậc/bản đồ/K09 trong PNG thuộc dự kiến, không phải phần đã bật. Không dùng PNG D2 cũ với chân trang snapshot làm hướng dẫn hiện hành.
 
 ## 13. Lịch sử thay đổi
 
@@ -557,3 +386,5 @@ Sau đó chèn vào tài liệu bằng `![D1](img/10_wireframe_D1.png)` ở đ�
 | 19/11/2026 | Soạn v0: ba trang, KPI, DAX/SQL dự kiến, bộ test, ngưỡng minh họa | TV4 |
 | 19/11/2026 | v0.1: theo bàn giao G2 của TV2 (PR #42): thêm mục 2.1 giới hạn dữ liệu, `dim_grade` theo pay plan + grade, bỏ bản đồ D1 và bỏ Địa điểm khỏi slicer chính, thêm 593 bản ghi lệch tháng vào tooltip D2, tên schema theo repo | TV4 |
 | 22/11/2026 | v0.2: mục 4 theo DDL/Mart thật của TV3 (PR #43): `dim_action_category`, `mart.workforce_monthly`, `mart.personnel_flows_monthly`; DAX dùng bảng Mart; SQL dùng `SUM(count_value)`; ghi giới hạn Mart (không có category/tháng hiệu lực, agency theo tháng, Unknown) | TV4 |
+
+| 30/11/2026 | v0.3: TV1/Codex review tuần 1, chỉnh kỳ D2, K09, phạm vi Mart/Unknown/K10 và ba SVG; public vẫn hoãn | TV1/Codex theo yêu cầu; kế thừa TV4 |

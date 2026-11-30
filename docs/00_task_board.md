@@ -1,5 +1,11 @@
 # Bảng công việc và bàn giao G2 G3
 
+## TV4 tuần 1 — cập nhật 30/11/2026
+
+[Biên bản review](../reports/TV4_week1_review_20261130.md): **L4-01/L4-02/L4-03 DONE/PASS**; #12/#31/#32 chốt đúng phạm vi tuần 1. L4-04 còn DOING chuyển [#63](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/63), không bị mất khi đóng issue gộp. L4-05, PBIX, SQL–DAX và nghiệm thu G3 vẫn riêng.
+
+Hiện **19 DONE, 23 REVIEW, 14 DOING, 36 TODO**. Tuần 1: **19/21 DONE**, còn L1-01 REVIEW và L5-03 hoãn. Public chỉ thực hiện khi toàn bộ dự án hoàn thiện; #36 vẫn chưa kiểm/PASS. Tracker trong repo và snapshot dữ liệu biểu đồ đã cập nhật; Google Sheets/website đang xuất bản chưa đồng bộ do phiên này chưa có kết nối. Các mục có ngày trước dưới đây là lịch sử.
+
 ## Sau merge PR #60, #61, #62 — 29/11/2026
 
 [Kết luận review mới nhất](../reports/PR_60_61_62_review_20261129.md): backend và hồ sơ của cả ba PR đạt, đã merge. #8/L2-02 DONE/PASS sau khi kiểm Duty Stations; #50, #51 và #53 đã chốt. #52/#54–#56 giữ REVIEW vì còn xác nhận D2/K10, SQL–DAX, benchmark độc lập hoặc replay Windows. Không tự nghiệm thu full G3.

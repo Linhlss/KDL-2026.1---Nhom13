@@ -1,0 +1,403 @@
+{
+  "base_commit": "858b8acdbe8000dec51a61787ac5969636d9f2d5",
+  "reviewer": "Codex theo yêu cầu TV1",
+  "review_date": "2026-11-30",
+  "scope": "L4-01/L4-02/L4-03 only; corrections recorded; public deferred",
+  "total": 43,
+  "passed": 43,
+  "failed": 0,
+  "checks": [
+    {
+      "task_id": "L4-01",
+      "check": "Original evidence image retained byte-for-byte",
+      "result": "PASS",
+      "evidence": "evidence/TV4_week1/published_to_service.png",
+      "actual": {
+        "sha256": "35c56027f04ec5d291cf4a0d76c2d5416ad36188a29cfc98e0d0e118c65dca4c",
+        "bytes": 204288
+      },
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-01",
+      "check": "Original evidence image retained byte-for-byte",
+      "result": "PASS",
+      "evidence": "evidence/TV4_week1/publish_blocked.png",
+      "actual": {
+        "sha256": "d1b49b30580c4aac755f589bd6d8b1f9228ee8ef2a99b61b8bb82f7ddcce837b",
+        "bytes": 183244
+      },
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-02",
+      "check": "Original evidence image retained byte-for-byte",
+      "result": "PASS",
+      "evidence": "diagrams/10_wireframe_D1.png",
+      "actual": {
+        "sha256": "f07e9c98311ffb79c552e46cc9fbc9770d99530395990bc8267d0cbb0c474c92",
+        "bytes": 101200
+      },
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-02",
+      "check": "Original evidence image retained byte-for-byte",
+      "result": "PASS",
+      "evidence": "diagrams/10_wireframe_D2.png",
+      "actual": {
+        "sha256": "132d979ff063b392f7fe06182f27b405a170628a0400fe0aaf7cf8081d0a3c47",
+        "bytes": 81842
+      },
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-02",
+      "check": "Original evidence image retained byte-for-byte",
+      "result": "PASS",
+      "evidence": "diagrams/10_wireframe_D3.png",
+      "actual": {
+        "sha256": "cf816c2a26e9e917081f185d9ee028ca201ff9c305a574e14999d63d9a801cd9",
+        "bytes": 91941
+      },
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-03",
+      "check": "Fact primary key and ODS lineage fact_employment_snapshot",
+      "result": "PASS",
+      "evidence": "sql/03_dw_ddl.sql",
+      "actual": "fact_employment_snapshot",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-03",
+      "check": "Fact-Dimension matrix matches DDL",
+      "result": "PASS",
+      "evidence": "sql/03_dw_ddl.sql",
+      "actual": "fact_employment_snapshot.snapshot_month_key -> dim_month",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-03",
+      "check": "Fact-Dimension matrix matches DDL",
+      "result": "PASS",
+      "evidence": "sql/03_dw_ddl.sql",
+      "actual": "fact_employment_snapshot.report_month_key -> dim_month",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-03",
+      "check": "Fact-Dimension matrix matches DDL",
+      "result": "PASS",
+      "evidence": "sql/03_dw_ddl.sql",
+      "actual": "fact_employment_snapshot.agency_key -> dim_agency",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-03",
+      "check": "Fact primary key and ODS lineage fact_accessions",
+      "result": "PASS",
+      "evidence": "sql/03_dw_ddl.sql",
+      "actual": "fact_accessions",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-03",
+      "check": "Fact-Dimension matrix matches DDL",
+      "result": "PASS",
+      "evidence": "sql/03_dw_ddl.sql",
+      "actual": "fact_accessions.report_month_key -> dim_month",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-03",
+      "check": "Fact-Dimension matrix matches DDL",
+      "result": "PASS",
+      "evidence": "sql/03_dw_ddl.sql",
+      "actual": "fact_accessions.effective_month_key -> dim_month",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-03",
+      "check": "Fact-Dimension matrix matches DDL",
+      "result": "PASS",
+      "evidence": "sql/03_dw_ddl.sql",
+      "actual": "fact_accessions.agency_key -> dim_agency",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-03",
+      "check": "Fact-Dimension matrix matches DDL",
+      "result": "PASS",
+      "evidence": "sql/03_dw_ddl.sql",
+      "actual": "fact_accessions.category_key -> dim_action_category",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-03",
+      "check": "Fact primary key and ODS lineage fact_separations",
+      "result": "PASS",
+      "evidence": "sql/03_dw_ddl.sql",
+      "actual": "fact_separations",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-03",
+      "check": "Fact-Dimension matrix matches DDL",
+      "result": "PASS",
+      "evidence": "sql/03_dw_ddl.sql",
+      "actual": "fact_separations.report_month_key -> dim_month",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-03",
+      "check": "Fact-Dimension matrix matches DDL",
+      "result": "PASS",
+      "evidence": "sql/03_dw_ddl.sql",
+      "actual": "fact_separations.effective_month_key -> dim_month",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-03",
+      "check": "Fact-Dimension matrix matches DDL",
+      "result": "PASS",
+      "evidence": "sql/03_dw_ddl.sql",
+      "actual": "fact_separations.agency_key -> dim_agency",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-03",
+      "check": "Fact-Dimension matrix matches DDL",
+      "result": "PASS",
+      "evidence": "sql/03_dw_ddl.sql",
+      "actual": "fact_separations.category_key -> dim_action_category",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-03",
+      "check": "Month-scoped natural keys retained",
+      "result": "PASS",
+      "evidence": "sql/03_dw_ddl.sql",
+      "actual": "Compare cross-month using agency_code; no SCD2 claim",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-03",
+      "check": "Mart matrix keys match physical DDL",
+      "result": "PASS",
+      "evidence": "sql/04_create_marts.sql",
+      "actual": {
+        "mart": "workforce_monthly",
+        "keys": [
+          "month_key",
+          "agency_key"
+        ]
+      },
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-03",
+      "check": "Mart matrix keys match physical DDL",
+      "result": "PASS",
+      "evidence": "sql/04_create_marts.sql",
+      "actual": {
+        "mart": "personnel_flows_monthly",
+        "keys": [
+          "month_key",
+          "agency_key"
+        ]
+      },
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-03",
+      "check": "Mart matrix keys match physical DDL",
+      "result": "PASS",
+      "evidence": "sql/04_create_marts.sql",
+      "actual": {
+        "mart": "personnel_flows_category_monthly",
+        "keys": [
+          "month_key",
+          "agency_key",
+          "category_key"
+        ]
+      },
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-03",
+      "check": "Mart matrix keys match physical DDL",
+      "result": "PASS",
+      "evidence": "sql/04_create_marts.sql",
+      "actual": {
+        "mart": "dq_coverage_monthly",
+        "keys": [
+          "month_key"
+        ]
+      },
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-03",
+      "check": "Eight Dimension-to-Mart links",
+      "result": "PASS",
+      "evidence": "docs/09_bus_matrix.md",
+      "actual": 8,
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-01",
+      "check": "Recorded feasibility and deferred public remain distinct",
+      "result": "PASS",
+      "evidence": "docs/10_publish_feasibility.md",
+      "actual": "Feasibility accepted; no anonymous/public PASS",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-02",
+      "check": "Each page retains persona, question, KPI, period and story",
+      "result": "PASS",
+      "evidence": "docs/10_dashboard_specs.md",
+      "actual": "Three design pages, not executed PBIX",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-02",
+      "check": "K09 only Employment, missing-period zero assumption removed",
+      "result": "PASS",
+      "evidence": "docs/10_dashboard_specs.md",
+      "actual": "K09 hidden; BLANK on missing snapshot",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-03",
+      "check": "K10 official reference separated from DW matches",
+      "result": "PASS",
+      "evidence": "docs/09_bus_matrix.md",
+      "actual": "Official coverage not inferred from MATCHED_DERIVED",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-03",
+      "check": "Unsupported dimensions and hierarchy remain pending",
+      "result": "PASS",
+      "evidence": "docs/09_bus_matrix.md",
+      "actual": "Week-2 catalog/SCD not accepted by this review",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-02",
+      "check": "D1 native wireframe valid XML with explicit deferred features",
+      "result": "PASS",
+      "evidence": "diagrams/10_wireframe_D1.svg",
+      "actual": {
+        "sha256": "1ed893b18a2d8641763fae35bb68728c1d66c18dba944d981a217f06cd481959",
+        "size": 5138
+      },
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-02",
+      "check": "D2 native wireframe valid XML with explicit deferred features",
+      "result": "PASS",
+      "evidence": "diagrams/10_wireframe_D2.svg",
+      "actual": {
+        "sha256": "a79c5dfdc43bab08622f3551b220a2646ec0dd18a49e2cfa62a5a8c03320637e",
+        "size": 5395
+      },
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-02",
+      "check": "D3 native wireframe valid XML with explicit deferred features",
+      "result": "PASS",
+      "evidence": "diagrams/10_wireframe_D3.svg",
+      "actual": {
+        "sha256": "67fa87efbbbc884014007967197ac029f4832df195e0ba95d531ece83a4f5f25",
+        "size": 5064
+      },
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-02",
+      "check": "D2 footer correctly says event counts",
+      "result": "PASS",
+      "evidence": "diagrams/10_wireframe_D2.svg",
+      "actual": "Replaced misleading snapshot footer in current SVG; historical PNG retained",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-02",
+      "check": "Local design links resolve",
+      "result": "PASS",
+      "evidence": "docs/10_dashboard_specs.md",
+      "actual": [],
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-03",
+      "check": "Local design links resolve",
+      "result": "PASS",
+      "evidence": "docs/09_bus_matrix.md",
+      "actual": [],
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-01",
+      "check": "Local design links resolve",
+      "result": "PASS",
+      "evidence": "docs/10_publish_feasibility.md",
+      "actual": [],
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-03",
+      "check": "Native Dimension groups retain parseable nodes",
+      "result": "PASS",
+      "evidence": "diagrams/08_dimension_groups.drawio",
+      "actual": "Updated old Unknown and lookup-status descriptions",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-01",
+      "check": "Desktop success dialog visibly confirms publishing to Service",
+      "result": "PASS",
+      "evidence": "evidence/TV4_week1/published_to_service.png",
+      "actual": "Codex visually inspected; no new Power BI runtime or public test performed",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-01",
+      "check": "Service screenshot visibly shows tenant embed-code block",
+      "result": "PASS",
+      "evidence": "evidence/TV4_week1/publish_blocked.png",
+      "actual": "Codex visually inspected; no new Power BI runtime or public test performed",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-02",
+      "check": "D1 SVG render legible; only Month and Agency enabled",
+      "result": "PASS",
+      "evidence": "diagrams/10_wireframe_D1.svg",
+      "actual": "Codex visually inspected; no new Power BI runtime or public test performed",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-02",
+      "check": "D2 SVG render legible; report month and event units explicit",
+      "result": "PASS",
+      "evidence": "diagrams/10_wireframe_D2.svg",
+      "actual": "Codex visually inspected; no new Power BI runtime or public test performed",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "task_id": "L4-02",
+      "check": "D3 SVG render legible; two snapshots, K09 hidden",
+      "result": "PASS",
+      "evidence": "diagrams/10_wireframe_D3.svg",
+      "actual": "Codex visually inspected; no new Power BI runtime or public test performed",
+      "reviewer": "Codex theo yêu cầu TV1"
+    }
+  ]
+}

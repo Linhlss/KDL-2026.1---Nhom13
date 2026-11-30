@@ -1,5 +1,7 @@
 # Biểu đồ tiến độ TV5
 
+Cập nhật nguồn tracker 30/11/2026: TV4 được chốt 3 task tuần 1, tổng nhóm 19/92 DONE, tuần 1 19/21. Review TV4 không tăng số task riêng của TV5; L5-03 vẫn hoãn public đến khi dự án hoàn thiện. [Biên bản](../reports/TV4_week1_review_20261130.md). Snapshot trong repo được cập nhật; website đang xuất bản và Google Sheets chưa đồng bộ trong phiên này.
+
 Dashboard có mục **Kiểm tuần 1 của TV2 và TV3**: 9 đầu việc đều đã chốt trong phạm vi tuần 1. Hồ sơ TV5 ban đầu đạt 8/9; L2-02 được TV1/Codex kiểm bổ sung sau PR #62. Lọc TV2/TV3, mở bằng chứng từng task và tải CSV. Kết quả review được theo dõi riêng với 9 nhiệm vụ chính TV5; không tự cộng review vào phần trăm hoàn thành TV5.
 
 Mở `dist/index.html` trong trình duyệt để xem bản chụp tiến độ, lọc tuần và đọc bằng chứng. Đây là biểu đồ tiến độ của nhóm; yêu cầu công bố báo cáo Power BI được theo dõi riêng.

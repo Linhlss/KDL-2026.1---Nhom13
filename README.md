@@ -1,6 +1,12 @@
 # Federal Workforce Intelligence — Nhóm 13
 
-## Chốt PR #60, #61, #62 — 29/11/2026
+## TV4 tuần 1 đã nghiệm thu — 30/11/2026
+
+[Review chi tiết và các điểm đã chỉnh](reports/TV4_week1_review_20261130.md): L4-01, L4-02, L4-03 DONE/PASS trong phạm vi thử khả năng công bố, thiết kế D1–D3 và bus matrix nháp. #12/#31/#32 được chốt; phần L4-04 tuần 2 chuyển [#63](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/63), vẫn DOING. Ba SVG hiện hành nằm trong đặc tả dashboard; PNG gốc giữ làm lịch sử.
+
+Tracker repo: **19/92 DONE**, riêng tuần 1 **19/21 DONE**; còn L1-01 REVIEW và L5-03 hoãn. **Public tiếp tục hoãn đến khi dự án hoàn thiện; chưa PASS công bố.** Google Sheets và website đang xuất bản chưa được ghi là đã đồng bộ trong phiên này.
+
+## Lịch sử chốt PR #60, #61, #62 — 29/11/2026
 
 [Review chi tiết và bằng chứng](reports/PR_60_61_62_review_20261129.md): cả ba PR đã merge; #8, #50, #51, #53 được chốt theo đúng phạm vi. L2-02 đã bổ sung Duty Stations và được kiểm đạt, tổng tracker **16/92 task DONE (17,4%)**. #52/#54–#56 giữ REVIEW cho các điều kiện TV4/TV5 còn thiếu. Tracker trong repo đã cập nhật; Google Sheets chưa đồng bộ vì phiên này chưa có kết nối.
 
