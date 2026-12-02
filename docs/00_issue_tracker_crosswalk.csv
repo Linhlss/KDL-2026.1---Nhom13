@@ -17,3 +17,10 @@ issue,tracker_id_canonical,scope,decision_current
 —,L1-11,Slide III.1–III.3,DONE/PASS 02/12
 —,L2-11,Slide phương pháp và notebook output,DONE/PASS 02/12; không suy từ #20 đã đóng
 #63,L4-04,Catalog SCD và phạm vi chiều,DONE/PASS 02/12; #63 đóng
+#19,L2-12,Đồng triển khai J02 quy tắc TV2,DONE/PASS PR66 02/12; không nghiệm thu QA TV5
+#19,L2-13,Bảng tác động chất lượng từ ETL PostgreSQL,DONE/PASS PR66 02/12
+#27,L2-12 (phối hợp TV3 J02),J02 trong pipeline nguồn PostgreSQL,DONE/PASS kỹ thuật; chốt issue triển khai J02; không sửa task QA TV5
+PR66,L2-14,Lookup và Unknown tới top Agency/nghề,REVIEW/FAIL phần nghề; Agency đạt; DW nghề chưa triển khai
+PR66,L2-15,Đối soát source–warehouse 36 metric và 520 nhóm,DONE/PASS 02/12
+PR66,L2-16,EDA và slide C03–C05,DONE/PASS 02/12; tên file nguồn mang ID kế hoạch cũ L2-15
+PR66,L2-17,Khóa phụ lục nguồn/version/dictionary/quan hệ,DONE/PASS 02/12; tên file phụ lục mang ID kế hoạch cũ L2-16

@@ -173,7 +173,7 @@ def monthly_chart(inventory):
 def report(results, pareto, pay_count, snapshot_n):
     lines = [
         "# EDA bổ sung TV2 · C05", "",
-        "Phạm vi là 12 Parquet baseline 03–06/2025. Hai bảng chéo dùng riêng Employment "
+        "Phạm vi là 12 Parquet baseline 03–06/2025. Các bảng chéo dùng riêng Employment "
         "202504. Đơn vị phân tích là bản ghi snapshot hoặc lượt hành động công bố.", "",
         "## Bảy chiều chất lượng", "",
         "| Chiều | Bằng chứng |", "|---|---|",
@@ -205,7 +205,8 @@ def report(results, pareto, pay_count, snapshot_n):
         "## Liên hệ giữa biến phân loại", "",
         "Mỗi trục giữ 10 mã có tần suất biên cao nhất, gom các mã còn lại vào Other. "
         "Bản ghi thiếu hoặc REDACTED ở một trong hai trục được tính vào số loại khỏi bảng chéo. "
-        "Grade dùng cặp Pay Plan + Grade để giữ ngữ cảnh. Kiểm expected count trước khi đọc p-value.", "",
+        "Grade dùng cặp Pay Plan + Grade để giữ ngữ cảnh. Location lấy từ duty_station_state công bố. "
+        "Kiểm expected count trước khi đọc p-value.", "",
         "| Bảng | N | Loại | Kích thước | χ² | df | Cramér’s V | E nhỏ nhất | Ô E < 5 | p |",
         "|---|---:|---:|---|---:|---:|---:|---:|---:|---|",
     ])
@@ -255,13 +256,18 @@ def main():
             association(con, snapshot, "occupation_grade", "occupational_series_code", """
                 CASE WHEN pay_plan_code NOT IN ('', 'REDACTED') AND grade NOT IN ('', 'REDACTED')
                      THEN pay_plan_code || ':' || grade END
-            """)]
+            """),
+            association(con, snapshot, "agency_location", "agency_code", """
+                CASE WHEN upper(trim(duty_station_state)) IN ('', 'REDACTED', 'NO DATA REPORTED')
+                     THEN NULL ELSE duty_station_state END
+            """),
+        ]
         pay_count = pay_distribution(con, snapshot)
     for result in results:
         assert result["n"] + result["excluded"] == snapshot_n
     monthly_chart(inventory)
     report(results, pareto, pay_count, snapshot_n)
-    print(f"EDA {SNAPSHOT}: {snapshot_n:,} rows; two reconciled contingency tables")
+    print(f"EDA {SNAPSHOT}: {snapshot_n:,} rows; {len(results)} reconciled contingency tables")
 
 
 if __name__ == "__main__":

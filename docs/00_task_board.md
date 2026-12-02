@@ -1,6 +1,6 @@
 # Bảng công việc và bàn giao Nhóm 13
 
-**Bản hiện hành sau review bổ sung TV1/TV2/TV4 ngày 02/12/2026.** [Biên bản hiện hành](../reports/Week2_final_review_20261202.md). Tám task đã review đủ: 7 DONE/PASS, L1-10 REVIEW phần xác nhận G2 còn thiếu. Báo cáo được nhận theo slide, MVP được nhận theo ảnh. Phần TV5 giữ nguyên. Các kết luận 30/11 tiếp tục dùng cho task ngoài phạm vi. [Phạm vi và quyết định](00_scope_decisions.md), [lịch sử board](history/00_task_board_before_L1_01_20261130.md).
+**Bản hiện hành sau review PR66 ngày 02/12/2026.** [Review PR66](../reports/PR66_review_20261202.md) nhận thêm L2-12/L2-13/L2-15/L2-16/L2-17; L2-14 giữ REVIEW phần nghề. Đợt review trước: [Biên bản đợt trước](../reports/Week2_final_review_20261202.md). Tám task đã review đủ: 7 DONE/PASS, L1-10 REVIEW phần xác nhận G2 còn thiếu. Báo cáo được nhận theo slide, MVP được nhận theo ảnh. Phần TV5 giữ nguyên. Các kết luận 30/11 tiếp tục dùng cho task ngoài phạm vi. [Phạm vi và quyết định](00_scope_decisions.md), [lịch sử board](history/00_task_board_before_L1_01_20261130.md).
 
 ## 1. Tuần 1 đã được chốt đến đâu?
 
@@ -20,19 +20,21 @@
 | Thành viên | DONE | REVIEW | DOING | TODO |
 |---|---:|---:|---:|---:|
 | TV1 | 9 | 1 | 2 | 11 |
-| TV2 | 11 | 2 | 2 | 3 |
+| TV2 | 16 | 1 | 0 | 1 |
 | TV3 | 9 | 7 | 1 | 1 |
 | TV4 | 6 | 1 | 2 | 7 |
 | TV5 | 2 | 0 | 2 | 13 |
-| Tổng | **37** | **11** | **9** | **35** |
+| Tổng | **42** | **10** | **7** | **33** |
 
-Tổng 92 task; **37/92 DONE (40,2%)** là tỷ lệ task đã nghiệm thu, không phải ước lượng khối lượng công sức. Trạng thái và công thức gốc trong [tracker](../Progress_Tracker_DW_BI_Nhom13_5_5_tuan.xlsx) là chuẩn; giữ N tự báo, J reviewer phân công và ID task. Google Sheets/website đang xuất bản chưa được ghi là đã đồng bộ nếu phiên chưa có kết nối.
+Tổng 92 task; **42/92 DONE (45,7%)** là tỷ lệ task đã nghiệm thu, không phải ước lượng khối lượng công sức. Trạng thái và công thức gốc trong [tracker](../Progress_Tracker_DW_BI_Nhom13_5_5_tuan.xlsx) là chuẩn; giữ N tự báo, J reviewer phân công và ID task. Google Sheets/website đang xuất bản chưa được ghi là đã đồng bộ nếu phiên chưa có kết nối.
 
-Tuần 2: **17/22 DONE/PASS**. Đợt cuối 02/12 nhận thêm L1-07/L1-11/L2-11/L4-04/L4-05; giữ L2-07/L4-06 đã nhận trước đó. #33/#63 đủ điều kiện chốt. Trong danh sách được chọn chỉ L1-10 còn xác nhận G2; các task ngoài danh sách vẫn theo tracker. Không tự nghiệm thu L5-04/L5-05/L5-06.
+Tuần 2: **17/22 DONE/PASS**; tuần 3: **2/16**, tuần 4: **2/15**, tuần 5: **1/11**. PR66 chốt năm task TV2; #19/#27 chốt triển khai, không thay nghiệm thu TV5. Đợt cuối 02/12 nhận thêm L1-07/L1-11/L2-11/L4-04/L4-05; giữ L2-07/L4-06 đã nhận trước đó. #33/#63 đủ điều kiện chốt. Trong danh sách được chọn chỉ L1-10 còn xác nhận G2; các task ngoài danh sách vẫn theo tracker. Không tự nghiệm thu L5-04/L5-05/L5-06.
 
 ![Task đã nghiệm thu theo thành viên](../diagrams/00_progress_20261202.svg)
 
-## Kết quả review bổ sung 02/12
+## Kết quả review PR66 và đợt trước 02/12
+
+[PR66](../reports/PR66_review_20261202.md): tái lập 36 metric nguồn–Mart, 48 rule/file, 520 nhóm Agency; notebook 4 code cell chạy đủ, 9 slide đã kiểm. L2-14 giữ REVIEW vì chưa triển khai lookup/Mart nghề; L2-18 vẫn TODO. Xung đột notebook đã gộp cả cell L2-11 trên main và phân tích ba bảng của PR.
 
 [Tám task và bằng chứng](../reports/Week2_final_review_20261202.md): L1-07/L1-11 có persona, FR/NFR, cây yêu cầu và slide III.1–III.3. L2-11 có giải thích Pearson và notebook output thực thi. L4-04/L4-05 có catalog/SCD và sơ đồ khớp DDL. L1-10 đã tổng hợp quyết định và tìm lịch sử xác nhận nhưng chưa có căn cứ chốt G2 đầy đủ. Không tạo chữ ký thay thành viên.
 
