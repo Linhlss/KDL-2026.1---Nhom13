@@ -1,6 +1,6 @@
 # Review tuần 2 TV1 TV2 TV4 ngày 02/12/2026
 
-Đã review tám task trong yêu cầu của người dùng. **L2-07 DONE/PASS** trong phạm vi bảng mã có provenance và ref nạp được. Hai task TV1 chưa đủ bằng chứng bàn giao slide; năm task còn thiếu điều kiện nghiệm thu. Tổng tracker **31/92 DONE/PASS (33,7%)**, tuần 2 **11/22 (50,0%)**.
+Đã review tám task trong yêu cầu của người dùng. **L2-07 và L4-06 DONE/PASS**. L2-07 đạt phạm vi provenance/ref; L4-06 được nhận theo ảnh MVP theo tiêu chí người dùng chốt. Hai task TV1 chưa đủ bằng chứng bàn giao slide; bốn task còn thiếu điều kiện nghiệm thu. Tổng tracker **32/92 DONE/PASS (34,8%)**, tuần 2 **12/22 (54,5%)**.
 
 Người review: **Codex theo yêu cầu trực tiếp của người dùng**. Phần TV5 không thuộc đợt này. Giữ người review được phân công, mức tự báo và toàn bộ task TV5. Báo cáo nhóm được kiểm theo nội dung trong slide; không yêu cầu thêm báo cáo dọc chỉ để khớp tên file cũ.
 
@@ -13,7 +13,7 @@ Người review: **Codex theo yêu cầu trực tiếp của người dùng**. P
 | L2-11 | DOING/FAIL phần còn thiếu | Giải thích Pearson và gắn output notebook |
 | L4-04 | DOING/FAIL bản hiện hành | SCD, phạm vi các chiều và catalog khớp DDL; #63 mở |
 | L4-05 | REVIEW/FAIL | Sửa vai trò tháng và tên trường trong sơ đồ; #33 mở |
-| L4-06 | REVIEW/FAIL điều kiện bàn giao | Nhận PBIX đúng phiên bản để mở/refresh/slicer/DAX; #33 mở |
+| L4-06 | **DONE/PASS theo ảnh** | Đủ phạm vi MVP; #33 chỉ còn L4-05 |
 
 ## Phạm vi và bằng chứng
 
@@ -59,8 +59,14 @@ Sơ đồ `diagrams/09_dw_logical.drawio` trong main và PR48 vẫn gọi effect
 
 ### L4-06
 
-Đã kiểm ảnh mô hình, total và AF của PR48; số hiển thị khớp SQL. Chưa có PBIX/PBIP/PBIT hoặc link tải trong repo/PR và thư mục đã kiểm. Chưa thể mở, refresh, đổi/reset slicer hay chạy DAX độc lập. Giữ REVIEW/FAIL điều kiện bàn giao, không kết luận TV4 chưa dựng dashboard. #33 chứa cả L4-05/L4-06 nên giữ mở. Public tiếp tục hoãn.
+**DONE/PASS theo ảnh.** Người dùng chốt chấp nhận ảnh làm bằng chứng hoàn thành MVP và không yêu cầu PBIX để nghiệm thu task này. Rà lại ảnh `04_model_view.png`, `05_report_total.png`, `07_report_agency.png` cùng bảng SQL/DAX trong `docs/11_mvp_k01_result.md` tại PR48 `592745f6`: đã có mô hình Dim–Mart, bộ lọc Month/Agency, K01/K06/K07 và các giá trị theo hai trạng thái lọc.
+
+Ảnh toàn kỳ 202504 hiển thị K01/K06/K07 = 2.271.969/7.153/24.088. Ảnh lọc AF hiển thị 170.447/270/1.269. Các số này khớp SQL kiểm độc lập cùng ngày. [Bằng chứng và hash ảnh](../evidence/TV1_week2/batch_review_20261202/screenshot_acceptance.json).
+
+Đây là nghiệm thu sản phẩm MVP qua ảnh và tài liệu đã có. Codex chưa mở PBIX, refresh hoặc thực thi slicer/DAX trực tiếp. Những việc đó không còn là điều kiện giữ L4-06 mở theo tiêu chí mới. Không nghiệm thu thay QA độc lập của TV5, full G3 hoặc public. #33 gộp L4-05/L4-06 nên vẫn mở cho phần sửa sơ đồ L4-05.
+
+Kết luận này thay phần yêu cầu PBIX trong review trước đó ngày 30/11 và đợt đầu 02/12; giữ nguyên kết quả kiểm kỹ thuật đã thực hiện.
 
 ## Cập nhật một đợt
 
-Tracker, README, board, đối chiếu ID, biểu đồ tiến độ và biên bản/evidence được đưa lên repo trong một commit. Chỉ #17 được đóng. #33/#63 cập nhật kết luận một lần và giữ mở. Không tạo comment lặp hoặc thông báo @mention. Không sửa task/issue/PR/file của TV5; Google Sheets và website không nằm trong đợt này.
+Đợt đầu 02/12 đã chốt L2-07 và đóng #17 trong một commit. Sau khi người dùng chốt tiêu chí nhận ảnh, bổ sung một commit đồng bộ L4-06 DONE/PASS trong tracker, README, board, đối chiếu ID, biểu đồ và bằng chứng. #33 được sửa nội dung một lần, giữ mở chỉ vì L4-05; không sửa lại #17/#63 hoặc tạo comment. Không sửa task/issue/PR/file của TV5; Google Sheets và website không nằm trong đợt này.

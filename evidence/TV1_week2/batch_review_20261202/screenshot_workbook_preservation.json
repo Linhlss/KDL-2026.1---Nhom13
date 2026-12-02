@@ -1,0 +1,25 @@
+{
+  "result": "PASS",
+  "source_main": "3ba1f875aa995c797c861cea079528edfe819b04",
+  "source_workbook_blob": "992d8b2fdefdca43450bfb7f25f74df5db5839d7",
+  "literal_cells_changed": [
+    "H70",
+    "M70",
+    "O70",
+    "Q70",
+    "R70",
+    "V70"
+  ],
+  "unexpected_cell_changes": [],
+  "formulas_changed": 0,
+  "style_changes": 0,
+  "native_links_and_validations_preserved": true,
+  "TV5_preserved": true,
+  "J_reviewer_and_N_self_report_preserved": true,
+  "done_total": 32,
+  "week2_done": 12,
+  "calculation_mode": "autoNoTable",
+  "iteration_enabled": true,
+  "iteration_count": 100,
+  "iteration_delta": 0.001
+}

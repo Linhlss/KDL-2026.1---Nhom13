@@ -3,7 +3,8 @@
   "source_commit": "06a620f47614fb998deef367eaf3d69084bab6a1",
   "scope": "8 task TV1/TV2/TV4 trong ảnh người dùng, loại trừ toàn bộ task TV5",
   "accepted": [
-    "L2-07"
+    "L2-07",
+    "L4-06"
   ],
   "issues_to_close": [
     17
@@ -14,9 +15,9 @@
   ],
   "reviewer": "Codex theo yêu cầu trực tiếp người dùng, không ký thay thành viên",
   "formal_counts": {
-    "done": 31,
+    "done": 32,
     "total": 92,
-    "week2_done": 11,
+    "week2_done": 12,
     "week2_total": 22
   },
   "tasks": [
@@ -79,10 +80,10 @@
     {
       "id": "L4-06",
       "owner": "TV4",
-      "status": "REVIEW",
-      "review": "FAIL",
-      "verdict": "INCOMPLETE",
-      "reason": "Ảnh total/AF khớp SQL nhưng chưa nhận PBIX/PBIP/PBIT để mở, refresh và kiểm slicer/DAX. #33 giữ mở. Public tiếp tục hoãn."
+      "status": "DONE",
+      "review": "PASS",
+      "verdict": "ACCEPTED_SCREENSHOT_EVIDENCE",
+      "reason": "Ảnh model và dashboard total/AF, bảng SQL/DAX đủ nghiệm thu MVP theo tiêu chí người dùng chốt. Không chờ PBIX. Không ghi là đã chạy refresh/DAX độc lập. #33 mở vì L4-05. TV5 giữ nguyên."
     }
   ],
   "preserved": [
@@ -90,5 +91,10 @@
     "Toàn bộ task ngoài 8 ID đã nêu",
     "Các PR vẫn mở; không merge PR66/67/68 hoặc PR48 trong đợt này"
   ],
-  "publication": "Một commit repo cho tracker, board, biên bản và evidence. Mỗi issue có thay đổi được patch một lần sau commit."
+  "publication": "Một commit repo cho tracker, board, biên bản và evidence. Mỗi issue có thay đổi được patch một lần sau commit.",
+  "screenshot_acceptance": {
+    "baseline_main": "3ba1f875aa995c797c861cea079528edfe819b04",
+    "record": "screenshot_acceptance.json",
+    "issue_33": "OPEN for L4-05 only"
+  }
 }

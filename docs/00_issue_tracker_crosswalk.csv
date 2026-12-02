@@ -10,5 +10,5 @@ issue,tracker_id_canonical,scope,decision_current
 #29 (còn xác nhận riêng),L3-08,MVP ba nguồn đến Mart và gói bàn giao,DONE/PASS technical; issue remains open for receipts
 #30,L3-09,"Bộ sơ đồ kiến trúc, ETL, DW vật lý",DONE/PASS
 #33,L4-05,Mô hình logic DW,REVIEW/FAIL
-#33,L4-06,PBIX MVP và SQL–DAX,REVIEW/FAIL
+#33,L4-06,PBIX MVP và SQL–DAX,DONE/PASS 02/12 theo ảnh; issue mở vì L4-05
 #17,L2-07,Bảng mã có provenance và ref nạp được,DONE/PASS 02/12; historical domains remain PARTIAL/UNSUPPORTED

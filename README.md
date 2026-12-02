@@ -2,9 +2,9 @@
 
 ## Tiến độ hiện tại — 02/12/2026
 
-**31/92 task DONE/PASS (33,7%)**, tuần 2 **11/22 (50,0%)**. Đã review gộp tám task TV1/TV2/TV4, chốt thêm **L2-07/#17** đúng phạm vi provenance và ref nạp được. Hai task TV1 chờ xác minh nội dung slide; năm task còn thiếu điều kiện. [Biên bản 02/12](reports/Week2_batch_review_20261202.md) · [Tracker](Progress_Tracker_DW_BI_Nhom13_5_5_tuan.xlsx) · [Board](docs/00_task_board.md).
+**32/92 task DONE/PASS (34,8%)**, tuần 2 **12/22 (54,5%)**. Đã review tám task TV1/TV2/TV4, nhận **L2-07/#17** đúng phạm vi provenance/ref và **L4-06 theo ảnh MVP** theo tiêu chí người dùng chốt. Hai task TV1 chờ xác minh nội dung slide; bốn task còn thiếu điều kiện. [Biên bản 02/12](reports/Week2_batch_review_20261202.md) · [Tracker](Progress_Tracker_DW_BI_Nhom13_5_5_tuan.xlsx) · [Board](docs/00_task_board.md).
 
-**Phần TV5 giữ nguyên.** #33/#63 còn mở. Báo cáo nhóm được kiểm theo nội dung trong slide, không bắt buộc file Word/Markdown riêng. Public tiếp tục hoãn; Google Sheets/website chưa đồng bộ trong đợt này.
+**Phần TV5 giữ nguyên.** #33 chỉ còn L4-05; #63 còn mở. PBIX không còn là điều kiện giữ L4-06 mở. Báo cáo nhóm được kiểm theo nội dung trong slide, không bắt buộc file Word/Markdown riêng. Public tiếp tục hoãn; Google Sheets/website chưa đồng bộ trong đợt này.
 
 ![Task đã nghiệm thu theo thành viên](diagrams/00_progress_20261202.svg)
 

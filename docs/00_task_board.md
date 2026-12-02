@@ -1,6 +1,6 @@
 # Bảng công việc và bàn giao Nhóm 13
 
-**Bản hiện hành sau review gộp TV1/TV2/TV4 ngày 02/12/2026.** [Biên bản 02/12](../reports/Week2_batch_review_20261202.md). L2-07/#17 DONE/PASS. Nội dung báo cáo được nhận theo slide. Phần TV5 giữ nguyên. Kết luận 30/11 tiếp tục dùng cho các task không đổi. [Kết luận và bằng chứng tuần 2](../reports/Week2_acceptance_20261130.md). [Phạm vi và quyết định](00_scope_decisions.md), [biên bản L1-01](../reports/L1_01_review_20261130.md). Lịch sử trước đó giữ nguyên nội dung tại [bản lưu board](history/00_task_board_before_L1_01_20261130.md), không dùng trạng thái cũ làm tiến độ hiện tại.
+**Bản hiện hành sau review gộp TV1/TV2/TV4 ngày 02/12/2026.** [Biên bản 02/12](../reports/Week2_batch_review_20261202.md). L2-07/#17 và L4-06 DONE/PASS; L4-06 được nhận theo ảnh MVP. Nội dung báo cáo được nhận theo slide. Phần TV5 giữ nguyên. Kết luận 30/11 tiếp tục dùng cho các task không đổi. [Kết luận và bằng chứng tuần 2](../reports/Week2_acceptance_20261130.md). [Phạm vi và quyết định](00_scope_decisions.md), [biên bản L1-01](../reports/L1_01_review_20261130.md). Lịch sử trước đó giữ nguyên nội dung tại [bản lưu board](history/00_task_board_before_L1_01_20261130.md), không dùng trạng thái cũ làm tiến độ hiện tại.
 
 ## 1. Tuần 1 đã được chốt đến đâu?
 
@@ -22,19 +22,19 @@
 | TV1 | 7 | 0 | 4 | 12 |
 | TV2 | 10 | 2 | 3 | 3 |
 | TV3 | 9 | 7 | 1 | 1 |
-| TV4 | 3 | 3 | 3 | 7 |
+| TV4 | 4 | 2 | 3 | 7 |
 | TV5 | 2 | 0 | 2 | 13 |
-| Tổng | **31** | **12** | **13** | **36** |
+| Tổng | **32** | **11** | **13** | **36** |
 
-Tổng 92 task; **31/92 DONE (33,7%)** là tỷ lệ task đã nghiệm thu, không phải ước lượng khối lượng công sức. Trạng thái và công thức gốc trong [tracker](../Progress_Tracker_DW_BI_Nhom13_5_5_tuan.xlsx) là chuẩn; giữ N tự báo, J reviewer phân công và ID task. Google Sheets/website đang xuất bản chưa được ghi là đã đồng bộ nếu phiên chưa có kết nối.
+Tổng 92 task; **32/92 DONE (34,8%)** là tỷ lệ task đã nghiệm thu, không phải ước lượng khối lượng công sức. Trạng thái và công thức gốc trong [tracker](../Progress_Tracker_DW_BI_Nhom13_5_5_tuan.xlsx) là chuẩn; giữ N tự báo, J reviewer phân công và ID task. Google Sheets/website đang xuất bản chưa được ghi là đã đồng bộ nếu phiên chưa có kết nối.
 
-Tuần 2: **11/22 DONE/PASS**. Nhận thêm L2-07 ngày 02/12 theo phạm vi provenance/ref. Các task đã nhận ngày 30/11 gồm L1-08, L2-06/L2-08/L2-09/L2-10 và L3-05–L3-09. [Đối chiếu issue với ID tracker](00_issue_tracker_crosswalk.csv) phân biệt task đơn với issue gộp. #18 và #29 còn xác nhận nhận bàn giao; #33 còn sửa sơ đồ logic và bàn giao PBIX để kiểm. Không tự nghiệm thu L5-04/L5-05/L5-06.
+Tuần 2: **12/22 DONE/PASS**. Nhận thêm L2-07 theo phạm vi provenance/ref và L4-06 theo ảnh MVP ngày 02/12. Các task đã nhận ngày 30/11 gồm L1-08, L2-06/L2-08/L2-09/L2-10 và L3-05–L3-09. [Đối chiếu issue với ID tracker](00_issue_tracker_crosswalk.csv) phân biệt task đơn với issue gộp. #18 và #29 còn xác nhận nhận bàn giao; #33 chỉ còn sửa sơ đồ logic L4-05; L4-06 đã nhận theo ảnh, không chờ PBIX. Không tự nghiệm thu L5-04/L5-05/L5-06.
 
 ![Task đã nghiệm thu theo thành viên](../diagrams/00_progress_20261202.svg)
 
 ## Kết quả review gộp 02/12
 
-[Chi tiết tám task](../reports/Week2_batch_review_20261202.md): L2-07 DONE/PASS và #17 đóng. L1-07/L1-11 chưa xác minh đủ khối slide TV1; không yêu cầu báo cáo dọc riêng. L1-10 chờ chốt G2. L2-11 còn giải thích Pearson/output notebook. L4-04 còn catalog/SCD tại #63. L4-05/L4-06 còn sửa sơ đồ và bàn giao PBIX tại #33. Không sửa task TV5 hoặc chốt thay QA độc lập.
+[Chi tiết tám task](../reports/Week2_batch_review_20261202.md): L2-07 DONE/PASS và #17 đóng. L1-07/L1-11 chưa xác minh đủ khối slide TV1; không yêu cầu báo cáo dọc riêng. L1-10 chờ chốt G2. L2-11 còn giải thích Pearson/output notebook. L4-04 còn catalog/SCD tại #63. L4-06 DONE/PASS theo ảnh model/total/AF; #33 chỉ còn sửa sơ đồ L4-05. Không sửa task TV5 hoặc chốt thay QA độc lập.
 
 ## 3. Luồng đang có và bàn giao tiếp
 
