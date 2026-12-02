@@ -1,6 +1,6 @@
 # L2-14 · Đối chiếu nguồn Parquet với Mart
 
-**TV2 · REVIEW · 29/11/2026.** Đối chiếu 12 Parquet kỳ 03–06/2025 với bản xuất PostgreSQL đã lưu trên `main` tại `c372e7e`. Bản xuất có run manifest ghi phiên bản mã `51ab0d9`. Phạm vi là K01, K06, K07 và chi tiết theo Agency. [Bản xuất và run manifest](week3/run_manifest.json)
+**TV2 · REVIEW · Rà lại ngày 02/12/2026.** Đối chiếu 12 Parquet kỳ 03–06/2025 với bản xuất PostgreSQL đã lưu trên `main` tại `bf9c1fb`. Bản xuất có run manifest ghi phiên bản mã `0d36e10`. Phạm vi là K01, K06, K07 và chi tiết theo Agency. [Bản xuất và run manifest](week3/run_manifest.json)
 
 ## Kết quả
 
@@ -28,7 +28,7 @@ Các phép kiểm giữ đủ **9.181.290 bản ghi nguồn** trên 12 file. M�
 2. Đếm lại theo Agency và kỳ nghiệp vụ bằng DuckDB. Dùng PyArrow đọc từng batch để kiểm độc lập đúng các tổng và phân bố kỳ.
 3. So từng nhóm xuất SQL với kết quả nguồn, cộng chi tiết theo tháng và đối chiếu với J06. Phạm vi kiểm là PostgreSQL export. TV4 và TV5 phụ trách kiểm Power BI/DAX độc lập.
 
-Chạy tại gốc repo có commit `c372e7e`, với Python, DuckDB, PyArrow và thư mục 12 Parquet đã khóa.
+Chạy tại gốc repo có commit `bf9c1fb`, với Python, DuckDB, PyArrow và thư mục 12 Parquet đã khóa.
 
 ```powershell
 $tv2Raw = 'E:\TV2_Data_Profiling\data\raw'

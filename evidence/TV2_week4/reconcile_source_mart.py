@@ -16,7 +16,7 @@ import pyarrow.parquet as pq
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "TV2_week2"))
 from source_baseline import MONTHS, ROOT, TIME, make_inventory, paths, write_csv
 
-MART_REF = "c372e7edc6b1593c1e291e7079468d75f4823860"
+MART_REF = "bf9c1fb52c29e9f73b93a1d92f728bca77f08576"
 BENIGN_REVIEW = ("ABBREVIATION", "FORMATTING", "TEXT_VARIANT",
                  "DOCUMENTED_RENAME", "APOSTROPHE_REPAIR")
 GAP_COLUMNS = ("report_month", "kpi", "agency_code", "source_value",
@@ -77,7 +77,7 @@ def from_duckdb(files, lookup, reviews):
             CREATE TEMP TABLE ready_agency AS
             SELECT l.report_month, l.code
             FROM lookup l LEFT JOIN label_review r USING (report_month, code)
-            WHERE trim(l.code) <> '' AND l.code <> 'REDACTED'
+            WHERE trim(l.code) <> '' AND upper(trim(l.code)) <> 'REDACTED'
             GROUP BY l.report_month, l.code
             HAVING count(*) = 1
               AND coalesce(min(CASE WHEN l.load_status = 'READY' THEN trim(l.label)
@@ -113,7 +113,7 @@ def from_pyarrow(files, lookup, reviews):
     ready = set()
     for key, found in candidates.items():
         _, code = key
-        if len(found) != 1 or not code.strip(" ") or code == "REDACTED":
+        if len(found) != 1 or not code.strip(" ") or code.strip(" ").upper() == "REDACTED":
             continue
         row = found[0]
         label = {"READY": row["label"], "REVIEW": reviewed.get(key, "")}.get(row["load_status"], "")

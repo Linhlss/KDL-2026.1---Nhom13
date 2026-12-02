@@ -17,7 +17,7 @@ Không có mã nhân viên để nối các họ hoặc khử trùng người qu
 
 `raw_meta.source_file` ghi họ, tháng báo cáo, phiên bản và checksum. Mỗi dòng của ba họ đi từ Parquet qua Staging và ODS đến đúng một Fact theo khóa kỹ thuật `(file_id, source_row_ordinal)`. `snapshot_yyyymm` áp dụng cho Employment. Với event, `report_month` lấy từ file và `effective_month` lấy từ tháng nghiệp vụ của hành động. [ERD nguồn](../diagrams/04_relational_source_erd.drawio) · [Sơ đồ luồng](../diagrams/03_opm_source_flow.drawio) · [Mapping](../docs/04_source_to_target_mapping.csv)
 
-Tra Agency theo mã gốc và tháng báo cáo. Trường hợp tra không ra một khóa dùng được đi vào Unknown và giữ dòng Fact. Nhãn đã duyệt chỉ cung cấp cách hiển thị trong dự án. Codebook ghi riêng các quan hệ `PARTIAL` và `UNSUPPORTED`. Duty Stations lưu bản xuất hiện hành ở PR #62 để làm hồ sơ nguồn. Việc kiểm hiệu lực của Duty Station theo tháng 03–06/2025 vẫn cần bổ sung bằng chứng. [Bàn giao mô hình](../docs/04_source_model_handoff.md) · [Manifest codebook](../data/reference/verified_codebook_manifest.csv) · [PR #62](https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/62)
+Tra Agency theo mã gốc và tháng báo cáo. Trường hợp tra không ra một khóa dùng được đi vào Unknown và giữ dòng Fact. Nhãn đã duyệt chỉ cung cấp cách hiển thị trong dự án. Codebook ghi riêng các quan hệ `PARTIAL` và `UNSUPPORTED`. Nhóm lưu bản xuất Duty Stations ngày 29/11/2026 làm hồ sơ nguồn. Việc kiểm hiệu lực của Duty Station theo tháng 03–06/2025 vẫn cần bổ sung bằng chứng. [Bàn giao mô hình](../docs/04_source_model_handoff.md) · [Manifest codebook](../data/reference/verified_codebook_manifest.csv) · [Bản xuất Duty Stations](../data/reference/source/DutyStations_20261129.xlsx)
 
 ## Chất lượng dữ liệu và phân bố
 

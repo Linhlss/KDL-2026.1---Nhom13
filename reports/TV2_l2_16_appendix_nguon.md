@@ -18,7 +18,7 @@ Dung lượng là **301,5 MB** theo 1 MB = 1.000.000 byte. Tổng dòng là quy 
 | Data Dictionary | 64 mục theo họ và trường. Có kiểu nguồn, định nghĩa, ví dụ thật, mẫu số, NULL/rỗng, REDACTED và đích dự kiến. TV5 kiểm 61 định nghĩa OPM và 3 mục `report_month` dẫn xuất. Ví dụ `occupational_series_code = 0301` được lưu dạng chuỗi. [Dictionary](../docs/03_data_dictionary.csv) · [Kiểm định nghĩa](../reports/qa_dictionary_semantics_review.csv) · [Kết luận TV5](TV5_status_review_20261129.md) |
 | Taxonomy | Ba họ dữ liệu và hai nhánh Reference, Metadata kỹ thuật. Ví dụ tháng 04 gồm series `0301`, Accessions `AC`, Separations `SC` và pay plan `GS`. [Taxonomy và ví dụ](../docs/03_taxonomy.md) |
 | Sơ đồ luồng | Cơ quan liên bang gửi hồ sơ EHRI. OPM xử lý, công bố FWD. Nhóm giữ tệp Parquet phiên bản cố định và kiểm checksum trước khi nạp. Mũi tên trên sơ đồ ghi loại dữ liệu được chuyển. [Sơ đồ draw.io](../diagrams/03_opm_source_flow.drawio) · [Mô tả EHRI của OPM](https://data.opm.gov/resources/data-sources) |
-| Danh mục tham chiếu | Manifest ghi URL, ngày lấy và phạm vi. Bản xuất Duty Stations 29/11/2026 gồm 43.161 dòng US và 4.642 dòng Other. Bản này là danh mục tại ngày lấy. [Manifest trên main](../data/reference/reference_manifest.csv) · [Bản xuất và SHA-256 tại PR #62](https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/62) |
+| Danh mục tham chiếu | Manifest ghi URL, ngày lấy và phạm vi. Bản xuất Duty Stations 29/11/2026 gồm 43.161 dòng US và 4.642 dòng Other. Bản này là danh mục tại ngày lấy. [Manifest nguồn](../data/reference/reference_manifest.csv) · [Bản xuất gốc](../data/reference/source/DutyStations_20261129.xlsx) |
 
 ## C04 · ERD nguồn, khóa và dữ liệu tham chiếu
 
