@@ -22,6 +22,22 @@ Các phép kiểm giữ đủ **9.181.290 bản ghi nguồn** trên 12 file. M�
 - **Unknown.** Sau khi áp dụng các nhãn đã duyệt, Agency Unknown bằng **0** ở mọi file trong bản xuất mới. DuckDB và PyArrow cùng tái tạo kết quả với một khóa tra duy nhất theo tháng và mã. Nhãn sử dụng sau review vẫn mang trạng thái `REVIEWED_TV2`, còn các miền mã lịch sử thiếu chứng cứ giữ `PARTIAL`. [Giải trình G3](../docs/TV1_giai_trinh_tich_hop_G3.md) · [Manifest codebook](../data/reference/verified_codebook_manifest.csv)
 - **Phạm vi chi tiết Agency.** Bản xuất ngày 25/11 thiếu 42 lượt ở 14 tổ hợp kỳ/KPI/Agency có sự kiện nhưng vắng ở Workforce. Truy vấn trên `main` dùng `FULL JOIN` giữa hai Mart theo tháng và `agency_key`. Lần kiểm này cộng lại mọi nhóm chi tiết và khớp với cả nguồn lẫn tổng Mart. [Bằng chứng cũ](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/a782dedb7efbee3a02da5b678d5c0bf18c73b424/reports/TV2_l2_14_mart_export_gaps.csv) · [SQL xuất chi tiết](../sql/07_g3_kpi.sql#L19)
 
+## L2-14 trong tracker · Tác động lookup và Unknown
+
+**Agency.** So trực tiếp 5 mã có K01 cao nhất của từng tháng giữa Parquet Employment và bản xuất Mart. Cả **20/20 vị trí** khớp mã, thứ tự và số dòng, xếp theo K01 giảm dần rồi theo mã khi bằng nhau. Agency Unknown bằng 0 cho cả ba họ trong bốn kỳ của lượt ETL đã lưu. Tháng 04/2025 có các nhóm đứng đầu sau. [Bản xuất chi tiết](week3/05_kpi_agency.csv) · [Unknown theo file](week3/09_source_quality.csv)
+
+| Hạng 04/2025 | Agency | K01 Parquet | K01 Mart |
+| ---: | --- | ---: | ---: |
+| 1 | `VA` | 471.620 | 471.620 |
+| 2 | `HS` | 231.406 | 231.406 |
+| 3 | `NV` | 219.664 | 219.664 |
+| 4 | `AR` | 219.074 | 219.074 |
+| 5 | `AF` | 170.447 | 170.447 |
+
+Ca PostgreSQL riêng xác nhận mã thiếu hoặc ánh xạ trùng vẫn giữ dòng. Số Unknown của lookup DW mô tả lượt nạp. K10 dùng danh mục chính thức đúng kỳ và điều kiện công bố riêng. [Ca PostgreSQL](https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/68) · [KPI Dictionary](../docs/02_kpi_dictionary.csv)
+
+**Nghề.** Trong nguồn Employment 04/2025, DuckDB và PyArrow cùng đếm **668 mã series** trên **2.271.969 dòng**. Có 0 dòng thiếu, rỗng hoặc REDACTED ở cột này. Ba mã có số dòng lớn nhất là `0301` (109.661), `0610` (109.196) và `2210` (99.839). Bảng xếp hạng này dùng mã nguồn. Danh mục đúng kỳ vẫn `PARTIAL` và DW chưa có chiều/Mart nghề, nên số Unknown sau lookup và ảnh hưởng lên thứ hạng nghề ở Mart còn chờ triển khai. Sau khi có bảng phục vụ, đối chiếu tổng K01, nhóm Unknown và thứ hạng với cùng snapshot và bộ lọc trước khi bật K05 theo nghề. [Audit quan hệ](../docs/04_relationship_audit.csv) · [Bảng chéo nguồn](05_crosstab_agency_occupation.csv) · [Phạm vi Dimension #63](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/63)
+
 ## Rà lại và tái lập
 
 1. Kiểm SHA-256, schema và số dòng của 12 Parquet với baseline. Kiểm inventory và các tệp mã theo SHA-256 trong run manifest.
