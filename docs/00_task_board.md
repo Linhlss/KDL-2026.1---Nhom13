@@ -1,6 +1,6 @@
 # Bảng công việc và bàn giao Nhóm 13
 
-**Bản hiện hành sau review gộp TV1/TV2/TV4 ngày 02/12/2026.** [Biên bản 02/12](../reports/Week2_batch_review_20261202.md). L2-07/#17 và L4-06 DONE/PASS; L4-06 được nhận theo ảnh MVP. Nội dung báo cáo được nhận theo slide. Phần TV5 giữ nguyên. Kết luận 30/11 tiếp tục dùng cho các task không đổi. [Kết luận và bằng chứng tuần 2](../reports/Week2_acceptance_20261130.md). [Phạm vi và quyết định](00_scope_decisions.md), [biên bản L1-01](../reports/L1_01_review_20261130.md). Lịch sử trước đó giữ nguyên nội dung tại [bản lưu board](history/00_task_board_before_L1_01_20261130.md), không dùng trạng thái cũ làm tiến độ hiện tại.
+**Bản hiện hành sau review bổ sung TV1/TV2/TV4 ngày 02/12/2026.** [Biên bản hiện hành](../reports/Week2_final_review_20261202.md). Tám task đã review đủ: 7 DONE/PASS, L1-10 REVIEW phần xác nhận G2 còn thiếu. Báo cáo được nhận theo slide, MVP được nhận theo ảnh. Phần TV5 giữ nguyên. Các kết luận 30/11 tiếp tục dùng cho task ngoài phạm vi. [Phạm vi và quyết định](00_scope_decisions.md), [lịch sử board](history/00_task_board_before_L1_01_20261130.md).
 
 ## 1. Tuần 1 đã được chốt đến đâu?
 
@@ -19,22 +19,22 @@
 
 | Thành viên | DONE | REVIEW | DOING | TODO |
 |---|---:|---:|---:|---:|
-| TV1 | 7 | 0 | 4 | 12 |
-| TV2 | 10 | 2 | 3 | 3 |
+| TV1 | 9 | 1 | 2 | 11 |
+| TV2 | 11 | 2 | 2 | 3 |
 | TV3 | 9 | 7 | 1 | 1 |
-| TV4 | 4 | 2 | 3 | 7 |
+| TV4 | 6 | 1 | 2 | 7 |
 | TV5 | 2 | 0 | 2 | 13 |
-| Tổng | **32** | **11** | **13** | **36** |
+| Tổng | **37** | **11** | **9** | **35** |
 
-Tổng 92 task; **32/92 DONE (34,8%)** là tỷ lệ task đã nghiệm thu, không phải ước lượng khối lượng công sức. Trạng thái và công thức gốc trong [tracker](../Progress_Tracker_DW_BI_Nhom13_5_5_tuan.xlsx) là chuẩn; giữ N tự báo, J reviewer phân công và ID task. Google Sheets/website đang xuất bản chưa được ghi là đã đồng bộ nếu phiên chưa có kết nối.
+Tổng 92 task; **37/92 DONE (40,2%)** là tỷ lệ task đã nghiệm thu, không phải ước lượng khối lượng công sức. Trạng thái và công thức gốc trong [tracker](../Progress_Tracker_DW_BI_Nhom13_5_5_tuan.xlsx) là chuẩn; giữ N tự báo, J reviewer phân công và ID task. Google Sheets/website đang xuất bản chưa được ghi là đã đồng bộ nếu phiên chưa có kết nối.
 
-Tuần 2: **12/22 DONE/PASS**. Nhận thêm L2-07 theo phạm vi provenance/ref và L4-06 theo ảnh MVP ngày 02/12. Các task đã nhận ngày 30/11 gồm L1-08, L2-06/L2-08/L2-09/L2-10 và L3-05–L3-09. [Đối chiếu issue với ID tracker](00_issue_tracker_crosswalk.csv) phân biệt task đơn với issue gộp. #18 và #29 còn xác nhận nhận bàn giao; #33 chỉ còn sửa sơ đồ logic L4-05; L4-06 đã nhận theo ảnh, không chờ PBIX. Không tự nghiệm thu L5-04/L5-05/L5-06.
+Tuần 2: **17/22 DONE/PASS**. Đợt cuối 02/12 nhận thêm L1-07/L1-11/L2-11/L4-04/L4-05; giữ L2-07/L4-06 đã nhận trước đó. #33/#63 đủ điều kiện chốt. Trong danh sách được chọn chỉ L1-10 còn xác nhận G2; các task ngoài danh sách vẫn theo tracker. Không tự nghiệm thu L5-04/L5-05/L5-06.
 
 ![Task đã nghiệm thu theo thành viên](../diagrams/00_progress_20261202.svg)
 
-## Kết quả review gộp 02/12
+## Kết quả review bổ sung 02/12
 
-[Chi tiết tám task](../reports/Week2_batch_review_20261202.md): L2-07 DONE/PASS và #17 đóng. L1-07/L1-11 chưa xác minh đủ khối slide TV1; không yêu cầu báo cáo dọc riêng. L1-10 chờ chốt G2. L2-11 còn giải thích Pearson/output notebook. L4-04 còn catalog/SCD tại #63. L4-06 DONE/PASS theo ảnh model/total/AF; #33 chỉ còn sửa sơ đồ L4-05. Không sửa task TV5 hoặc chốt thay QA độc lập.
+[Tám task và bằng chứng](../reports/Week2_final_review_20261202.md): L1-07/L1-11 có persona, FR/NFR, cây yêu cầu và slide III.1–III.3. L2-11 có giải thích Pearson và notebook output thực thi. L4-04/L4-05 có catalog/SCD và sơ đồ khớp DDL. L1-10 đã tổng hợp quyết định và tìm lịch sử xác nhận nhưng chưa có căn cứ chốt G2 đầy đủ. Không tạo chữ ký thay thành viên.
 
 ## 3. Luồng đang có và bàn giao tiếp
 
@@ -43,7 +43,7 @@ Tuần 2: **12/22 DONE/PASS**. Nhận thêm L2-07 theo phạm vi provenance/ref 
 | TV1 đặt câu hỏi | Phạm vi, KPI v1, mapping nghiệp vụ, năm vai trò và lịch 39 ngày tương đối | Giữ quyết định nhất quán; nhận thông báo học kỳ/hạn nộp tại #64; không tự điền ngày |
 | TV2 hiểu nguồn | 12 file, dictionary, ERD/taxonomy, audit; bản lưu tham chiếu đã bổ sung | Hỗ trợ TV3/TV4/TV5 về mã, kỳ đo, nhóm thiếu/REDACTED; miền mã lịch sử còn PARTIAL không tự VERIFIED |
 | TV3 xử lý và lưu trữ | Pipeline đủ 12 file/3 Fact/4 Mart; dump/schema/runbook và số SQL | Hỗ trợ [#52](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/52), [#54](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/54), [#55](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/55), [#56](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/56); độc lập QA và Windows end-to-end chưa xong |
-| TV4 trình bày | Thiết kế D1–D3/bus matrix nháp đã nhận; có MVP/ảnh Windows; đầu vào category đã nhận | L4-04 [#63](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/63) DOING; hoàn thiện D1–D3 và bảng SQL–DAX; PR48 vẫn review riêng |
+| TV4 trình bày | Thiết kế D1–D3/bus matrix nháp đã nhận; có MVP/ảnh Windows; đầu vào category đã nhận | L4-04/L4-05/L4-06 DONE theo phạm vi đã nhận, #33/#63 chốt; tiếp tục D1–D3 đầy đủ và bảng SQL–DAX; PR48 vẫn review riêng |
 | TV5 kiểm từ đầu | Test plan/audit nguồn DONE; kiểm prototype/ERD một phần | Tiếp tục [#37](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/37), [#38](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/38), [#39](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/39), benchmark và nghiệm thu đúng scope; public chưa làm |
 
 Không coi “đã có code/log” là nghiệm thu độc lập mọi tầng. QA trả lỗi về đúng TV2/TV3/TV4 kèm version, kỳ, filter, expected/actual và bằng chứng. Reviewer phản hồi trong 24 giờ sau khi nhận đủ sản phẩm.
@@ -53,7 +53,7 @@ Không coi “đã có code/log” là nghiệm thu độc lập mọi tầng. Q
 | Việc | Owner | Trạng thái và điều kiện chốt |
 |---|---|---|
 | Thông báo học kỳ, hạn/kênh nộp, lịch trình bày và khởi động thực tế | TV1, TV5 review đối chiếu | [#64](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/64) TODO/NEED_CONFIRMATION; giá trị phải có nguồn và ngày nhận. Chuyển từ #1/#3, **chưa hoàn thành** |
-| Catalog/SCD/chiều chưa kiểm L4-04 | TV4 phối hợp TV2/TV3 | #63 DOING; tách khỏi #32, không mất việc khi đóng phần tuần 1 |
+| Triển khai chiều nghề/địa điểm/pay plan–grade | TV4 phối hợp TV2/TV3 | L4-04 đã chốt tài liệu và quyết định hoãn. Các chiều chưa triển khai, K05/heatmap/slicer tương ứng chưa được nhận |
 | DAX K10, đối soát SQL–DAX, benchmark độc lập, Windows replay đầy đủ | TV3/TV4/TV5 | #52/#54–#56/#37–#39 vẫn theo điều kiện nhận riêng |
 | Công bố công khai | TV4 làm, TV5 kiểm, TV1 chốt | **Hoãn đến khi dự án hoàn thiện**, #36 mở; không phải public đã PASS hoặc được thầy miễn |
 | Tự phát hiện/nạp kỳ mới | TV2/TV3/TV4/TV5, TV1 chốt | P1 đã chọn nhưng chưa triển khai tự phát hiện từ nguồn; không gọi tải inventory baseline là chức năng này |

@@ -2,9 +2,11 @@
 
 ## Tiến độ hiện tại — 02/12/2026
 
-**32/92 task DONE/PASS (34,8%)**, tuần 2 **12/22 (54,5%)**. Đã review tám task TV1/TV2/TV4, nhận **L2-07/#17** đúng phạm vi provenance/ref và **L4-06 theo ảnh MVP** theo tiêu chí người dùng chốt. Hai task TV1 chờ xác minh nội dung slide; bốn task còn thiếu điều kiện. [Biên bản 02/12](reports/Week2_batch_review_20261202.md) · [Tracker](Progress_Tracker_DW_BI_Nhom13_5_5_tuan.xlsx) · [Board](docs/00_task_board.md).
+**37/92 task DONE/PASS (40,2%)**, tuần 2 **17/22 (77,3%)**. Đợt review bổ sung nhận thêm **L1-07, L1-11, L2-11, L4-04, L4-05**. Trong tám task được chọn: **7/8 hoàn thành**, còn L1-10 chờ căn cứ thống nhất G2 đầy đủ. [Biên bản hiện hành](reports/Week2_final_review_20261202.md) · [Tracker](Progress_Tracker_DW_BI_Nhom13_5_5_tuan.xlsx) · [Board](docs/00_task_board.md).
 
-**Phần TV5 giữ nguyên.** #33 chỉ còn L4-05; #63 còn mở. PBIX không còn là điều kiện giữ L4-06 mở. Báo cáo nhóm được kiểm theo nội dung trong slide, không bắt buộc file Word/Markdown riêng. Public tiếp tục hoãn; Google Sheets/website chưa đồng bộ trong đợt này.
+Đã có [khối slide TV1](reports/TV1_C01_C02_III1_III3.pptx), [slide phương pháp TV2](reports/C05_L2_11_method.pptx), notebook thực thi và catalog/sơ đồ khớp DDL. #33/#63 được chốt trong đợt này. L2-07 giữ nghiệm thu provenance/ref; L4-06 nhận theo ảnh, không chờ PBIX.
+
+**Phần TV5 giữ nguyên.** Không coi review này là chữ ký hoặc QA G2 độc lập của TV5. Public tiếp tục hoãn; Google Sheets/website không đồng bộ trong đợt này.
 
 ![Task đã nghiệm thu theo thành viên](diagrams/00_progress_20261202.svg)
 

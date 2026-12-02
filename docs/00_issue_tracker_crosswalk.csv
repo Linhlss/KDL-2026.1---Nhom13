@@ -9,6 +9,11 @@ issue,tracker_id_canonical,scope,decision_current
 #28,L3-07,"DDL ba Fact, Dimension và Mart",DONE/PASS
 #29 (còn xác nhận riêng),L3-08,MVP ba nguồn đến Mart và gói bàn giao,DONE/PASS technical; issue remains open for receipts
 #30,L3-09,"Bộ sơ đồ kiến trúc, ETL, DW vật lý",DONE/PASS
-#33,L4-05,Mô hình logic DW,REVIEW/FAIL
-#33,L4-06,PBIX MVP và SQL–DAX,DONE/PASS 02/12 theo ảnh; issue mở vì L4-05
+#33,L4-05,Mô hình logic DW,DONE/PASS 02/12; #33 đóng cùng L4-06
+#33,L4-06,PBIX MVP và SQL–DAX,DONE/PASS theo ảnh; #33 đóng cùng L4-05
 #17,L2-07,Bảng mã có provenance và ref nạp được,DONE/PASS 02/12; historical domains remain PARTIAL/UNSUPPORTED
+—,L1-07,Persona FR/NFR và cây yêu cầu,DONE/PASS 02/12
+—,L1-10,Thống nhất quyết định G2,REVIEW/FAIL; thiếu xác nhận G2 đầy đủ
+—,L1-11,Slide III.1–III.3,DONE/PASS 02/12
+—,L2-11,Slide phương pháp và notebook output,DONE/PASS 02/12; không suy từ #20 đã đóng
+#63,L4-04,Catalog SCD và phạm vi chiều,DONE/PASS 02/12; #63 đóng

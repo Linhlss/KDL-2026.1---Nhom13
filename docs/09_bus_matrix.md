@@ -33,11 +33,11 @@ Không có employee_id và không nối lịch sử cá nhân. Không nối Fact
 | Thời gian `dim_month` | `yyyymm` / `month_key` | Ba vai trò tách riêng. Calendar year → calendar month có căn cứ; giữ key 0 và các tháng hiệu lực ngoài bốn kỳ. Slicer báo cáo chỉ cho 202503–202506 |
 | Tổ chức `dim_agency` | UNIQUE `(month_key, agency_code)` / `agency_key` | Key thay theo tháng; so/lọc qua nhiều kỳ bằng **agency_code**. Nhãn có thể thay, không dùng nhãn hoặc key riêng tháng để nối hai snapshot. Chưa vẽ hierarchy agency–subelement–department |
 | Hành động `dim_action_category` | UNIQUE `(month_key, family, category_code)` / `category_key` | Tách family; key 0 Unknown. Nhóm theo family và category_code/nhãn đã đối chiếu, không dùng key riêng tháng để so nhiều kỳ |
-| Nghề, địa điểm, pay plan + grade | Chưa có Dimension trong DW/Mart hiện tại | Giữ trạng thái chưa triển khai, chờ audit và chốt L4-04. Grade đơn lẻ không là FK; không biến REDACTED thành 0 |
+| Nghề, địa điểm, pay plan + grade | Chưa có Dimension trong DW/Mart hiện tại | Hoãn theo audit TV2 và chính sách L4-04 ngày 02/12; chưa bật K05/heatmap/slicer tương ứng. Grade đơn lẻ không là FK; không biến REDACTED thành 0 |
 
 Nguồn danh mục và độ chắc chắn vẫn ghi riêng: có nhãn dẫn xuất PARTIAL và một số nhãn REVIEWED_TV2 đã duyệt khác cách viết; chưa có căn cứ gọi mọi mã là VERIFIED. Chấp thuận phương án ERD của thầy không xác minh thay các khóa này.
 
-[Nhóm Dimension chỉnh sửa được](../diagrams/08_dimension_groups.drawio) trình bày các nhóm trên. Catalog v0 và mô hình logic là đầu vào cho **L4-04/L4-05 còn tiếp tục**, không được chốt hoàn tất từ review L4-03.
+[Nhóm Dimension chỉnh sửa được](../diagrams/08_dimension_groups.drawio) trình bày các nhóm trên. Catalog và mô hình logic đã được đối chiếu lại riêng cho L4-04/L4-05 ngày 02/12/2026. [Chính sách Dimension/SCD](08_dimension_policy.md) ghi phạm vi và căn cứ; không suy nghiệm thu này từ L4-03.
 
 ## 4. Ma trận Dimension × Mart trong Power BI
 
@@ -69,6 +69,6 @@ Ví dụ tháng 04: K01 2.271.969; K02 −17.223 người; K06/K07 7.153/24.088;
 
 L4-03 nhận bản **nhóm Dimension và bus matrix nháp** để TV3/TV4 dùng chung. Codex đối chiếu các tên bảng/cột/khóa với DDL main theo yêu cầu TV1, giữ giới hạn từ audit TV2 và phản hồi TV4 đã có. [Biên bản](../reports/TV4_week1_review_20261130.md) ghi phát hiện và cách sửa.
 
-L4-04 vẫn DOING: catalog/chi tiết source_field, quyết định SCD, quan hệ chưa đủ bằng chứng và phối hợp TV2/TV3 cần chốt ở issue tách từ #32. Không gọi thiết kế khóa theo tháng hiện tại là SCD2 khi chưa có quyết định. L4-05, nghiệm thu PBIX, SQL–DAX, full G3 và public chưa được hoàn thành từ bản review này.
+L4-04/L4-05 được nhận riêng sau khi đồng bộ catalog, chính sách Type 1 trong kỳ và sơ đồ FK theo DDL. [Biên bản 02/12](../reports/Week2_final_review_20261202.md) ghi reviewer và giới hạn. L4-06 đã nhận MVP qua ảnh theo tiêu chí người dùng. QA độc lập TV5, full G3 và public vẫn theo task riêng.
 
 Public và kiểm ẩn danh **hoãn đến khi toàn bộ dự án hoàn thiện**, giữ L5-03/#36 chưa kiểm/PASS.

@@ -1,5 +1,7 @@
 # Review tuần 2 TV1 TV2 TV4 ngày 02/12/2026
 
+> Lịch sử đợt đầu 02/12. Kết luận hiện hành sau bổ sung nội dung và review đủ 8 task nằm tại [biên bản cuối 02/12](Week2_final_review_20261202.md): 7/8 DONE/PASS, còn L1-10.
+
 Đã review tám task trong yêu cầu của người dùng. **L2-07 và L4-06 DONE/PASS**. L2-07 đạt phạm vi provenance/ref; L4-06 được nhận theo ảnh MVP theo tiêu chí người dùng chốt. Hai task TV1 chưa đủ bằng chứng bàn giao slide; bốn task còn thiếu điều kiện nghiệm thu. Tổng tracker **32/92 DONE/PASS (34,8%)**, tuần 2 **12/22 (54,5%)**.
 
 Người review: **Codex theo yêu cầu trực tiếp của người dùng**. Phần TV5 không thuộc đợt này. Giữ người review được phân công, mức tự báo và toàn bộ task TV5. Báo cáo nhóm được kiểm theo nội dung trong slide; không yêu cầu thêm báo cáo dọc chỉ để khớp tên file cũ.
