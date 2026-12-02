@@ -1,6 +1,14 @@
 # Federal Workforce Intelligence — Nhóm 13
 
-## Tiến độ hiện tại — 30/11/2026
+## Tiến độ hiện tại — 02/12/2026
+
+**31/92 task DONE/PASS (33,7%)**, tuần 2 **11/22 (50,0%)**. Đã review gộp tám task TV1/TV2/TV4, chốt thêm **L2-07/#17** đúng phạm vi provenance và ref nạp được. Hai task TV1 chờ xác minh nội dung slide; năm task còn thiếu điều kiện. [Biên bản 02/12](reports/Week2_batch_review_20261202.md) · [Tracker](Progress_Tracker_DW_BI_Nhom13_5_5_tuan.xlsx) · [Board](docs/00_task_board.md).
+
+**Phần TV5 giữ nguyên.** #33/#63 còn mở. Báo cáo nhóm được kiểm theo nội dung trong slide, không bắt buộc file Word/Markdown riêng. Public tiếp tục hoãn; Google Sheets/website chưa đồng bộ trong đợt này.
+
+![Task đã nghiệm thu theo thành viên](diagrams/00_progress_20261202.svg)
+
+## Lịch sử nghiệm thu — 30/11/2026
 
 **30/92 task DONE/PASS (32,6%)**; tuần 1 **20/21**, tuần 2 **10/22**. Đã đưa các bản hoàn thiện KPI v1, mapping v1, audit/ERD/EDA, DDL/ETL/MVP backend và PNG L3-09 khớp draw.io/SQL lên repo. [Biên bản từng task](reports/Week2_acceptance_20261130.md) · [Tracker](Progress_Tracker_DW_BI_Nhom13_5_5_tuan.xlsx) · [Board](docs/00_task_board.md).
 

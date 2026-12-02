@@ -1,4 +1,4 @@
-issue,tracker_id_canonical,scope,decision_20261130
+issue,tracker_id_canonical,scope,decision_current
 —,L1-08,Định nghĩa KPI K01–K10 v1,DONE/PASS
 #16,L2-06,Audit quan hệ trên bốn kỳ,DONE/PASS
 #18 (gộp),L2-08,ERD nguồn v1,DONE/PASS technical; issue remains open for receipts
@@ -11,3 +11,4 @@ issue,tracker_id_canonical,scope,decision_20261130
 #30,L3-09,"Bộ sơ đồ kiến trúc, ETL, DW vật lý",DONE/PASS
 #33,L4-05,Mô hình logic DW,REVIEW/FAIL
 #33,L4-06,PBIX MVP và SQL–DAX,REVIEW/FAIL
+#17,L2-07,Bảng mã có provenance và ref nạp được,DONE/PASS 02/12; historical domains remain PARTIAL/UNSUPPORTED
