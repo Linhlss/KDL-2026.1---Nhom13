@@ -1,0 +1,238 @@
+{
+  "edited_parts": [
+    "xl/worksheets/sheet1.xml",
+    "xl/worksheets/sheet2.xml",
+    "xl/worksheets/sheet3.xml"
+  ],
+  "formula_cache_changes": [
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "E6",
+      "before": [
+        "n",
+        "22"
+      ],
+      "after": [
+        "n",
+        "24"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "I6",
+      "before": [
+        "n",
+        "0.2391304347826087"
+      ],
+      "after": [
+        "n",
+        "0.2608695652173913"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "C11",
+      "before": [
+        "n",
+        "6"
+      ],
+      "after": [
+        "n",
+        "7"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "D11",
+      "before": [
+        "n",
+        "0.2608695652173913"
+      ],
+      "after": [
+        "n",
+        "0.30434782608695654"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "C12",
+      "before": [
+        "n",
+        "7"
+      ],
+      "after": [
+        "n",
+        "8"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "D12",
+      "before": [
+        "n",
+        "0.3888888888888889"
+      ],
+      "after": [
+        "n",
+        "0.4444444444444444"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "J12",
+      "before": [
+        "n",
+        "2"
+      ],
+      "after": [
+        "n",
+        "4"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "K12",
+      "before": [
+        "n",
+        "0.09090909090909091"
+      ],
+      "after": [
+        "n",
+        "0.18181818181818182"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "B22",
+      "before": [
+        "n",
+        "20"
+      ],
+      "after": [
+        "n",
+        "18"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "B35",
+      "before": [
+        "n",
+        "1"
+      ],
+      "after": [
+        "n",
+        "0"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "E35",
+      "before": [
+        "n",
+        "6"
+      ],
+      "after": [
+        "n",
+        "7"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "B36",
+      "before": [
+        "n",
+        "4"
+      ],
+      "after": [
+        "n",
+        "3"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "E36",
+      "before": [
+        "n",
+        "7"
+      ],
+      "after": [
+        "n",
+        "8"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "cell": "S13",
+      "before": [
+        "n",
+        "0"
+      ],
+      "after": [
+        "n",
+        "1"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "cell": "S37",
+      "before": [
+        "n",
+        "0"
+      ],
+      "after": [
+        "n",
+        "1"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "cell": "G7",
+      "before": [
+        "n",
+        "1"
+      ],
+      "after": [
+        "n",
+        "2"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "cell": "H7",
+      "before": [
+        "n",
+        "0.2"
+      ],
+      "after": [
+        "n",
+        "0.4"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "cell": "G9",
+      "before": [
+        "n",
+        "5"
+      ],
+      "after": [
+        "n",
+        "6"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "cell": "H9",
+      "before": [
+        "n",
+        "0.5"
+      ],
+      "after": [
+        "n",
+        "0.6"
+      ]
+    }
+  ],
+  "method": "Artifact-authored values and recalculated caches grafted into original XLSX to preserve native table relationship IDs and all unrelated ZIP parts"
+}

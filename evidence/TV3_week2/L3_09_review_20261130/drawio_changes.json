@@ -1,0 +1,57 @@
+[
+  {
+    "cell": "project",
+    "before": "CẬP NHẬT TV1 27/11/2026",
+    "after": "ĐỐI CHIẾU SQL 30/11/2026 · BẢN RIÊNG"
+  },
+  {
+    "cell": "subtitle",
+    "before": "Khóa, grain, vai trò tháng và các bảng thực thi theo DDL TV3 · Thiết kế đề xuất chờ TV4 duyệt",
+    "after": "Đối chiếu DDL ad9595c · 3 Fact / 3 Dimension / 4 Mart · Phạm vi danh mục và nghiệm thu BI theo task riêng"
+  },
+  {
+    "cell": "agency",
+    "before": "verification_status = PARTIAL",
+    "after": "verification_status: PARTIAL / REVIEWED_TV2"
+  },
+  {
+    "cell": "category",
+    "before": "verification_status = PARTIAL",
+    "after": "verification_status: PARTIAL / REVIEWED_TV2"
+  },
+  {
+    "cell": "fact_a",
+    "before": "agency / category code + lookup_state",
+    "after": "agency_code · category_code<br>agency_lookup_state · category_lookup_state"
+  },
+  {
+    "cell": "fact_s",
+    "before": "agency / category code + lookup_state",
+    "after": "agency_code · category_code<br>agency_lookup_state · category_lookup_state"
+  },
+  {
+    "cell": "source_file",
+    "before": "filename UNIQUE · sha256 UNIQUE",
+    "after": "filename UNIQUE · sha256 UNIQUE<br>UQ (family, report_month)"
+  },
+  {
+    "cell": "label_review",
+    "before": "REVIEW + kết quả lành tính → dim_agency",
+    "after": "REVIEW + kết quả lành tính → Agency / Category"
+  },
+  {
+    "cell": "lookup_cov",
+    "before": "= snapshot ⨝ source_file đang hoạt động",
+    "after": "= snapshot ⨝ source_file LOADED/active<br>filename + family + month + SHA-256 khớp"
+  },
+  {
+    "cell": "dq_mart",
+    "before": "official_matched_rows · official_coverage_pct<br>(chỉ khi VERIFIED/COMPLETE)<br>dw_total/matched/unknown/null/empty/redacted (K10)",
+    "after": "lookup_status · reference_coverage<br>eligible_rows · official_matched_rows<br>official_coverage_pct: 0–100, VERIFIED/COMPLETE<br>dw_*_rows: total / matched / unknown<br>null / empty / redacted (tách khỏi K10 chính thức)"
+  },
+  {
+    "cell": "fklegend",
+    "before": "Nét liền 1 → n theo FK, lineage ODS → Fact là 1 → 0..1. Nét đứt là tổng hợp. Trường raw đầy đủ nằm trong SQL DDL. Viền xanh lá: bảng thêm ngày 27/11/2026 (PR #49, #60).",
+    "after": "Nét liền: PK/FK vật lý; ODS → Fact: 1 → 0..1. Nét đứt: lookup / tổng hợp, không phải FK. Không nối Fact–Fact. Cột raw đầy đủ theo SQL; nhãn dùng được không tự nâng K10 thành VERIFIED."
+  }
+]

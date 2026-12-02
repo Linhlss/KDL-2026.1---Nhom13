@@ -1,0 +1,957 @@
+{
+  "checkout_sha": "ad9595c965cfd723ee2868e5156a68bc1ab8c2a4",
+  "files": 12,
+  "rows": 9181290,
+  "bytes": 301504795,
+  "audit_scopes": 140,
+  "audit_cells_compared": 3780,
+  "audit_mismatches": [],
+  "independent_scopes": 104,
+  "independent_failures": [],
+  "audit_statuses": {
+    "PARTIAL": 122,
+    "VERIFIED": 2,
+    "UNSUPPORTED": 16
+  },
+  "raw_kpis": [
+    {
+      "family": "employment",
+      "month": "202503",
+      "records": 2289192,
+      "sum_count": 2289192,
+      "non_one_count": 0,
+      "time_diff_rows": 0
+    },
+    {
+      "family": "employment",
+      "month": "202504",
+      "records": 2271969,
+      "sum_count": 2271969,
+      "non_one_count": 0,
+      "time_diff_rows": 0
+    },
+    {
+      "family": "employment",
+      "month": "202505",
+      "records": 2255056,
+      "sum_count": 2255056,
+      "non_one_count": 0,
+      "time_diff_rows": 0
+    },
+    {
+      "family": "employment",
+      "month": "202506",
+      "records": 2241780,
+      "sum_count": 2241780,
+      "non_one_count": 0,
+      "time_diff_rows": 0
+    },
+    {
+      "family": "accessions",
+      "month": "202503",
+      "records": 4862,
+      "sum_count": 4862,
+      "non_one_count": 0,
+      "time_diff_rows": 53
+    },
+    {
+      "family": "accessions",
+      "month": "202504",
+      "records": 7153,
+      "sum_count": 7153,
+      "non_one_count": 0,
+      "time_diff_rows": 43
+    },
+    {
+      "family": "accessions",
+      "month": "202505",
+      "records": 8813,
+      "sum_count": 8813,
+      "non_one_count": 0,
+      "time_diff_rows": 53
+    },
+    {
+      "family": "accessions",
+      "month": "202506",
+      "records": 9954,
+      "sum_count": 9954,
+      "non_one_count": 0,
+      "time_diff_rows": 120
+    },
+    {
+      "family": "separations",
+      "month": "202503",
+      "records": 22061,
+      "sum_count": 22061,
+      "non_one_count": 0,
+      "time_diff_rows": 63
+    },
+    {
+      "family": "separations",
+      "month": "202504",
+      "records": 24088,
+      "sum_count": 24088,
+      "non_one_count": 0,
+      "time_diff_rows": 61
+    },
+    {
+      "family": "separations",
+      "month": "202505",
+      "records": 26415,
+      "sum_count": 26415,
+      "non_one_count": 0,
+      "time_diff_rows": 54
+    },
+    {
+      "family": "separations",
+      "month": "202506",
+      "records": 19947,
+      "sum_count": 19947,
+      "non_one_count": 0,
+      "time_diff_rows": 146
+    }
+  ],
+  "mapping_raw_fields": 201,
+  "mapping_raw_fields_not_listed": [
+    {
+      "family": "employment",
+      "source_field": "appointment_type",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "appointment_type_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "bargaining_unit",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "bargaining_unit_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "bargaining_unit_status",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "cfo_act_agency_indicator",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "consolidated_statistical_area",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "consolidated_statistical_area_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "core_based_statistical_area",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "core_based_statistical_area_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "duty_station_country",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "duty_station_country_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "duty_station_county",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "duty_station_county_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "duty_station_state",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "duty_station_state_abbreviation",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "duty_station_state_country_territory_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "education_level",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "education_level_bracket",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "education_level_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "flsa_category",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "flsa_category_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "length_of_service_years",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "locality_pay_area",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "locality_pay_area_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "nsftp_indicator",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "occupational_category",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "occupational_category_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "pay_basis",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "pay_basis_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "personnel_office_identifier_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "position_occupied",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "position_occupied_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "service_computation_date_leave",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "stem_occupation",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "stem_occupation_type",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "step_or_rate_type",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "step_or_rate_type_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "supervisory_status",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "supervisory_status_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "tenure",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "tenure_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "veteran_indicator",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "work_schedule",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "employment",
+      "source_field": "work_schedule_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "appointment_not_to_exceed_date",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "appointment_type",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "appointment_type_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "bargaining_unit",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "bargaining_unit_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "bargaining_unit_status",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "cfo_act_agency_indicator",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "consolidated_statistical_area",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "consolidated_statistical_area_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "core_based_statistical_area",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "core_based_statistical_area_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "duty_station_country",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "duty_station_country_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "duty_station_county",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "duty_station_county_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "duty_station_state",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "duty_station_state_abbreviation",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "duty_station_state_country_territory_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "education_level",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "education_level_bracket",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "education_level_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "flsa_category",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "flsa_category_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "length_of_service_years",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "locality_pay_area",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "locality_pay_area_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "nsftp_indicator",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "occupational_category",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "occupational_category_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "pathways_group",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "pay_basis",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "pay_basis_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "personnel_office_identifier_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "position_occupied",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "position_occupied_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "service_computation_date_leave",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "stem_occupation",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "stem_occupation_type",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "step_or_rate_type",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "step_or_rate_type_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "supervisory_status",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "supervisory_status_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "tenure",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "tenure_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "veteran_indicator",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "work_schedule",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "accessions",
+      "source_field": "work_schedule_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "appointment_not_to_exceed_date",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "appointment_type",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "appointment_type_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "bargaining_unit",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "bargaining_unit_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "bargaining_unit_status",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "cfo_act_agency_indicator",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "consolidated_statistical_area",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "consolidated_statistical_area_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "core_based_statistical_area",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "core_based_statistical_area_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "drp_indicator",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "duty_station_country",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "duty_station_country_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "duty_station_county",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "duty_station_county_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "duty_station_state",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "duty_station_state_abbreviation",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "duty_station_state_country_territory_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "education_level",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "education_level_bracket",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "education_level_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "flsa_category",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "flsa_category_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "length_of_service_years",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "locality_pay_area",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "locality_pay_area_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "nsftp_indicator",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "occupational_category",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "occupational_category_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "pathways_group",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "pay_basis",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "pay_basis_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "personnel_office_identifier_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "position_occupied",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "position_occupied_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "service_computation_date_leave",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "stem_occupation",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "stem_occupation_type",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "step_or_rate_type",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "step_or_rate_type_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "supervisory_status",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "supervisory_status_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "tenure",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "tenure_code",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "veteran_indicator",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "work_schedule",
+      "dtype": "string",
+      "mapped": false
+    },
+    {
+      "family": "separations",
+      "source_field": "work_schedule_code",
+      "dtype": "string",
+      "mapped": false
+    }
+  ]
+}

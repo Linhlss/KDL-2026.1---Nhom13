@@ -1,4 +1,8 @@
-# TV1 — Đối chiếu baseline trước khi merge PR #13 và #14
+# TV1 — Hồ sơ kiểm nguồn và nghiệm thu
+
+Kết luận hiện hành ngày 30/11/2026: [nghiệm thu tuần 2](../../reports/Week2_acceptance_20261130.md). Các log bên dưới được giữ đúng phạm vi và thời điểm kiểm; bản FAIL ban đầu được thay bằng kết quả completion trong kết luận hiện hành.
+
+## Lịch sử đối chiếu trước PR #13/#14
 
 **Ngày chạy:** 18/11/2026. **Người chạy:** TV1. **Mục đích:** quyết định có merge sản phẩm tuần 1 của TV2/TV3 vào `main` ở trạng thái REVIEW hay không.
 

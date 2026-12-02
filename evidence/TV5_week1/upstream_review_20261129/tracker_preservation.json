@@ -1,0 +1,758 @@
+{
+  "cells_checked": 2360,
+  "allowed_cells": [
+    "M29",
+    "M30",
+    "M31",
+    "M32",
+    "M33",
+    "M47",
+    "M48",
+    "M49",
+    "M50",
+    "O29",
+    "O30",
+    "O31",
+    "O32",
+    "O33",
+    "O47",
+    "O48",
+    "O49",
+    "O50",
+    "P29",
+    "P30",
+    "P31",
+    "P32",
+    "P33",
+    "P47",
+    "P48",
+    "P49",
+    "P50",
+    "Q29",
+    "Q30",
+    "Q31",
+    "Q32",
+    "Q33",
+    "Q47",
+    "Q48",
+    "Q49",
+    "Q50",
+    "R29",
+    "R30",
+    "R31",
+    "R32",
+    "R33",
+    "R47",
+    "R48",
+    "R49",
+    "R50",
+    "U29",
+    "U30",
+    "U31",
+    "U32",
+    "U33",
+    "U47",
+    "U48",
+    "U49",
+    "U50",
+    "V29",
+    "V30",
+    "V31",
+    "V32",
+    "V33",
+    "V47",
+    "V48",
+    "V49",
+    "V50"
+  ],
+  "changes": [
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P48",
+      "before": [
+        "value",
+        "Log + checksum"
+      ],
+      "after": [
+        "value",
+        "evidence/TV5_week1/upstream_review_20261129/database_replay.json; evidence/TV5_week1/upstream_review_20261129/prototype_load_log.csv; reports/TV5_upstream_week1_review.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O32",
+      "before": null,
+      "after": [
+        "value",
+        "diagrams/04_relational_source_erd.drawio; docs/04_source_model_handoff.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O30",
+      "before": null,
+      "after": [
+        "value",
+        "data/reference/README.md; data/reference/reference_manifest.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R32",
+      "before": null,
+      "after": [
+        "value",
+        "TV5 — Codex kiểm theo yêu cầu người dùng"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P50",
+      "before": [
+        "value",
+        "Profile khóa"
+      ],
+      "after": [
+        "value",
+        "evidence/TV5_week1/upstream_review_20261129/database_replay_checks.csv; evidence/TV5_week1/upstream_review_20261129/source_documents_checks.csv; reports/TV5_upstream_week1_review.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O49",
+      "before": [
+        "value",
+        "Sơ đồ thành phần v0 (PR #14)"
+      ],
+      "after": [
+        "value",
+        "diagrams/06_architecture_components.drawio; docs/06_environment_setup.md; handoff/TV3_G2/README.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "Q29",
+      "before": [
+        "value",
+        "CHUA_REVIEW"
+      ],
+      "after": [
+        "value",
+        "PASS"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U31",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        "2026-11-29T00:00:00.000Z"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M32",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "Q48",
+      "before": [
+        "value",
+        "CHUA_REVIEW"
+      ],
+      "after": [
+        "value",
+        "PASS"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R48",
+      "before": null,
+      "after": [
+        "value",
+        "TV5 — Codex kiểm theo yêu cầu người dùng"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V48",
+      "before": [
+        "value",
+        "Accessions 202504 đủ 7.153; Employment mẫu 50.000. Checksum thuộc baseline (TV1 kiểm). Kế hoạch bổ sung: nạp Separations 202504 = 24.088 trước 20/11. Issue #22."
+      ],
+      "after": [
+        "value",
+        "TV5 kiểm 29/11/2026: ĐẠT QA. Nạp 7.153 Accessions, 50.000 Employment và 24.088 Separations. Đối soát 5.348.476 ô, 0 lệch. Rerun, chặn checksum sai và rollback sau COPY đều đạt. TV1 chốt DONE cho prototype. Full ETL/ODS/Fact/Mart vẫn cần kiểm riêng tuần 2–3. Xem reports/TV5_upstream_week1_review.md. Cột N giữ tự báo; TV1 chốt DONE sau review."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R31",
+      "before": null,
+      "after": [
+        "value",
+        "TV5 — Codex kiểm theo yêu cầu người dùng"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O48",
+      "before": [
+        "value",
+        "Kết quả prototype (PR #14)"
+      ],
+      "after": [
+        "value",
+        "etl/prototype_ingest.py; reports/TV3_week1_prototype_results.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U33",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        "2026-11-29T00:00:00.000Z"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M33",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M29",
+      "before": [
+        "value",
+        "DOING"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "Q32",
+      "before": [
+        "value",
+        "CHUA_REVIEW"
+      ],
+      "after": [
+        "value",
+        "PASS"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V32",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 21/11. TV3 đang BLOCKED ở L3-04 chờ ERD v0. Issue #10."
+      ],
+      "after": [
+        "value",
+        "TV5 kiểm 29/11/2026: ĐẠT QA. ERD có PK (file_id, source_row_ordinal), lineage file 1:N, ba grain riêng; ba quan hệ lookup nét đứt/PARTIAL, không nối cá nhân xuyên họ. Gửi TV1 chốt bản ERD. TV3/TV5 tiếp tục kiểm FK thực thi ở task tuần 2. Xem reports/TV5_upstream_week1_review.md. Cột N giữ tự báo; TV1 chốt DONE sau review."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O50",
+      "before": [
+        "value",
+        "Biên bản review sơ bộ (PR #14)"
+      ],
+      "after": [
+        "value",
+        "docs/TV3_week1_erd_review.md; docs/04_relationship_audit.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "Q50",
+      "before": [
+        "value",
+        "CHUA_REVIEW"
+      ],
+      "after": [
+        "value",
+        "PASS"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V33",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 25/11; làm sau khi giao ERD v0. Issue #11."
+      ],
+      "after": [
+        "value",
+        "TV5 kiểm 29/11/2026: ĐẠT QA. Đủ năm nhánh; các ví dụ 0301/GS/AC/SC tồn tại. Số 43 Accessions lệch tháng và 24.088 Separations khớp nguồn tháng 04. Sơ đồ tách ranh giới bàn giao. TV1 chốt DONE trong phạm vi taxonomy/source flow tuần 1. Xem reports/TV5_upstream_week1_review.md. Cột N giữ tự báo; TV1 chốt DONE sau review."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P47",
+      "before": [
+        "value",
+        "Bằng chứng PostgreSQL"
+      ],
+      "after": [
+        "value",
+        "evidence/TV5_week1/upstream_review_20261129/database_replay.json; evidence/TV5_week1/upstream_review_20261129/environment_dependencies.txt; reports/TV5_upstream_week1_review.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U30",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        "2026-11-29T00:00:00.000Z"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "Q33",
+      "before": [
+        "value",
+        "CHUA_REVIEW"
+      ],
+      "after": [
+        "value",
+        "PASS"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P29",
+      "before": [
+        "value",
+        "Đối chiếu TV1 18/11"
+      ],
+      "after": [
+        "value",
+        "evidence/TV5_week1/upstream_review_20261129/source_replay/summary.json; reports/TV5_upstream_week1_review.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M50",
+      "before": [
+        "value",
+        "BLOCKED"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O47",
+      "before": [
+        "value",
+        "Runbook + schema (PR #14)"
+      ],
+      "after": [
+        "value",
+        "docs/06_environment_setup.md; configs/.env.example; sql/01_create_schemas.sql; requirements.txt"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O29",
+      "before": [
+        "value",
+        "TV2_Source_Inventory.xlsx (PR #13)"
+      ],
+      "after": [
+        "value",
+        "docs/03_source_inventory.csv; data/manifest/sha256.txt"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V50",
+      "before": [
+        "value",
+        "Chờ TV2: ERD v0 (#10) và audit L2-06 (#16), dự kiến 21/11. Issue #24."
+      ],
+      "after": [
+        "value",
+        "TV5 kiểm 29/11/2026: ĐẠT QA. Bản G2 ngày 21/11 đã có đầu vào TV2 và trạng thái từng quan hệ. Hai bộ thống kê khóa mẫu đã được TV5 tính lại khớp. DDL không áp FK nghiệp vụ ref chưa xác minh. Gỡ BLOCKED thiếu ERD cũ, chuyển REVIEW/PASS QA. TV1/TV2 chốt phối hợp; FK thực thi/lineage toàn G2 kiểm riêng tuần 2. Xem reports/TV5_upstream_week1_review.md. Cột N giữ tự báo; TV1 chốt DONE sau review."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R30",
+      "before": null,
+      "after": [
+        "value",
+        "TV5 — Codex kiểm theo yêu cầu người dùng"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P30",
+      "before": null,
+      "after": [
+        "value",
+        "evidence/TV5_week1/upstream_review_20261129/source_documents_checks.csv; reports/TV5_upstream_week1_review.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O31",
+      "before": [
+        "value",
+        "Sheet Data Dictionary (bản nháp)"
+      ],
+      "after": [
+        "value",
+        "docs/03_data_dictionary.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "Q47",
+      "before": [
+        "value",
+        "CHUA_REVIEW"
+      ],
+      "after": [
+        "value",
+        "PASS"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P49",
+      "before": null,
+      "after": [
+        "value",
+        "docs/11_mvp_k01_result.md; evidence/TV4_week2/01_checksum_restore.png; evidence/TV4_week2/02_row_counts.png; evidence/TV4_week2/03_sql_kpi.png; reports/TV5_upstream_week1_review.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R49",
+      "before": null,
+      "after": [
+        "value",
+        "TV5 — Codex kiểm theo yêu cầu người dùng"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R47",
+      "before": null,
+      "after": [
+        "value",
+        "TV5 — Codex kiểm theo yêu cầu người dùng"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U32",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        "2026-11-29T00:00:00.000Z"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "Q49",
+      "before": [
+        "value",
+        "CHUA_REVIEW"
+      ],
+      "after": [
+        "value",
+        "PASS"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V31",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 20/11. Chưa xác minh codebook; cần docs/03_data_dictionary.csv đủ cột theo Kế hoạch mục 3. Issue #9."
+      ],
+      "after": [
+        "value",
+        "TV5 kiểm 29/11/2026: ĐẠT QA. 64/64 mục khớp dữ liệu. Đã kiểm lại 61 locator định nghĩa FWD và 3 hợp đồng report_month; NULL/rỗng/REDACTED được tách riêng. TV1 chốt DONE trong phạm vi dictionary tuần 1. TV2/TV5 tiếp tục xác minh miền mã ở các task quan hệ tuần 2. Xem reports/TV5_upstream_week1_review.md. Cột N giữ tự báo; TV1 chốt DONE sau review."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U29",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        "2026-11-29T00:00:00.000Z"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P31",
+      "before": null,
+      "after": [
+        "value",
+        "evidence/TV5_week1/upstream_review_20261129/definition_locator_checks.csv; evidence/TV5_week1/upstream_review_20261129/source_replay/dictionary_data_review.csv; reports/TV5_upstream_week1_review.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R33",
+      "before": null,
+      "after": [
+        "value",
+        "TV5 — Codex kiểm theo yêu cầu người dùng"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O33",
+      "before": null,
+      "after": [
+        "value",
+        "docs/03_taxonomy.md; diagrams/03_opm_source_flow.drawio"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "Q31",
+      "before": [
+        "value",
+        "CHUA_REVIEW"
+      ],
+      "after": [
+        "value",
+        "PASS"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U48",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        "2026-11-29T00:00:00.000Z"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R50",
+      "before": null,
+      "after": [
+        "value",
+        "TV5 — Codex kiểm theo yêu cầu người dùng"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V30",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 20/11. Chỉ codebook phục vụ KPI/ERD; ghi FOUND/NEED_VERIFY/NOT_FOUND. Issue #8."
+      ],
+      "after": [
+        "value",
+        "TV5 kiểm 29/11/2026: CHƯA ĐẠT. Đã có định nghĩa FWD và ZIP EHRI Current/Past. Duty Stations mới có URL/NEED_VERIFY, chưa tìm thấy bản gốc/bản chụp và provenance của dữ liệu đã tải. TV2 lưu bản export/bản chụp Duty Stations và cập nhật manifest: URL, ngày lấy, file, SHA-256, phạm vi áp dụng; TV5 kiểm lại. Xem reports/TV5_upstream_week1_review.md. Cột N giữ tự báo; TV1 chốt DONE sau review."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V29",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 19/11. Số dòng/cột/byte khớp đo lại của TV1. Thiếu docs/03_source_inventory.csv có sha256/schema_hash/source_url và data/manifest/sha256.txt. Issue #7."
+      ],
+      "after": [
+        "value",
+        "TV5 kiểm 29/11/2026: ĐẠT QA. Đủ 12 file, 9.181.290 dòng. SHA-256, schema và số đo khớp; hai file prototype TV3 thuộc baseline. TV1 chốt DONE. Không còn bước kiểm inventory tuần 1 phải chờ TV5. Xem reports/TV5_upstream_week1_review.md. Cột N giữ tự báo; TV1 chốt DONE sau review."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U50",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        "2026-11-29T00:00:00.000Z"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M30",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "DOING"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R29",
+      "before": null,
+      "after": [
+        "value",
+        "TV5 — Codex kiểm theo yêu cầu người dùng"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V49",
+      "before": [
+        "value",
+        "Chờ TV4 tự kết nối và chạy SELECT (hạn 20/11). Issue #23."
+      ],
+      "after": [
+        "value",
+        "TV5 kiểm 29/11/2026: ĐẠT QA. Có kiến trúc và gói chuyển DB. Bằng chứng TV4 tuần 2 xác nhận Windows workforce_g2_tv4 tại localhost:5432, hash dump khớp, 5 bảng và SELECT 3 KPI đúng. TV3 đồng bộ ghi chú “chờ TV4” cũ với bằng chứng mới. TV1 chốt task kiến trúc/kết nối tuần 1. Xem reports/TV5_upstream_week1_review.md. Cột N giữ tự báo; TV1 chốt DONE sau review."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M31",
+      "before": [
+        "value",
+        "DOING"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U47",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        "2026-11-29T00:00:00.000Z"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U49",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        "2026-11-29T00:00:00.000Z"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P33",
+      "before": null,
+      "after": [
+        "value",
+        "evidence/TV5_week1/upstream_review_20261129/source_documents_checks.csv; reports/TV5_upstream_week1_review.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "Q30",
+      "before": [
+        "value",
+        "CHUA_REVIEW"
+      ],
+      "after": [
+        "value",
+        "FAIL"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P32",
+      "before": null,
+      "after": [
+        "value",
+        "evidence/TV5_week1/upstream_review_20261129/source_documents_checks.csv; reports/TV5_upstream_week1_review.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V47",
+      "before": [
+        "value",
+        "PostgreSQL 18.7, 7 schema. Chờ TV5 chạy lại (hạn 19/11). Issue #21."
+      ],
+      "after": [
+        "value",
+        "TV5 kiểm 29/11/2026: ĐẠT QA. Cài đúng requirements, pip check đạt. Chạy SQL tạo đủ 7 schema hai lần trong cụm QA riêng; cấu hình mẫu dùng placeholder. TV1 chốt DONE cho nền tảng tuần 1. Ghi nhận môi trường QA PostgreSQL 17.12, khác bản 18.7 TV3 đã tự báo. Xem reports/TV5_upstream_week1_review.md. Cột N giữ tự báo; TV1 chốt DONE sau review."
+      ]
+    }
+  ],
+  "unexpected": [],
+  "before_sha256": "749aabe721f6b82039760a266fecfdc827b6ee474126c64f53e62df6bead3bb5",
+  "after_sha256": "44131a7f931848e201c1b5dc9356b73e54c7ca10ef2a5fc85cb9d6e1d92f223c",
+  "task_ids": [
+    "L2-01",
+    "L2-02",
+    "L2-03",
+    "L2-04",
+    "L2-05",
+    "L3-01",
+    "L3-02",
+    "L3-03",
+    "L3-04"
+  ],
+  "sheet_order_preserved": true,
+  "native_validation_filter_merge_pane_cf_preserved": true,
+  "self_report_and_assigned_reviewers_preserved": true,
+  "formula_errors": [],
+  "note": "Only review fields of 9 week-1 tasks changed. Wrap/row autofit confined to edited rows for readable evidence."
+}

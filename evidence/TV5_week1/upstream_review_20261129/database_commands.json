@@ -1,0 +1,316 @@
+[
+  {
+    "name": "environment_dependencies",
+    "command": [
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/.qa/tv5_upstream_week1/venv/bin/python",
+      "-m",
+      "pip",
+      "check"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "environment_schemas_1",
+    "command": [
+      "/opt/homebrew/bin/psql",
+      "-X",
+      "-h",
+      "/private/tmp/tv5-w1-review-20261129",
+      "-p",
+      "55435",
+      "-U",
+      "tv5qa",
+      "-d",
+      "workforce_dw",
+      "-f",
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/sql/01_create_schemas.sql"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "environment_schemas_2",
+    "command": [
+      "/opt/homebrew/bin/psql",
+      "-X",
+      "-h",
+      "/private/tmp/tv5-w1-review-20261129",
+      "-p",
+      "55435",
+      "-U",
+      "tv5qa",
+      "-d",
+      "workforce_dw",
+      "-f",
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/sql/01_create_schemas.sql"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "load_accessions",
+    "command": [
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/.qa/tv5_upstream_week1/venv/bin/python",
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/etl/prototype_ingest.py",
+      "--file",
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/Group13_HR_Management_Dataset/accessions/accessions_202504_v5.parquet",
+      "--family",
+      "accessions",
+      "--month",
+      "202504",
+      "--version",
+      "5",
+      "--expected-sha256",
+      "933b33c65b2553867efce924cfe87696ba5152c25d0861b5f1cb085481da72fa",
+      "--config",
+      ".qa/tv5_upstream_week1/qa.env",
+      "--log",
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/evidence/TV5_week1/upstream_review_20261129/prototype_load_log.csv"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "sql_checks_accessions",
+    "command": [
+      "/opt/homebrew/bin/psql",
+      "-X",
+      "-h",
+      "/private/tmp/tv5-w1-review-20261129",
+      "-p",
+      "55435",
+      "-U",
+      "tv5qa",
+      "-d",
+      "workforce_dw",
+      "-v",
+      "target=prototype_accessions",
+      "-v",
+      "expected_rows=7153",
+      "-v",
+      "expected_source_columns=68",
+      "-v",
+      "expected_sha256=933b33c65b2553867efce924cfe87696ba5152c25d0861b5f1cb085481da72fa",
+      "-f",
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/sql/tests/TV3_week1_prototype_checks.sql"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "key_profile_accessions",
+    "command": [
+      "/opt/homebrew/bin/psql",
+      "-X",
+      "-h",
+      "/private/tmp/tv5-w1-review-20261129",
+      "-p",
+      "55435",
+      "-U",
+      "tv5qa",
+      "-d",
+      "workforce_dw",
+      "-v",
+      "target=prototype_accessions",
+      "-f",
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/sql/tests/TV3_week1_key_profile.sql"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "load_employment",
+    "command": [
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/.qa/tv5_upstream_week1/venv/bin/python",
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/etl/prototype_ingest.py",
+      "--file",
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/Group13_HR_Management_Dataset/employment/employment_202504_v4.parquet",
+      "--family",
+      "employment",
+      "--month",
+      "202504",
+      "--version",
+      "4",
+      "--expected-sha256",
+      "d0bfcf7158fbd552469ec2f8df84cb0ec12c51578e6c571aa21d7c32fe203e72",
+      "--config",
+      ".qa/tv5_upstream_week1/qa.env",
+      "--log",
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/evidence/TV5_week1/upstream_review_20261129/prototype_load_log.csv",
+      "--limit",
+      "50000"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "sql_checks_employment",
+    "command": [
+      "/opt/homebrew/bin/psql",
+      "-X",
+      "-h",
+      "/private/tmp/tv5-w1-review-20261129",
+      "-p",
+      "55435",
+      "-U",
+      "tv5qa",
+      "-d",
+      "workforce_dw",
+      "-v",
+      "target=prototype_employment",
+      "-v",
+      "expected_rows=50000",
+      "-v",
+      "expected_source_columns=64",
+      "-v",
+      "expected_sha256=d0bfcf7158fbd552469ec2f8df84cb0ec12c51578e6c571aa21d7c32fe203e72",
+      "-f",
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/sql/tests/TV3_week1_prototype_checks.sql"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "key_profile_employment",
+    "command": [
+      "/opt/homebrew/bin/psql",
+      "-X",
+      "-h",
+      "/private/tmp/tv5-w1-review-20261129",
+      "-p",
+      "55435",
+      "-U",
+      "tv5qa",
+      "-d",
+      "workforce_dw",
+      "-v",
+      "target=prototype_employment",
+      "-f",
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/sql/tests/TV3_week1_key_profile.sql"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "load_separations",
+    "command": [
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/.qa/tv5_upstream_week1/venv/bin/python",
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/etl/prototype_ingest.py",
+      "--file",
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/Group13_HR_Management_Dataset/separations/separations_202504_v5.parquet",
+      "--family",
+      "separations",
+      "--month",
+      "202504",
+      "--version",
+      "5",
+      "--expected-sha256",
+      "b34e3a68ddd28c912f8bcbd961b3da914d6ca7e94ed20523b364f929bf9c0c5c",
+      "--config",
+      ".qa/tv5_upstream_week1/qa.env",
+      "--log",
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/evidence/TV5_week1/upstream_review_20261129/prototype_load_log.csv"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "sql_checks_separations",
+    "command": [
+      "/opt/homebrew/bin/psql",
+      "-X",
+      "-h",
+      "/private/tmp/tv5-w1-review-20261129",
+      "-p",
+      "55435",
+      "-U",
+      "tv5qa",
+      "-d",
+      "workforce_dw",
+      "-v",
+      "target=prototype_separations",
+      "-v",
+      "expected_rows=24088",
+      "-v",
+      "expected_source_columns=69",
+      "-v",
+      "expected_sha256=b34e3a68ddd28c912f8bcbd961b3da914d6ca7e94ed20523b364f929bf9c0c5c",
+      "-f",
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/sql/tests/TV3_week1_prototype_checks.sql"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "key_profile_separations",
+    "command": [
+      "/opt/homebrew/bin/psql",
+      "-X",
+      "-h",
+      "/private/tmp/tv5-w1-review-20261129",
+      "-p",
+      "55435",
+      "-U",
+      "tv5qa",
+      "-d",
+      "workforce_dw",
+      "-v",
+      "target=prototype_separations",
+      "-f",
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/sql/tests/TV3_week1_key_profile.sql"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "rerun_accessions",
+    "command": [
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/.qa/tv5_upstream_week1/venv/bin/python",
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/etl/prototype_ingest.py",
+      "--file",
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/Group13_HR_Management_Dataset/accessions/accessions_202504_v5.parquet",
+      "--family",
+      "accessions",
+      "--month",
+      "202504",
+      "--version",
+      "5",
+      "--expected-sha256",
+      "933b33c65b2553867efce924cfe87696ba5152c25d0861b5f1cb085481da72fa",
+      "--config",
+      ".qa/tv5_upstream_week1/qa.env",
+      "--log",
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/evidence/TV5_week1/upstream_review_20261129/prototype_load_log.csv"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "reject_wrong_checksum",
+    "command": [
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/.qa/tv5_upstream_week1/venv/bin/python",
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/etl/prototype_ingest.py",
+      "--file",
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/Group13_HR_Management_Dataset/accessions/accessions_202504_v5.parquet",
+      "--family",
+      "accessions",
+      "--month",
+      "202504",
+      "--version",
+      "5",
+      "--expected-sha256",
+      "0000000000000000000000000000000000000000000000000000000000000000",
+      "--config",
+      ".qa/tv5_upstream_week1/qa.env",
+      "--log",
+      "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/evidence/TV5_week1/upstream_review_20261129/prototype_load_log.csv"
+    ],
+    "exit_code": 1
+  },
+  {
+    "name": "environment_final_tables",
+    "command": [
+      "/opt/homebrew/bin/psql",
+      "-X",
+      "-h",
+      "/private/tmp/tv5-w1-review-20261129",
+      "-p",
+      "55435",
+      "-U",
+      "tv5qa",
+      "-d",
+      "workforce_dw",
+      "-c",
+      "SELECT table_name,count(*) AS raw_text_columns FROM information_schema.columns WHERE table_schema='staging' AND column_name NOT IN ('source_file_sha256','source_row_ordinal') AND data_type='text' GROUP BY table_name ORDER BY table_name"
+    ],
+    "exit_code": 0
+  }
+]

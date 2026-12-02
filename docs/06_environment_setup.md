@@ -76,3 +76,5 @@ Hai lệnh kiểm số dòng, ordinal, checksum và kiểu cột của đúng c�
 ## L3-03 · Phương án bàn giao TV4
 
 Power BI Desktop dự kiến đọc Mart qua PostgreSQL trên máy Windows của TV4. Khi có Mart mẫu, TV3 tạo bản sao PostgreSQL theo phạm vi được nhóm chọn, chuyển riêng cho TV4 và ghi phiên bản nguồn/đích. TV4 dùng PostgreSQL 18 để restore và thử kết nối Power BI với DB Windows. Hai máy giữ kết nối cục bộ trong phương án này. TV4 cần phản hồi về khả năng restore và môi trường Power BI. Trạng thái hiện tại là dự kiến. Xem [sơ đồ triển khai v0](../diagrams/06_architecture_components.png).
+
+**QA cập nhật 29/11/2026:** ghi nhận dự kiến ở trên là lịch sử. TV4 đã bàn giao [kết quả restore/SELECT trên Windows](11_mvp_k01_result.md) tại `workforce_g2_tv4`, `localhost:5432`; ba ảnh trong `evidence/TV4_week2/01_checksum_restore.png`, `02_row_counts.png`, `03_sql_kpi.png` đã được TV5 xem và đối chiếu hash dump. L3-03 đạt QA kiến trúc/kết nối tuần 1, chờ TV1 chốt DONE. Kết quả này không nghiệm thu SQL–DAX. [Báo cáo kiểm](../reports/TV5_upstream_week1_review.md).

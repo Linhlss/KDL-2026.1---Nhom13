@@ -1,0 +1,23 @@
+{
+  "recorded_date": "2026-11-30",
+  "requested_by": "TV1",
+  "reviewer": "Codex theo yêu cầu TV1",
+  "authorization": "Review nốt L1-01; hoàn thiện phần có căn cứ và cập nhật repo; public vẫn hoãn.",
+  "task_id": "L1-01",
+  "accepted_scope": "Scope decisions and current task board; original acceptance criteria satisfied after updates",
+  "status": "DONE/PASS",
+  "administrative_followup": {
+    "issue": 64,
+    "status": "TODO_NEED_CONFIRMATION",
+    "completed": false
+  },
+  "publication": {
+    "issue": 36,
+    "task": "L5-03",
+    "status": "DEFERRED_BY_USER_UNTIL_PROJECT_COMPLETE",
+    "accepted": false
+  },
+  "issue_to_close": 1,
+  "report": "reports/L1_01_review_20261130.md",
+  "limits": "No signatures fabricated for TV4/TV2/TV5; no full gate/course criterion or runtime acceptance."
+}

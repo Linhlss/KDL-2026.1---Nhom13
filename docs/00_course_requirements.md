@@ -44,10 +44,14 @@ Nguồn: sheet **Nội dung báo cáo**, B3:C14, B18:B21.
 | Ý nghĩa “100M” | Giảng viên xác nhận là **100 MB**, theo xác nhận của TV1; xem [ghi nhận và số byte của bộ nguồn](../evidence/TV1_week1/100MB_confirmation.md) |
 | Mã học kỳ, hạn nộp, kênh nộp và mẫu hiện hành | Cần TV1 đối chiếu thông báo hiện hành khi nhận được; chưa khẳng định đã kiểm đủ |
 | Phương án ERD | Trưởng nhóm xác nhận trong trao đổi ngày 11/11/2026 rằng thầy đã đồng ý. Chưa có ảnh/tin nhắn gốc đính kèm; không tự đặt ngày thầy trả lời |
-| Công bố Power BI | Có yêu cầu public; khả năng của tài khoản thực tế vẫn cần TV4/TV5 thử |
+| Công bố Power BI | L4-01 đã nghiệm thu thử khả năng: Desktop/Service chạy, tenant chặn tạo embed code. Public thực tế và kiểm ẩn danh **hoãn đến khi dự án hoàn thiện**, #36 chưa kiểm/PASS |
 
 ## 4. Kết quả review và việc theo dõi
-
-TV5 xác nhận bản đối chiếu đủ để TV2 triển khai. Hai góp ý về dashboard và tính điểm báo cáo đã được bổ sung ở mục 1 và 2. Sau review, TV1 ghi nhận giảng viên đã xác nhận đơn vị 100 MB. [Issue #3](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/3) đã DONE/PASS **riêng phần đối chiếu workbook 20252 cho TV2**. Việc cần bổ sung còn mở tại [#1](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/1) (thông báo học kỳ hiện hành, hạn/kênh nộp), [#2](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/2) (ảnh/tin nhắn gốc xác nhận phương án ERD); kiểm Publish to web tại [#12](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/12). PASS này áp dụng cho bản đối chiếu làm đầu vào, không xác nhận từng sản phẩm của nhóm đã đạt yêu cầu.
-
-Trích xuất các ô nguồn liên quan được lưu trong [minh chứng yêu cầu](../evidence/TV1_week1/course_requirements_excerpt.json); tên file và SHA-256 giúp đối chiếu bản gốc mà không công bố toàn bộ workbook mẫu.
++
++TV5 xác nhận bản đối chiếu đủ để TV2 triển khai; #3 đã DONE/PASS **riêng phần đối chiếu workbook 20252 cho TV2**. Giảng viên xác nhận 100M = 100 MB qua TV1; phương án ERD nguồn tái cấu trúc cũng đã được xác nhận. Không tự đặt ngày thầy trả lời, bịa ảnh gốc hoặc mở lại hai câu hỏi khi phương án không đổi.
++
++**Cập nhật 30/11/2026:** [L1-01](../reports/L1_01_review_20261130.md) chốt phạm vi/bảng công việc. Phần theo dõi thông báo học kỳ, hạn/kênh nộp, lịch trình bày và khởi động thực tế chuyển từ #1/#3 sang [#64](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/64), **vẫn chưa xác minh/chưa hoàn thành**. Khi có nguồn, TV1 điền thông tin và TV5 review đối chiếu; không suy từ tên repo hoặc workbook 20252 rằng thông báo hiện hành đã được kiểm.
++
++[L4-01/#12](10_publish_feasibility.md) đã đạt việc thử khả năng công bố; [L5-03/#36](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/36) còn HOÃN đến khi toàn bộ dự án hoàn thiện. Chưa có public PASS, quyết định miễn yêu cầu công bố hoặc phương án thay thế do giảng viên chấp thuận. Việc chốt task chuẩn bị không nghiệm thu từng sản phẩm của nhóm hoặc toàn bộ C01–C11.
++
++Trích xuất các ô nguồn liên quan được lưu trong [minh chứng yêu cầu](../evidence/TV1_week1/course_requirements_excerpt.json); tên file và SHA-256 giúp đối chiếu bản gốc mà không công bố toàn bộ workbook mẫu.

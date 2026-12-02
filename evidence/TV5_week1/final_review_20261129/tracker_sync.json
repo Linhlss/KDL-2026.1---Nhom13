@@ -1,0 +1,5570 @@
+{
+  "before_sha256": "44131a7f931848e201c1b5dc9356b73e54c7ca10ef2a5fc85cb9d6e1d92f223c",
+  "after_sha256": "ebbfc3029a6b5754b02deb43bb43e305835e013ff1f948b5b49042f927b6a6c7",
+  "google_export_sha256": "195c985473452f10fce55dd2109d06726f32d2adbbb12609c50f8c46e145cee5",
+  "source_sheet_url": "https://docs.google.com/spreadsheets/d/1h5aMpzgPQm_eHKFMwjwRiZfH1OmuK9pTQwlj8XGvyWk/edit",
+  "sheet_order_preserved": true,
+  "native_features_preserved": true,
+  "formula_texts_preserved": true,
+  "unexpected": [],
+  "changes": [
+    {
+      "sheet": "Tong_quan",
+      "cell": "E35",
+      "before": null,
+      "after": [
+        "formula",
+        "COUNTIFS('92_nhiem_vu'!$B$6:$B$97,A35,'92_nhiem_vu'!$S$6:$S$97,1)"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "C35",
+      "before": null,
+      "after": [
+        "formula",
+        "COUNTIFS('92_nhiem_vu'!$B$6:$B$97,A35,'92_nhiem_vu'!$M$6:$M$97,\"DOING\")"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "D35",
+      "before": null,
+      "after": [
+        "formula",
+        "COUNTIFS('92_nhiem_vu'!$B$6:$B$97,A35,'92_nhiem_vu'!$M$6:$M$97,\"TODO\")"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "B39",
+      "before": null,
+      "after": [
+        "formula",
+        "COUNTIFS('92_nhiem_vu'!$B$6:$B$97,A39,'92_nhiem_vu'!$M$6:$M$97,\"REVIEW\")"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "D34",
+      "before": null,
+      "after": [
+        "value",
+        "Chưa bắt đầu"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "C39",
+      "before": null,
+      "after": [
+        "formula",
+        "COUNTIFS('92_nhiem_vu'!$B$6:$B$97,A39,'92_nhiem_vu'!$M$6:$M$97,\"DOING\")"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "C37",
+      "before": null,
+      "after": [
+        "formula",
+        "COUNTIFS('92_nhiem_vu'!$B$6:$B$97,A37,'92_nhiem_vu'!$M$6:$M$97,\"DOING\")"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "A38",
+      "before": null,
+      "after": [
+        "value",
+        "TV4"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "E36",
+      "before": null,
+      "after": [
+        "formula",
+        "COUNTIFS('92_nhiem_vu'!$B$6:$B$97,A36,'92_nhiem_vu'!$S$6:$S$97,1)"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "D38",
+      "before": null,
+      "after": [
+        "formula",
+        "COUNTIFS('92_nhiem_vu'!$B$6:$B$97,A38,'92_nhiem_vu'!$M$6:$M$97,\"TODO\")"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "D39",
+      "before": null,
+      "after": [
+        "formula",
+        "COUNTIFS('92_nhiem_vu'!$B$6:$B$97,A39,'92_nhiem_vu'!$M$6:$M$97,\"TODO\")"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "C36",
+      "before": null,
+      "after": [
+        "formula",
+        "COUNTIFS('92_nhiem_vu'!$B$6:$B$97,A36,'92_nhiem_vu'!$M$6:$M$97,\"DOING\")"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "B38",
+      "before": null,
+      "after": [
+        "formula",
+        "COUNTIFS('92_nhiem_vu'!$B$6:$B$97,A38,'92_nhiem_vu'!$M$6:$M$97,\"REVIEW\")"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "E34",
+      "before": null,
+      "after": [
+        "value",
+        "Đã nghiệm thu"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "C38",
+      "before": null,
+      "after": [
+        "formula",
+        "COUNTIFS('92_nhiem_vu'!$B$6:$B$97,A38,'92_nhiem_vu'!$M$6:$M$97,\"DOING\")"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "A33",
+      "before": null,
+      "after": [
+        "value",
+        "CÔNG VIỆC ĐÃ NỘP VÀ ĐANG LÀM"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "D36",
+      "before": null,
+      "after": [
+        "formula",
+        "COUNTIFS('92_nhiem_vu'!$B$6:$B$97,A36,'92_nhiem_vu'!$M$6:$M$97,\"TODO\")"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "A36",
+      "before": null,
+      "after": [
+        "value",
+        "TV2"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "B36",
+      "before": null,
+      "after": [
+        "formula",
+        "COUNTIFS('92_nhiem_vu'!$B$6:$B$97,A36,'92_nhiem_vu'!$M$6:$M$97,\"REVIEW\")"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "E39",
+      "before": null,
+      "after": [
+        "formula",
+        "COUNTIFS('92_nhiem_vu'!$B$6:$B$97,A39,'92_nhiem_vu'!$S$6:$S$97,1)"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "A39",
+      "before": null,
+      "after": [
+        "value",
+        "TV5"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "C34",
+      "before": null,
+      "after": [
+        "value",
+        "Đang làm"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "E37",
+      "before": null,
+      "after": [
+        "formula",
+        "COUNTIFS('92_nhiem_vu'!$B$6:$B$97,A37,'92_nhiem_vu'!$S$6:$S$97,1)"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "A34",
+      "before": null,
+      "after": [
+        "value",
+        "Thành viên"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "D37",
+      "before": null,
+      "after": [
+        "formula",
+        "COUNTIFS('92_nhiem_vu'!$B$6:$B$97,A37,'92_nhiem_vu'!$M$6:$M$97,\"TODO\")"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "A35",
+      "before": null,
+      "after": [
+        "value",
+        "TV1"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "E38",
+      "before": null,
+      "after": [
+        "formula",
+        "COUNTIFS('92_nhiem_vu'!$B$6:$B$97,A38,'92_nhiem_vu'!$S$6:$S$97,1)"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "B37",
+      "before": null,
+      "after": [
+        "formula",
+        "COUNTIFS('92_nhiem_vu'!$B$6:$B$97,A37,'92_nhiem_vu'!$M$6:$M$97,\"REVIEW\")"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "A29",
+      "before": [
+        "value",
+        "Cảnh báo học thuật: ERD nguồn tái cấu trúc từ mã OPM chưa mặc nhiên là ERD OLTP gốc. Không đánh dấu R01 giải quyết khi chưa có phản hồi thầy hoặc quyết định phạm vi được xác nhận."
+      ],
+      "after": [
+        "value",
+        "Đồng bộ cả TV1–TV5 ngày 29/11/2026. REVIEW = đã nộp, chờ nghiệm thu; DOING = đang làm/chưa đủ đầu ra. 0% nghiệm thu không có nghĩa chưa làm. R01 đã được thầy chấp thuận theo xác nhận TV1; kiểm PK/FK (R03) và công bố Power BI (R02) vẫn còn mở."
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "B35",
+      "before": null,
+      "after": [
+        "formula",
+        "COUNTIFS('92_nhiem_vu'!$B$6:$B$97,A35,'92_nhiem_vu'!$M$6:$M$97,\"REVIEW\")"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "B34",
+      "before": null,
+      "after": [
+        "value",
+        "Chờ review"
+      ]
+    },
+    {
+      "sheet": "Tong_quan",
+      "cell": "A37",
+      "before": null,
+      "after": [
+        "value",
+        "TV3"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M12",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "DOING"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P65",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/tree/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/evidence/TV4_week1"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V9",
+      "before": [
+        "value",
+        "TV2 review ý nghĩa và giới hạn; chưa có pipeline."
+      ],
+      "after": [
+        "value",
+        "TV2 review ý nghĩa và giới hạn; chưa có pipeline.\nĐồng bộ 29/11/2026: Issue #4 đã đóng theo review TV1; đạt bản giải thích bài toán và dòng công việc. Không phải nghiệm thu dashboard."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O73",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/08_dimension_catalog.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O32",
+      "before": [
+        "value",
+        "diagrams/04_relational_source_erd.drawio; docs/04_source_model_handoff.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/diagrams/04_relational_source_erd.drawio"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U76",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P71",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/tree/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/evidence/TV4_week3"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O66",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/10_dashboard_specs.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P67",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/08_dimension_catalog.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V36",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 23/11 (ERD v1). Kế hoạch gộp với mapping thành L2-08. Issue #18."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 23/11 (ERD v1). Kế hoạch gộp với mapping thành L2-08. Issue #18.\nĐồng bộ 29/11/2026: Đã nộp ERD v1 và đối chiếu DDL G2; quan hệ chưa kiểm được chú thích. Chờ chốt mô hình chung và review TV3/TV5."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P56",
+      "before": [
+        "value",
+        "reports/TV3_week3_summary.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/evidence/TV3_week3/05_full_pipeline.txt"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V6",
+      "before": [
+        "value",
+        "TV4 review phạm vi; tên/ngày bắt đầu chưa điền."
+      ],
+      "after": [
+        "value",
+        "TV4 review phạm vi; tên/ngày bắt đầu chưa điền.\nĐồng bộ 29/11/2026: Issue #1 vẫn mở. Cần cập nhật mô tả phạm vi/board đã cũ theo pipeline hiện có và bổ sung thông báo học kỳ/lịch nộp khi có bằng chứng; chưa nghiệm thu."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V73",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Đã cập nhật catalog 3 Dim, số dòng và giá trị thật. Agency/category PARTIAL; phần đối chiếu physical và slide C08 chưa hoàn tất theo báo cáo TV4."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V7",
+      "before": [
+        "value",
+        "Thầy đã đồng ý theo TV1; chưa có ảnh gốc; khóa/ERD vẫn phải kiểm."
+      ],
+      "after": [
+        "value",
+        "Thầy đã đồng ý theo TV1; chưa có ảnh gốc; khóa/ERD vẫn phải kiểm.\nĐồng bộ 29/11/2026: Issue #2 đã đóng; PASS phần ghi nhận chấp thuận ERD tái cấu trúc theo xác nhận TV1. Không phải nghiệm thu PK/FK, không tự đặt ngày/ảnh trả lời của thầy."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V39",
+      "before": [
+        "value",
+        "Kế hoạch đánh số L2-10 (ví dụ Chi-square). Issue #20."
+      ],
+      "after": [
+        "value",
+        "Kế hoạch đánh số L2-10 (ví dụ Chi-square). Issue #20.\nĐồng bộ 29/11/2026: Đã có ví dụ tính Chi-square/Cramér’s V và output notebook. Chưa thấy slide phương pháp riêng theo đầu ra tracker; chưa nghiệm thu."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P84",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV5_status_review_20261129.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U72",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O40",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/reports/07_source_quality_to_etl_rules.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V17",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: TV1 đã chạy tích hợp và kiểm định nghĩa K01/K02/K06/K07/K08; chưa có review cùng TV5 và chưa có docs/03_business_kpi_review.md. SQL chạy được chưa thay cho nghiệm thu SQL–DAX."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O57",
+      "before": [
+        "value",
+        "docs/TV3_week3_runbook.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/reports/week3/08_dimension_observed.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U86",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R7",
+      "before": null,
+      "after": [
+        "value",
+        "TV1"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P48",
+      "before": [
+        "value",
+        "evidence/TV5_week1/upstream_review_20261129/database_replay.json; evidence/TV5_week1/upstream_review_20261129/prototype_load_log.csv; reports/TV5_upstream_week1_review.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV5_status_review_20261129.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N34",
+      "before": [
+        "value",
+        0.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V68",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 21–23/11. Issue #32."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 21–23/11. Issue #32.\nĐồng bộ 29/11/2026: Đã có catalog/grain/Unknown và các chiều tháng/cơ quan/category. Các chiều occupation/location/grade và hierarchy chưa đủ căn cứ/chưa có trong Mart; chưa chốt toàn phạm vi dự kiến."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O81",
+      "before": [
+        "value",
+        "tests/test_plan.md; reports/11_criteria_readiness.md; reports/qa_issue_log.csv"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/tests/test_plan.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P32",
+      "before": [
+        "value",
+        "evidence/TV5_week1/upstream_review_20261129/source_documents_checks.csv; reports/TV5_upstream_week1_review.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV5_status_review_20261129.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U84",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V38",
+      "before": [
+        "value",
+        "Profiling v1 có missing/REDACTED, kỳ hiệu lực, count; còn thiếu Pareto toàn bộ agency, bảng chéo, notebook. Kế hoạch đánh số EDA là L2-09; làm sau ERD v0. Issue #20."
+      ],
+      "after": [
+        "value",
+        "Profiling v1 có missing/REDACTED, kỳ hiệu lực, count; còn thiếu Pareto toàn bộ agency, bảng chéo, notebook. Kế hoạch đánh số EDA là L2-09; làm sau ERD v0. Issue #20.\nĐồng bộ 29/11/2026: Notebook đã chạy baseline; có Pareto, histogram, MoM, chất lượng và hai bảng chéo Chi-square/Cramér’s V. Chờ review; không gọi notebook là chương báo cáo cuối."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N66",
+      "before": [
+        "value",
+        0.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "Q10",
+      "before": [
+        "value",
+        "CHUA_REVIEW"
+      ],
+      "after": [
+        "value",
+        "PASS"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V51",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 20/11 (DDL source_file/ODS bản đầu). 7 schema đã có từ L3-01. Issue #25."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 20/11 (DDL source_file/ODS bản đầu). 7 schema đã có từ L3-01. Issue #25.\nĐồng bộ 29/11/2026: Đã có schema/PK/FK kỹ thuật và audit/load_run trong pipeline G2/G3; chờ TV5 kiểm độc lập."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O67",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/09_bus_matrix.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M65",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M71",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R49",
+      "before": [
+        "value",
+        "TV5 — Codex kiểm theo yêu cầu người dùng"
+      ],
+      "after": [
+        "value",
+        "TV1 (Codex chốt theo yêu cầu)"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O58",
+      "before": [
+        "value",
+        "docs/TV3_week3_runbook.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/sql/04_create_marts.sql"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P6",
+      "before": [
+        "value",
+        "Hồ sơ TV1"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/1"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R10",
+      "before": null,
+      "after": [
+        "value",
+        "TV1"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V60",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: TV1 đã hỗ trợ thêm SQL tham chiếu, Mart category và K10; PR #60 còn mở. TV4 có 31 ca tự kiểm nhưng chưa có đối soát độc lập TV5; chưa PASS SQL–DAX."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V82",
+      "before": [
+        "value",
+        "29/11/2026: TV1 xác nhận L5-02 đạt DONE/PASS. Nguồn: evidence/TV5_week1/TV1_acceptance_20261129.md. Miền mã lịch sử còn PARTIAL."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 20/11. Đối chiếu TV1 (evidence/TV1_week2) không thay review này. Issue #35. 29/11/2026: TV1 xác nhận L5-02 đạt DONE/PASS trong phạm vi audit nguồn tuần 1; miền mã lịch sử còn PARTIAL. Minh chứng ở cột P."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P68",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/08_dimension_columns.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U32",
+      "before": [
+        "value",
+        "2026-11-29T00:00:00.000Z"
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P82",
+      "before": [
+        "value",
+        "evidence/TV5_week1/run_20261129_week1_audit/summary.json; reports/qa_dictionary_semantics_review.csv"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/evidence/TV5_week1/TV1_acceptance_20261129.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R50",
+      "before": [
+        "value",
+        "TV5 — Codex kiểm theo yêu cầu người dùng"
+      ],
+      "after": [
+        "value",
+        "TV1 (Codex chốt theo yêu cầu)"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U83",
+      "before": [
+        "value",
+        "2026-11-29T00:00:00.000Z"
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M85",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "DOING"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M70",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U67",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M64",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "DOING"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M41",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "DOING"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P8",
+      "before": [
+        "value",
+        "Ghi nhận TV5 review"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/3#issuecomment-7100311584"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N42",
+      "before": [
+        "value",
+        0.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M72",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "DOING"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M35",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "DOING"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N70",
+      "before": [
+        "value",
+        0.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P15",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/32#issuecomment-7215375375"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P33",
+      "before": [
+        "value",
+        "evidence/TV5_week1/upstream_review_20261129/source_documents_checks.csv; reports/TV5_upstream_week1_review.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV5_status_review_20261129.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P83",
+      "before": [
+        "value",
+        "tests/publication_precheck.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/tests/publication_precheck.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O50",
+      "before": [
+        "value",
+        "docs/TV3_week1_erd_review.md; docs/04_relationship_audit.csv"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/TV3_week1_erd_review.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M67",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R48",
+      "before": [
+        "value",
+        "TV5 — Codex kiểm theo yêu cầu người dùng"
+      ],
+      "after": [
+        "value",
+        "TV1 (Codex chốt theo yêu cầu)"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M84",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "DOING"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V47",
+      "before": [
+        "value",
+        "TV5 kiểm 29/11/2026: ĐẠT QA. Cài đúng requirements, pip check đạt. Chạy SQL tạo đủ 7 schema hai lần trong cụm QA riêng; cấu hình mẫu dùng placeholder. TV1 chốt DONE cho nền tảng tuần 1. Ghi nhận môi trường QA PostgreSQL 17.12, khác bản 18.7 TV3 đã tự báo. Xem reports/TV5_upstream_week1_review.md. Cột N giữ tự báo; TV1 chốt DONE sau review."
+      ],
+      "after": [
+        "value",
+        "PostgreSQL 18.7, 7 schema. Chờ TV5 chạy lại (hạn 19/11). Issue #21.\nĐồng bộ 29/11/2026: Đã nộp môi trường/cấu hình mẫu và hướng dẫn. Chờ review bàn giao, không đưa kết nối thật vào tracker.\nChốt 29/11/2026: TV5 đã kiểm độc lập, Codex xác minh lại và chốt DONE/PASS theo yêu cầu TV1; issue #21. Chỉ nghiệm thu phạm vi tuần 1, không nâng thành PASS full G2/G3 hoặc miền mã lịch sử."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M43",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "Q9",
+      "before": [
+        "value",
+        "CHUA_REVIEW"
+      ],
+      "after": [
+        "value",
+        "PASS"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P53",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/TV3_g3_model_review.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V90",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Đã có benchmark TV1 chạy thay TV3 trong PR #60; TV5 cần replay máy riêng với cùng dữ liệu/truy vấn, 3 lần đo, plan và median. Chưa tính benchmark của TV1 thành việc TV5 đã hoàn tất."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U17",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P37",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/04_g2_ddl_comparison.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M7",
+      "before": [
+        "value",
+        "REVIEW"
+      ],
+      "after": [
+        "value",
+        "DONE"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U42",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O12",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/02_requirements.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V62",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Đã có runbook, dump/schema và sơ đồ công nghệ; phần mới TV1 hỗ trợ trong PR #60 chưa merge. Dump mới 3b467c00… đã được TV4 restore trên Windows; chờ QA TV5."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U33",
+      "before": [
+        "value",
+        "2026-11-29T00:00:00.000Z"
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U87",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U90",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N53",
+      "before": [
+        "value",
+        0.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O41",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/reports/07_source_quality_to_etl_rules.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O29",
+      "before": [
+        "value",
+        "docs/03_source_inventory.csv; data/manifest/sha256.txt"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/03_source_inventory.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U38",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M55",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R11",
+      "before": null,
+      "after": [
+        "value",
+        "TV1"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M39",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "DOING"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V66",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 20/11. Issue #31."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 20/11. Issue #31.\nĐồng bộ 29/11/2026: Đã có đặc tả và wireframe D1–D3 trong PR #45 đã merge. Wireframe là thiết kế; chưa phải 3 dashboard cuối chạy được."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P14",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/49"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P58",
+      "before": [
+        "value",
+        "reports/TV3_week3_summary.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/reports/week3/05_kpi_monthly.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P62",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/160f4795476568b1f87f124a8f9115b1c5d76004/handoff/TV3_G3/README.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V57",
+      "before": [
+        "value",
+        "Chờ TV4 model và TV5 QA; chưa nghiệm thu."
+      ],
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Đã dựng Dim/3 Fact, Unknown key và truy vết nguồn; TV1 sửa dùng nhãn TV2 nên Agency Unknown bản mới = 0. Chờ TV5 xác minh độc lập."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V64",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Đã có dump/rebuild/runbook và TV4 restore thành công. Chưa chốt bản cuối, chưa có tổng duyệt demo ETL/đóng gói cuối kỳ; không tính nghiệm thu toàn đầu việc."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V42",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Có phân tích lookup/Unknown và mất 42 lượt trong CSV xuất Agency của bản G3 cũ. Nhánh codex/l2-14-source-mart chưa merge. Lỗi xuất 42 lượt đã được TV1 sửa FULL JOIN trong PR #49; cần đối chiếu lại bản hiện tại, không coi lỗi cũ còn nguyên."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M31",
+      "before": [
+        "value",
+        "REVIEW"
+      ],
+      "after": [
+        "value",
+        "DONE"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N32",
+      "before": [
+        "value",
+        0.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M48",
+      "before": [
+        "value",
+        "REVIEW"
+      ],
+      "after": [
+        "value",
+        "DONE"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U14",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U91",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M50",
+      "before": [
+        "value",
+        "REVIEW"
+      ],
+      "after": [
+        "value",
+        "DONE"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O71",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/12_week3_result.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V83",
+      "before": [
+        "value",
+        "HOÃN THEO NGƯỜI DÙNG 29/11/2026: bỏ qua public lúc này, chỉ công bố khi hoàn tất toàn bộ. Không là blocker tuần 1. TODO là trạng thái lưu trong template, không phải task còn phải làm ngay; xem reports/qa_powerbi_publish.md."
+      ],
+      "after": [
+        "value",
+        "29/11/2026: HOÃN kiểm công bố đến giai đoạn hoàn thiện sản phẩm theo TV1, thay mốc cũ 21/11. Không chặn tuần 1; chưa test/PASS công bố. TODO là trạng thái lưu của template. Xem sản phẩm và checklist ở cột O/P."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R31",
+      "before": [
+        "value",
+        "TV5 — Codex kiểm theo yêu cầu người dùng"
+      ],
+      "after": [
+        "value",
+        "TV1 (Codex chốt theo yêu cầu)"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O62",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/160f4795476568b1f87f124a8f9115b1c5d76004/docs/07_runbook.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O30",
+      "before": [
+        "value",
+        "data/reference/README.md; data/reference/reference_manifest.csv"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/data/reference/README.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P81",
+      "before": [
+        "value",
+        "tests/test_cases_q01_q15.csv; reports/qa_acceptance_matrix.csv; evidence/TV5_week1/package_verification.txt"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/evidence/TV5_week1/TV1_acceptance_20261129.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U89",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O47",
+      "before": [
+        "value",
+        "docs/06_environment_setup.md; configs/.env.example; sql/01_create_schemas.sql; requirements.txt"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/configs/.env.example"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N65",
+      "before": [
+        "value",
+        0.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U62",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V67",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 21/11 (TV3 cần trước khi viết DW DDL). Issue #32."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 21/11 (TV3 cần trước khi viết DW DDL). Issue #32.\nĐồng bộ 29/11/2026: Đã có draft bus matrix/dimension groups, PR #45 đã merge. Có phản hồi TV2/TV4 ở #32; chờ chốt thiết kế chung."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M37",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U41",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U48",
+      "before": [
+        "value",
+        "2026-11-29T00:00:00.000Z"
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V55",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 25/11. Issue #30."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 25/11. Issue #30.\nĐồng bộ 29/11/2026: Đã có kiến trúc/ETL/physical; bản bổ sung cập nhật công nghệ thật do TV1 hỗ trợ trong PR #60 chưa merge. Cần TV3/TV4 soát khớp schema cuối."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V81",
+      "before": [
+        "value",
+        "29/11/2026: TV1 xác nhận L5-01 đạt DONE/PASS. Nguồn: evidence/TV5_week1/TV1_acceptance_20261129.md."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 19/11. Issue #34. 29/11/2026: TV1 xác nhận L5-01 đạt DONE/PASS; đủ kế hoạch Q01–Q15, ma trận C01–C11 và sổ lỗi. Minh chứng ở cột P."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V87",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Pipeline main có 84 SQL PASS và 12 DAX PENDING do bên triển khai chạy. TV5 chưa replay riêng 12 file, không chuyển DONE từ bằng chứng tự kiểm này."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U71",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O51",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/sql/00_raw_ref_ods_ddl.sql"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U35",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P17",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/reports/week3/07_reconciliation.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P42",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/a782dedb7efbee3a02da5b678d5c0bf18c73b424/reports/TV2_l2_14_mart_export_gaps.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U47",
+      "before": [
+        "value",
+        "2026-11-29T00:00:00.000Z"
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M29",
+      "before": [
+        "value",
+        "REVIEW"
+      ],
+      "after": [
+        "value",
+        "DONE"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P12",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/49"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N62",
+      "before": [
+        "value",
+        0.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N67",
+      "before": [
+        "value",
+        0.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N54",
+      "before": [
+        "value",
+        0.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V88",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: TV3/TV1 đã có rerun bằng chứng; TV5 chưa chạy lại trên môi trường riêng và ký idempotence. Dùng bản mới, không đếm log của người triển khai là QA độc lập."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P10",
+      "before": [
+        "value",
+        "Kiểm gói"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/5#issuecomment-7240087968"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M61",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U30",
+      "before": [
+        "value",
+        "2026-11-29T00:00:00.000Z"
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V59",
+      "before": [
+        "value",
+        "Chờ TV4 model và TV5 QA; chưa nghiệm thu."
+      ],
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Đã có J06, kiểm rerun tháng 05 và hồi quy; main có 84 SQL PASS + 12 phần DAX PENDING, rerun 15 bảng. Republish thật của nguồn còn NOT_TESTED; chờ TV5 replay."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V58",
+      "before": [
+        "value",
+        "Chờ TV4 model và TV5 QA; chưa nghiệm thu."
+      ],
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Đã có 2 Mart nền và KPI bốn tháng; tháng 04 K01 2.271.969, K06 7.153, K07 24.088. Mart category/K10 bổ sung nằm PR #60 chưa merge."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V71",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: PR #48 còn mở: đã restore dump 3b467c00…, kết nối 7 bảng, 8 quan hệ một chiều, Agency code xuyên kỳ; có 22 ảnh. PBIX nằm ngoài repo; chờ TV3/TV5 review."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U57",
+      "before": [
+        "value",
+        "2026-11-23T00:00:00.000Z"
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V48",
+      "before": [
+        "value",
+        "TV5 kiểm 29/11/2026: ĐẠT QA. Nạp 7.153 Accessions, 50.000 Employment và 24.088 Separations. Đối soát 5.348.476 ô, 0 lệch. Rerun, chặn checksum sai và rollback sau COPY đều đạt. TV1 chốt DONE cho prototype. Full ETL/ODS/Fact/Mart vẫn cần kiểm riêng tuần 2–3. Xem reports/TV5_upstream_week1_review.md. Cột N giữ tự báo; TV1 chốt DONE sau review."
+      ],
+      "after": [
+        "value",
+        "Accessions 202504 đủ 7.153; Employment mẫu 50.000. Checksum thuộc baseline (TV1 kiểm). Kế hoạch bổ sung: nạp Separations 202504 = 24.088 trước 20/11. Issue #22.\nĐồng bộ 29/11/2026: Đã nạp prototype Accessions và phần Employment, có đếm dòng/log và kiểm lỗi; chờ review độc lập.\nChốt 29/11/2026: TV5 đã kiểm độc lập, Codex xác minh lại và chốt DONE/PASS theo yêu cầu TV1; issue #22. Chỉ nghiệm thu phạm vi tuần 1, không nâng thành PASS full G2/G3 hoặc miền mã lịch sử."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R8",
+      "before": [
+        "value",
+        "TV5 (Minh Châu)"
+      ],
+      "after": [
+        "value",
+        "TV5"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V49",
+      "before": [
+        "value",
+        "TV5 kiểm 29/11/2026: ĐẠT QA. Có kiến trúc và gói chuyển DB. Bằng chứng TV4 tuần 2 xác nhận Windows workforce_g2_tv4 tại localhost:5432, hash dump khớp, 5 bảng và SELECT 3 KPI đúng. TV3 đồng bộ ghi chú “chờ TV4” cũ với bằng chứng mới. TV1 chốt task kiến trúc/kết nối tuần 1. Xem reports/TV5_upstream_week1_review.md. Cột N giữ tự báo; TV1 chốt DONE sau review."
+      ],
+      "after": [
+        "value",
+        "Chờ TV4 tự kết nối và chạy SELECT (hạn 20/11). Issue #23.\nĐồng bộ 29/11/2026: Đã có sơ đồ kiến trúc và cách kết nối/nhận dữ liệu; bản cập nhật tích hợp xem runbook G3.\nChốt 29/11/2026: TV5 đã kiểm độc lập, Codex xác minh lại và chốt DONE/PASS theo yêu cầu TV1; issue #23. Chỉ nghiệm thu phạm vi tuần 1, không nâng thành PASS full G2/G3 hoặc miền mã lịch sử."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U64",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O56",
+      "before": [
+        "value",
+        "docs/TV3_week3_runbook.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/reports/week3/07_file_counts.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U54",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U63",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O69",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/diagrams/09_dw_logical.drawio"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M32",
+      "before": [
+        "value",
+        "REVIEW"
+      ],
+      "after": [
+        "value",
+        "DONE"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O36",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/diagrams/04_relational_source_erd.drawio"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P73",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/12_week3_result.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M10",
+      "before": [
+        "value",
+        "REVIEW"
+      ],
+      "after": [
+        "value",
+        "DONE"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U36",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R47",
+      "before": [
+        "value",
+        "TV5 — Codex kiểm theo yêu cầu người dùng"
+      ],
+      "after": [
+        "value",
+        "TV1 (Codex chốt theo yêu cầu)"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O68",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/08_dimension_catalog.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O31",
+      "before": [
+        "value",
+        "docs/03_data_dictionary.csv"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/03_data_dictionary.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P11",
+      "before": [
+        "value",
+        "KPI v0"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/6#issuecomment-7240088629"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P59",
+      "before": [
+        "value",
+        "reports/TV3_week3_summary.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/reports/week3/TV3_week3_rerun_results.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P7",
+      "before": [
+        "value",
+        "TV1 xác nhận"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/2#issuecomment-7240086474"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V29",
+      "before": [
+        "value",
+        "TV5 kiểm 29/11/2026: ĐẠT QA. Đủ 12 file, 9.181.290 dòng. SHA-256, schema và số đo khớp; hai file prototype TV3 thuộc baseline. TV1 chốt DONE. Không còn bước kiểm inventory tuần 1 phải chờ TV5. Xem reports/TV5_upstream_week1_review.md. Cột N giữ tự báo; TV1 chốt DONE sau review."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 19/11. Số dòng/cột/byte khớp đo lại của TV1. Thiếu docs/03_source_inventory.csv có sha256/schema_hash/source_url và data/manifest/sha256.txt. Issue #7.\nĐồng bộ 29/11/2026: Đã nộp inventory 12 file, SHA-256 và schema hash trong PR #42 đã merge. TV5 đã kiểm nguồn tuần 1; chưa có xác nhận nghiệm thu riêng cho toàn bộ đầu việc này.\nChốt 29/11/2026: TV5 đã kiểm độc lập, Codex xác minh lại và chốt DONE/PASS theo yêu cầu TV1; issue #7. Chỉ nghiệm thu phạm vi tuần 1, không nâng thành PASS full G2/G3 hoặc miền mã lịch sử."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R33",
+      "before": [
+        "value",
+        "TV5 — Codex kiểm theo yêu cầu người dùng"
+      ],
+      "after": [
+        "value",
+        "TV1 (Codex chốt theo yêu cầu)"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V32",
+      "before": [
+        "value",
+        "TV5 kiểm 29/11/2026: ĐẠT QA. ERD có PK (file_id, source_row_ordinal), lineage file 1:N, ba grain riêng; ba quan hệ lookup nét đứt/PARTIAL, không nối cá nhân xuyên họ. Gửi TV1 chốt bản ERD. TV3/TV5 tiếp tục kiểm FK thực thi ở task tuần 2. Xem reports/TV5_upstream_week1_review.md. Cột N giữ tự báo; TV1 chốt DONE sau review."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 21/11. TV3 đang BLOCKED ở L3-04 chờ ERD v0. Issue #10.\nĐồng bộ 29/11/2026: Đã có ERD v0/v1; khóa file + ordinal, không employee_id. Quan hệ lookup chưa đủ căn cứ giữ PARTIAL; chấp thuận phương án của thầy không xác minh tự động các FK.\nChốt 29/11/2026: TV5 đã kiểm độc lập, Codex xác minh lại và chốt DONE/PASS theo yêu cầu TV1; issue #10. Chỉ nghiệm thu phạm vi tuần 1, không nâng thành PASS full G2/G3 hoặc miền mã lịch sử."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P49",
+      "before": [
+        "value",
+        "docs/11_mvp_k01_result.md; evidence/TV4_week2/01_checksum_restore.png; evidence/TV4_week2/02_row_counts.png; evidence/TV4_week2/03_sql_kpi.png; reports/TV5_upstream_week1_review.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV5_status_review_20261129.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P66",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/diagrams/10_wireframe_D1.png"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O38",
+      "before": [
+        "value",
+        "Profiling v1 – data_quality.md (PR #13)"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/notebooks/01_eda.ipynb"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O37",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/04_source_to_target_mapping.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P38",
+      "before": [
+        "value",
+        "Đối chiếu TV1 18/11"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/reports/05_eda_findings.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N52",
+      "before": [
+        "value",
+        0.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O52",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/etl/g2_pipeline.py"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P55",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/160f4795476568b1f87f124a8f9115b1c5d76004/docs/07_runbook.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V74",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Báo cáo TV4 tuần 3 vẫn để mục dựng D1–D3 chưa thực hiện. Các card/test và wireframe đã có không đủ để đánh hoàn thành dashboard này; giữ TODO đến khi có trang PBIX + ảnh/demo + số đối soát."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N37",
+      "before": [
+        "value",
+        0.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O33",
+      "before": [
+        "value",
+        "docs/03_taxonomy.md; diagrams/03_opm_source_flow.drawio"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/03_taxonomy.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P54",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/reports/TV3_week2_summary.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O49",
+      "before": [
+        "value",
+        "diagrams/06_architecture_components.drawio; docs/06_environment_setup.md; handoff/TV3_G2/README.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/diagrams/06_architecture_components.drawio"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P40",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/evidence/TV2_week2/README.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U56",
+      "before": [
+        "value",
+        "2026-11-23T00:00:00.000Z"
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N71",
+      "before": [
+        "value",
+        0.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M42",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M49",
+      "before": [
+        "value",
+        "REVIEW"
+      ],
+      "after": [
+        "value",
+        "DONE"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V86",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 25/11 – ký PASS/FAIL G2. Issue #39."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 25/11 – ký PASS/FAIL G2. Issue #39.\nĐồng bộ 29/11/2026: MVP tháng 04 của TV3/TV4 đã chạy. Chưa thấy biên bản MVP độc lập TV5 từ source tới DAX; nhận dump/runbook và đối soát đúng cùng phiên bản."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U73",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P29",
+      "before": [
+        "value",
+        "evidence/TV5_week1/upstream_review_20261129/source_replay/summary.json; reports/TV5_upstream_week1_review.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV5_status_review_20261129.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U60",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U43",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V54",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 24/11. Issue #29."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 24/11. Issue #29.\nĐồng bộ 29/11/2026: Đã có MVP ba nguồn tháng 04 tới Mart, dump và query; TV4 đã kết nối chạy K01 qua PR #46. Chưa thay cho QA độc lập toàn pipeline."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O39",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/notebooks/01_eda.ipynb"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P47",
+      "before": [
+        "value",
+        "evidence/TV5_week1/upstream_review_20261129/database_replay.json; evidence/TV5_week1/upstream_review_20261129/environment_dependencies.txt; reports/TV5_upstream_week1_review.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV5_status_review_20261129.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U88",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V63",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Chưa có bằng chứng đóng băng schema và đo hiệu năng trên máy demo. Restore Windows của TV4 là đầu vào hỗ trợ, không thay cho nghiệm thu công việc này."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V65",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 19/11. Nhánh tv4/week1 chưa có commit. Issue #12."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 19/11. Nhánh tv4/week1 chưa có commit. Issue #12.\nĐồng bộ 29/11/2026: Đã chạy Desktop và thử Power BI Service, có bằng chứng trở ngại tài khoản/tenant. Đây là sản phẩm thử khả năng công bố, chưa có public URL đạt; kiểm công bố đầy đủ hoãn tới khi sản phẩm sẵn sàng."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M9",
+      "before": [
+        "value",
+        "REVIEW"
+      ],
+      "after": [
+        "value",
+        "DONE"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M66",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O60",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/160f4795476568b1f87f124a8f9115b1c5d76004/reports/week4/sql_dax_reference.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V31",
+      "before": [
+        "value",
+        "TV5 kiểm 29/11/2026: ĐẠT QA. 64/64 mục khớp dữ liệu. Đã kiểm lại 61 locator định nghĩa FWD và 3 hợp đồng report_month; NULL/rỗng/REDACTED được tách riêng. TV1 chốt DONE trong phạm vi dictionary tuần 1. TV2/TV5 tiếp tục xác minh miền mã ở các task quan hệ tuần 2. Xem reports/TV5_upstream_week1_review.md. Cột N giữ tự báo; TV1 chốt DONE sau review."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 20/11. Chưa xác minh codebook; cần docs/03_data_dictionary.csv đủ cột theo Kế hoạch mục 3. Issue #9.\nĐồng bộ 29/11/2026: Đã nộp Dictionary 64 mục, ví dụ thật, NULL/rỗng/REDACTED riêng; sửa 423 mã subelement rỗng. TV5 kiểm nguồn không thay cho duyệt mọi FK/miền mã lịch sử.\nChốt 29/11/2026: TV5 đã kiểm độc lập, Codex xác minh lại và chốt DONE/PASS theo yêu cầu TV1; issue #9. Chỉ nghiệm thu phạm vi tuần 1, không nâng thành PASS full G2/G3 hoặc miền mã lịch sử."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U6",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U70",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P35",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/data/reference/derived_lookup_g2.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O64",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/160f4795476568b1f87f124a8f9115b1c5d76004/handoff/TV3_G3/README.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V37",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 23/11. Kế hoạch đánh số mapping là L2-08. Issue #18."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 23/11. Kế hoạch đánh số mapping là L2-08. Issue #18.\nĐồng bộ 29/11/2026: Đã nộp mapping từng trường và đối chiếu tên/kiểu/NULL với DDL G2; phân biệt report/effective/snapshot month. Chờ TV3/TV4 xác nhận theo schema cuối."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O59",
+      "before": [
+        "value",
+        "docs/TV3_week3_runbook.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/reports/week3/07_reconciliation.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U68",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V61",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Benchmark do TV1 thực hiện thay TV3 theo phân công lại: Fact/Mart và trước/sau index, 3 lần đo/median. Có trường hợp index chậm hơn; TV5 chưa replay độc lập, PR #60 chưa merge."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V72",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Đã có K01–K04, K06–K08, K10 và 31 ca tự kiểm. K05 chưa tính được, K09 tạm ẩn; K10 ngoài 202503 phải BLANK. Chưa đủ K01–K10, chưa tự ước lượng % và chưa nghiệm thu SQL–DAX độc lập."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O35",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/data/reference/verified_codebook_manifest.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P52",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/evidence/TV3_week2/01_pipeline_run.txt"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U37",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V56",
+      "before": [
+        "value",
+        "Chờ TV4 model và TV5 QA; chưa nghiệm thu."
+      ],
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Đã nạp đủ 12 file, Source = Staging = ODS = Fact; 9.181.290 dòng. Bản tích hợp TV1 PR #49 đã merge, không còn chờ merge PR #43."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O15",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/TV3_g2_model_decisions.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O8",
+      "before": [
+        "value",
+        "Yêu cầu môn học"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/00_course_requirements.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P36",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/04_g2_ddl_review.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O11",
+      "before": [
+        "value",
+        "Mapping A01–A10"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/01_touchpoint_mapping.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U92",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V10",
+      "before": [
+        "value",
+        "TV2 review hai quy trình/cây; không thay ERD nguồn."
+      ],
+      "after": [
+        "value",
+        "TV2 review hai quy trình/cây; không thay ERD nguồn.\nĐồng bộ 29/11/2026: Issue #5 đã đóng; đã review hai luồng snapshot/hành động, cây nghiệp vụ và bản SVG."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N51",
+      "before": [
+        "value",
+        0.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "Q7",
+      "before": [
+        "value",
+        "CHUA_REVIEW"
+      ],
+      "after": [
+        "value",
+        "PASS"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U29",
+      "before": [
+        "value",
+        "2026-11-29T00:00:00.000Z"
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U82",
+      "before": [
+        "value",
+        "2026-11-29T00:00:00.000Z"
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V33",
+      "before": [
+        "value",
+        "TV5 kiểm 29/11/2026: ĐẠT QA. Đủ năm nhánh; các ví dụ 0301/GS/AC/SC tồn tại. Số 43 Accessions lệch tháng và 24.088 Separations khớp nguồn tháng 04. Sơ đồ tách ranh giới bàn giao. TV1 chốt DONE trong phạm vi taxonomy/source flow tuần 1. Xem reports/TV5_upstream_week1_review.md. Cột N giữ tự báo; TV1 chốt DONE sau review."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 25/11; làm sau khi giao ERD v0. Issue #11.\nĐồng bộ 29/11/2026: Đã nộp taxonomy 5 nhánh, ví dụ nguồn và sơ đồ dòng công bố OPM; chờ TV1/TV5 review sản phẩm.\nChốt 29/11/2026: TV5 đã kiểm độc lập, Codex xác minh lại và chốt DONE/PASS theo yêu cầu TV1; issue #11. Chỉ nghiệm thu phạm vi tuần 1, không nâng thành PASS full G2/G3 hoặc miền mã lịch sử."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N13",
+      "before": [
+        "value",
+        0.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P41",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/reports/05_data_quality.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V15",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: TV4 đã phản hồi đồng ý grain, Unknown key 0 và vai trò tháng. Chưa có biên bản G2 đầy đủ chữ ký/đồng thuận TV2–TV5 tại docs/00_model_decisions.md."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N55",
+      "before": [
+        "value",
+        0.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R9",
+      "before": null,
+      "after": [
+        "value",
+        "TV1"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V89",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Nhận KPI dictionary/mapping TV2 và bộ tham chiếu PR #60; K05/K09 còn mở, report/effective và BLANK/0 cần kiểm. Chưa có kết quả kiểm độc lập 10 KPI của TV5."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V11",
+      "before": [
+        "value",
+        "TV2 review trường; TV4 chốt KPI tuần 2."
+      ],
+      "after": [
+        "value",
+        "TV2 review trường; TV4 chốt KPI tuần 2.\nĐồng bộ 29/11/2026: Issue #6 đã đóng; PASS mapping A01–A10 và KPI v0. DAX, kiểm liên tầng và nghiệm thu Power BI vẫn là việc tiếp theo."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M51",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V43",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Đã nộp 36 phép đối chiếu nguồn–Mart theo kỳ/bộ lọc trên bản G3 cũ, nhánh riêng chưa merge. AF tháng 04 −1.303; phân biệt report/effective. Unknown của dump mới đã về 0, cần chạy lại theo cùng phiên bản TV4."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N31",
+      "before": [
+        "value",
+        30.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U65",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V76",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Báo cáo TV4 tuần 3 vẫn để mục dựng D1–D3 chưa thực hiện. Các card/test và wireframe đã có không đủ để đánh hoàn thành dashboard này; giữ TODO đến khi có trang PBIX + ảnh/demo + số đối soát."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O61",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/160f4795476568b1f87f124a8f9115b1c5d76004/reports/TV3_week4_benchmark.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M17",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "DOING"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P64",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/160f4795476568b1f87f124a8f9115b1c5d76004/docs/07_runbook.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O65",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/10_publish_feasibility.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U31",
+      "before": [
+        "value",
+        "2026-11-29T00:00:00.000Z"
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O53",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/sql/03_dw_ddl.sql"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U69",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M60",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M47",
+      "before": [
+        "value",
+        "REVIEW"
+      ],
+      "after": [
+        "value",
+        "DONE"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O34",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/04_relationship_audit.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N43",
+      "before": [
+        "value",
+        0.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P60",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/60"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M52",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O70",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/11_mvp_k01_result.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M33",
+      "before": [
+        "value",
+        "REVIEW"
+      ],
+      "after": [
+        "value",
+        "DONE"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U77",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O42",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/a782dedb7efbee3a02da5b678d5c0bf18c73b424/reports/TV2_l2_14_source_mart.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V91",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: TV4 đã nộp 31 ca tự kiểm trong PR #48; bảng tham chiếu chung còn chờ điền/đối soát DAX. TV5 cần kiểm độc lập cùng dump 3b467c00… và bộ lọc, lưu ảnh/actual; chưa PASS."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M34",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V41",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 25/11. Issue #19."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 25/11. Issue #19.\nĐồng bộ 29/11/2026: Đã có before/rule/after/affected/impact: giữ 9.181.290 dòng và 593 lượt lệch kỳ trong diễn tập DuckDB. Cần cập nhật bằng chứng trước/sau từ ETL PostgreSQL thực và review, chưa tính hoàn tất yêu cầu này."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N29",
+      "before": [
+        "value",
+        60.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U13",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O13",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/02_kpi_dictionary.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O7",
+      "before": [
+        "value",
+        "Xác nhận R01"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/evidence/TV1_week1/R01_confirmation.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U50",
+      "before": [
+        "value",
+        "2026-11-29T00:00:00.000Z"
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V77",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: HOÃN kiểm công bố công khai tới khi hoàn thiện sản phẩm theo quyết định TV1. Giữ TODO theo bộ trạng thái hiện có; không chặn việc dựng PBIX trên tài khoản trường; chưa có URL public/QA ẩn danh đạt."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U74",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P85",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV5_status_review_20261129.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U55",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O55",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/160f4795476568b1f87f124a8f9115b1c5d76004/diagrams/09_dw_physical_overall.drawio"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P39",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/reports/05_eda_findings.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V35",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 22/11. Issue #17."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 22/11. Issue #17.\nĐồng bộ 29/11/2026: Đã chuẩn hóa lookup, có 131 khóa–tháng cần đối chiếu; 123 đề xuất nhãn và 8 HOLD_ORG_SCOPE. Danh mục Agency/action đầy đủ đúng kỳ và duyệt TV3/TV5 còn thiếu; grade FK không được tự xác nhận."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P61",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/160f4795476568b1f87f124a8f9115b1c5d76004/reports/week4/benchmark_results.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "Q11",
+      "before": [
+        "value",
+        "CHUA_REVIEW"
+      ],
+      "after": [
+        "value",
+        "PASS"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N61",
+      "before": [
+        "value",
+        0.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P69",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/09_bus_matrix.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U7",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O83",
+      "before": [
+        "value",
+        "reports/qa_powerbi_publish.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/reports/qa_powerbi_publish.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M73",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "DOING"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U39",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R32",
+      "before": [
+        "value",
+        "TV5 — Codex kiểm theo yêu cầu người dùng"
+      ],
+      "after": [
+        "value",
+        "TV1 (Codex chốt theo yêu cầu)"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M68",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "DOING"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O10",
+      "before": [
+        "value",
+        "Sơ đồ nghiệp vụ"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/diagrams/01_business_process.drawio"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V70",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 25/11 – mốc G2. Kế hoạch đánh số L4-05/L4-06. Issue #33."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 25/11 – mốc G2. Kế hoạch đánh số L4-05/L4-06. Issue #33.\nĐồng bộ 29/11/2026: Đã chạy Power BI MVP thật, SQL/DAX K01 tháng 04 khớp 2.271.969 và có ảnh; PR #46 đã merge. Chưa phải nghiệm thu độc lập của TV5."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P34",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/evidence/TV2_week2/relationship_exceptions.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M53",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P9",
+      "before": [
+        "value",
+        "Metadata nguồn"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/4#issuecomment-7240087188"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U66",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U8",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N38",
+      "before": [
+        "value",
+        30.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V50",
+      "before": [
+        "value",
+        "TV5 kiểm 29/11/2026: ĐẠT QA. Bản G2 ngày 21/11 đã có đầu vào TV2 và trạng thái từng quan hệ. Hai bộ thống kê khóa mẫu đã được TV5 tính lại khớp. DDL không áp FK nghiệp vụ ref chưa xác minh. Gỡ BLOCKED thiếu ERD cũ, chuyển REVIEW/PASS QA. TV1/TV2 chốt phối hợp; FK thực thi/lineage toàn G2 kiểm riêng tuần 2. Xem reports/TV5_upstream_week1_review.md. Cột N giữ tự báo; TV1 chốt DONE sau review."
+      ],
+      "after": [
+        "value",
+        "Chờ TV2: ERD v0 (#10) và audit L2-06 (#16), dự kiến 21/11. Issue #24.\nĐồng bộ 29/11/2026: Đã nhận ERD/audit TV2 và cập nhật review G2. Gỡ BLOCKED cũ do chờ ERD; còn chờ duyệt các miền mã PARTIAL, chưa nghiệm thu chính thức.\nChốt 29/11/2026: TV5 đã kiểm độc lập, Codex xác minh lại và chốt DONE/PASS theo yêu cầu TV1; issue #24. Chỉ nghiệm thu phạm vi tuần 1, không nâng thành PASS full G2/G3 hoặc miền mã lịch sử."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M15",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "DOING"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M38",
+      "before": [
+        "value",
+        "DOING"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U10",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O14",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/TV1_giai_trinh_tich_hop_G3.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U40",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U81",
+      "before": [
+        "value",
+        "2026-11-29T00:00:00.000Z"
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P31",
+      "before": [
+        "value",
+        "evidence/TV5_week1/upstream_review_20261129/definition_locator_checks.csv; evidence/TV5_week1/upstream_review_20261129/source_replay/dictionary_data_review.csv; reports/TV5_upstream_week1_review.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV5_status_review_20261129.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V13",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Đã có định nghĩa K01–K10 dùng triển khai. Chờ nhóm chốt/review; định nghĩa tồn tại không có nghĩa K05/K09 đã chạy được trong BI."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U52",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P57",
+      "before": [
+        "value",
+        "reports/TV3_week3_summary.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/reports/week3/09_quality_checks.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P51",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/reports/TV3_week2_summary.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P72",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/evidence/TV4_week3/08_g3_dax_total_202504.png"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O17",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/TV1_giai_trinh_tich_hop_G3.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O85",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/tests/tv5_upstream_week1_review.py"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O9",
+      "before": [
+        "value",
+        "Bài toán và luồng"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/01_business_scope.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M8",
+      "before": [
+        "value",
+        "REVIEW"
+      ],
+      "after": [
+        "value",
+        "DONE"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O84",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/tests/tv5_upstream_week1_review.py"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M11",
+      "before": [
+        "value",
+        "REVIEW"
+      ],
+      "after": [
+        "value",
+        "DONE"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N60",
+      "before": [
+        "value",
+        0.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U12",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O43",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/a782dedb7efbee3a02da5b678d5c0bf18c73b424/reports/TV2_l2_14_source_mart.csv"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V30",
+      "before": [
+        "value",
+        "TV5 kiểm 29/11/2026: CHƯA ĐẠT. Đã có định nghĩa FWD và ZIP EHRI Current/Past. Duty Stations mới có URL/NEED_VERIFY, chưa tìm thấy bản gốc/bản chụp và provenance của dữ liệu đã tải. TV2 lưu bản export/bản chụp Duty Stations và cập nhật manifest: URL, ngày lấy, file, SHA-256, phạm vi áp dụng; TV5 kiểm lại. Xem reports/TV5_upstream_week1_review.md. Cột N giữ tự báo; TV1 chốt DONE sau review."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 20/11. Chỉ codebook phục vụ KPI/ERD; ghi FOUND/NEED_VERIFY/NOT_FOUND. Issue #8.\nĐồng bộ 29/11/2026: Đã có danh mục nguồn/provenance, FWD và EHRI current/past. Cần hoàn thiện kiểm phạm vi danh mục lịch sử Agency/action/Duty Stations; không coi mọi mã đã VERIFIED.\nChốt 29/11/2026: FAIL điều kiện lưu Duty Stations bản gốc/bản chụp có provenance; #8 giữ mở. TV2 bổ sung URL, ngày lấy, file/hash và phạm vi, TV5 kiểm lại."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M54",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V14",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: TV1 đã review/sửa tích hợp nhãn cơ quan theo căn cứ TV2. Chưa có nghiệm thu đầy đủ audit occupation/duty station; nhãn/hierarchy thiếu căn cứ giữ PARTIAL."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M40",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "DOING"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P70",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/tree/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/evidence/TV4_week2"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V40",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 25/11 (quy tắc chất lượng → ETL). Issue #19, J02 của TV3 ở #27."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 25/11 (quy tắc chất lượng → ETL). Issue #19, J02 của TV3 ở #27.\nĐồng bộ 29/11/2026: TV2 có 48 phép đo và ca J02 8 dòng trên DuckDB; TV3 đã có pipeline PostgreSQL. Bằng chứng TV2 vẫn ghi PostgreSQL J02 pending: cần xác nhận lại đồng triển khai trên pipeline hiện tại."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O48",
+      "before": [
+        "value",
+        "etl/prototype_ingest.py; reports/TV3_week1_prototype_results.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/etl/prototype_ingest.py"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U34",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V52",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 21/11. Nạp 202504 cả 3 họ, Employment đủ 2.271.969. Issue #26; J02 ở #27 (22/11)."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 21/11. Nạp 202504 cả 3 họ, Employment đủ 2.271.969. Issue #26; J02 ở #27 (22/11).\nĐồng bộ 29/11/2026: Đã có job đọc manifest/staging/ODS, định danh file + ordinal và log thật. Tên module gộp khác tên dự kiến tracker; không tạo script trống chỉ để khớp tên."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U11",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O6",
+      "before": [
+        "value",
+        "Phạm vi + bảng việc"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/00_scope_decisions.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V84",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 21/11. Kế hoạch đánh số L5-04 là replay prototype TV3; SQL test ODS 23/11. Issue #37."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 21/11. Kế hoạch đánh số L5-04 là replay prototype TV3; SQL test ODS 23/11. Issue #37.\nĐồng bộ 29/11/2026: Đã có SQL/test kỹ thuật của TV3 để tham khảo; chưa thấy TV5 chạy độc lập T01–T06 và ký kết quả. Giữ TODO, không dùng PASS tự kiểm của TV3 thay QA.\nChốt 29/11/2026: đã có kiểm prototype/ERD tuần 1 trong hồ sơ TV5. Mới hoàn thành một phần; chưa PASS toàn pipeline G2 (nguồn → ODS → Fact → Mart), #37 giữ mở."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O54",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/handoff/TV3_G2/README.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P43",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/a782dedb7efbee3a02da5b678d5c0bf18c73b424/reports/TV2_l2_14_source_mart.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P13",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/02_kpi_draft_notes.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U53",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U61",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V12",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Đã có persona, câu hỏi D1–D3 và quy tắc nghiệp vụ. Chưa thấy đủ FR/NFR và cây yêu cầu tổng theo đầu ra tracker; chưa tự ước lượng %."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U58",
+      "before": [
+        "value",
+        "2026-11-23T00:00:00.000Z"
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O72",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/12_week3_result.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N50",
+      "before": [
+        "value",
+        30.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M62",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V75",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Báo cáo TV4 tuần 3 vẫn để mục dựng D1–D3 chưa thực hiện. Các card/test và wireframe đã có không đủ để đánh hoàn thành dashboard này; giữ TODO đến khi có trang PBIX + ảnh/demo + số đối soát."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N69",
+      "before": [
+        "value",
+        0.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U49",
+      "before": [
+        "value",
+        "2026-11-29T00:00:00.000Z"
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M36",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P30",
+      "before": [
+        "value",
+        "evidence/TV5_week1/upstream_review_20261129/source_documents_checks.csv; reports/TV5_upstream_week1_review.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV5_upstream_week1_review.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V92",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Kiểm bảo mật/public model thực hiện khi có bản sẵn sàng công bố. Chưa có kiểm export/URL ẩn danh của model cuối; giữ TODO."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M69",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U15",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U75",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N36",
+      "before": [
+        "value",
+        0.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U59",
+      "before": [
+        "value",
+        "2026-11-23T00:00:00.000Z"
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M14",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "DOING"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R29",
+      "before": [
+        "value",
+        "TV5 — Codex kiểm theo yêu cầu người dùng"
+      ],
+      "after": [
+        "value",
+        "TV1 (Codex chốt theo yêu cầu)"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P50",
+      "before": [
+        "value",
+        "evidence/TV5_week1/upstream_review_20261129/database_replay_checks.csv; evidence/TV5_week1/upstream_review_20261129/source_documents_checks.csv; reports/TV5_upstream_week1_review.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV5_status_review_20261129.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U85",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U9",
+      "before": null,
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O82",
+      "before": [
+        "value",
+        "reports/qa_tv2_profiling_review.md; reports/03_inventory_crosscheck.csv"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/reports/qa_tv2_profiling_review.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V34",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 21/11. Quét đủ 4 kỳ, COUNT(DISTINCT) chính xác, không chỉ top 10. Issue #16."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 21/11. Quét đủ 4 kỳ, COUNT(DISTINCT) chính xác, không chỉ top 10. Issue #16.\nĐồng bộ 29/11/2026: Đã audit 140 phạm vi/bốn kỳ; ghi rõ ngoại lệ mã HU**, 423 subelement rỗng và miền mã PARTIAL. Chờ review độc lập; không suy ra mọi FK hợp lệ."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V53",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 23/11; chờ bus matrix TV4 (#32) và mapping TV2 (#18). Issue #28."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 23/11; chờ bus matrix TV4 (#32) và mapping TV2 (#18). Issue #28.\nĐồng bộ 29/11/2026: Đã có 3 Fact, Dimension tháng/cơ quan/category và 2 Mart nền. Grain/Unknown/time roles có phản hồi TV4; nhãn vẫn PARTIAL và cần chốt mô hình."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U51",
+      "before": [
+        "value",
+        46344.0
+      ],
+      "after": [
+        "value",
+        46355.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V69",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 21/11 (logic model v0, Kế hoạch mục 7). Duyệt DDL TV3 23/11 ở #28."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 21/11 (logic model v0, Kế hoạch mục 7). Duyệt DDL TV3 23/11 ở #28.\nĐồng bộ 29/11/2026: Đã nộp mô hình logic và bus matrix, quan hệ lọc một chiều tránh nối Fact–Fact. Chờ đối chiếu vật lý/các Mart bổ sung theo bản mới."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V8",
+      "before": [
+        "value",
+        "PASS để giao TV2; việc theo dõi tại #3."
+      ],
+      "after": [
+        "value",
+        "Chờ TV5 review; 100M/thông báo học kỳ hiện hành chưa xác nhận.\nĐồng bộ 29/11/2026: Issue #3 đã đóng; TV5 nghiệm thu phần đối chiếu yêu cầu dùng bàn giao TV2. 100M = 100MB đã được thầy xác nhận qua TV1. Thông báo học kỳ/lịch nộp hiện hành còn mở ở #1; không suy rộng PASS cho phần này."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "N33",
+      "before": [
+        "value",
+        0.0
+      ],
+      "after": [
+        "value",
+        100.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V85",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 21–23/11, khi có ERD. Issue #38."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 21–23/11, khi có ERD. Issue #38.\nĐồng bộ 29/11/2026: ERD/audit TV2 và review kỹ thuật TV3 đã có. TV5 cần kiểm lại độc lập phạm vi PK/FK và ghi rõ VERIFIED/PARTIAL/UNSUPPORTED; hai việc tuần 1 được TV1 duyệt không bao gồm nghiệm thu FK lịch sử.\nChốt 29/11/2026: đã có kiểm prototype/ERD tuần 1 trong hồ sơ TV5. Mới hoàn thành một phần; chưa PASS toàn audit từng quan hệ và before/after JOIN; #38 giữ mở."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M13",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "11_tieu_chi",
+      "cell": "J13",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/08_dimension_catalog.csv"
+      ]
+    },
+    {
+      "sheet": "11_tieu_chi",
+      "cell": "L6",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: A01–A10/quy trình/cây đã được TV1 nghiệm thu #4–#6. C01 còn yêu cầu khác (ví dụ Canvas) cần đối chiếu; chưa nghiệm thu toàn tiêu chí."
+      ]
+    },
+    {
+      "sheet": "11_tieu_chi",
+      "cell": "L15",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Đã chạy Power BI có 22 ảnh và 31 ca tự kiểm. K05 chưa có, K09 tạm ẩn; D1–D3 chưa hoàn tất, public hoãn; không ghi đạt C10 từ card/test MVP."
+      ]
+    },
+    {
+      "sheet": "11_tieu_chi",
+      "cell": "L10",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Notebook EDA đã chạy, có Pareto/MoM/bảng chéo Chi-square/Cramér’s V; chờ review, slide phương pháp và bằng chứng before/after PostgreSQL cập nhật."
+      ]
+    },
+    {
+      "sheet": "11_tieu_chi",
+      "cell": "J9",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/04_relationship_audit.csv"
+      ]
+    },
+    {
+      "sheet": "11_tieu_chi",
+      "cell": "J10",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/reports/05_eda_findings.md"
+      ]
+    },
+    {
+      "sheet": "11_tieu_chi",
+      "cell": "L11",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Đã có kiến trúc/ETL/physical và ảnh công nghệ; phần cập nhật mới ở PR #60 chưa merge. Chờ soát schema và kiểm độc lập."
+      ]
+    },
+    {
+      "sheet": "11_tieu_chi",
+      "cell": "L14",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Đã có logic/bus matrix, DDL 3 Fact và mô hình BI 7 bảng/8 quan hệ một chiều. Chờ đối chiếu physical/các chiều còn mở và nghiệm thu SQL–DAX độc lập."
+      ]
+    },
+    {
+      "sheet": "11_tieu_chi",
+      "cell": "J15",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/12_week3_result.md"
+      ]
+    },
+    {
+      "sheet": "11_tieu_chi",
+      "cell": "L16",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Hai việc TV5 tuần 1 đã được TV1 nghiệm thu. Benchmark do TV1 làm thay TV3 trong PR #60, TV5 chưa replay; test độc lập/lessons learned/rehearsal/đóng gói cuối còn mở."
+      ]
+    },
+    {
+      "sheet": "11_tieu_chi",
+      "cell": "J12",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/reports/week3/07_reconciliation.csv"
+      ]
+    },
+    {
+      "sheet": "11_tieu_chi",
+      "cell": "J16",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/160f4795476568b1f87f124a8f9115b1c5d76004/reports/TV3_week4_benchmark.md"
+      ]
+    },
+    {
+      "sheet": "11_tieu_chi",
+      "cell": "J7",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/02_requirements.md"
+      ]
+    },
+    {
+      "sheet": "11_tieu_chi",
+      "cell": "J8",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/03_source_inventory.csv"
+      ]
+    },
+    {
+      "sheet": "11_tieu_chi",
+      "cell": "J11",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/160f4795476568b1f87f124a8f9115b1c5d76004/diagrams/06_architecture_components.drawio"
+      ]
+    },
+    {
+      "sheet": "11_tieu_chi",
+      "cell": "L7",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Đã có persona/câu hỏi dashboard và KPI Dictionary; FR/NFR, cây yêu cầu và chốt mô hình chưa đủ. Không ghi C02 đạt chỉ vì đã có CSV KPI."
+      ]
+    },
+    {
+      "sheet": "11_tieu_chi",
+      "cell": "L13",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Đã có 3 Dim thật (9 tháng/521 agency/53 category) và catalog; agency/category còn PARTIAL, các chiều/hierarchy khác chưa đủ căn cứ, đối chiếu physical/slide C08 chưa xong."
+      ]
+    },
+    {
+      "sheet": "11_tieu_chi",
+      "cell": "L8",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Đã có inventory 12 file/checksum, Dictionary, taxonomy/data flow, TV5 đã kiểm nguồn tuần 1. Danh mục mã lịch sử còn phần cần xác minh; chưa nghiệm thu toàn C03."
+      ]
+    },
+    {
+      "sheet": "11_tieu_chi",
+      "cell": "L9",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Thầy đã đồng ý ERD nguồn tái cấu trúc theo TV1 (R01 đóng). ERD/audit/mapping đã có; điều đó không xác nhận mọi PK/FK/hierarchy. R03 còn mở và chờ QA độc lập."
+      ]
+    },
+    {
+      "sheet": "11_tieu_chi",
+      "cell": "L12",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Đã nạp đủ 12 file qua ODS/3 Fact/2 Mart; 9.181.290 dòng, main có 84 SQL PASS + 12 DAX PENDING, rerun 15 bảng. Đây là kiểm phía triển khai, TV5 chưa replay/duyệt toàn C07."
+      ]
+    },
+    {
+      "sheet": "11_tieu_chi",
+      "cell": "J6",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/diagrams/01_business_process.drawio"
+      ]
+    },
+    {
+      "sheet": "11_tieu_chi",
+      "cell": "J14",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/12_week3_result.md"
+      ]
+    },
+    {
+      "sheet": "11_ban_giao",
+      "cell": "H12",
+      "before": null,
+      "after": [
+        "value",
+        "TV4 (đã restore bản mới); TV5 chưa xác nhận"
+      ]
+    },
+    {
+      "sheet": "11_ban_giao",
+      "cell": "F9",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "11_ban_giao",
+      "cell": "F11",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "11_ban_giao",
+      "cell": "G11",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/handoff/TV3_G2/README.md"
+      ]
+    },
+    {
+      "sheet": "11_ban_giao",
+      "cell": "K12",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: Main đã có pipeline đủ 12 file/3 Fact/2 Mart và kiểm rerun; PR #60 bổ sung category/K10 còn mở. TV4 restore dump 3b467c00…; chờ QA độc lập TV5."
+      ]
+    },
+    {
+      "sheet": "11_ban_giao",
+      "cell": "G6",
+      "before": [
+        "value",
+        "Inventory xlsx (PR #13)"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/04_source_model_handoff.md"
+      ]
+    },
+    {
+      "sheet": "11_ban_giao",
+      "cell": "G7",
+      "before": [
+        "value",
+        "Kế hoạch thực thi G2"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/evidence/TV1_week1/R01_confirmation.md"
+      ]
+    },
+    {
+      "sheet": "11_ban_giao",
+      "cell": "F6",
+      "before": [
+        "value",
+        "DOING"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "11_ban_giao",
+      "cell": "H11",
+      "before": null,
+      "after": [
+        "value",
+        "TV4 (đã restore/chạy K01); TV5 chưa xác nhận"
+      ]
+    },
+    {
+      "sheet": "11_ban_giao",
+      "cell": "F8",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "DOING"
+      ]
+    },
+    {
+      "sheet": "11_ban_giao",
+      "cell": "G9",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/02_kpi_dictionary.csv"
+      ]
+    },
+    {
+      "sheet": "11_ban_giao",
+      "cell": "F13",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "DOING"
+      ]
+    },
+    {
+      "sheet": "11_ban_giao",
+      "cell": "G10",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/09_bus_matrix.md"
+      ]
+    },
+    {
+      "sheet": "11_ban_giao",
+      "cell": "G12",
+      "before": [
+        "value",
+        "reports/TV3_week3_summary.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/160f4795476568b1f87f124a8f9115b1c5d76004/handoff/TV3_G3/README.md"
+      ]
+    },
+    {
+      "sheet": "11_ban_giao",
+      "cell": "K9",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: K01–K10 và mapping nguồn đã bàn giao; TV4 đã dùng cho MVP. K05 thiếu chiều trong Mart, K09 tạm ẩn; cần chốt phạm vi trước khi nghiệm thu."
+      ]
+    },
+    {
+      "sheet": "11_ban_giao",
+      "cell": "K6",
+      "before": [
+        "value",
+        "Có bản xlsx; thiếu SHA-256/provenance và ERD nháp. Hạn 19–21/11 (issue #7, #10)."
+      ],
+      "after": [
+        "value",
+        "Có bản xlsx; thiếu SHA-256/provenance và ERD nháp. Hạn 19–21/11 (issue #7, #10).\nĐồng bộ 29/11/2026: Inventory/hash/provenance/ERD v0–v1 đã có trong PR #42 đã merge; ghi chú thiếu SHA-256/ERD cũ đã được xử lý. Chưa có nghiệm thu riêng toàn điểm bàn giao."
+      ]
+    },
+    {
+      "sheet": "11_ban_giao",
+      "cell": "G8",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/04_relationship_audit.csv"
+      ]
+    },
+    {
+      "sheet": "11_ban_giao",
+      "cell": "K10",
+      "before": [
+        "value",
+        "Hạn mới 21/11: bus matrix #32."
+      ],
+      "after": [
+        "value",
+        "Hạn mới 21/11: bus matrix #32.\nĐồng bộ 29/11/2026: TV4 đã nộp bus matrix/catalog/logic và phản hồi grain/Unknown/time roles ở #32. Chờ soát physical/Mart bổ sung và xác nhận thiết kế cuối."
+      ]
+    },
+    {
+      "sheet": "11_ban_giao",
+      "cell": "F10",
+      "before": [
+        "value",
+        "TODO"
+      ],
+      "after": [
+        "value",
+        "REVIEW"
+      ]
+    },
+    {
+      "sheet": "11_ban_giao",
+      "cell": "K13",
+      "before": null,
+      "after": [
+        "value",
+        "Đồng bộ 29/11/2026: PR #48: 7 bảng, 8 quan hệ, 8 KPI và 31 ca tự kiểm, có 22 ảnh. Chưa dựng xong D1–D3; K05/K09 còn mở; công bố hoãn. Chưa nghiệm thu gói 3 dashboard."
+      ]
+    },
+    {
+      "sheet": "11_ban_giao",
+      "cell": "G13",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/12_week3_result.md"
+      ]
+    },
+    {
+      "sheet": "11_ban_giao",
+      "cell": "K7",
+      "before": [
+        "value",
+        "R01 + kế hoạch G2 + thứ tự việc đã lên main 18/11 (PR #15); chờ TV2/TV3/TV4 xác nhận đã nhận."
+      ],
+      "after": [
+        "value",
+        "R01 + kế hoạch G2 + thứ tự việc đã lên main 18/11 (PR #15); chờ TV2/TV3/TV4 xác nhận đã nhận.\nĐồng bộ 29/11/2026: R01 đã được thầy chấp thuận theo TV1; #2 đã đóng. Tài liệu phạm vi/board cũ vẫn cần đồng bộ và các bên xác nhận nhận bản mới."
+      ]
+    },
+    {
+      "sheet": "11_ban_giao",
+      "cell": "K8",
+      "before": [
+        "value",
+        "Hạn mới 21–23/11: audit #16, codebook #17, mapping #18."
+      ],
+      "after": [
+        "value",
+        "Hạn mới 21–23/11: audit #16, codebook #17, mapping #18.\nĐồng bộ 29/11/2026: Đã có audit, Dictionary và lookup TV2; TV3 đã dùng trong pipeline. Danh mục Agency/action đúng kỳ và một số miền mã còn PARTIAL; không gọi toàn bộ codebook VERIFIED."
+      ]
+    },
+    {
+      "sheet": "11_ban_giao",
+      "cell": "K11",
+      "before": [
+        "value",
+        "Hạn mới 24/11: MVP #29."
+      ],
+      "after": [
+        "value",
+        "Hạn mới 24/11: MVP #29.\nĐồng bộ 29/11/2026: DB/dump/query MVP ba nguồn đã có; TV4 đã restore và K01 SQL–DAX tháng 04 khớp 2.271.969 (PR #46). TV5 chưa xác nhận độc lập toàn chuỗi."
+      ]
+    },
+    {
+      "sheet": "3_rui_ro",
+      "cell": "H7",
+      "before": null,
+      "after": [
+        "value",
+        "TV4 đã thử Desktop/Service; tenant/tài khoản hiện chưa tạo được URL public đạt. TV1 cho hoãn công bố tới khi sản phẩm hoàn thiện; tiếp tục dựng PBIX."
+      ]
+    },
+    {
+      "sheet": "3_rui_ro",
+      "cell": "H8",
+      "before": null,
+      "after": [
+        "value",
+        "Đã có audit 140 phạm vi/4 kỳ, ERD v1 và review kỹ thuật. Khóa kỹ thuật đã triển khai; danh mục/nhãn nghiệp vụ còn PARTIAL, HOLD_ORG_SCOPE không tự duyệt."
+      ]
+    },
+    {
+      "sheet": "3_rui_ro",
+      "cell": "K6",
+      "before": [
+        "value",
+        "Bổ sung ảnh; TV2/TV3 kiểm khóa và ERD."
+      ],
+      "after": [
+        "value",
+        "R01 đã chấp thuận theo TV1, không hỏi lại nếu phương án không đổi. Ảnh/ngày trả lời gốc chỉ bổ sung khi có; TV2/TV3/TV5 tiếp tục kiểm PK/FK trong R03."
+      ]
+    },
+    {
+      "sheet": "3_rui_ro",
+      "cell": "G8",
+      "before": [
+        "value",
+        "Review khóa sơ bộ TV3"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/04_relationship_audit.csv"
+      ]
+    },
+    {
+      "sheet": "3_rui_ro",
+      "cell": "G6",
+      "before": [
+        "value",
+        "Ghi nhận TV1"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/evidence/TV1_week1/R01_confirmation.md"
+      ]
+    },
+    {
+      "sheet": "3_rui_ro",
+      "cell": "G7",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/10_publish_feasibility.md"
+      ]
+    },
+    {
+      "sheet": "3_rui_ro",
+      "cell": "K7",
+      "before": [
+        "value",
+        "Issue #12, hạn 19/11; TV5 kiểm ở #36."
+      ],
+      "after": [
+        "value",
+        "Cập nhật 29/11/2026: không dùng hạn kiểm public 19/11 cũ. TV4 chốt phương án tài khoản khi báo cáo sẵn sàng; TV5 kiểm model aggregate/export/ẩn danh trước khi nghiệm thu. Chưa PASS R02."
+      ]
+    },
+    {
+      "sheet": "3_rui_ro",
+      "cell": "K8",
+      "before": [
+        "value",
+        "TV3 đã profile 4 mã (PARTIAL). Chờ audit đủ 4 kỳ của TV2 (#16, 21/11) và review TV5 (#38)."
+      ],
+      "after": [
+        "value",
+        "Cập nhật 29/11/2026: không còn chờ TV2 nộp audit lần đầu. TV2 hoàn thiện phạm vi mã lịch sử, TV3/TV4 thống nhất nhãn/hierarchy, TV5 kiểm độc lập; R01 đồng ý không đóng R03."
+      ]
+    },
+    {
+      "sheet": "3_rui_ro",
+      "cell": "F7",
+      "before": [
+        "value",
+        "CHƯA XỬ LÝ"
+      ],
+      "after": [
+        "value",
+        "ĐANG XỬ LÝ"
+      ]
+    },
+    {
+      "sheet": "7_cot_moc",
+      "cell": "I7",
+      "before": [
+        "value",
+        "Profiling TV2 + môi trường TV3"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/docs/04_source_model_handoff.md"
+      ]
+    },
+    {
+      "sheet": "7_cot_moc",
+      "cell": "I10",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/12_week3_result.md"
+      ]
+    },
+    {
+      "sheet": "7_cot_moc",
+      "cell": "I9",
+      "before": null,
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fa3d73928e2cd89d36416aac992df6bc9b54a3ee/reports/TV3_week3_summary.md"
+      ]
+    },
+    {
+      "sheet": "7_cot_moc",
+      "cell": "I8",
+      "before": [
+        "value",
+        "Kế hoạch G2 (T0=18/11, chốt 25/11)"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/11_mvp_k01_result.md"
+      ]
+    },
+    {
+      "sheet": "7_cot_moc",
+      "cell": "G9",
+      "before": [
+        "value",
+        "CHUA_BAT_DAU"
+      ],
+      "after": [
+        "value",
+        "DANG_LAM"
+      ]
+    },
+    {
+      "sheet": "7_cot_moc",
+      "cell": "G10",
+      "before": [
+        "value",
+        "CHUA_BAT_DAU"
+      ],
+      "after": [
+        "value",
+        "DANG_LAM"
+      ]
+    },
+    {
+      "sheet": "7_cot_moc",
+      "cell": "I6",
+      "before": [
+        "value",
+        "R01 + baseline"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/10_publish_feasibility.md"
+      ]
+    }
+  ],
+  "allowed_cells": {
+    "92_nhiem_vu": [
+      "M6",
+      "N6",
+      "O6",
+      "P6",
+      "Q6",
+      "R6",
+      "M7",
+      "N7",
+      "O7",
+      "P7",
+      "Q7",
+      "R7",
+      "M8",
+      "N8",
+      "O8",
+      "P8",
+      "Q8",
+      "R8",
+      "M9",
+      "N9",
+      "O9",
+      "P9",
+      "Q9",
+      "R9",
+      "M10",
+      "N10",
+      "O10",
+      "P10",
+      "Q10",
+      "R10",
+      "M11",
+      "N11",
+      "O11",
+      "P11",
+      "Q11",
+      "R11",
+      "M12",
+      "N12",
+      "O12",
+      "P12",
+      "Q12",
+      "R12",
+      "M13",
+      "N13",
+      "O13",
+      "P13",
+      "Q13",
+      "R13",
+      "M14",
+      "N14",
+      "O14",
+      "P14",
+      "Q14",
+      "R14",
+      "M15",
+      "N15",
+      "O15",
+      "P15",
+      "Q15",
+      "R15",
+      "M16",
+      "N16",
+      "O16",
+      "P16",
+      "Q16",
+      "R16",
+      "M17",
+      "N17",
+      "O17",
+      "P17",
+      "Q17",
+      "R17",
+      "M18",
+      "N18",
+      "O18",
+      "P18",
+      "Q18",
+      "R18",
+      "M19",
+      "N19",
+      "O19",
+      "P19",
+      "Q19",
+      "R19",
+      "M20",
+      "N20",
+      "O20",
+      "P20",
+      "Q20",
+      "R20",
+      "M21",
+      "N21",
+      "O21",
+      "P21",
+      "Q21",
+      "R21",
+      "M22",
+      "N22",
+      "O22",
+      "P22",
+      "Q22",
+      "R22",
+      "M23",
+      "N23",
+      "O23",
+      "P23",
+      "Q23",
+      "R23",
+      "M24",
+      "N24",
+      "O24",
+      "P24",
+      "Q24",
+      "R24",
+      "M25",
+      "N25",
+      "O25",
+      "P25",
+      "Q25",
+      "R25",
+      "M26",
+      "N26",
+      "O26",
+      "P26",
+      "Q26",
+      "R26",
+      "M27",
+      "N27",
+      "O27",
+      "P27",
+      "Q27",
+      "R27",
+      "M28",
+      "N28",
+      "O28",
+      "P28",
+      "Q28",
+      "R28",
+      "M29",
+      "N29",
+      "O29",
+      "P29",
+      "Q29",
+      "R29",
+      "M30",
+      "N30",
+      "O30",
+      "P30",
+      "Q30",
+      "R30",
+      "M31",
+      "N31",
+      "O31",
+      "P31",
+      "Q31",
+      "R31",
+      "M32",
+      "N32",
+      "O32",
+      "P32",
+      "Q32",
+      "R32",
+      "M33",
+      "N33",
+      "O33",
+      "P33",
+      "Q33",
+      "R33",
+      "M34",
+      "N34",
+      "O34",
+      "P34",
+      "Q34",
+      "R34",
+      "M35",
+      "N35",
+      "O35",
+      "P35",
+      "Q35",
+      "R35",
+      "M36",
+      "N36",
+      "O36",
+      "P36",
+      "Q36",
+      "R36",
+      "M37",
+      "N37",
+      "O37",
+      "P37",
+      "Q37",
+      "R37",
+      "M38",
+      "N38",
+      "O38",
+      "P38",
+      "Q38",
+      "R38",
+      "M39",
+      "N39",
+      "O39",
+      "P39",
+      "Q39",
+      "R39",
+      "M40",
+      "N40",
+      "O40",
+      "P40",
+      "Q40",
+      "R40",
+      "M41",
+      "N41",
+      "O41",
+      "P41",
+      "Q41",
+      "R41",
+      "M42",
+      "N42",
+      "O42",
+      "P42",
+      "Q42",
+      "R42",
+      "M43",
+      "N43",
+      "O43",
+      "P43",
+      "Q43",
+      "R43",
+      "M44",
+      "N44",
+      "O44",
+      "P44",
+      "Q44",
+      "R44",
+      "M45",
+      "N45",
+      "O45",
+      "P45",
+      "Q45",
+      "R45",
+      "M46",
+      "N46",
+      "O46",
+      "P46",
+      "Q46",
+      "R46",
+      "M47",
+      "N47",
+      "O47",
+      "P47",
+      "Q47",
+      "R47",
+      "M48",
+      "N48",
+      "O48",
+      "P48",
+      "Q48",
+      "R48",
+      "M49",
+      "N49",
+      "O49",
+      "P49",
+      "Q49",
+      "R49",
+      "M50",
+      "N50",
+      "O50",
+      "P50",
+      "Q50",
+      "R50",
+      "M51",
+      "N51",
+      "O51",
+      "P51",
+      "Q51",
+      "R51",
+      "M52",
+      "N52",
+      "O52",
+      "P52",
+      "Q52",
+      "R52",
+      "M53",
+      "N53",
+      "O53",
+      "P53",
+      "Q53",
+      "R53",
+      "M54",
+      "N54",
+      "O54",
+      "P54",
+      "Q54",
+      "R54",
+      "M55",
+      "N55",
+      "O55",
+      "P55",
+      "Q55",
+      "R55",
+      "M56",
+      "N56",
+      "O56",
+      "P56",
+      "Q56",
+      "R56",
+      "M57",
+      "N57",
+      "O57",
+      "P57",
+      "Q57",
+      "R57",
+      "M58",
+      "N58",
+      "O58",
+      "P58",
+      "Q58",
+      "R58",
+      "M59",
+      "N59",
+      "O59",
+      "P59",
+      "Q59",
+      "R59",
+      "M60",
+      "N60",
+      "O60",
+      "P60",
+      "Q60",
+      "R60",
+      "M61",
+      "N61",
+      "O61",
+      "P61",
+      "Q61",
+      "R61",
+      "M62",
+      "N62",
+      "O62",
+      "P62",
+      "Q62",
+      "R62",
+      "M63",
+      "N63",
+      "O63",
+      "P63",
+      "Q63",
+      "R63",
+      "M64",
+      "N64",
+      "O64",
+      "P64",
+      "Q64",
+      "R64",
+      "M65",
+      "N65",
+      "O65",
+      "P65",
+      "Q65",
+      "R65",
+      "M66",
+      "N66",
+      "O66",
+      "P66",
+      "Q66",
+      "R66",
+      "M67",
+      "N67",
+      "O67",
+      "P67",
+      "Q67",
+      "R67",
+      "M68",
+      "N68",
+      "O68",
+      "P68",
+      "Q68",
+      "R68",
+      "M69",
+      "N69",
+      "O69",
+      "P69",
+      "Q69",
+      "R69",
+      "M70",
+      "N70",
+      "O70",
+      "P70",
+      "Q70",
+      "R70",
+      "M71",
+      "N71",
+      "O71",
+      "P71",
+      "Q71",
+      "R71",
+      "M72",
+      "N72",
+      "O72",
+      "P72",
+      "Q72",
+      "R72",
+      "M73",
+      "N73",
+      "O73",
+      "P73",
+      "Q73",
+      "R73",
+      "M74",
+      "N74",
+      "O74",
+      "P74",
+      "Q74",
+      "R74",
+      "M75",
+      "N75",
+      "O75",
+      "P75",
+      "Q75",
+      "R75",
+      "M76",
+      "N76",
+      "O76",
+      "P76",
+      "Q76",
+      "R76",
+      "M77",
+      "N77",
+      "O77",
+      "P77",
+      "Q77",
+      "R77",
+      "M78",
+      "N78",
+      "O78",
+      "P78",
+      "Q78",
+      "R78",
+      "M79",
+      "N79",
+      "O79",
+      "P79",
+      "Q79",
+      "R79",
+      "M80",
+      "N80",
+      "O80",
+      "P80",
+      "Q80",
+      "R80",
+      "M81",
+      "N81",
+      "O81",
+      "P81",
+      "Q81",
+      "R81",
+      "M82",
+      "N82",
+      "O82",
+      "P82",
+      "Q82",
+      "R82",
+      "M83",
+      "N83",
+      "O83",
+      "P83",
+      "Q83",
+      "R83",
+      "M84",
+      "N84",
+      "O84",
+      "P84",
+      "Q84",
+      "R84",
+      "M85",
+      "N85",
+      "O85",
+      "P85",
+      "Q85",
+      "R85",
+      "M86",
+      "N86",
+      "O86",
+      "P86",
+      "Q86",
+      "R86",
+      "M87",
+      "N87",
+      "O87",
+      "P87",
+      "Q87",
+      "R87",
+      "M88",
+      "N88",
+      "O88",
+      "P88",
+      "Q88",
+      "R88",
+      "M89",
+      "N89",
+      "O89",
+      "P89",
+      "Q89",
+      "R89",
+      "M90",
+      "N90",
+      "O90",
+      "P90",
+      "Q90",
+      "R90",
+      "M91",
+      "N91",
+      "O91",
+      "P91",
+      "Q91",
+      "R91",
+      "M92",
+      "N92",
+      "O92",
+      "P92",
+      "Q92",
+      "R92",
+      "M93",
+      "N93",
+      "O93",
+      "P93",
+      "Q93",
+      "R93",
+      "M94",
+      "N94",
+      "O94",
+      "P94",
+      "Q94",
+      "R94",
+      "M95",
+      "N95",
+      "O95",
+      "P95",
+      "Q95",
+      "R95",
+      "M96",
+      "N96",
+      "O96",
+      "P96",
+      "Q96",
+      "R96",
+      "M97",
+      "N97",
+      "O97",
+      "P97",
+      "Q97",
+      "R97",
+      "U6",
+      "V6",
+      "U7",
+      "V7",
+      "U8",
+      "V8",
+      "U9",
+      "V9",
+      "U10",
+      "V10",
+      "U11",
+      "V11",
+      "U12",
+      "V12",
+      "U13",
+      "V13",
+      "U14",
+      "V14",
+      "U15",
+      "V15",
+      "U16",
+      "V16",
+      "U17",
+      "V17",
+      "U18",
+      "V18",
+      "U19",
+      "V19",
+      "U20",
+      "V20",
+      "U21",
+      "V21",
+      "U22",
+      "V22",
+      "U23",
+      "V23",
+      "U24",
+      "V24",
+      "U25",
+      "V25",
+      "U26",
+      "V26",
+      "U27",
+      "V27",
+      "U28",
+      "V28",
+      "U29",
+      "V29",
+      "U30",
+      "V30",
+      "U31",
+      "V31",
+      "U32",
+      "V32",
+      "U33",
+      "V33",
+      "U34",
+      "V34",
+      "U35",
+      "V35",
+      "U36",
+      "V36",
+      "U37",
+      "V37",
+      "U38",
+      "V38",
+      "U39",
+      "V39",
+      "U40",
+      "V40",
+      "U41",
+      "V41",
+      "U42",
+      "V42",
+      "U43",
+      "V43",
+      "U44",
+      "V44",
+      "U45",
+      "V45",
+      "U46",
+      "V46",
+      "U47",
+      "V47",
+      "U48",
+      "V48",
+      "U49",
+      "V49",
+      "U50",
+      "V50",
+      "U51",
+      "V51",
+      "U52",
+      "V52",
+      "U53",
+      "V53",
+      "U54",
+      "V54",
+      "U55",
+      "V55",
+      "U56",
+      "V56",
+      "U57",
+      "V57",
+      "U58",
+      "V58",
+      "U59",
+      "V59",
+      "U60",
+      "V60",
+      "U61",
+      "V61",
+      "U62",
+      "V62",
+      "U63",
+      "V63",
+      "U64",
+      "V64",
+      "U65",
+      "V65",
+      "U66",
+      "V66",
+      "U67",
+      "V67",
+      "U68",
+      "V68",
+      "U69",
+      "V69",
+      "U70",
+      "V70",
+      "U71",
+      "V71",
+      "U72",
+      "V72",
+      "U73",
+      "V73",
+      "U74",
+      "V74",
+      "U75",
+      "V75",
+      "U76",
+      "V76",
+      "U77",
+      "V77",
+      "U78",
+      "V78",
+      "U79",
+      "V79",
+      "U80",
+      "V80",
+      "U81",
+      "V81",
+      "U82",
+      "V82",
+      "U83",
+      "V83",
+      "U84",
+      "V84",
+      "U85",
+      "V85",
+      "U86",
+      "V86",
+      "U87",
+      "V87",
+      "U88",
+      "V88",
+      "U89",
+      "V89",
+      "U90",
+      "V90",
+      "U91",
+      "V91",
+      "U92",
+      "V92",
+      "U93",
+      "V93",
+      "U94",
+      "V94",
+      "U95",
+      "V95",
+      "U96",
+      "V96",
+      "U97",
+      "V97"
+    ],
+    "3_rui_ro": [
+      "F6",
+      "G6",
+      "H6",
+      "I6",
+      "J6",
+      "K6",
+      "F7",
+      "G7",
+      "H7",
+      "I7",
+      "J7",
+      "K7",
+      "F8",
+      "G8",
+      "H8",
+      "I8",
+      "J8",
+      "K8"
+    ],
+    "11_ban_giao": [
+      "F6",
+      "G6",
+      "H6",
+      "I6",
+      "J6",
+      "K6",
+      "F7",
+      "G7",
+      "H7",
+      "I7",
+      "J7",
+      "K7",
+      "F8",
+      "G8",
+      "H8",
+      "I8",
+      "J8",
+      "K8",
+      "F9",
+      "G9",
+      "H9",
+      "I9",
+      "J9",
+      "K9",
+      "F10",
+      "G10",
+      "H10",
+      "I10",
+      "J10",
+      "K10",
+      "F11",
+      "G11",
+      "H11",
+      "I11",
+      "J11",
+      "K11",
+      "F12",
+      "G12",
+      "H12",
+      "I12",
+      "J12",
+      "K12",
+      "F13",
+      "G13",
+      "H13",
+      "I13",
+      "J13",
+      "K13"
+    ],
+    "7_cot_moc": [
+      "G6",
+      "H6",
+      "I6",
+      "G7",
+      "H7",
+      "I7",
+      "G8",
+      "H8",
+      "I8",
+      "G9",
+      "H9",
+      "I9",
+      "G10",
+      "H10",
+      "I10"
+    ],
+    "11_tieu_chi": [
+      "J6",
+      "K6",
+      "L6",
+      "J7",
+      "K7",
+      "L7",
+      "J8",
+      "K8",
+      "L8",
+      "J9",
+      "K9",
+      "L9",
+      "J10",
+      "K10",
+      "L10",
+      "J11",
+      "K11",
+      "L11",
+      "J12",
+      "K12",
+      "L12",
+      "J13",
+      "K13",
+      "L13",
+      "J14",
+      "K14",
+      "L14",
+      "J15",
+      "K15",
+      "L15",
+      "J16",
+      "K16",
+      "L16"
+    ],
+    "Tong_quan": [
+      "A29",
+      "A33",
+      "B33",
+      "C33",
+      "D33",
+      "E33",
+      "A34",
+      "B34",
+      "C34",
+      "D34",
+      "E34",
+      "A35",
+      "B35",
+      "C35",
+      "D35",
+      "E35",
+      "A36",
+      "B36",
+      "C36",
+      "D36",
+      "E36",
+      "A37",
+      "B37",
+      "C37",
+      "D37",
+      "E37",
+      "A38",
+      "B38",
+      "C38",
+      "D38",
+      "E38",
+      "A39",
+      "B39",
+      "C39",
+      "D39",
+      "E39"
+    ]
+  },
+  "formula_errors": [],
+  "format_changes": "Wrap evidence/reviewer/notes and autofit task rows; bold added overview heading only."
+}

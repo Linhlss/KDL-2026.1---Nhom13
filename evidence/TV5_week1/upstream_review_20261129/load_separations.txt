@@ -1,0 +1,2 @@
+PASS staging.prototype_separations run=29bcdfe8-b19f-4f7e-9516-2828fa00b1c2 expected=24088 sql_count=24088 seconds=0.43386 log=/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/evidence/TV5_week1/upstream_review_20261129/prototype_load_log.csv
+

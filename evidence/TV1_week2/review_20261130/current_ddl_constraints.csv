@@ -1,0 +1,47 @@
+﻿schema,table,type,definition
+dw,dim_action_category,c,"CHECK ((family = ANY (ARRAY['accessions'::text, 'separations'::text, 'unknown'::text])))"
+dw,dim_action_category,f,FOREIGN KEY (month_key) REFERENCES dw.dim_month(month_key)
+dw,dim_action_category,p,PRIMARY KEY (category_key)
+dw,dim_action_category,u,"UNIQUE (month_key, family, category_code)"
+dw,dim_agency,f,FOREIGN KEY (month_key) REFERENCES dw.dim_month(month_key)
+dw,dim_agency,p,PRIMARY KEY (agency_key)
+dw,dim_agency,u,"UNIQUE (month_key, agency_code)"
+dw,dim_month,c,CHECK (((month_key = 0) OR ((yyyymm ~ '^[0-9]{4}(0[1-9]|1[0-2])$'::text) AND (month_key = (yyyymm)::integer) AND (calendar_year = (month_key / 100)) AND (calendar_month = (month_key % 100)))))
+dw,dim_month,p,PRIMARY KEY (month_key)
+dw,dim_month,u,UNIQUE (yyyymm)
+dw,fact_accessions,c,CHECK ((count_value >= 0))
+dw,fact_accessions,f,FOREIGN KEY (agency_key) REFERENCES dw.dim_agency(agency_key)
+dw,fact_accessions,f,FOREIGN KEY (category_key) REFERENCES dw.dim_action_category(category_key)
+dw,fact_accessions,f,FOREIGN KEY (effective_month_key) REFERENCES dw.dim_month(month_key)
+dw,fact_accessions,f,"FOREIGN KEY (file_id, source_row_ordinal) REFERENCES ods.ods_accessions_record(file_id, source_row_ordinal)"
+dw,fact_accessions,f,FOREIGN KEY (report_month_key) REFERENCES dw.dim_month(month_key)
+dw,fact_accessions,p,"PRIMARY KEY (file_id, source_row_ordinal)"
+dw,fact_employment_snapshot,c,CHECK ((count_value >= 0))
+dw,fact_employment_snapshot,f,FOREIGN KEY (agency_key) REFERENCES dw.dim_agency(agency_key)
+dw,fact_employment_snapshot,f,"FOREIGN KEY (file_id, source_row_ordinal) REFERENCES ods.ods_employment_record(file_id, source_row_ordinal)"
+dw,fact_employment_snapshot,f,FOREIGN KEY (report_month_key) REFERENCES dw.dim_month(month_key)
+dw,fact_employment_snapshot,f,FOREIGN KEY (snapshot_month_key) REFERENCES dw.dim_month(month_key)
+dw,fact_employment_snapshot,p,"PRIMARY KEY (file_id, source_row_ordinal)"
+dw,fact_separations,c,CHECK ((count_value >= 0))
+dw,fact_separations,f,FOREIGN KEY (agency_key) REFERENCES dw.dim_agency(agency_key)
+dw,fact_separations,f,FOREIGN KEY (category_key) REFERENCES dw.dim_action_category(category_key)
+dw,fact_separations,f,FOREIGN KEY (effective_month_key) REFERENCES dw.dim_month(month_key)
+dw,fact_separations,f,"FOREIGN KEY (file_id, source_row_ordinal) REFERENCES ods.ods_separations_record(file_id, source_row_ordinal)"
+dw,fact_separations,f,FOREIGN KEY (report_month_key) REFERENCES dw.dim_month(month_key)
+dw,fact_separations,p,"PRIMARY KEY (file_id, source_row_ordinal)"
+ods,ods_accessions_record,c,CHECK ((source_row_ordinal > 0))
+ods,ods_accessions_record,f,FOREIGN KEY (file_id) REFERENCES raw_meta.source_file(file_id)
+ods,ods_accessions_record,p,"PRIMARY KEY (file_id, source_row_ordinal)"
+ods,ods_employment_record,c,CHECK ((source_row_ordinal > 0))
+ods,ods_employment_record,f,FOREIGN KEY (file_id) REFERENCES raw_meta.source_file(file_id)
+ods,ods_employment_record,p,"PRIMARY KEY (file_id, source_row_ordinal)"
+ods,ods_separations_record,c,CHECK ((source_row_ordinal > 0))
+ods,ods_separations_record,f,FOREIGN KEY (file_id) REFERENCES raw_meta.source_file(file_id)
+ods,ods_separations_record,p,"PRIMARY KEY (file_id, source_row_ordinal)"
+raw_meta,source_file,c,"CHECK ((family = ANY (ARRAY['employment'::text, 'accessions'::text, 'separations'::text])))"
+raw_meta,source_file,c,CHECK ((report_month ~ '^[0-9]{4}(0[1-9]|1[0-2])$'::text))
+raw_meta,source_file,c,"CHECK ((status = ANY (ARRAY['REGISTERED'::text, 'LOADED'::text])))"
+raw_meta,source_file,p,PRIMARY KEY (file_id)
+raw_meta,source_file,u,"UNIQUE (family, report_month)"
+raw_meta,source_file,u,UNIQUE (filename)
+raw_meta,source_file,u,UNIQUE (sha256)

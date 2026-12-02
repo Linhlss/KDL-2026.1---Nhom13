@@ -1,0 +1,4 @@
+PASS main SQL08, reviewed labels, shipped dump contents, J06/quality/rerun/source identity
+PASS pr60 SQL08, reviewed labels, shipped dump contents, J06/quality/rerun/source identity
+PASS main versus PR60: 15 common snapshot scopes identical (source identities; all Dim/Fact/Mart columns); two additive Marts; KPI/state totals unchanged
+PASS shipped main 5-table and PR60 7-table dumps match these independent PostgreSQL18 runs; exact-row flags recorded per table

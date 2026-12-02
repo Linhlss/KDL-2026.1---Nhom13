@@ -1,0 +1,38 @@
+[
+  {
+    "check": "g2_source_checks",
+    "exit_code": 0,
+    "started_at": "2026-11-29T15:19:34.276929+00:00",
+    "finished_at": "2026-11-29T15:19:35.046371+00:00"
+  },
+  {
+    "check": "g2_model_checks",
+    "exit_code": 0,
+    "started_at": "2026-11-29T15:19:35.046862+00:00",
+    "finished_at": "2026-11-29T15:19:35.634214+00:00"
+  },
+  {
+    "check": "g2_replay_checks",
+    "exit_code": 0,
+    "started_at": "2026-11-29T15:19:35.634790+00:00",
+    "finished_at": "2026-11-29T15:19:39.417585+00:00"
+  },
+  {
+    "check": "g3_full_checks",
+    "exit_code": 0,
+    "started_at": "2026-11-29T15:19:39.418009+00:00",
+    "finished_at": "2026-11-29T15:19:40.138728+00:00"
+  },
+  {
+    "check": "g2_coverage_checks",
+    "exit_code": 0,
+    "started_at": "2026-11-29T15:19:40.139545+00:00",
+    "finished_at": "2026-11-29T15:19:40.546918+00:00"
+  },
+  {
+    "check": "review_checks",
+    "exit_code": 0,
+    "started_at": "2026-11-29T15:19:40.547404+00:00",
+    "finished_at": "2026-11-29T15:19:41.086796+00:00"
+  }
+]

@@ -1,0 +1,2 @@
+PASS staging.prototype_accessions run=a688a793-ae5c-4b1d-88f9-786454563bd7 expected=7153 sql_count=7153 seconds=0.153056 log=/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/evidence/TV5_week1/upstream_review_20261129/prototype_load_log.csv
+

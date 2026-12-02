@@ -1,0 +1,7 @@
+{
+  "edited_parts": [
+    "xl/worksheets/sheet2.xml"
+  ],
+  "formula_cache_changes": [],
+  "method": "Artifact-authored values and recalculated caches grafted into original XLSX to preserve native table relationship IDs and all unrelated ZIP parts"
+}

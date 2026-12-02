@@ -1,0 +1,10 @@
+﻿family,layer,table,rows,min_ordinal,max_ordinal,measure_sum,result
+employment,staging,employment_record,2271969,1,2271969,2271969,PASS
+employment,ods,ods_employment_record,2271969,1,2271969,2271969,PASS
+employment,dw,fact_employment_snapshot,2271969,1,2271969,2271969,PASS
+accessions,staging,accessions_record,7153,1,7153,7153,PASS
+accessions,ods,ods_accessions_record,7153,1,7153,7153,PASS
+accessions,dw,fact_accessions,7153,1,7153,7153,PASS
+separations,staging,separations_record,24088,1,24088,24088,PASS
+separations,ods,ods_separations_record,24088,1,24088,24088,PASS
+separations,dw,fact_separations,24088,1,24088,24088,PASS

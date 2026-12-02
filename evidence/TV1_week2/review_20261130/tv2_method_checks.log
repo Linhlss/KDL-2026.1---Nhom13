@@ -1,0 +1,8 @@
+Reference scope, duplicate, orphan and K10 checks passed.
+Monthly derived lookup and quarantine checks passed.
+Current values: 802 source rows
+Past values: 2931 source rows
+Current values: 802 source rows
+Both EHRI snapshots passed checksum verification and rejected altered inputs.
+24 Fact lineage checks passed.
+J02 fixture passed on DuckDB: 8 rows, all raw values and expected states retained.

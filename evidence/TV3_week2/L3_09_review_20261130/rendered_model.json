@@ -1,0 +1,1222 @@
+{
+  "bounds": {
+    "x": 2,
+    "y": 29.5,
+    "width": 2597,
+    "height": 2641
+  },
+  "cells": [
+    {
+      "id": "project",
+      "vertex": true,
+      "edge": false,
+      "value": "NHÓM 13  /  TV3 G3  /  THÁNG 03–06 2025  /  ĐỐI CHIẾU SQL 30/11/2026 · BẢN RIÊNG",
+      "geometry": {
+        "x": 52,
+        "y": 30,
+        "width": 2496,
+        "height": 30
+      },
+      "style": "text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#235eaa;fontStyle=1;",
+      "absolutePoints": null
+    },
+    {
+      "id": "title",
+      "vertex": true,
+      "edge": false,
+      "value": "Mô hình vật lý tổng thể G3",
+      "geometry": {
+        "x": 52,
+        "y": 75,
+        "width": 2496,
+        "height": 55
+      },
+      "style": "text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=39;fontColor=#16273d;fontStyle=1;",
+      "absolutePoints": null
+    },
+    {
+      "id": "subtitle",
+      "vertex": true,
+      "edge": false,
+      "value": "Đối chiếu DDL ad9595c · 3 Fact / 3 Dimension / 4 Mart · Phạm vi danh mục và nghiệm thu BI theo task riêng",
+      "geometry": {
+        "x": 52,
+        "y": 135,
+        "width": 2496,
+        "height": 36
+      },
+      "style": "text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=21;fontColor=#52647a;fontStyle=0;",
+      "absolutePoints": null
+    },
+    {
+      "id": "source_file",
+      "vertex": true,
+      "edge": false,
+      "value": "<font style=\"font-size:15px\" color=\"#235eaa\"><b>FILE / VERSION</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>raw_meta.source_file</b></font><br><font style=\"font-size:20px\" color=\"#52647a\">PK file_id bigint<br>family · report_month · version<br>filename UNIQUE · sha256 UNIQUE<br>UQ (family, report_month)<br>schema_hash · size_bytes · row_count<br>is_active · status</font>",
+      "geometry": {
+        "x": 50,
+        "y": 235,
+        "width": 550,
+        "height": 265
+      },
+      "style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;",
+      "absolutePoints": null
+    },
+    {
+      "id": "month",
+      "vertex": true,
+      "edge": false,
+      "value": "<font style=\"font-size:15px\" color=\"#235eaa\"><b>DIMENSION THỜI GIAN</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>dw.dim_month</b></font><br><font style=\"font-size:20px\" color=\"#52647a\">PK month_key integer (YYYYMM)<br>yyyymm UNIQUE<br>calendar_year · calendar_month<br>Unknown month_key = 0</font>",
+      "geometry": {
+        "x": 700,
+        "y": 235,
+        "width": 550,
+        "height": 265
+      },
+      "style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;",
+      "absolutePoints": null
+    },
+    {
+      "id": "agency",
+      "vertex": true,
+      "edge": false,
+      "value": "<font style=\"font-size:15px\" color=\"#235eaa\"><b>DERIVED LOOKUP THEO KỲ</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>dw.dim_agency</b></font><br><font style=\"font-size:20px\" color=\"#52647a\">PK agency_key bigint<br>FK month_key → dim_month<br>UQ (month_key, agency_code)<br>agency_label · provenance<br>verification_status: PARTIAL / REVIEWED_TV2</font>",
+      "geometry": {
+        "x": 1350,
+        "y": 235,
+        "width": 550,
+        "height": 265
+      },
+      "style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;",
+      "absolutePoints": null
+    },
+    {
+      "id": "category",
+      "vertex": true,
+      "edge": false,
+      "value": "<font style=\"font-size:15px\" color=\"#235eaa\"><b>CATEGORY ACCESSIONS / SEPARATIONS</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>dw.dim_action_category</b></font><br><font style=\"font-size:19px\" color=\"#52647a\">PK category_key bigint<br>FK month_key → dim_month<br>UQ (month_key, family, category_code)<br>category_label · provenance<br>verification_status: PARTIAL / REVIEWED_TV2</font>",
+      "geometry": {
+        "x": 2000,
+        "y": 235,
+        "width": 550,
+        "height": 265
+      },
+      "style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;",
+      "absolutePoints": null
+    },
+    {
+      "id": "staging",
+      "vertex": true,
+      "edge": false,
+      "value": "<font style=\"font-size:15px\" color=\"#235eaa\"><b>GRAIN MỖI DÒNG NGUỒN</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>staging · 3 bảng record</b></font><br><font style=\"font-size:20px\" color=\"#52647a\">employment_record<br>accessions_record · separations_record<br>PK (file_id, source_row_ordinal)<br>FK file_id → source_file<br>64 / 68 / 69 cột raw dạng text</font>",
+      "geometry": {
+        "x": 50,
+        "y": 650,
+        "width": 550,
+        "height": 240
+      },
+      "style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;",
+      "absolutePoints": null
+    },
+    {
+      "id": "ods",
+      "vertex": true,
+      "edge": false,
+      "value": "<font style=\"font-size:15px\" color=\"#235eaa\"><b>LINEAGE 1-BASED</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>ods · 3 bảng nguồn</b></font><br><font style=\"font-size:20px\" color=\"#52647a\">ods_employment_record<br>ods_accessions_record<br>ods_separations_record<br>PK (file_id, source_row_ordinal)<br>FK file_id → source_file<br>Raw + report_month + effective_month<br>count_value · pay_value · pay_state<br>dq_flags text[]</font>",
+      "geometry": {
+        "x": 50,
+        "y": 1010,
+        "width": 550,
+        "height": 330
+      },
+      "style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;",
+      "absolutePoints": null
+    },
+    {
+      "id": "fact_e",
+      "vertex": true,
+      "edge": false,
+      "value": "<font style=\"font-size:15px\" color=\"#235eaa\"><b>GRAIN 1 FACT ROW / 1 SOURCE ROW</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>dw.fact_employment_snapshot</b></font><br><font style=\"font-size:19px\" color=\"#52647a\">PK (file_id, source_row_ordinal)<br>FK cùng khóa → ods_employment_record<br>FK report_month_key → dim_month<br>FK snapshot_month_key → dim_month<br>FK agency_key → dim_agency<br>agency_code · agency_lookup_state<br>count_value bigint · dq_flags text[]</font>",
+      "geometry": {
+        "x": 700,
+        "y": 850,
+        "width": 550,
+        "height": 390
+      },
+      "style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;",
+      "absolutePoints": null
+    },
+    {
+      "id": "fact_a",
+      "vertex": true,
+      "edge": false,
+      "value": "<font style=\"font-size:15px\" color=\"#235eaa\"><b>GRAIN 1 FACT ROW / 1 SOURCE ROW</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>dw.fact_accessions</b></font><br><font style=\"font-size:19px\" color=\"#52647a\">PK (file_id, source_row_ordinal)<br>FK cùng khóa → ods_accessions_record<br>FK report_month_key → dim_month<br>FK effective_month_key → dim_month<br>FK agency_key → dim_agency<br>FK category_key → dim_action_category<br>agency_code · category_code<br>agency_lookup_state · category_lookup_state<br>count_value bigint · dq_flags text[]</font>",
+      "geometry": {
+        "x": 1350,
+        "y": 850,
+        "width": 550,
+        "height": 390
+      },
+      "style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;",
+      "absolutePoints": null
+    },
+    {
+      "id": "fact_s",
+      "vertex": true,
+      "edge": false,
+      "value": "<font style=\"font-size:15px\" color=\"#235eaa\"><b>GRAIN 1 FACT ROW / 1 SOURCE ROW</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>dw.fact_separations</b></font><br><font style=\"font-size:19px\" color=\"#52647a\">PK (file_id, source_row_ordinal)<br>FK cùng khóa → ods_separations_record<br>FK report_month_key → dim_month<br>FK effective_month_key → dim_month<br>FK agency_key → dim_agency<br>FK category_key → dim_action_category<br>agency_code · category_code<br>agency_lookup_state · category_lookup_state<br>count_value bigint · dq_flags text[]</font>",
+      "geometry": {
+        "x": 2000,
+        "y": 850,
+        "width": 550,
+        "height": 390
+      },
+      "style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;",
+      "absolutePoints": null
+    },
+    {
+      "id": "workforce",
+      "vertex": true,
+      "edge": false,
+      "value": "<font style=\"font-size:15px\" color=\"#235eaa\"><b>GRAIN SNAPSHOT MONTH + AGENCY</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>mart.workforce_monthly</b></font><br><font style=\"font-size:20px\" color=\"#52647a\">PK (month_key, agency_key)<br>FK month_key → dim_month<br>FK agency_key → dim_agency<br>headcount · source_rows bigint<br>agency_code · agency_label</font>",
+      "geometry": {
+        "x": 900,
+        "y": 1580,
+        "width": 650,
+        "height": 270
+      },
+      "style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;",
+      "absolutePoints": null
+    },
+    {
+      "id": "flows",
+      "vertex": true,
+      "edge": false,
+      "value": "<font style=\"font-size:15px\" color=\"#235eaa\"><b>GRAIN REPORT MONTH + AGENCY</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>mart.personnel_flows_monthly</b></font><br><font style=\"font-size:20px\" color=\"#52647a\">PK (month_key, agency_key)<br>FK month_key → dim_month · agency_key → dim_agency<br>accessions · separations · net_actions · source_rows<br>agency_code · agency_label<br>Tổng hợp từng Fact event rồi UNION ALL</font>",
+      "geometry": {
+        "x": 1750,
+        "y": 1580,
+        "width": 800,
+        "height": 270
+      },
+      "style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;",
+      "absolutePoints": null
+    },
+    {
+      "id": "lookup",
+      "vertex": true,
+      "edge": false,
+      "value": "<font style=\"font-size:15px\" color=\"#235eaa\"><b>LOOKUP / PHẠM VI THAM CHIẾU PARTIAL</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>ref.derived_lookup</b></font><br><font style=\"font-size:19px\" color=\"#52647a\">UQ (relation, report_month, code)<br>Partial unique index khi load_status = READY<br>Nguồn CSV TV2 · provenance DERIVED_LOOKUP<br>Dùng nhãn duy nhất; mã khác vào Unknown<br>Unknown Dimension key = 0</font>",
+      "geometry": {
+        "x": 50,
+        "y": 1580,
+        "width": 650,
+        "height": 270
+      },
+      "style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;",
+      "absolutePoints": null
+    },
+    {
+      "id": "audit_run",
+      "vertex": true,
+      "edge": false,
+      "value": "<font style=\"font-size:15px\" color=\"#235eaa\"><b>AUDIT LƯỢT CHẠY</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>audit.load_run</b></font><br><font style=\"font-size:20px\" color=\"#52647a\">PK run_id uuid · FK file_id → raw_meta.source_file<br>job · expected_rows · actual_rows · duration_seconds · code_version<br>status RUNNING / SUCCESS / SKIPPED / FAIL · error</font>",
+      "geometry": {
+        "x": 50,
+        "y": 1940,
+        "width": 1200,
+        "height": 190
+      },
+      "style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;",
+      "absolutePoints": null
+    },
+    {
+      "id": "audit_dq",
+      "vertex": true,
+      "edge": false,
+      "value": "<font style=\"font-size:15px\" color=\"#235eaa\"><b>AUDIT CHẤT LƯỢNG</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>audit.dq_issue</b></font><br><font style=\"font-size:20px\" color=\"#52647a\">PK issue_id bigint · FK run_id → audit.load_run · FK file_id → source_file<br>source_row_ordinal · column_name · rule_id · details · affected_rows<br>Ngoại lệ giữ được vị trí nguồn và lượt chạy tạo ra phát hiện.</font>",
+      "geometry": {
+        "x": 1350,
+        "y": 1940,
+        "width": 1200,
+        "height": 190
+      },
+      "style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;",
+      "absolutePoints": null
+    },
+    {
+      "id": "month_e",
+      "vertex": false,
+      "edge": true,
+      "source": "month",
+      "target": "fact_e",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "relative": 1
+      },
+      "style": "edgeStyle=none;strokeColor=#235eaa;strokeWidth=2;endArrow=block;dashed=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;",
+      "absolutePoints": [
+        {
+          "x": 975,
+          "y": 500
+        },
+        {
+          "x": 975,
+          "y": 850
+        }
+      ]
+    },
+    {
+      "id": "month_a",
+      "vertex": false,
+      "edge": true,
+      "source": "month",
+      "target": "fact_a",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "relative": 1,
+        "points": [
+          {
+            "x": 975,
+            "y": 555
+          },
+          {
+            "x": 1460,
+            "y": 555
+          }
+        ]
+      },
+      "style": "edgeStyle=none;strokeColor=#235eaa;strokeWidth=2;endArrow=block;dashed=0;exitX=0.5;exitY=1;entryX=0.2;entryY=0;",
+      "absolutePoints": [
+        {
+          "x": 975,
+          "y": 500
+        },
+        {
+          "x": 975,
+          "y": 555
+        },
+        {
+          "x": 1460,
+          "y": 555
+        },
+        {
+          "x": 1460,
+          "y": 850
+        }
+      ]
+    },
+    {
+      "id": "month_s",
+      "vertex": false,
+      "edge": true,
+      "source": "month",
+      "target": "fact_s",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "relative": 1,
+        "points": [
+          {
+            "x": 975,
+            "y": 555
+          },
+          {
+            "x": 2110,
+            "y": 555
+          }
+        ]
+      },
+      "style": "edgeStyle=none;strokeColor=#235eaa;strokeWidth=2;endArrow=block;dashed=0;exitX=0.5;exitY=1;entryX=0.2;entryY=0;",
+      "absolutePoints": [
+        {
+          "x": 975,
+          "y": 500
+        },
+        {
+          "x": 975,
+          "y": 555
+        },
+        {
+          "x": 2110,
+          "y": 555
+        },
+        {
+          "x": 2110,
+          "y": 850
+        }
+      ]
+    },
+    {
+      "id": "agency_e",
+      "vertex": false,
+      "edge": true,
+      "source": "agency",
+      "target": "fact_e",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "relative": 1,
+        "points": [
+          {
+            "x": 1625,
+            "y": 620
+          },
+          {
+            "x": 1085,
+            "y": 620
+          }
+        ]
+      },
+      "style": "edgeStyle=none;strokeColor=#28756d;strokeWidth=2;endArrow=block;dashed=0;exitX=0.5;exitY=1;entryX=0.7;entryY=0;",
+      "absolutePoints": [
+        {
+          "x": 1625,
+          "y": 500
+        },
+        {
+          "x": 1625,
+          "y": 620
+        },
+        {
+          "x": 1085,
+          "y": 620
+        },
+        {
+          "x": 1085,
+          "y": 850
+        }
+      ]
+    },
+    {
+      "id": "agency_a",
+      "vertex": false,
+      "edge": true,
+      "source": "agency",
+      "target": "fact_a",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "relative": 1
+      },
+      "style": "edgeStyle=none;strokeColor=#28756d;strokeWidth=2;endArrow=block;dashed=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;",
+      "absolutePoints": [
+        {
+          "x": 1625,
+          "y": 500
+        },
+        {
+          "x": 1625,
+          "y": 850
+        }
+      ]
+    },
+    {
+      "id": "agency_s",
+      "vertex": false,
+      "edge": true,
+      "source": "agency",
+      "target": "fact_s",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "relative": 1,
+        "points": [
+          {
+            "x": 1625,
+            "y": 620
+          },
+          {
+            "x": 2275,
+            "y": 620
+          }
+        ]
+      },
+      "style": "edgeStyle=none;strokeColor=#28756d;strokeWidth=2;endArrow=block;dashed=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;",
+      "absolutePoints": [
+        {
+          "x": 1625,
+          "y": 500
+        },
+        {
+          "x": 1625,
+          "y": 620
+        },
+        {
+          "x": 2275,
+          "y": 620
+        },
+        {
+          "x": 2275,
+          "y": 850
+        }
+      ]
+    },
+    {
+      "id": "category_a",
+      "vertex": false,
+      "edge": true,
+      "source": "category",
+      "target": "fact_a",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "relative": 1,
+        "points": [
+          {
+            "x": 2275,
+            "y": 685
+          },
+          {
+            "x": 1735,
+            "y": 685
+          }
+        ]
+      },
+      "style": "edgeStyle=none;strokeColor=#8b3f75;strokeWidth=2;endArrow=block;dashed=0;exitX=0.5;exitY=1;entryX=0.7;entryY=0;",
+      "absolutePoints": [
+        {
+          "x": 2275,
+          "y": 500
+        },
+        {
+          "x": 2275,
+          "y": 685
+        },
+        {
+          "x": 1735,
+          "y": 685
+        },
+        {
+          "x": 1735,
+          "y": 850
+        }
+      ]
+    },
+    {
+      "id": "category_s",
+      "vertex": false,
+      "edge": true,
+      "source": "category",
+      "target": "fact_s",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "relative": 1,
+        "points": [
+          {
+            "x": 2275,
+            "y": 685
+          },
+          {
+            "x": 2440,
+            "y": 685
+          }
+        ]
+      },
+      "style": "edgeStyle=none;strokeColor=#8b3f75;strokeWidth=2;endArrow=block;dashed=0;exitX=0.5;exitY=1;entryX=0.8;entryY=0;",
+      "absolutePoints": [
+        {
+          "x": 2275,
+          "y": 500
+        },
+        {
+          "x": 2275,
+          "y": 685
+        },
+        {
+          "x": 2440,
+          "y": 685
+        },
+        {
+          "x": 2440,
+          "y": 850
+        }
+      ]
+    },
+    {
+      "id": "file_staging",
+      "vertex": false,
+      "edge": true,
+      "source": "source_file",
+      "target": "staging",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "relative": 1
+      },
+      "style": "edgeStyle=none;strokeColor=#52647a;strokeWidth=2;endArrow=block;dashed=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;",
+      "absolutePoints": [
+        {
+          "x": 325,
+          "y": 500
+        },
+        {
+          "x": 325,
+          "y": 650
+        }
+      ]
+    },
+    {
+      "id": "file_ods",
+      "vertex": false,
+      "edge": true,
+      "source": "source_file",
+      "target": "ods",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "relative": 1,
+        "points": [
+          {
+            "x": 25,
+            "y": 368
+          },
+          {
+            "x": 25,
+            "y": 1175
+          }
+        ]
+      },
+      "style": "edgeStyle=none;strokeColor=#52647a;strokeWidth=2;endArrow=block;dashed=0;exitX=0;exitY=0.5;entryX=0;entryY=0.5;",
+      "absolutePoints": [
+        {
+          "x": 50,
+          "y": 367.50000000000006
+        },
+        {
+          "x": 25,
+          "y": 368
+        },
+        {
+          "x": 25,
+          "y": 1175
+        },
+        {
+          "x": 50,
+          "y": 1175
+        }
+      ]
+    },
+    {
+      "id": "ods_facte",
+      "vertex": false,
+      "edge": true,
+      "source": "ods",
+      "target": "fact_e",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "relative": 1,
+        "points": [
+          {
+            "x": 650,
+            "y": 1127
+          },
+          {
+            "x": 650,
+            "y": 1045
+          }
+        ]
+      },
+      "style": "edgeStyle=none;strokeColor=#52647a;strokeWidth=2;endArrow=block;dashed=0;exitX=1;exitY=0.355;entryX=0;entryY=0.5;",
+      "absolutePoints": [
+        {
+          "x": 600,
+          "y": 1127.15
+        },
+        {
+          "x": 650,
+          "y": 1127
+        },
+        {
+          "x": 650,
+          "y": 1045
+        },
+        {
+          "x": 700,
+          "y": 1045
+        }
+      ]
+    },
+    {
+      "id": "ods_facta",
+      "vertex": false,
+      "edge": true,
+      "source": "ods",
+      "target": "fact_a",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "relative": 1,
+        "points": [
+          {
+            "x": 325,
+            "y": 1420
+          },
+          {
+            "x": 1300,
+            "y": 1420
+          },
+          {
+            "x": 1300,
+            "y": 1170
+          }
+        ]
+      },
+      "style": "edgeStyle=none;strokeColor=#52647a;strokeWidth=2;endArrow=block;dashed=0;exitX=0.5;exitY=1;entryX=0;entryY=0.82;",
+      "absolutePoints": [
+        {
+          "x": 325,
+          "y": 1340
+        },
+        {
+          "x": 325,
+          "y": 1420
+        },
+        {
+          "x": 1300,
+          "y": 1420
+        },
+        {
+          "x": 1300,
+          "y": 1170
+        },
+        {
+          "x": 1350,
+          "y": 1169.8
+        }
+      ]
+    },
+    {
+      "id": "ods_facts",
+      "vertex": false,
+      "edge": true,
+      "source": "ods",
+      "target": "fact_s",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "relative": 1,
+        "points": [
+          {
+            "x": 325,
+            "y": 1420
+          },
+          {
+            "x": 2580,
+            "y": 1420
+          },
+          {
+            "x": 2580,
+            "y": 1170
+          }
+        ]
+      },
+      "style": "edgeStyle=none;strokeColor=#52647a;strokeWidth=2;endArrow=block;dashed=0;exitX=0.5;exitY=1;entryX=1;entryY=0.82;",
+      "absolutePoints": [
+        {
+          "x": 325,
+          "y": 1340
+        },
+        {
+          "x": 325,
+          "y": 1420
+        },
+        {
+          "x": 2580,
+          "y": 1420
+        },
+        {
+          "x": 2580,
+          "y": 1170
+        },
+        {
+          "x": 2550,
+          "y": 1169.8
+        }
+      ]
+    },
+    {
+      "id": "agg_e",
+      "vertex": false,
+      "edge": true,
+      "source": "fact_e",
+      "target": "workforce",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "relative": 1,
+        "points": [
+          {
+            "x": 975,
+            "y": 1480
+          },
+          {
+            "x": 1225,
+            "y": 1480
+          }
+        ]
+      },
+      "style": "edgeStyle=none;strokeColor=#235eaa;strokeWidth=2;endArrow=block;dashed=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;",
+      "absolutePoints": [
+        {
+          "x": 975,
+          "y": 1240
+        },
+        {
+          "x": 975,
+          "y": 1480
+        },
+        {
+          "x": 1225,
+          "y": 1480
+        },
+        {
+          "x": 1225,
+          "y": 1580
+        }
+      ]
+    },
+    {
+      "id": "agg_a",
+      "vertex": false,
+      "edge": true,
+      "source": "fact_a",
+      "target": "flows",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "relative": 1,
+        "points": [
+          {
+            "x": 1625,
+            "y": 1490
+          },
+          {
+            "x": 2015,
+            "y": 1490
+          }
+        ]
+      },
+      "style": "edgeStyle=none;strokeColor=#235eaa;strokeWidth=2;endArrow=block;dashed=1;exitX=0.5;exitY=1;entryX=0.33;entryY=0;",
+      "absolutePoints": [
+        {
+          "x": 1625,
+          "y": 1240
+        },
+        {
+          "x": 1625,
+          "y": 1490
+        },
+        {
+          "x": 2015,
+          "y": 1490
+        },
+        {
+          "x": 2014,
+          "y": 1580
+        }
+      ]
+    },
+    {
+      "id": "agg_s",
+      "vertex": false,
+      "edge": true,
+      "source": "fact_s",
+      "target": "flows",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "relative": 1
+      },
+      "style": "edgeStyle=none;strokeColor=#235eaa;strokeWidth=2;endArrow=block;dashed=1;exitX=0.5;exitY=1;entryX=0.656;entryY=0;",
+      "absolutePoints": [
+        {
+          "x": 2275,
+          "y": 1240
+        },
+        {
+          "x": 2274.8,
+          "y": 1580
+        }
+      ]
+    },
+    {
+      "id": "fklegend",
+      "vertex": true,
+      "edge": false,
+      "value": "Nét liền: PK/FK vật lý; ODS → Fact: 1 → 0..1. Nét đứt: lookup / tổng hợp, không phải FK. Không nối Fact–Fact. Cột raw đầy đủ theo SQL; nhãn dùng được không tự nâng K10 thành VERIFIED.",
+      "geometry": {
+        "x": 50,
+        "y": 2640,
+        "width": 2500,
+        "height": 30
+      },
+      "style": "text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=20;fontColor=#52647a;fontStyle=0;",
+      "absolutePoints": null
+    },
+    {
+      "id": "label_review",
+      "vertex": true,
+      "edge": false,
+      "value": "<font style=\"font-size:15px\" color=\"#2e7d32\"><b>MỚI 27/11 · TV2 LABEL REVIEW</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>ref.label_review</b></font><br><font style=\"font-size:20px\" color=\"#52647a\">PK (relation, report_month, code)<br>review_result · proposed_display_label<br>REVIEW + kết quả lành tính → Agency / Category<br>verification_status = REVIEWED_TV2<br>HOLD_ORG_SCOPE giữ Unknown</font>",
+      "geometry": {
+        "x": 50,
+        "y": 2260,
+        "width": 600,
+        "height": 330
+      },
+      "style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#2e7d32;strokeWidth=3;fontFamily=Arial;",
+      "absolutePoints": null
+    },
+    {
+      "id": "lookup_cov",
+      "vertex": true,
+      "edge": false,
+      "value": "<font style=\"font-size:15px\" color=\"#2e7d32\"><b>MỚI 27/11 · TV2 K10 AUDIT</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>audit.lookup_coverage_snapshot</b></font><br><font style=\"font-size:20px\" color=\"#52647a\">PK (family, report_month, source_sha256, lookup_field)<br>lookup_status · reference_coverage<br>eligible_rows · matched_rows<br>VIEW audit.fk_lookup_coverage<br>= snapshot ⨝ source_file LOADED/active<br>filename + family + month + SHA-256 khớp</font>",
+      "geometry": {
+        "x": 700,
+        "y": 2260,
+        "width": 600,
+        "height": 330
+      },
+      "style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#2e7d32;strokeWidth=3;fontFamily=Arial;",
+      "absolutePoints": null
+    },
+    {
+      "id": "category_mart",
+      "vertex": true,
+      "edge": false,
+      "value": "<font style=\"font-size:15px\" color=\"#2e7d32\"><b>MỚI 27/11 · GRAIN REPORT MONTH + AGENCY + FAMILY + CATEGORY</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>mart.personnel_flows_category_monthly</b></font><br><font style=\"font-size:20px\" color=\"#52647a\">PK (month_key, agency_key, family, category_key)<br>FK → dim_month, dim_agency, dim_action_category<br>agency_code · agency_label<br>category_code · category_label<br>events · source_rows bigint<br>aggregate từng event Fact rồi UNION ALL<br>key 0 nằm trong tổng (D2)</font>",
+      "geometry": {
+        "x": 1350,
+        "y": 2260,
+        "width": 600,
+        "height": 330
+      },
+      "style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#2e7d32;strokeWidth=3;fontFamily=Arial;",
+      "absolutePoints": null
+    },
+    {
+      "id": "dq_mart",
+      "vertex": true,
+      "edge": false,
+      "value": "<font style=\"font-size:15px\" color=\"#2e7d32\"><b>MỚI 27/11 · GRAIN MONTH + FAMILY + FIELD</b></font><br><font style=\"font-size:23px\" color=\"#16273d\"><b>mart.dq_coverage_monthly</b></font><br><font style=\"font-size:20px\" color=\"#52647a\">PK (month_key, family, lookup_field)<br>FK month_key → dim_month<br>lookup_status · reference_coverage<br>eligible_rows · official_matched_rows<br>official_coverage_pct: 0–100, VERIFIED/COMPLETE<br>dw_total_rows · dw_matched_rows<br>dw_unknown_rows · dw_null_rows<br>dw_empty_rows · dw_redacted_rows</font>",
+      "geometry": {
+        "x": 2000,
+        "y": 2260,
+        "width": 550,
+        "height": 330
+      },
+      "style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#2e7d32;strokeWidth=3;fontFamily=Arial;",
+      "absolutePoints": null
+    },
+    {
+      "id": "rev_agency",
+      "vertex": false,
+      "edge": true,
+      "source": "label_review",
+      "target": "agency",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "relative": 1,
+        "points": [
+          {
+            "x": 10,
+            "y": 2375.5
+          },
+          {
+            "x": 10,
+            "y": 195
+          },
+          {
+            "x": 1625,
+            "y": 195
+          }
+        ]
+      },
+      "style": "edgeStyle=none;strokeColor=#2e7d32;strokeWidth=2;endArrow=block;dashed=1;exitX=0;exitY=0.35;entryX=0.5;entryY=0;",
+      "absolutePoints": [
+        {
+          "x": 50,
+          "y": 2375.5
+        },
+        {
+          "x": 10,
+          "y": 2375.5
+        },
+        {
+          "x": 10,
+          "y": 195
+        },
+        {
+          "x": 1625,
+          "y": 195
+        },
+        {
+          "x": 1625,
+          "y": 235
+        }
+      ]
+    },
+    {
+      "id": "acc_cat",
+      "vertex": false,
+      "edge": true,
+      "source": "fact_a",
+      "target": "category_mart",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "relative": 1,
+        "points": [
+          {
+            "x": 1597.5,
+            "y": 1515
+          },
+          {
+            "x": 1597.5,
+            "y": 1900
+          },
+          {
+            "x": 1300,
+            "y": 1900
+          },
+          {
+            "x": 1300,
+            "y": 2175
+          },
+          {
+            "x": 1530,
+            "y": 2175
+          }
+        ]
+      },
+      "style": "edgeStyle=none;strokeColor=#2e7d32;strokeWidth=2;endArrow=block;dashed=1;exitX=0.45;exitY=1;entryX=0.3;entryY=0;",
+      "absolutePoints": [
+        {
+          "x": 1597.5,
+          "y": 1240
+        },
+        {
+          "x": 1597.5,
+          "y": 1515
+        },
+        {
+          "x": 1597.5,
+          "y": 1900
+        },
+        {
+          "x": 1300,
+          "y": 1900
+        },
+        {
+          "x": 1300,
+          "y": 2175
+        },
+        {
+          "x": 1530,
+          "y": 2175
+        },
+        {
+          "x": 1530,
+          "y": 2260
+        }
+      ]
+    },
+    {
+      "id": "sep_cat",
+      "vertex": false,
+      "edge": true,
+      "source": "fact_s",
+      "target": "category_mart",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "relative": 1,
+        "points": [
+          {
+            "x": 2590,
+            "y": 1220.5
+          },
+          {
+            "x": 2590,
+            "y": 2195
+          },
+          {
+            "x": 1800,
+            "y": 2195
+          }
+        ]
+      },
+      "style": "edgeStyle=none;strokeColor=#2e7d32;strokeWidth=2;endArrow=block;dashed=1;exitX=1;exitY=0.95;entryX=0.75;entryY=0;",
+      "absolutePoints": [
+        {
+          "x": 2550,
+          "y": 1220.5
+        },
+        {
+          "x": 2590,
+          "y": 1220.5
+        },
+        {
+          "x": 2590,
+          "y": 2195
+        },
+        {
+          "x": 1800,
+          "y": 2195
+        },
+        {
+          "x": 1800,
+          "y": 2260
+        }
+      ]
+    },
+    {
+      "id": "cov_dq",
+      "vertex": false,
+      "edge": true,
+      "source": "lookup_cov",
+      "target": "dq_mart",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "relative": 1,
+        "points": [
+          {
+            "x": 1000,
+            "y": 2610
+          },
+          {
+            "x": 2275,
+            "y": 2610
+          }
+        ]
+      },
+      "style": "edgeStyle=none;strokeColor=#2e7d32;strokeWidth=2;endArrow=block;dashed=1;exitX=0.5;exitY=1;entryX=0.5;entryY=1;",
+      "absolutePoints": [
+        {
+          "x": 1000,
+          "y": 2590
+        },
+        {
+          "x": 1000,
+          "y": 2610
+        },
+        {
+          "x": 2275,
+          "y": 2610
+        },
+        {
+          "x": 2275,
+          "y": 2590
+        }
+      ]
+    },
+    {
+      "id": "facts_dq",
+      "vertex": false,
+      "edge": true,
+      "source": "fact_e",
+      "target": "dq_mart",
+      "value": "dw_*: 3 Fact",
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "relative": 1,
+        "points": [
+          {
+            "x": 1275,
+            "y": 1123
+          },
+          {
+            "x": 1275,
+            "y": 1370
+          },
+          {
+            "x": 2570,
+            "y": 1370
+          },
+          {
+            "x": 2570,
+            "y": 2500
+          }
+        ]
+      },
+      "style": "edgeStyle=none;strokeColor=#2e7d32;strokeWidth=2;endArrow=block;dashed=1;exitX=1;exitY=0.7;entryX=1;entryY=0.7272727272727273;fontSize=16;fontFamily=Arial;labelBackgroundColor=#f7f9fc;",
+      "absolutePoints": [
+        {
+          "x": 1250,
+          "y": 1123
+        },
+        {
+          "x": 1275,
+          "y": 1123
+        },
+        {
+          "x": 1275,
+          "y": 1370
+        },
+        {
+          "x": 2570,
+          "y": 1370
+        },
+        {
+          "x": 2570,
+          "y": 2500
+        },
+        {
+          "x": 2550,
+          "y": 2500
+        }
+      ]
+    }
+  ]
+}

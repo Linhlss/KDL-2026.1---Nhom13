@@ -1,0 +1,335 @@
+{
+  "before_sha256": "389387a52c4caa65bc0c091f636a3dd2e5e33c70cbdcd7094f23ab09714eaceb",
+  "after_sha256": "4777bb5bf6ed8640fd2f5fea1692dc2b51ac010337af1ae3d80f72ad4687b746",
+  "changes": [
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P66",
+      "before": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/diagrams/10_wireframe_D1.png"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV4_week1_review_20261130.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V83",
+      "before": [
+        "value",
+        "29/11/2026: HOÃN kiểm công bố đến giai đoạn hoàn thiện sản phẩm theo TV1, thay mốc cũ 21/11. Không chặn tuần 1; chưa test/PASS công bố. TODO là trạng thái lưu của template. Xem sản phẩm và checklist ở cột O/P."
+      ],
+      "after": [
+        "value",
+        "29/11/2026: HOÃN kiểm công bố đến giai đoạn hoàn thiện sản phẩm theo TV1, thay mốc cũ 21/11. Không chặn tuần 1; chưa test/PASS công bố. TODO là trạng thái lưu của template. Xem sản phẩm và checklist ở cột O/P.\n30/11/2026: TV1 tái xác nhận public chỉ làm sau khi dự án hoàn thiện. L4-01/#12 đạt phần thử khả năng; L5-03/#36 vẫn HOÃN, chưa kiểm ẩn danh và chưa PASS công bố."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P65",
+      "before": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/tree/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/evidence/TV4_week1"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV4_week1_review_20261130.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V65",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 19/11. Nhánh tv4/week1 chưa có commit. Issue #12.\nĐồng bộ 29/11/2026: Đã chạy Desktop và thử Power BI Service, có bằng chứng trở ngại tài khoản/tenant. Đây là sản phẩm thử khả năng công bố, chưa có public URL đạt; kiểm công bố đầy đủ hoãn tới khi sản phẩm sẵn sàng."
+      ],
+      "after": [
+        "value",
+        "Chốt 30/11/2026: L4-01 DONE/PASS phần thử khả năng theo review TV1/Codex: có ảnh Desktop Publish Success và Service chặn embed code, có phương án xử lý. #12 đóng. Public thực tế và kiểm ẩn danh vẫn HOÃN đến khi dự án hoàn thiện; #36/L5-03 chưa PASS."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M65",
+      "before": [
+        "value",
+        "REVIEW"
+      ],
+      "after": [
+        "value",
+        "DONE"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V66",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 20/11. Issue #31.\nĐồng bộ 29/11/2026: Đã có đặc tả và wireframe D1–D3 trong PR #45 đã merge. Wireframe là thiết kế; chưa phải 3 dashboard cuối chạy được."
+      ],
+      "after": [
+        "value",
+        "Chốt 30/11/2026: L4-02 DONE/PASS thiết kế tuần 1, TV1 chốt qua Codex. Đã sửa nhầm chân trang D2, nhóm thiếu kỳ, K09 và chiều chưa bật; có ba SVG đã render kiểm. #31 đóng. Không nghiệm thu PBIX/ba dashboard cuối/SQL–DAX từ task này."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R66",
+      "before": null,
+      "after": [
+        "value",
+        "TV1 — Codex review theo yêu cầu 30/11/2026"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U83",
+      "before": [
+        "value",
+        46355.0
+      ],
+      "after": [
+        "value",
+        46356.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V68",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 21–23/11. Issue #32.\nĐồng bộ 29/11/2026: Đã có catalog/grain/Unknown và các chiều tháng/cơ quan/category. Các chiều occupation/location/grade và hierarchy chưa đủ căn cứ/chưa có trong Mart; chưa chốt toàn phạm vi dự kiến."
+      ],
+      "after": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 21–23/11. Issue #32.\nĐồng bộ 29/11/2026: Đã có catalog/grain/Unknown và các chiều tháng/cơ quan/category. Các chiều occupation/location/grade và hierarchy chưa đủ căn cứ/chưa có trong Mart; chưa chốt toàn phạm vi dự kiến.\n30/11/2026: Tách L4-04 khỏi #32 sang #63. Giữ DOING/chưa PASS; còn catalog cập nhật, source_field, quyết định SCD và phạm vi từng chiều, review TV2/TV3. Nhóm Dimension/bus matrix nháp L4-03 đã được chốt riêng; không đồng nghĩa L4-04/L4-05 hoàn tất."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P67",
+      "before": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/08_dimension_catalog.csv"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/reports/TV4_week1_review_20261130.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U65",
+      "before": [
+        "value",
+        46355.0
+      ],
+      "after": [
+        "value",
+        46356.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U66",
+      "before": [
+        "value",
+        46355.0
+      ],
+      "after": [
+        "value",
+        46356.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O67",
+      "before": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/09_bus_matrix.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/docs/09_bus_matrix.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O65",
+      "before": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/10_publish_feasibility.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/docs/10_publish_feasibility.md"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M67",
+      "before": [
+        "value",
+        "REVIEW"
+      ],
+      "after": [
+        "value",
+        "DONE"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "Q67",
+      "before": [
+        "value",
+        "CHUA_REVIEW"
+      ],
+      "after": [
+        "value",
+        "PASS"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V67",
+      "before": [
+        "value",
+        "Hạn mới theo T0=18/11/2026: 21/11 (TV3 cần trước khi viết DW DDL). Issue #32.\nĐồng bộ 29/11/2026: Đã có draft bus matrix/dimension groups, PR #45 đã merge. Có phản hồi TV2/TV4 ở #32; chờ chốt thiết kế chung."
+      ],
+      "after": [
+        "value",
+        "Chốt 30/11/2026: L4-03 DONE/PASS nhóm Dimension + bus matrix nháp, TV1 chốt qua Codex; đối chiếu 11 liên kết Fact-Dim và 8 Dim-Mart với DDL, sửa K09 chỉ Employment. #32 đóng riêng phần L4-03; L4-04 catalog/SCD/chiều còn PARTIAL chuyển #63, vẫn DOING. Không ký thay TV2/TV3."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "Q66",
+      "before": [
+        "value",
+        "CHUA_REVIEW"
+      ],
+      "after": [
+        "value",
+        "PASS"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R67",
+      "before": null,
+      "after": [
+        "value",
+        "TV1 — Codex review theo yêu cầu 30/11/2026"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U68",
+      "before": [
+        "value",
+        46355.0
+      ],
+      "after": [
+        "value",
+        46356.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "Q65",
+      "before": [
+        "value",
+        "CHUA_REVIEW"
+      ],
+      "after": [
+        "value",
+        "PASS"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "U67",
+      "before": [
+        "value",
+        46355.0
+      ],
+      "after": [
+        "value",
+        46356.0
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "R65",
+      "before": null,
+      "after": [
+        "value",
+        "TV1 — Codex review theo yêu cầu 30/11/2026"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M66",
+      "before": [
+        "value",
+        "REVIEW"
+      ],
+      "after": [
+        "value",
+        "DONE"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O66",
+      "before": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/10_dashboard_specs.md"
+      ],
+      "after": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/docs/10_dashboard_specs.md"
+      ]
+    }
+  ],
+  "allowed_cells": {
+    "92_nhiem_vu": [
+      "M65",
+      "O65",
+      "P65",
+      "Q65",
+      "R65",
+      "M66",
+      "O66",
+      "P66",
+      "Q66",
+      "R66",
+      "M67",
+      "O67",
+      "P67",
+      "Q67",
+      "R67",
+      "U65",
+      "V65",
+      "U66",
+      "V66",
+      "U67",
+      "V67",
+      "U68",
+      "V68",
+      "U83",
+      "V83"
+    ]
+  },
+  "unexpected": [],
+  "sheet_order_preserved": true,
+  "native_features_preserved": true,
+  "formula_texts_preserved": true,
+  "formula_errors": [],
+  "self_report_preserved": true,
+  "assigned_reviewers_preserved": true,
+  "google_sheets_status": "NOT_SYNCED_NO_CONNECTION",
+  "publication_status": "DEFERRED_BY_USER_UNTIL_PROJECT_COMPLETE"
+}

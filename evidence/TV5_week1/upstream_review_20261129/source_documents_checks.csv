@@ -1,0 +1,28 @@
+task_id,check,expected,actual,result,evidence,reviewer
+L2-01,Independent full scan exits successfully,0,0,PASS,source_command.txt,TV5 — Codex kiểm theo yêu cầu người dùng
+L2-01,12 files and all measurement checks pass,"[12, 9181290, 6848, 0]","[12, 9181290, 6848, 0]",PASS,source_replay/summary.json,TV5 — Codex kiểm theo yêu cầu người dùng
+L2-01,TV3 prototype hashes belong to the same TV2 baseline,true,true,PASS,source_replay/inventory_crosscheck.csv; reports/TV3_week1_load_log.csv,TV5 — Codex kiểm theo yêu cầu người dùng
+L2-03,Every dictionary row passes measured examples/types/denominators/quality,64,64,PASS,source_replay/dictionary_data_review.csv,TV5 — Codex kiểm theo yêu cầu người dùng
+L2-03,61 official definition locators and 3 derived month contracts,64,64,PASS,definition_locator_checks.csv,TV5 — Codex kiểm theo yêu cầu người dùng
+L2-02,"References identify official URL, access date, scope and honest status",true,true,PASS,data/reference/reference_manifest.csv,TV5 — Codex kiểm theo yêu cầu người dùng
+L2-02,Original EHRI Current/Past tables are retained,true,true,PASS,data/reference/source/ehri_agency_subelement_20261121.zip,TV5 — Codex kiểm theo yêu cầu người dùng
+L2-02,Downloaded Duty Stations original/snapshot with provenance is retained,true,false,FAIL,data/reference/reference_manifest.csv (DUTY); data/reference/source/,TV5 — Codex kiểm theo yêu cầu người dùng
+L2-02,Incomplete historical domains are explicitly PARTIAL/UNSUPPORTED,true,true,PASS,data/reference/verified_codebook_manifest.csv,TV5 — Codex kiểm theo yêu cầu người dùng
+L2-04,"emp: file lineage, technical composite PK and separate grain",true,true,PASS,diagrams/04_relational_source_erd.drawio (v1),TV5 — Codex kiểm theo yêu cầu người dùng
+L2-04,"acc: file lineage, technical composite PK and separate grain",true,true,PASS,diagrams/04_relational_source_erd.drawio (v1),TV5 — Codex kiểm theo yêu cầu người dùng
+L2-04,"sep: file lineage, technical composite PK and separate grain",true,true,PASS,diagrams/04_relational_source_erd.drawio (v1),TV5 — Codex kiểm theo yêu cầu người dùng
+L2-04,Candidate lookup relationships are dashed and labelled PARTIAL,true,true,PASS,diagrams/04_relational_source_erd.drawio (v1),TV5 — Codex kiểm theo yêu cầu người dùng
+L2-04,No invented employee key or record-to-record family join,true,true,PASS,diagrams/04_relational_source_erd.drawio (v1),TV5 — Codex kiểm theo yêu cầu người dùng
+L2-05,Taxonomy includes all five branches with file/month examples,true,true,PASS,docs/03_taxonomy.md,TV5 — Codex kiểm theo yêu cầu người dùng
+L2-05,Taxonomy example employment.occupational_series_code=0301 exists in April raw,true,true,PASS,employment_202504_v4.parquet: 109661 observed rows,TV5 — Codex kiểm theo yêu cầu người dùng
+L2-05,Taxonomy example employment.pay_plan_code=GS exists in April raw,true,true,PASS,employment_202504_v4.parquet: 1501819 observed rows,TV5 — Codex kiểm theo yêu cầu người dùng
+L2-05,Taxonomy example accessions.accession_category_code=AC exists in April raw,true,true,PASS,accessions_202504_v5.parquet: 3899 observed rows,TV5 — Codex kiểm theo yêu cầu người dùng
+L2-05,Taxonomy example separations.separation_category_code=SC exists in April raw,true,true,PASS,separations_202504_v5.parquet: 8806 observed rows,TV5 — Codex kiểm theo yêu cầu người dùng
+L2-05,"43 April accessions with different effective month and 24,088 separations","[43, 24088]","[43, 24088]",PASS,source_replay/inventory_crosscheck.csv,TV5 — Codex kiểm theo yêu cầu người dùng
+L2-05,Source flow arrows label data and distinguish group pipeline,true,true,PASS,diagrams/03_opm_source_flow.drawio,TV5 — Codex kiểm theo yêu cầu người dùng
+L3-03,"Architecture identifies files, ETL, PostgreSQL and Windows Power BI",true,true,PASS,diagrams/06_architecture_components.drawio,TV5 — Codex kiểm theo yêu cầu người dùng
+L3-03,TV4 confirmed Windows restore/SELECT with matching dump checksum and screenshots,true,true,PASS,docs/11_mvp_k01_result.md; evidence/TV4_week2/01_checksum_restore.png; 02_row_counts.png; 03_sql_kpi.png (visually reviewed),TV5 — Codex kiểm theo yêu cầu người dùng
+L3-04,Latest ERD review supersedes old missing-input blocker,true,true,PASS,docs/TV3_week1_erd_review.md,TV5 — Codex kiểm theo yêu cầu người dùng
+L3-04,Review identifies each relationship and unverified/unsupported limits,true,true,PASS,docs/TV3_week1_erd_review.md,TV5 — Codex kiểm theo yêu cầu người dùng
+L3-04,Source/ODS DDL does not impose unverified business reference FKs,true,true,PASS,sql/00_raw_ref_ods_ddl.sql (static review only; no G2 acceptance),TV5 — Codex kiểm theo yêu cầu người dùng
+ALL,Raw sources and submitted profiling inputs remain byte-identical,true,true,PASS,protected_inputs.json,TV5 — Codex kiểm theo yêu cầu người dùng

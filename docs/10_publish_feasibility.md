@@ -1,9 +1,9 @@
 # Kiểm tra khả năng Publish to web (L4-01 / R02)
 
 **Task:** L4-01 — Owner: TV4 — Review: TV1 / TV5
-**Ngày thử:** 18/11/2026
-**Trạng thái:** REVIEW (chờ TV1/TV5 xem; chưa nghiệm thu)
-**Kết luận ngắn:** Publish lên Power BI Service thành công, nhưng **Publish to web (public) bị admin tenant của trường chặn**. Chưa có link public. Cần xin xử lý hoặc xin thầy duyệt phương án thay thế.
+**Ngày thử do TV4 ghi:** 18/11/2026; ảnh Service hiển thị mốc cập nhật 19/11/26. Không dùng hai mốc này để suy ra thời điểm thử chính xác.
+**Trạng thái:** DONE/PASS phần thử khả năng công bố tuần 1, TV1 chốt qua Codex ngày 30/11/2026. Công bố thực tế và kiểm ẩn danh vẫn HOÃN đến khi dự án hoàn thiện, theo quyết định trực tiếp của TV1.
+**Kết luận ngắn:** Publish lên Power BI Service thành công, nhưng **Publish to web (public) bị admin tenant của trường chặn**. Chưa có link public. Đã ghi nhận rủi ro; chỉ xử lý phương án công bố khi dự án hoàn thiện. Chưa có phương án thay thế được giảng viên phê duyệt.
 
 ## 1. Mục tiêu
 
@@ -52,21 +52,16 @@ Nội dung thông báo ở bước 3: để phát hành báo cáo lên web, cầ
 
 Lưu trong `evidence/TV4_week1/`:
 
-- [ ] `publish_blocked.png`: hộp thoại admin chặn tạo mã nhúng
-- [ ] `published_to_service.png`: báo cáo `test_publish` trên Power BI Service (thấy thanh địa chỉ và tên báo cáo)
-- [ ] `desktop_report.png`: báo cáo mẫu trong Power BI Desktop
+- [x] [`publish_blocked.png`](../evidence/TV4_week1/publish_blocked.png): hộp thoại admin chặn tạo mã nhúng; thấy báo cáo `test_publish` trên Service
+- [x] [`published_to_service.png`](../evidence/TV4_week1/published_to_service.png): Power BI Desktop có báo cáo mẫu và hộp thoại Publishing to Power BI: Success. Tên file không phải ảnh chụp giao diện Service.
+- Không có file riêng `desktop_report.png`; bằng chứng Desktop nằm ngay trong `published_to_service.png`, không ghi ảnh chưa có là đã nộp.
 
-## 6. Hướng xử lý (làm theo thứ tự)
+## 6. Quyết định sau review của TV1 — 30/11/2026
 
-1. **Báo TV1 và TV5** kết quả này; cập nhật R02 thành "bị chặn, đang xin xử lý". TV1 nêu với thầy.
-2. **Hỏi bộ phận IT/quản trị Power BI của trường** (hoặc nhờ thầy hỏi) xem có bật được cài đặt "Publish to web" cho tài khoản của nhóm không.
-3. **Thử tài khoản khác:** nhờ TV2/TV3/TV5 thử cùng các bước. Nếu ai publish được thì thống nhất người giữ báo cáo công khai; chỉ dùng số tổng hợp.
-4. **Nếu không giải quyết được**, đề xuất thầy duyệt một trong các phương án thay thế:
-   - Chia sẻ báo cáo trong Power BI Service cho người được mời (không public hoàn toàn)
-   - Nộp file `.pbix` kèm video demo
-   - Xuất báo cáo ra PDF/ảnh làm bằng chứng
-
-   Không tự coi phương án thay thế là đã đáp ứng yêu cầu public khi thầy chưa đồng ý.
+- Task L4-01 đã đạt điều kiện “ảnh lỗi kèm phương án”: Desktop/Service chạy được, có ảnh tenant chặn và tài liệu nêu lựa chọn xử lý. Codex kiểm lại hai ảnh gốc theo yêu cầu TV1; không thử công bố mới trong lượt review này.
+- **Hoãn public đến khi toàn bộ dự án hoàn thiện.** Không yêu cầu đổi tài khoản, mua gói hoặc tạo link public ngay. Đây là đổi thời điểm theo TV1, không phải giảng viên đã miễn yêu cầu công bố.
+- L5-03 / [issue #36](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/36) tiếp tục DEFERRED_BY_USER, chưa PASS. Khi sẵn sàng, TV4 chuẩn bị model tổng hợp; TV5 kiểm độc lập URL ẩn danh, model và khả năng export theo [checklist](../tests/publication_precheck.md).
+- Nếu tenant vẫn chặn ở thời điểm đó, TV1 chọn làm việc với quản trị viên hoặc trình phương án thay thế để giảng viên chấp thuận. Hiện chưa thực hiện/chốt các lựa chọn này.
 
 ## 7. An toàn dữ liệu khi công bố sau này
 
@@ -74,9 +69,6 @@ Lưu trong `evidence/TV4_week1/`:
 - Sau mỗi lần thử Publish to web, vào Settings → Manage embed codes để xóa mã nhúng không còn dùng.
 - Báo cáo `test_publish` chỉ ở My workspace, không chia sẻ công khai; có thể xóa sau khi hoàn tất R02.
 
-## 8. Việc còn lại
+## 8. Nghiệm thu và phần chuyển tiếp
 
-- [ ] TV1/TV5 review và ghi nhận kết quả R02
-- [ ] Có phản hồi từ admin trường hoặc thầy
-- [ ] Nếu có quyền: tạo link, TV5 mở ẩn danh, kiểm tra export, cập nhật tài liệu này
-- [ ] Cập nhật tracker (L4-01) và issue tương ứng với đường dẫn tài liệu này
+L4-01 DONE/PASS **khả năng thử và ghi nhận kết quả**, không phải PASS yêu cầu public cuối kỳ. Người chốt: TV1 qua Codex theo yêu cầu trong cuộc hội thoại ngày 30/11/2026. [Biên bản review](../reports/TV4_week1_review_20261130.md). Kiểm public chuyển về #36 khi dự án hoàn thiện.

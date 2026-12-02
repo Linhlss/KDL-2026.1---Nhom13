@@ -1,0 +1,141 @@
+{
+  "reviewed_at": "2026-11-29T17:41:06.014921+07:00",
+  "started_at": "2026-11-29T17:40:33.876135+07:00",
+  "reviewer": "Codex — kiểm tra kỹ thuật theo yêu cầu TV1; không phải chữ ký cá nhân của TV1/TV5",
+  "scope": "L5-01 planning deliverable and L5-02 week-1 source/definition audit only",
+  "result": "PASS",
+  "task_results": {
+    "L5-01": "PASS_TECHNICAL_REVIEW",
+    "L5-02": "PASS_TECHNICAL_REVIEW",
+    "L5-03": "DEFERRED_NOT_TESTED"
+  },
+  "formal_acceptance": "PENDING_TV1",
+  "checks": [
+    {
+      "check": "Test plan covers Q01-Q15 exactly once",
+      "result": "PASS",
+      "actual": 15
+    },
+    {
+      "check": "Each planned case identifies input, steps, expected, actual, owner, evidence and state",
+      "result": "PASS",
+      "actual": [
+        "owner",
+        "reviewer",
+        "script_or_steps",
+        "input_version",
+        "expected",
+        "actual",
+        "status",
+        "evidence_link",
+        "tested_at"
+      ]
+    },
+    {
+      "check": "Only executed full-scope source cases marked PASS",
+      "result": "PASS",
+      "actual": {
+        "Q01": "PASS",
+        "Q02": "PASS",
+        "Q03": "PARTIAL",
+        "Q04": "NOT_RUN",
+        "Q05": "PARTIAL",
+        "Q06": "NOT_RUN",
+        "Q07": "PARTIAL",
+        "Q08": "NOT_RUN",
+        "Q09": "PARTIAL",
+        "Q10": "NOT_RUN",
+        "Q11": "NOT_RUN",
+        "Q12": "NOT_RUN",
+        "Q13": "DEFERRED_BY_USER",
+        "Q14": "NOT_RUN",
+        "Q15": "NOT_RUN"
+      }
+    },
+    {
+      "check": "Acceptance matrix covers C01-C11 without prematurely passing course criteria",
+      "result": "PASS",
+      "actual": 11
+    },
+    {
+      "check": "Issue log has owner, expected/actual, reproduction, deadline and retest",
+      "result": "PASS",
+      "actual": [
+        "QA-W1-001",
+        "QA-W1-002"
+      ]
+    },
+    {
+      "check": "Audit re-executes successfully in an isolated workspace",
+      "result": "PASS",
+      "actual": 0
+    },
+    {
+      "check": "Fresh measurements reproduce submitted full-scope totals",
+      "result": "PASS",
+      "actual": {
+        "files": 12,
+        "rows": 9181290,
+        "bytes": 301504795,
+        "family_rows": {
+          "employment": 9057997,
+          "accessions": 30782,
+          "separations": 92511
+        },
+        "differing_month_rows": {
+          "employment": 0,
+          "accessions": 269,
+          "separations": 324
+        },
+        "profile_rows": 804,
+        "dictionary_rows": 64,
+        "check_count": 6848,
+        "pass_count": 6848,
+        "fail_count": 0,
+        "measurement_status": "PASS"
+      }
+    },
+    {
+      "check": "Every one of 6848 measurements reproduces, including all 804 file-field profiles",
+      "result": "PASS",
+      "actual": 6848
+    },
+    {
+      "check": "April worked example and both different kinds of change agree",
+      "result": "PASS",
+      "actual": {
+        "april": {
+          "employment": 2271969,
+          "accessions": 7153,
+          "separations": 24088
+        },
+        "headcount_change": -17223,
+        "event_difference": -16935
+      }
+    },
+    {
+      "check": "64 dictionary entries distinguish raw definitions from three derived report_month fields",
+      "result": "PASS",
+      "actual": {
+        "PASS_DEFINITION_ONLY": 61,
+        "PASS_DERIVED_CONTRACT": 3
+      }
+    },
+    {
+      "check": "Historical domain limits remain explicit",
+      "result": "PASS",
+      "actual": "Historical code validity and standalone grade FK are not accepted"
+    },
+    {
+      "check": "Inputs, twelve raw files and all submitted run evidence remain unchanged",
+      "result": "PASS",
+      "actual": 29
+    }
+  ],
+  "limitations": [
+    "No QA database/ETL replay or SQL-DAX execution in this review.",
+    "Historical reference-code domains remain PARTIAL; no business FK approval.",
+    "Public link testing is deferred, not PASS.",
+    "Submitted artifacts were present locally but uncommitted at review start; no GitHub completion claimed."
+  ]
+}

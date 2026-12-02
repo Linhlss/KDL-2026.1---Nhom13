@@ -1,0 +1,1179 @@
+{
+  "ddl_database": "Disposable current-main DDL; dropped after review",
+  "mapping_rows": 228,
+  "mapping_absent_targets": [],
+  "mapping_blank_required": [
+    {
+      "row": 2,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 3,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 4,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 5,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 6,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 7,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 8,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 9,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 10,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 11,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 12,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 13,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 14,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 15,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 16,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 17,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 18,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 19,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 20,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 21,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 22,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 23,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 24,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 25,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 26,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 27,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 28,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 29,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 30,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 31,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 33,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 34,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 35,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 36,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 37,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 38,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 39,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 50,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 51,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 52,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 53,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 54,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 55,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 56,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 57,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 58,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 70,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 71,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 72,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 73,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 74,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 75,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 76,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 77,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 78,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 79,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 80,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 81,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 82,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 83,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 84,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 85,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 86,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 87,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 88,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 89,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 90,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 91,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 92,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 93,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 94,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 95,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 96,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 97,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 98,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 99,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 100,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 101,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 103,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 105,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 106,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 107,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 108,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 109,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 120,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 121,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 122,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 123,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 124,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 125,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 126,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 127,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 128,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 129,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 130,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 131,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 132,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 133,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 134,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 135,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 136,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 137,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 138,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 150,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 151,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 152,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 153,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 154,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 155,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 156,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 157,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 158,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 159,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 160,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 161,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 162,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 163,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 164,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 165,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 166,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 167,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 168,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 169,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 170,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 171,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 172,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 173,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 174,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 175,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 176,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 177,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 178,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 179,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 180,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 181,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 183,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 185,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 186,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 187,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 188,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 189,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 200,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 201,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 202,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 203,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 204,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 205,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 206,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 207,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 208,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 209,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 210,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 211,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 212,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 213,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 214,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 215,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 216,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 217,
+      "fields": [
+        "source_time_role"
+      ]
+    },
+    {
+      "row": 218,
+      "fields": [
+        "source_time_role"
+      ]
+    }
+  ],
+  "unique_sql": 127,
+  "sql_plan_failures": [],
+  "physical_dw_columns": 50,
+  "unmapped_dw_columns": [],
+  "source_erd_constraints": [
+    {
+      "schema": "ods",
+      "table": "ods_accessions_record",
+      "type": "f",
+      "definition": "FOREIGN KEY (file_id) REFERENCES raw_meta.source_file(file_id)"
+    },
+    {
+      "schema": "ods",
+      "table": "ods_accessions_record",
+      "type": "p",
+      "definition": "PRIMARY KEY (file_id, source_row_ordinal)"
+    },
+    {
+      "schema": "ods",
+      "table": "ods_employment_record",
+      "type": "f",
+      "definition": "FOREIGN KEY (file_id) REFERENCES raw_meta.source_file(file_id)"
+    },
+    {
+      "schema": "ods",
+      "table": "ods_employment_record",
+      "type": "p",
+      "definition": "PRIMARY KEY (file_id, source_row_ordinal)"
+    },
+    {
+      "schema": "ods",
+      "table": "ods_separations_record",
+      "type": "f",
+      "definition": "FOREIGN KEY (file_id) REFERENCES raw_meta.source_file(file_id)"
+    },
+    {
+      "schema": "ods",
+      "table": "ods_separations_record",
+      "type": "p",
+      "definition": "PRIMARY KEY (file_id, source_row_ordinal)"
+    },
+    {
+      "schema": "raw_meta",
+      "table": "source_file",
+      "type": "p",
+      "definition": "PRIMARY KEY (file_id)"
+    },
+    {
+      "schema": "raw_meta",
+      "table": "source_file",
+      "type": "u",
+      "definition": "UNIQUE (family, report_month)"
+    },
+    {
+      "schema": "raw_meta",
+      "table": "source_file",
+      "type": "u",
+      "definition": "UNIQUE (filename)"
+    },
+    {
+      "schema": "raw_meta",
+      "table": "source_file",
+      "type": "u",
+      "definition": "UNIQUE (sha256)"
+    }
+  ],
+  "database_read_only": "on",
+  "monthly_headcount": [
+    [
+      202503,
+      "2289192"
+    ],
+    [
+      202504,
+      "2271969"
+    ],
+    [
+      202505,
+      "2255056"
+    ],
+    [
+      202506,
+      "2241780"
+    ]
+  ],
+  "monthly_events": [
+    [
+      202503,
+      "4862",
+      "22061"
+    ],
+    [
+      202504,
+      "7153",
+      "24088"
+    ],
+    [
+      202505,
+      "8813",
+      "26415"
+    ],
+    [
+      202506,
+      "9954",
+      "19947"
+    ]
+  ],
+  "k10_status": [
+    [
+      "PARTIAL",
+      "COMPLETE",
+      10,
+      10
+    ],
+    [
+      "PARTIAL",
+      "NOT_CHECKED",
+      60,
+      0
+    ],
+    [
+      "PARTIAL",
+      "SAMPLE",
+      20,
+      0
+    ],
+    [
+      "UNSUPPORTED",
+      "NOT_CHECKED",
+      12,
+      0
+    ],
+    [
+      "VERIFIED",
+      "COMPLETE",
+      2,
+      2
+    ]
+  ],
+  "benign_labels_loaded": [
+    [
+      "PARTIAL",
+      493
+    ],
+    [
+      "REVIEWED_TV2",
+      28
+    ]
+  ],
+  "physical_mapping_target_missing_in_project_db": [],
+  "lineage_fk_health": [
+    {
+      "family": "employment",
+      "fact_rows": 9057997,
+      "non_one_count": 0,
+      "orphan_ods_rows": 0
+    },
+    {
+      "family": "accessions",
+      "fact_rows": 30782,
+      "non_one_count": 0,
+      "orphan_ods_rows": 0
+    },
+    {
+      "family": "separations",
+      "fact_rows": 92511,
+      "non_one_count": 0,
+      "orphan_ods_rows": 0
+    }
+  ],
+  "kpi_reference_sql": [
+    {
+      "name": "K01_K02_K03_TOTAL",
+      "rows": 4,
+      "result": "PASS"
+    },
+    {
+      "name": "K01_K02_K03_AGENCY",
+      "rows": 510,
+      "result": "PASS"
+    },
+    {
+      "name": "K04_AGENCY_SHARE",
+      "rows": 510,
+      "result": "PASS"
+    },
+    {
+      "name": "K06_K07_K08_TOTAL",
+      "rows": 4,
+      "result": "PASS"
+    },
+    {
+      "name": "K06_K07_K08_AGENCY",
+      "rows": 361,
+      "result": "PASS"
+    },
+    {
+      "name": "K06_K07_CATEGORY",
+      "rows": 52,
+      "result": "PASS"
+    },
+    {
+      "name": "K10_COVERAGE",
+      "rows": 104,
+      "result": "PASS"
+    },
+    {
+      "name": "UNKNOWN_CHECK",
+      "rows": 3,
+      "result": "PASS"
+    }
+  ]
+}
