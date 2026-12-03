@@ -1,0 +1,36 @@
+{
+  "result": "PASS",
+  "baseline_main": "a884c2fa64ee35af83b8015609b09e247a4281fe",
+  "literal_cells_changed": [
+    "M14",
+    "O14",
+    "P14",
+    "Q14",
+    "R14",
+    "U14",
+    "V14"
+  ],
+  "unexpected_cell_changes": 0,
+  "formulas_unchanged": 415,
+  "cell_styles_dimensions_validations_conditional_formats_filters_merges_freezes_preserved": true,
+  "L1_10_and_TV5_rows_unchanged": true,
+  "J_assigned_reviewer_N_self_report_unchanged": true,
+  "authored_links_native_and_valid": [
+    "O14",
+    "P14"
+  ],
+  "done": 43,
+  "week2_done": 18,
+  "states": {
+    "DONE": 43,
+    "REVIEW": 10,
+    "DOING": 6,
+    "TODO": 33
+  },
+  "calculation": {
+    "mode": "autoNoTable",
+    "iterate": true,
+    "count": 100,
+    "delta": 0.001
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "result": "PASS",
+  "path": "data/reference/source/DutyStations_20261129.xlsx",
+  "sha256": "eb44e38e597b0f8e6798ad69462ebe22aef0649065f690c59d297d49737dc523",
+  "git_blob": "334c261092677c03dc0ee436eb834690c69d5d48",
+  "sheet_rows": {
+    "US": 43161,
+    "Other": 4642
+  },
+  "unique_codes": 47803,
+  "duplicate_codes": 0,
+  "code_length": 9,
+  "all_codes_stored_as_text": true,
+  "leading_zero_codes": 5371,
+  "publication_snapshot": "2026-11-29",
+  "historical_validity_202503_202506": "UNVERIFIED",
+  "approved_as_historical_FK": false
+}

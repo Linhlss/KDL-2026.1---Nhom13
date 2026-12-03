@@ -24,3 +24,4 @@ PR66,L2-14,Lookup và Unknown tới top Agency/nghề,REVIEW/FAIL phần nghề;
 PR66,L2-15,Đối soát source–warehouse 36 metric và 520 nhóm,DONE/PASS 02/12
 PR66,L2-16,EDA và slide C03–C05,DONE/PASS 02/12; tên file nguồn mang ID kế hoạch cũ L2-15
 PR66,L2-17,Khóa phụ lục nguồn/version/dictionary/quan hệ,DONE/PASS 02/12; tên file phụ lục mang ID kế hoạch cũ L2-16
+—,L1-09,Review kiểm toán Agency Occupation Duty Station,DONE/PASS 03/12; giữ PARTIAL và chiều hoãn; không có issue riêng

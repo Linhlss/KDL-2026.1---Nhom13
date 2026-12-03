@@ -1,14 +1,14 @@
 # Federal Workforce Intelligence — Nhóm 13
 
-## Tiến độ hiện tại — 02/12/2026
+## Tiến độ hiện tại — 03/12/2026
 
-**42/92 task DONE/PASS (45,7%)**, tuần 2 **17/22 (77,3%)**. Review PR66 nhận thêm **L2-12, L2-13, L2-15, L2-16, L2-17**: J02, bảng tác động ETL, đối soát nguồn–Mart, bộ 9 slide C03–C05 và phụ lục nguồn. [Review PR66](reports/PR66_review_20261202.md) · [Tracker](Progress_Tracker_DW_BI_Nhom13_5_5_tuan.xlsx) · [Board](docs/00_task_board.md).
+**43/92 task DONE/PASS (46,7%)**, tuần 2 **18/22 (81,8%)**. Đã review và chốt **L1-09** về Agency, Occupation và Duty Station: audit/lookup được kiểm lại, giữ PARTIAL và hoãn FK/hierarchy thiếu căn cứ. [Kết luận L1-09](reports/L1_09_review_20261203.md) · [Tracker](Progress_Tracker_DW_BI_Nhom13_5_5_tuan.xlsx) · [Board](docs/00_task_board.md).
 
-TV2 **16/18 DONE**; **L2-14 còn kiểm lookup/Unknown theo nghề**, L2-18 còn tổng duyệt và phân tích Power BI. L1-10 vẫn chờ xác nhận G2 đầy đủ sau khi tìm trong repo/issue/PR. [Đợt review trước](reports/Week2_final_review_20261202.md) giữ kết quả TV1/TV4; L4-06 đã nhận theo ảnh, không chờ PBIX.
+Tuần 2 còn **L1-10, L5-04, L5-05, L5-06**. L1-10 vẫn chờ xác nhận G2 đầy đủ. Đợt [PR66 ngày 02/12](reports/PR66_review_20261202.md) đã nhận năm task TV2, TV2 giữ **16/18 DONE**; L2-14 phần nghề và L2-18 còn điều kiện riêng.
 
-**Phần TV5 giữ nguyên.** Review Codex không phải chữ ký hoặc QA G2 độc lập của TV5. Public tiếp tục hoãn; Google Sheets/website không đồng bộ trong đợt này.
+**Phần TV5 giữ nguyên.** Review Codex không phải chữ ký hoặc QA độc lập của TV5. L4-06 đã nhận theo ảnh, không chờ PBIX. Public tiếp tục hoãn; Google Sheets/website không đồng bộ trong đợt này.
 
-![Task đã nghiệm thu theo thành viên](diagrams/00_progress_20261202.svg)
+![Task đã nghiệm thu theo thành viên](diagrams/00_progress_20261203.svg)
 
 ## Lịch sử nghiệm thu — 30/11/2026
 

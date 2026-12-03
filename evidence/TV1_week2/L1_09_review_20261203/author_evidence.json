@@ -1,0 +1,19 @@
+{
+  "review_date": "2026-12-03",
+  "scope": "Existing TV2/TV3 author evidence, not new signatures",
+  "sources": [
+    {
+      "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/63#issuecomment-7336712053",
+      "author": "TungDT256",
+      "kind": "summary_of_comment_read_2026_12_03",
+      "body": "TV2 đã chạy lại 12 Parquet/80 phạm vi, kiểm chéo PyArrow và SHA Duty Stations; đề xuất hoãn nghề/địa điểm, giữ PARTIAL vì thiếu catalog đúng kỳ. Bản bàn giao đã có trên main: docs/08_tv2_dimension_audit_handoff.md."
+    },
+    {
+      "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/60#pullrequestreview-6103413948",
+      "author": "TrTung208",
+      "created_at": "2026-11-29T14:58:36Z",
+      "body": "**TV3 / TrTung208 — đồng ý về kỹ thuật ETL của bản gộp trong PR #60 tại `160f4795476568b1f87f124a8f9115b1c5d76004`.** Review có hỗ trợ Codex. [PR #61](https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/61) bổ sung [toàn bộ bằng chứng TV3](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/tv3/review-50-53/evidence/TV3_review_50_53/README.md).\n\nGiữ đủ `lookup_state_sql()` của TV2 và `ref.label_review`/`BENIGN_REVIEW` của TV1. Cả `check_lookup_states`, `check_label_review`, `check_new_marts` được gọi; coverage snapshot/view kiểm SHA từ audit gốc. Hai cherry-pick giữ tác giả TV2 và trailer `-x` từ `aaee4ce`/`dfc3cc5`.\n\n**Kiểm độc lập trên PostgreSQL 18.7, DB mới `tv3_review53_20261129_3607ee`:**\n\n| Kiểm tra | Kết quả |\n| --- | --- |\n| 5 regression, gồm g2_coverage_checks và check_label_review | PASS, tất cả exit 0 |\n| G3 đủ 12 Parquet | exit 0; 9.181.290 dòng Fact |\n| J06 | 84 PASS + 12 DAX PENDING, không FAIL |\n| Raw/ODS, ordinal, time role, FK/constraints | 152/152 PASS |\n| Rerun May | 17/17 count/digest không đổi, gồm khóa Dim |\n| Agency Unknown | 0 |\n| SQL08 / category / K10 | PASS; category 1.697 nhóm, K10 104 dòng |\n\n**Trước/sau so với main `c372e7e`:** 15 phạm vi snapshot chung trùng nhau (định danh Source/Staging/ODS và mọi cột Dim/Fact/Mart); KPI tổng/theo cơ quan và trạng thái lookup trên baseline thật không đổi. Khác biệt là coverage audit và 2 Mart bổ sung. Không mất/nhân dòng; giữ 593 event lệch kỳ. K10 chỉ 2 dòng có tỷ lệ chính thức, 20 dòng có trạng thái DW; không biến coverage dẫn xuất thành VERIFIED.\n\nFixture riêng chứng minh ` redacted ` → REDACTED, chuỗi trắng → EMPTY, `001` map đúng, ` 001 ` vẫn UNKNOWN; mã gốc/số 0 đầu giữ nguyên. Các nhãn benign vẫn REVIEWED_TV2, HOLD/unreviewed/blank/duplicate vẫn Unknown.\n\n**Dump:** đã kiểm SHA và restore artifact PR #60 `3b467c00…` (53.139 byte, 7 bảng) trên PostgreSQL 18. Nội dung từng dòng và quan hệ khớp theo khóa tự nhiên với DB độc lập; khóa surrogate được cấp khác giữa các DB, được ghi rõ trong `comparison.json`. Không tạo thêm archive thay thế vì dữ liệu nghiệp vụ của artifact TV1 đã khớp. Trong từng DB, rerun giữ nguyên mọi khóa.\n\n@TungDT256 nhờ tự xác nhận nghiệp vụ/cách gộp. @Linhlss nhờ review hồ sơ #61 và chốt merge #60. TV3 không ký thay TV2/TV1; giữ #53 mở, giữ nhánh `codex/g2-alignment` tới khi #60 merge và TV2 đồng ý. Windows/Power BI/SQL–DAX và nghiệm thu độc lập TV5 cần kết quả riêng.\n",
+      "kind": "original_review"
+    }
+  ]
+}
