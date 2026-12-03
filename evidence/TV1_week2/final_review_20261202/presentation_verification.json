@@ -1,0 +1,43 @@
+{
+  "result": "PASS",
+  "artifacts": [
+    {
+      "path": "reports/TV1_C01_C02_III1_III3.pptx",
+      "sha256": "2c0eb6187fef5bbbcdd77b4452ee8696f88bc2a3f5c7594314bfcc722a60aabf",
+      "slides": 10,
+      "native_tables": 6,
+      "notes_present_on_all_slides": true,
+      "package_integrity": "pass",
+      "font_policy_passed": true,
+      "layout_findings": 0,
+      "layout_warnings": [
+        {
+          "character_count": 168,
+          "kind": "dense_bold_paragraphs_without_spacing",
+          "object_id": "11",
+          "paragraph_count": 3,
+          "slide": 8,
+          "usable_height_pt": 68.25
+        }
+      ],
+      "rendered_all_saved_slides": true,
+      "slides_with_render_change_after_import": [],
+      "native_powerpoint_execution": false
+    },
+    {
+      "path": "reports/C05_L2_11_method.pptx",
+      "sha256": "598501a7b0544f6f6e175d7a9b4979add7a03913d63c5e41bb91854ecb4729b0",
+      "slides": 1,
+      "native_tables": 1,
+      "notes_present_on_all_slides": true,
+      "package_integrity": "pass",
+      "font_policy_passed": true,
+      "layout_findings": 0,
+      "layout_warnings": [],
+      "rendered_all_saved_slides": true,
+      "slides_with_render_change_after_import": [],
+      "native_powerpoint_execution": false
+    }
+  ],
+  "visual_review": "Reviewed 11 slide previews individually. Final saved decks rendered and compared with those previews; changed renders listed for follow-up."
+}

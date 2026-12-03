@@ -1,0 +1,21 @@
+{
+  "N": 2271969,
+  "cells": 121,
+  "observed_VA_0301": 9765,
+  "row_total_VA": 471620,
+  "column_total_0301": 109661,
+  "expected_VA_0301": 22763.656026996847,
+  "chi_component_VA_0301": 7422.580024394816,
+  "chi_square": 1395108.2026476555,
+  "df": 100,
+  "cramers_v": 0.24780082357307473,
+  "minimum_expected": 1682.7393331511125,
+  "expected_below_5": 0,
+  "pearson_original_codes": 1.0,
+  "pearson_recoded_labels": 0.5,
+  "input_sha256": "751a2c1d2173904f9c068a0e68bfadc4559a55127b63ad16f44923aca536f6a9",
+  "result": "PASS",
+  "executed_code_cells": 3,
+  "notebook_source_sha256": "2043ca5794b322cd5da54e5ffe621588573a09f432ee4c222203213ddbb61975",
+  "reviewer": "Codex, không thực thi thay TV5"
+}

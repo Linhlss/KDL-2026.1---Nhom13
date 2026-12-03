@@ -1,0 +1,470 @@
+{
+  "result": "PASS",
+  "baseline": "d263cd501b22a50692b44bce75fe0bc3b32d857d",
+  "checks": [
+    {
+      "check": "Catalog source fields match DDL",
+      "result": "PASS",
+      "details": [
+        {
+          "table": "ods.ods_employment_record",
+          "column": "snapshot_yyyymm",
+          "result": "PASS"
+        },
+        {
+          "table": "raw_meta.source_file",
+          "column": "report_month",
+          "result": "PASS"
+        },
+        {
+          "table": "ods.ods_employment_record",
+          "column": "agency_code",
+          "result": "PASS"
+        },
+        {
+          "table": "ods.ods_employment_record",
+          "column": "agency",
+          "result": "PASS"
+        },
+        {
+          "table": "raw_meta.source_file",
+          "column": "report_month",
+          "result": "PASS"
+        },
+        {
+          "table": "ods.ods_accessions_record",
+          "column": "personnel_action_effective_date_yyyymm",
+          "result": "PASS"
+        },
+        {
+          "table": "ods.ods_accessions_record",
+          "column": "agency_code",
+          "result": "PASS"
+        },
+        {
+          "table": "ods.ods_accessions_record",
+          "column": "agency",
+          "result": "PASS"
+        },
+        {
+          "table": "ods.ods_accessions_record",
+          "column": "accession_category_code",
+          "result": "PASS"
+        },
+        {
+          "table": "ods.ods_accessions_record",
+          "column": "accession_category",
+          "result": "PASS"
+        },
+        {
+          "table": "raw_meta.source_file",
+          "column": "report_month",
+          "result": "PASS"
+        },
+        {
+          "table": "ods.ods_separations_record",
+          "column": "personnel_action_effective_date_yyyymm",
+          "result": "PASS"
+        },
+        {
+          "table": "ods.ods_separations_record",
+          "column": "agency_code",
+          "result": "PASS"
+        },
+        {
+          "table": "ods.ods_separations_record",
+          "column": "agency",
+          "result": "PASS"
+        },
+        {
+          "table": "ods.ods_separations_record",
+          "column": "separation_category_code",
+          "result": "PASS"
+        },
+        {
+          "table": "ods.ods_separations_record",
+          "column": "separation_category",
+          "result": "PASS"
+        },
+        {
+          "table": "ods.ods_employment_record",
+          "column": "pay_plan_code",
+          "result": "PASS"
+        },
+        {
+          "table": "ods.ods_employment_record",
+          "column": "pay_plan",
+          "result": "PASS"
+        },
+        {
+          "table": "ods.ods_employment_record",
+          "column": "grade",
+          "result": "PASS"
+        },
+        {
+          "table": "ods.ods_employment_record",
+          "column": "duty_station_code",
+          "result": "PASS"
+        },
+        {
+          "table": "ods.ods_employment_record",
+          "column": "duty_station_city",
+          "result": "PASS"
+        },
+        {
+          "table": "ods.ods_employment_record",
+          "column": "duty_station_state",
+          "result": "PASS"
+        },
+        {
+          "table": "ods.ods_employment_record",
+          "column": "occupational_group_code",
+          "result": "PASS"
+        },
+        {
+          "table": "ods.ods_employment_record",
+          "column": "occupational_group",
+          "result": "PASS"
+        },
+        {
+          "table": "ods.ods_employment_record",
+          "column": "occupational_series_code",
+          "result": "PASS"
+        },
+        {
+          "table": "ods.ods_employment_record",
+          "column": "occupational_series",
+          "result": "PASS"
+        }
+      ]
+    },
+    {
+      "check": "dw.dim_month.month_key",
+      "result": "PASS",
+      "details": {
+        "expected_type": "integer",
+        "ddl_type": "integer"
+      }
+    },
+    {
+      "check": "dw.dim_month.yyyymm",
+      "result": "PASS",
+      "details": {
+        "expected_type": "text",
+        "ddl_type": "text"
+      }
+    },
+    {
+      "check": "dw.dim_month.calendar_year",
+      "result": "PASS",
+      "details": {
+        "expected_type": "integer",
+        "ddl_type": "integer"
+      }
+    },
+    {
+      "check": "dw.dim_month.calendar_month",
+      "result": "PASS",
+      "details": {
+        "expected_type": "integer",
+        "ddl_type": "integer"
+      }
+    },
+    {
+      "check": "dw.dim_agency.agency_key",
+      "result": "PASS",
+      "details": {
+        "expected_type": "bigint",
+        "ddl_type": "bigint"
+      }
+    },
+    {
+      "check": "dw.dim_agency.month_key",
+      "result": "PASS",
+      "details": {
+        "expected_type": "integer",
+        "ddl_type": "integer"
+      }
+    },
+    {
+      "check": "dw.dim_agency.agency_code",
+      "result": "PASS",
+      "details": {
+        "expected_type": "text",
+        "ddl_type": "text"
+      }
+    },
+    {
+      "check": "dw.dim_agency.agency_label",
+      "result": "PASS",
+      "details": {
+        "expected_type": "text",
+        "ddl_type": "text"
+      }
+    },
+    {
+      "check": "dw.dim_agency.provenance",
+      "result": "PASS",
+      "details": {
+        "expected_type": "text",
+        "ddl_type": "text"
+      }
+    },
+    {
+      "check": "dw.dim_agency.verification_status",
+      "result": "PASS",
+      "details": {
+        "expected_type": "text",
+        "ddl_type": "text"
+      }
+    },
+    {
+      "check": "dw.dim_action_category.category_key",
+      "result": "PASS",
+      "details": {
+        "expected_type": "bigint",
+        "ddl_type": "bigint"
+      }
+    },
+    {
+      "check": "dw.dim_action_category.month_key",
+      "result": "PASS",
+      "details": {
+        "expected_type": "integer",
+        "ddl_type": "integer"
+      }
+    },
+    {
+      "check": "dw.dim_action_category.family",
+      "result": "PASS",
+      "details": {
+        "expected_type": "text",
+        "ddl_type": "text"
+      }
+    },
+    {
+      "check": "dw.dim_action_category.category_code",
+      "result": "PASS",
+      "details": {
+        "expected_type": "text",
+        "ddl_type": "text"
+      }
+    },
+    {
+      "check": "dw.dim_action_category.category_label",
+      "result": "PASS",
+      "details": {
+        "expected_type": "text",
+        "ddl_type": "text"
+      }
+    },
+    {
+      "check": "dw.dim_action_category.provenance",
+      "result": "PASS",
+      "details": {
+        "expected_type": "text",
+        "ddl_type": "text"
+      }
+    },
+    {
+      "check": "dw.dim_action_category.verification_status",
+      "result": "PASS",
+      "details": {
+        "expected_type": "text",
+        "ddl_type": "text"
+      }
+    },
+    {
+      "check": "Three implemented dimensions, three deferred dimensions",
+      "result": "PASS",
+      "details": {
+        "implemented_columns": 17,
+        "deferred": [
+          "dim_duty_station",
+          "dim_occupation",
+          "dim_pay_plan_grade"
+        ]
+      }
+    },
+    {
+      "check": "All 13 Dimension FKs match DDL",
+      "result": "PASS",
+      "details": {
+        "ddl": [
+          [
+            "dim_agency",
+            "month_key",
+            "dim_month"
+          ],
+          [
+            "dim_action_category",
+            "month_key",
+            "dim_month"
+          ],
+          [
+            "fact_employment_snapshot",
+            "report_month_key",
+            "dim_month"
+          ],
+          [
+            "fact_employment_snapshot",
+            "snapshot_month_key",
+            "dim_month"
+          ],
+          [
+            "fact_employment_snapshot",
+            "agency_key",
+            "dim_agency"
+          ],
+          [
+            "fact_accessions",
+            "report_month_key",
+            "dim_month"
+          ],
+          [
+            "fact_accessions",
+            "effective_month_key",
+            "dim_month"
+          ],
+          [
+            "fact_accessions",
+            "agency_key",
+            "dim_agency"
+          ],
+          [
+            "fact_accessions",
+            "category_key",
+            "dim_action_category"
+          ],
+          [
+            "fact_separations",
+            "report_month_key",
+            "dim_month"
+          ],
+          [
+            "fact_separations",
+            "effective_month_key",
+            "dim_month"
+          ],
+          [
+            "fact_separations",
+            "agency_key",
+            "dim_agency"
+          ],
+          [
+            "fact_separations",
+            "category_key",
+            "dim_action_category"
+          ]
+        ],
+        "diagram": [
+          [
+            "fact_employment_snapshot",
+            "snapshot_month_key",
+            "dim_month"
+          ],
+          [
+            "fact_accessions",
+            "report_month_key",
+            "dim_month"
+          ],
+          [
+            "fact_separations",
+            "report_month_key",
+            "dim_month"
+          ],
+          [
+            "fact_accessions",
+            "category_key",
+            "dim_action_category"
+          ],
+          [
+            "fact_separations",
+            "category_key",
+            "dim_action_category"
+          ],
+          [
+            "fact_employment_snapshot",
+            "agency_key",
+            "dim_agency"
+          ],
+          [
+            "fact_accessions",
+            "agency_key",
+            "dim_agency"
+          ],
+          [
+            "fact_separations",
+            "agency_key",
+            "dim_agency"
+          ],
+          [
+            "fact_employment_snapshot",
+            "report_month_key",
+            "dim_month"
+          ],
+          [
+            "fact_accessions",
+            "effective_month_key",
+            "dim_month"
+          ],
+          [
+            "fact_separations",
+            "effective_month_key",
+            "dim_month"
+          ],
+          [
+            "dim_agency",
+            "month_key",
+            "dim_month"
+          ],
+          [
+            "dim_action_category",
+            "month_key",
+            "dim_month"
+          ]
+        ]
+      }
+    },
+    {
+      "check": "No generic lookup_state or USERELATIONSHIP in DW",
+      "result": "PASS",
+      "details": {
+        "agency_lookup_state": 3,
+        "category_lookup_state": 2
+      }
+    },
+    {
+      "check": "Fact lineage to ODS is explicit",
+      "result": "PASS",
+      "details": {
+        "lineage_fk_pairs": 3
+      }
+    },
+    {
+      "check": "SCD policy matches two Type 1 upserts",
+      "result": "PASS",
+      "details": {
+        "upserts": 2,
+        "SCD2_columns": []
+      }
+    },
+    {
+      "check": "FR/NFR have unique IDs, criteria and tree coverage",
+      "result": "PASS",
+      "details": {
+        "FR": 8,
+        "NFR": 6
+      }
+    },
+    {
+      "check": "Backend and TV5 files unchanged",
+      "result": "PASS",
+      "details": {
+        "protected_files_checked": 152,
+        "changed": []
+      }
+    }
+  ],
+  "limitations": "DDL/code/document review. Existing database evidence is reused only for unchanged backend. This does not execute Power BI or sign TV5 acceptance."
+}

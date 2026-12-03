@@ -1,0 +1,25 @@
+{
+  "result": "PASS",
+  "pr_head": "b7babcb2ad6b380fee1bacd79562b05aa5b14a74",
+  "baseline_main": "6a8452ce8e2c2a56921ab0c6855c564bac163f93",
+  "source_records": 9181290,
+  "source_mart_checks": 36,
+  "agency_month_groups": 520,
+  "etl_rule_file_checks": 48,
+  "notebook_code_cells_executed": 4,
+  "notebook_errors": 0,
+  "retained_main_cells": [
+    "l211-method-explanation",
+    "l211-method-output"
+  ],
+  "regenerated_csv_exact": {
+    "TV2_l2_13_etl_quality_impact.csv": true,
+    "TV2_l2_14_source_mart.csv": true,
+    "TV2_l2_14_mart_export_gaps.csv": true,
+    "05_crosstab_agency_occupation.csv": true,
+    "05_crosstab_occupation_grade.csv": true,
+    "05_crosstab_agency_location.csv": true
+  },
+  "database_scope": "Recompute source vs published PostgreSQL exports; not a new full pipeline or Power BI run",
+  "reviewer": "Codex; not TV5 QA"
+}

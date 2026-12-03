@@ -1,0 +1,46 @@
+{
+  "source_commit": "06a620f47614fb998deef367eaf3d69084bab6a1",
+  "reviewer": "Codex theo yeu cau truc tiep cua nguoi dung 02/12/2026",
+  "task": "L2-07",
+  "result": "PASS_PROVENANCE_AND_LOADABLE_REF_SCOPE",
+  "derived_lookup_rows": 2657,
+  "load_statuses": {
+    "READY": 2521,
+    "REVIEW": 131,
+    "UNKNOWN": 5
+  },
+  "ready_duplicate_keys": 0,
+  "all_derived_provenance_explicit": true,
+  "quarantined_labels_empty": true,
+  "reference_rows": 796,
+  "reference_coverage": {
+    "SAMPLE": 45,
+    "COMPLETE": 751
+  },
+  "label_review_rows": 131,
+  "label_review_results": {
+    "ABBREVIATION": 43,
+    "HOLD_ORG_SCOPE": 8,
+    "FORMATTING": 44,
+    "TEXT_VARIANT": 20,
+    "DOCUMENTED_RENAME": 8,
+    "APOSTROPHE_REPAIR": 8
+  },
+  "manifest_statuses": {
+    "PARTIAL": 9,
+    "UNSUPPORTED": 1
+  },
+  "database_evidence": "database_verification.json",
+  "limits": [
+    "PASS provenance va bang ref trong pham vi dinh nghia; khong xac nhan moi codebook lich su la VERIFIED.",
+    "Khong nghiem thu task TV5, full G2/G3, PBIX/DAX hoac public."
+  ],
+  "inputs": {
+    "data/reference/derived_lookup_g2.csv": "ecb9de83f579138deecaa74b03eccc66ea12cd379dfc113aad43c8d558f205a7",
+    "data/reference/verified_codebook_manifest.csv": "1a7eed17bf8085517fea8a6c9581e4cc754f48264e304e65eb1d7c237db24b43",
+    "data/reference/opm_lookup_g2.csv": "e9f3ea510a58cc3253dec145c182d1878fbdbb14a3858d6f3f9085dc08369cb1",
+    "evidence/TV2_week2/ehri_label_review_131.csv": "053781ea90461a6afe14a5850b3e29b2b8093cc9722c6c6d312b42c69f162675",
+    "sql/00_raw_ref_ods_ddl.sql": "f9a675470b6c68d037912e407edaddbb0d3c4a221a2ae70622858bb5afed9228",
+    "etl/g2_model.py": "e15a16b3e9e51686199ac751e6b5beac822e4ca1bc17b411dd5619f3bd914a7c"
+  }
+}

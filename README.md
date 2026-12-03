@@ -1,6 +1,16 @@
 # Federal Workforce Intelligence — Nhóm 13
 
-## Tiến độ hiện tại — 30/11/2026
+## Tiến độ hiện tại — 03/12/2026
+
+**43/92 task DONE/PASS (46,7%)**, tuần 2 **18/22 (81,8%)**. Đã review và chốt **L1-09** về Agency, Occupation và Duty Station: audit/lookup được kiểm lại, giữ PARTIAL và hoãn FK/hierarchy thiếu căn cứ. [Kết luận L1-09](reports/L1_09_review_20261203.md) · [Tracker](Progress_Tracker_DW_BI_Nhom13_5_5_tuan.xlsx) · [Board](docs/00_task_board.md).
+
+Tuần 2 còn **L1-10, L5-04, L5-05, L5-06**. L1-10 vẫn chờ xác nhận G2 đầy đủ. Đợt [PR66 ngày 02/12](reports/PR66_review_20261202.md) đã nhận năm task TV2, TV2 giữ **16/18 DONE**; L2-14 phần nghề và L2-18 còn điều kiện riêng.
+
+**Phần TV5 giữ nguyên.** Review Codex không phải chữ ký hoặc QA độc lập của TV5. L4-06 đã nhận theo ảnh, không chờ PBIX. Public tiếp tục hoãn; Google Sheets/website không đồng bộ trong đợt này.
+
+![Task đã nghiệm thu theo thành viên](diagrams/00_progress_20261203.svg)
+
+## Lịch sử nghiệm thu — 30/11/2026
 
 **30/92 task DONE/PASS (32,6%)**; tuần 1 **20/21**, tuần 2 **10/22**. Đã đưa các bản hoàn thiện KPI v1, mapping v1, audit/ERD/EDA, DDL/ETL/MVP backend và PNG L3-09 khớp draw.io/SQL lên repo. [Biên bản từng task](reports/Week2_acceptance_20261130.md) · [Tracker](Progress_Tracker_DW_BI_Nhom13_5_5_tuan.xlsx) · [Board](docs/00_task_board.md).
 
@@ -46,13 +56,13 @@ Kho dữ liệu và Business Intelligence cho phân tích quy mô, cơ cấu và
 - **Nhánh của TV2 đã gộp:** `codex/g2-alignment` (quy tắc trạng thái tra mã, audit K10).
 - **Benchmark L3-15:** [báo cáo](reports/TV3_week4_benchmark.md). Mart nhanh hơn Fact khoảng 6.400 lần, kết quả trùng khớp.
 - **Chi tiết:** [báo cáo tuần 3](reports/TV3_week3_summary.md), [runbook G3](docs/TV3_week3_runbook.md) và [giải trình các sửa đổi của TV1](docs/TV1_giai_trinh_tich_hop_G3.md).
-- **Trạng thái nghiệm thu:** nhóm Dimension/bus matrix nháp đã được nhận ở L4-03; catalog/SCD còn DOING ở #63. SQL–DAX và QA độc lập vẫn chờ TV4/TV5; chưa có nghiệm thu G3 DONE/PASS.
+- **Trạng thái nghiệm thu:** nhóm Dimension/bus matrix nháp đã được nhận ở L4-03; catalog/SCD đã nhận tài liệu tại #63, ba chiều mở rộng tiếp tục hoãn. SQL–DAX và QA độc lập vẫn chờ TV4/TV5; chưa có nghiệm thu G3 DONE/PASS.
 
 Lịch sử G2: pipeline ba nguồn tháng 04/2025 với K01/K06/K07 = 2.271.969 / 7.153 / 24.088, xem [báo cáo tuần 2](reports/TV3_week2_summary.md). Tiêu chuẩn cổng theo [Kế hoạch thực thi](Ke_hoach_thuc_thi_TV2_TV3_phoi_hop_TV4_TV5_Nhom13.md).
 
 ## Bắt đầu ở đâu?
 
-- **G3 tuần 3:** đọc [runbook đầy đủ](docs/TV3_week3_runbook.md), [catalog/mô hình chờ duyệt](docs/TV3_g3_model_review.md) và [sơ đồ G3](diagrams/10_g3_full_pipeline.svg). Reviewer ghi vào `.qa/TV5_G3/<run>`; CSV G2 được giữ nguyên, CSV G3 ở `reports/week3/`.
+- **G3 tuần 3:** đọc [runbook đầy đủ](docs/TV3_week3_runbook.md), [catalog/mô hình và phạm vi](docs/TV3_g3_model_review.md) và [sơ đồ G3](diagrams/10_g3_full_pipeline.svg). Reviewer ghi vào `.qa/TV5_G3/<run>`; CSV G2 được giữ nguyên, CSV G3 ở `reports/week3/`.
 - **TV4 tuần 3:** nhận [dump G3 đủ bốn kỳ, SHA-256 và lệnh restore](handoff/TV3_G3/README.md), restore trên Windows, đối soát SQL–DAX và phản hồi PBIX/bus matrix/catalog.
 - **TV5:** dùng [hướng dẫn replay PowerShell](handoff/TV3_G2/TV5_REPLAY.md), database QA riêng và `--report-dir .qa/TV5_G2/<run>/reports`. Thư mục `.qa/` được Git bỏ qua; lưu actual/kết luận độc lập tại đây.
 - **Mọi thành viên:** xem [board hiện hành](docs/00_task_board.md); [thứ tự giao việc từ 18/11](docs/00_next_steps_by_member.md) là lịch sử. Tạo nhánh mới từ `main` khi nhận việc tiếp.

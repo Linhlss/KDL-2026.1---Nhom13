@@ -1,0 +1,100 @@
+{
+  "review_date": "2026-12-02",
+  "source_commit": "06a620f47614fb998deef367eaf3d69084bab6a1",
+  "scope": "8 task TV1/TV2/TV4 trong ảnh người dùng, loại trừ toàn bộ task TV5",
+  "accepted": [
+    "L2-07",
+    "L4-06"
+  ],
+  "issues_to_close": [
+    17
+  ],
+  "issues_kept_open": [
+    33,
+    63
+  ],
+  "reviewer": "Codex theo yêu cầu trực tiếp người dùng, không ký thay thành viên",
+  "formal_counts": {
+    "done": 32,
+    "total": 92,
+    "week2_done": 12,
+    "week2_total": 22
+  },
+  "tasks": [
+    {
+      "id": "L1-07",
+      "owner": "TV1",
+      "status": "DOING",
+      "review": "CHUA_REVIEW",
+      "verdict": "NOT_VERIFIED_SLIDE_HANDOFF",
+      "reason": "Chưa nhận khối slide TV1 để kiểm đủ persona, FR/NFR và cây yêu cầu. Nhận nội dung tương đương trong slide, không bắt buộc file Word/Markdown riêng."
+    },
+    {
+      "id": "L1-10",
+      "owner": "TV1",
+      "status": "DOING",
+      "review": "CHUA_REVIEW",
+      "verdict": "INCOMPLETE",
+      "reason": "Chưa có quyết định chốt G2 thống nhất và kết quả QA tới DAX. Không tạo xác nhận thay thành viên."
+    },
+    {
+      "id": "L1-11",
+      "owner": "TV1",
+      "status": "TODO",
+      "review": "CHUA_REVIEW",
+      "verdict": "NOT_VERIFIED_SLIDE_HANDOFF",
+      "reason": "Chưa nhận khối slide nghiệp vụ/yêu cầu/nguồn TV1 để xác minh III.1–III.3. Thiếu file Markdown riêng không chứng minh chưa làm báo cáo."
+    },
+    {
+      "id": "L2-07",
+      "owner": "TV2",
+      "status": "DONE",
+      "review": "PASS",
+      "verdict": "ACCEPTED",
+      "reason": "Đủ provenance, giữ đúng PARTIAL/UNSUPPORTED, ref nạp được và không trùng khóa lookup. #17 được chốt đúng phạm vi, không nâng mọi miền mã thành VERIFIED."
+    },
+    {
+      "id": "L2-11",
+      "owner": "TV2",
+      "status": "DOING",
+      "review": "FAIL",
+      "verdict": "INCOMPLETE",
+      "reason": "PR66 có slide 9 tính tay, E/chi-square/V khớp. Còn giải thích Pearson trên mã phân loại và liên kết output notebook đã chạy."
+    },
+    {
+      "id": "L4-04",
+      "owner": "TV4",
+      "status": "DOING",
+      "review": "FAIL",
+      "verdict": "INCOMPLETE",
+      "reason": "PR67 có đánh giá nguồn. Còn quyết định SCD, phạm vi triển khai/hoãn, source_field và column dictionary khớp DDL, nhận xét TV2/TV3. #63 giữ mở."
+    },
+    {
+      "id": "L4-05",
+      "owner": "TV4",
+      "status": "REVIEW",
+      "review": "FAIL",
+      "verdict": "INCOMPLETE",
+      "reason": "Sơ đồ logic vẫn gọi effective_month là inactive/USERELATIONSHIP trong DW và ghi lookup_state chung thay hai cột vật lý. #33 giữ mở."
+    },
+    {
+      "id": "L4-06",
+      "owner": "TV4",
+      "status": "DONE",
+      "review": "PASS",
+      "verdict": "ACCEPTED_SCREENSHOT_EVIDENCE",
+      "reason": "Ảnh model và dashboard total/AF, bảng SQL/DAX đủ nghiệm thu MVP theo tiêu chí người dùng chốt. Không chờ PBIX. Không ghi là đã chạy refresh/DAX độc lập. #33 mở vì L4-05. TV5 giữ nguyên."
+    }
+  ],
+  "preserved": [
+    "TV5 task values/formulas/styles, J reviewer và N tự báo",
+    "Toàn bộ task ngoài 8 ID đã nêu",
+    "Các PR vẫn mở; không merge PR66/67/68 hoặc PR48 trong đợt này"
+  ],
+  "publication": "Một commit repo cho tracker, board, biên bản và evidence. Mỗi issue có thay đổi được patch một lần sau commit.",
+  "screenshot_acceptance": {
+    "baseline_main": "3ba1f875aa995c797c861cea079528edfe819b04",
+    "record": "screenshot_acceptance.json",
+    "issue_33": "OPEN for L4-05 only"
+  }
+}

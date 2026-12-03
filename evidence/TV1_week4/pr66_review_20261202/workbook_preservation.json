@@ -1,0 +1,79 @@
+{
+  "result": "PASS",
+  "baseline_main": "6a8452ce8e2c2a56921ab0c6855c564bac163f93",
+  "literal_cells_changed": [
+    "M40",
+    "O40",
+    "P40",
+    "Q40",
+    "R40",
+    "U40",
+    "V40",
+    "M41",
+    "O41",
+    "P41",
+    "Q41",
+    "R41",
+    "U41",
+    "V41",
+    "O42",
+    "P42",
+    "Q42",
+    "R42",
+    "U42",
+    "V42",
+    "M43",
+    "O43",
+    "P43",
+    "Q43",
+    "R43",
+    "U43",
+    "V43",
+    "M44",
+    "O44",
+    "P44",
+    "Q44",
+    "R44",
+    "U44",
+    "V44",
+    "M45",
+    "O45",
+    "P45",
+    "Q45",
+    "R45",
+    "U45",
+    "V45"
+  ],
+  "unexpected_cell_changes": 0,
+  "formulas_unchanged": 415,
+  "cell_styles_unchanged": true,
+  "row_heights_adjusted_for_new_text": [
+    {
+      "row": 44,
+      "before": 26.399999618530273,
+      "after": 72.0
+    },
+    {
+      "row": 45,
+      "before": 26.399999618530273,
+      "after": 72.0
+    }
+  ],
+  "TV5_rows_values_formulas_styles_unchanged": true,
+  "J_assigned_reviewer_N_self_report_unchanged": true,
+  "native_hyperlinks_validations_filters_merges_freezes_preserved": true,
+  "done": 42,
+  "week2_done": 17,
+  "states": {
+    "DONE": 42,
+    "DOING": 7,
+    "REVIEW": 10,
+    "TODO": 33
+  },
+  "calculation": {
+    "mode": "autoNoTable",
+    "iterate": true,
+    "count": 100,
+    "delta": 0.001
+  }
+}
