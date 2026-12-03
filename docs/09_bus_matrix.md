@@ -72,3 +72,7 @@ L4-03 nhận bản **nhóm Dimension và bus matrix nháp** để TV3/TV4 dùng 
 L4-04/L4-05 được nhận riêng sau khi đồng bộ catalog, chính sách Type 1 trong kỳ và sơ đồ FK theo DDL. [Biên bản 02/12](../reports/Week2_final_review_20261202.md) ghi reviewer và giới hạn. L4-06 đã nhận MVP qua ảnh theo tiêu chí người dùng. QA độc lập TV5, full G3 và public vẫn theo task riêng.
 
 Public và kiểm ẩn danh **hoãn đến khi toàn bộ dự án hoàn thiện**, giữ L5-03/#36 chưa kiểm/PASS.
+
+## 7. Đối soát của TV4 trên dump `3b467c00…`
+
+TV4 đã restore dump trên Windows (PostgreSQL 17.12) và đối soát SQL–DAX 31 ca: K01–K04, K06–K08, D2 theo category (K06 Cat, K07 Cat), ca AF 202504 và 202505, Unknown = 0, K10 (202503 = 100%, các tháng sau trống). Chi tiết và bằng chứng: [`12_week3_result.md`](12_week3_result.md), thư mục `evidence/TV4_week3/`. Trạng thái REVIEW, chờ TV5 đối soát độc lập.
