@@ -1,0 +1,49 @@
+table dim_month
+	lineageTag: 8c89d199-cf9a-46a4-9e49-1a8b21aa243e
+
+	column month_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 83ea3e68-f5e5-4320-9948-1d30d0d69eba
+		summarizeBy: none
+		sourceColumn: month_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column yyyymm
+		dataType: string
+		lineageTag: 75fa99ec-7e79-41d6-b6af-72ae7b70a103
+		summarizeBy: none
+		sourceColumn: yyyymm
+
+		annotation SummarizationSetBy = Automatic
+
+	column calendar_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 8fef8929-f5e5-4fd4-be75-1ced12a93d1d
+		summarizeBy: sum
+		sourceColumn: calendar_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column calendar_month
+		dataType: int64
+		formatString: 0
+		lineageTag: 00cab3dc-1731-4c7e-bf96-857321cfc38c
+		summarizeBy: sum
+		sourceColumn: calendar_month
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_month = m
+		mode: import
+		source =
+				let
+				  Source = PostgreSQL.Database("localhost:5432", "workforce_g3b_tv4"),
+				  #"Navigation 1" = Source{[Schema = "dw", Item = "dim_month"]}[Data]
+				in
+				  #"Navigation 1"
+
+	annotation PBI_ResultType = Table
+

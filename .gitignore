@@ -36,3 +36,7 @@ __pycache__/
 node_modules/
 .cache/
 tmp/
+
+# Power BI Desktop local state (do not commit)
+**/.pbi/
+*.abf

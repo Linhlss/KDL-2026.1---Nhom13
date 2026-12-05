@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "30124a150d7facdf180b",
+  "position": {
+    "x": 36,
+    "y": 196,
+    "z": 12000,
+    "height": 20,
+    "width": 250,
+    "tabOrder": 12000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Accessions theo tháng báo cáo",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#4a5663"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

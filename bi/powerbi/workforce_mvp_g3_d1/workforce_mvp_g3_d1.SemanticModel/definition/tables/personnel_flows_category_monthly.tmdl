@@ -1,0 +1,109 @@
+table personnel_flows_category_monthly
+	lineageTag: 97a19129-02bb-4d4f-a87f-d2e2ed752da9
+
+	measure 'K06 Cat' = CALCULATE ( SUM ( personnel_flows_category_monthly[events] ), personnel_flows_category_monthly[family] = "accessions" )
+		formatString: #,0
+		lineageTag: edb16932-fa8f-482d-b212-50b97844b01f
+
+	measure 'K07 Cat' = CALCULATE ( SUM ( personnel_flows_category_monthly[events] ), personnel_flows_category_monthly[family] = "separations" )
+		formatString: #,0
+		lineageTag: 97559477-c713-4260-8e8f-8b9cf871d522
+
+	measure 'K06+K07 Events' = SUM ( personnel_flows_category_monthly[events] )
+		formatString: #,0
+		lineageTag: 393eb933-8eae-424e-95a4-92953feca41d
+
+	column month_key
+		dataType: int64
+		formatString: 0
+		lineageTag: df6f64a3-466d-4075-8070-998a0f6a5d27
+		summarizeBy: none
+		sourceColumn: month_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column agency_key
+		dataType: int64
+		formatString: 0
+		lineageTag: b69b1cf2-695b-40ad-bdde-2fccc2e3f821
+		summarizeBy: none
+		sourceColumn: agency_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column agency_code
+		dataType: string
+		lineageTag: 0dde9c8a-f021-4f2f-9896-aa087039e054
+		summarizeBy: none
+		sourceColumn: agency_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column agency_label
+		dataType: string
+		lineageTag: 116a70e8-b6e5-467f-a888-74c32c510791
+		summarizeBy: none
+		sourceColumn: agency_label
+
+		annotation SummarizationSetBy = Automatic
+
+	column family
+		dataType: string
+		lineageTag: 38558a5e-76d6-4fe6-9459-3a67e2266131
+		summarizeBy: none
+		sourceColumn: family
+
+		annotation SummarizationSetBy = Automatic
+
+	column category_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 1d14c271-6fb6-4093-9f50-183030fff13e
+		summarizeBy: none
+		sourceColumn: category_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column category_code
+		dataType: string
+		lineageTag: 20d4f3ab-b9e9-496b-b84a-65dffb587a24
+		summarizeBy: none
+		sourceColumn: category_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column category_label
+		dataType: string
+		lineageTag: 5a6d0a06-60e4-47c5-89bc-8d5d4349321e
+		summarizeBy: none
+		sourceColumn: category_label
+
+		annotation SummarizationSetBy = Automatic
+
+	column events
+		dataType: int64
+		formatString: 0
+		lineageTag: 163d7050-e9bf-4dd2-8c4a-8152d7545f5b
+		summarizeBy: sum
+		sourceColumn: events
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_rows
+		dataType: int64
+		formatString: 0
+		lineageTag: 2f76b7a0-bf02-4991-a876-0ffcefd24e17
+		summarizeBy: sum
+		sourceColumn: source_rows
+
+		annotation SummarizationSetBy = Automatic
+
+	partition personnel_flows_category_monthly = m
+		mode: import
+		source =
+				let
+				  Source = PostgreSQL.Database("localhost:5432", "workforce_g3b_tv4"),
+				  #"Navigation 1" = Source{[Schema = "mart", Item = "personnel_flows_category_monthly"]}[Data]
+				in
+				  #"Navigation 1"
+

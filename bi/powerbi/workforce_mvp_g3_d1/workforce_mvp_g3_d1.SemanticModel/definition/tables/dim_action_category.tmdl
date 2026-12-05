@@ -1,0 +1,111 @@
+table dim_action_category
+	lineageTag: c08990f4-4716-4c2b-913d-0a236db71500
+
+	measure 'Prev Month Key' =
+			
+			VAR m = MAX ( dim_month[month_key] )
+			RETURN CALCULATE ( MAX ( workforce_monthly[month_key] ), REMOVEFILTERS ( dim_month ), workforce_monthly[month_key] < m )
+		formatString: 0
+		lineageTag: 78e588dd-9aa6-48ff-ba90-63d46d26701f
+
+	measure 'K01 Prev' =
+			
+			VAR pm = [Prev Month Key]
+			RETURN
+			IF ( NOT HASONEVALUE ( dim_month[month_key] ) || ISBLANK ( pm ), BLANK (),
+			     CALCULATE ( SUM ( workforce_monthly[headcount] ), REMOVEFILTERS ( dim_month ), workforce_monthly[month_key] = pm ) )
+		formatString: #,0
+		lineageTag: 4f7dd034-7d43-4e55-8d7f-f2898520a340
+
+	measure 'K02 Change' = IF ( ISBLANK ( [K01 Headcount] ) || ISBLANK ( [K01 Prev] ), BLANK (), [K01 Headcount] - [K01 Prev] )
+		formatString: #,0
+		lineageTag: 844a5b11-395a-4bbb-ab8c-a90547b3b9cf
+
+	measure 'K03 MoM %' = DIVIDE ( [K02 Change], [K01 Prev] )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 94a370e0-7a2c-4834-a864-3eb16df5ad4e
+
+	measure 'K04 Agency Share' = DIVIDE ( [K01 Headcount], CALCULATE ( [K01 Headcount], REMOVEFILTERS ( dim_agency ) ) )
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 4690f155-5959-484d-ae8b-e95a954bd25c
+
+	column category_key
+		dataType: int64
+		formatString: 0
+		lineageTag: beef75b6-810f-4c45-bf21-e4d3e884d6de
+		summarizeBy: none
+		sourceColumn: category_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column month_key
+		dataType: int64
+		formatString: 0
+		lineageTag: ae0507df-82c3-428e-aff5-fa0bcc6bfa8e
+		summarizeBy: none
+		sourceColumn: month_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column family
+		dataType: string
+		lineageTag: 5a8f8c51-e06a-4b9e-a87c-e06e2e3010e3
+		summarizeBy: none
+		sourceColumn: family
+
+		annotation SummarizationSetBy = Automatic
+
+	column category_code
+		dataType: string
+		lineageTag: 756a59cb-a691-4c1d-a9ff-fb39a49e29ca
+		summarizeBy: none
+		sourceColumn: category_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column category_label
+		dataType: string
+		lineageTag: 72223e6b-63fd-430e-98ab-27ed8be55720
+		summarizeBy: none
+		sourceColumn: category_label
+
+		annotation SummarizationSetBy = Automatic
+
+	column provenance
+		dataType: string
+		lineageTag: e3815629-c17a-4c8a-a2dc-de1c749da3d6
+		summarizeBy: none
+		sourceColumn: provenance
+
+		annotation SummarizationSetBy = Automatic
+
+	column verification_status
+		dataType: string
+		lineageTag: 41f2b9f3-ef53-49f0-b8fe-5c6c5ea7e3df
+		summarizeBy: none
+		sourceColumn: verification_status
+
+		annotation SummarizationSetBy = Automatic
+
+	hierarchy 'Loại hành động'
+		lineageTag: dab0a441-c889-4c4a-8e24-83cfa8845e6a
+
+		level family
+			lineageTag: 2429d804-ebc7-438d-b619-8cec8a4a6d15
+			column: family
+
+		level category_label
+			lineageTag: 59f52967-3a0e-4107-8d79-e6027b308390
+			column: category_label
+
+	partition dim_action_category = m
+		mode: import
+		source =
+				let
+				  Source = PostgreSQL.Database("localhost:5432", "workforce_g3b_tv4"),
+				  #"Navigation 1" = Source{[Schema = "dw", Item = "dim_action_category"]}[Data]
+				in
+				  #"Navigation 1"
+
+	annotation PBI_ResultType = Table
+

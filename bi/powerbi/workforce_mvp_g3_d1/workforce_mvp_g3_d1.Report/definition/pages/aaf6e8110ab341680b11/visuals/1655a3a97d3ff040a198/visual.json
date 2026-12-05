@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "1655a3a97d3ff040a198",
+  "position": {
+    "x": 658,
+    "y": 140,
+    "z": 21000,
+    "height": 20,
+    "width": 225,
+    "tabOrder": 21000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Thay đổi K02 (người)",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#4a5663"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
