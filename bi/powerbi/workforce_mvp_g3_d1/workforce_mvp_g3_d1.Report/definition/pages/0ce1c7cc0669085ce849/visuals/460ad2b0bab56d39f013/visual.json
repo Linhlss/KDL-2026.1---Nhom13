@@ -55,19 +55,18 @@
         "sort": [
           {
             "field": {
-              "Measure": {
+              "Column": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "workforce_monthly"
+                    "Entity": "dim_month"
                   }
                 },
-                "Property": "K01 Headcount"
+                "Property": "month_key"
               }
             },
-            "direction": "Descending"
+            "direction": "Ascending"
           }
-        ],
-        "isDefaultSort": true
+        ]
       }
     },
     "objects": {
@@ -87,20 +86,6 @@
       "valueAxis": [
         {
           "properties": {
-            "start": {
-              "expr": {
-                "Literal": {
-                  "Value": "2200000D"
-                }
-              }
-            },
-            "end": {
-              "expr": {
-                "Literal": {
-                  "Value": "2300000D"
-                }
-              }
-            },
             "labelDisplayUnits": {
               "expr": {
                 "Literal": {

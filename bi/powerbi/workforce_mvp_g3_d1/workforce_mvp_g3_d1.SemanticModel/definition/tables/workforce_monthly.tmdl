@@ -19,9 +19,9 @@ table workforce_monthly
 	measure 'MoM Color' =
 			
 			SWITCH ( [MoM Status],
-			    "Chưa có kỳ trước", "#9AA0A6",
+			    "Chưa có kỳ trước", "#5B6877",
 			    "Giảm mạnh",        "#C62828",
-			    "Giảm nhẹ",         "#E9A23B",
+			    "Giảm nhẹ",         "#8A4B00",
 			    "#2E7D32" )
 		lineageTag: 6190b9fd-2e9e-4bd7-85f4-c87cf210b94d
 

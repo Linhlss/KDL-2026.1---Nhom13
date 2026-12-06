@@ -22,9 +22,24 @@ Mỗi trang: tiêu đề, menu điều hướng giữa 3 trang, slicer tháng/c�
 ## Số đối chiếu (tháng 202504, tất cả cơ quan)
 K01 2,271,969 · K02 −17,223 · K03 −0.75% · K06 7,153 · K07 24,088 · K08 −16,935 · AF 170,447 (7.5%).
 
+## Sửa theo review của TV1 (PR #71)
+| Mục | Thay đổi | Trạng thái |
+|---|---|---|
+| BI-01 | `Prev Month Key` dùng `EDATE` lấy đúng tháng lịch liền trước; `K01 Prev` BLANK khi thiếu kỳ, nên K02/K03/`Period Status` đúng | Đã sửa, **chưa kiểm trong Desktop** |
+| BI-02 | Bỏ khoảng cố định 2,2–2,3 triệu của trục Y biểu đồ đường D1 | Đã sửa |
+| BI-03 | Biểu đồ đường D1 và các biểu đồ theo tháng sắp theo `month_key` tăng dần | Đã sửa |
+| BI-04 | Thêm `K02 Decline`, `K03 Decline` (chỉ trả giá trị khi âm); hai Top 10 giảm lọc theo measure này + TopN + *is not blank* | Đã sửa, **chưa kiểm** (AG tháng 04 phải ra trống) |
+| BI-05 | Slicer tháng D1 và D3 cùng sync group `snapshot_month`; D2 độc lập | Đã sửa, **chưa kiểm** |
+| BI-06 | Slicer tháng chỉ liệt kê 202503–202506 (bộ lọc mức visual); giữ chọn một tháng bắt buộc | Đã sửa; hành vi nút *Xóa bộ lọc* **cần kiểm** (QA-09) |
+| BI-07 | `MoM Color`: vàng `#E9A23B` đổi `#8A4B00`, xám `#9AA0A6` đổi `#5B6877` (đạt tương phản chữ) | Đã sửa |
+| BI-08 | Nhãn `MM/YYYY`, phân biệt 0 và BLANK cho flows | **Chưa làm** (cần cột tính trong model, bàn với TV3) |
+| BI-09 | Tooltip, drill-through D3, K10 | **Chưa làm** |
+
+File visual, page đã kiểm hợp lệ với JSON schema Microsoft (`visualContainer` 2.13.0, `page` 2.1.0, `pagesMetadata` 1.1.0). Việc này chưa thay thế kiểm bằng Power BI Desktop.
+
 ## Chưa làm / hạn chế (nhờ review góp ý)
-- Chưa có trang tooltip và trang drill-through.
+- Chưa có trang tooltip và trang drill-through (BI-09).
 - Nhãn loại hành động `accessions` / `separations` là giá trị gốc tiếng Anh.
-- Trục tháng hiển thị `202504`, chưa đổi sang `04/2025`.
+- Trục tháng hiển thị `202504`, chưa đổi sang `04/2025` (BI-08).
 - Không dự báo / mùa vụ / YoY vì chỉ có 4 kỳ (quy tắc 8 trong spec dashboard).
 - Publish to web do TV4 thực hiện sau khi review xong.

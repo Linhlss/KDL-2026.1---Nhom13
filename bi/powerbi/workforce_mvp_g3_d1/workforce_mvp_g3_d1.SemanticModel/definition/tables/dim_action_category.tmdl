@@ -3,8 +3,10 @@ table dim_action_category
 
 	measure 'Prev Month Key' =
 			
-			VAR m = MAX ( dim_month[month_key] )
-			RETURN CALCULATE ( MAX ( workforce_monthly[month_key] ), REMOVEFILTERS ( dim_month ), workforce_monthly[month_key] < m )
+			VAR m = SELECTEDVALUE ( dim_month[month_key] )
+			VAR mm = MOD ( m, 100 )
+			VAR d = IF ( m > 0 && mm >= 1 && mm <= 12, EDATE ( DATE ( INT ( m / 100 ), mm, 1 ), -1 ) )
+			RETURN IF ( NOT ISBLANK ( d ), YEAR ( d ) * 100 + MONTH ( d ) )
 		formatString: 0
 		lineageTag: 78e588dd-9aa6-48ff-ba90-63d46d26701f
 
@@ -12,7 +14,7 @@ table dim_action_category
 			
 			VAR pm = [Prev Month Key]
 			RETURN
-			IF ( NOT HASONEVALUE ( dim_month[month_key] ) || ISBLANK ( pm ), BLANK (),
+			IF ( NOT ISBLANK ( pm ),
 			     CALCULATE ( SUM ( workforce_monthly[headcount] ), REMOVEFILTERS ( dim_month ), workforce_monthly[month_key] = pm ) )
 		formatString: #,0
 		lineageTag: 4f7dd034-7d43-4e55-8d7f-f2898520a340
@@ -24,6 +26,14 @@ table dim_action_category
 	measure 'K03 MoM %' = DIVIDE ( [K02 Change], [K01 Prev] )
 		formatString: 0.00%;-0.00%;0.00%
 		lineageTag: 94a370e0-7a2c-4834-a864-3eb16df5ad4e
+
+	measure 'K02 Decline' = VAR k = [K02 Change] RETURN IF ( NOT ISBLANK ( k ) && k < 0, k )
+		formatString: #,0
+		lineageTag: 1aacb441-6e5f-5f94-bc7a-563ca44801a9
+
+	measure 'K03 Decline' = VAR k = [K03 MoM %] RETURN IF ( NOT ISBLANK ( k ) && k < 0, k )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 60381a9e-5c00-5a7b-933b-d3a23d3d1336
 
 	measure 'K04 Agency Share' = DIVIDE ( [K01 Headcount], CALCULATE ( [K01 Headcount], REMOVEFILTERS ( dim_agency ) ) )
 		formatString: 0.0%;-0.0%;0.0%

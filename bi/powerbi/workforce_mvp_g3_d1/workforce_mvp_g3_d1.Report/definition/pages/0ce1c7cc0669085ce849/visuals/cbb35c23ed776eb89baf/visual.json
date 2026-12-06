@@ -1,0 +1,31 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "cbb35c23ed776eb89baf",
+  "position": {
+    "x": 816,
+    "y": 14,
+    "z": 45000,
+    "height": 32,
+    "width": 440,
+    "tabOrder": 45000
+  },
+  "visual": {
+    "visualType": "pageNavigator",
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Điều hướng giữa các trang D1, D2, D3'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
