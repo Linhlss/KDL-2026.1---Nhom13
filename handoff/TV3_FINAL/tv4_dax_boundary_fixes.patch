@@ -1,0 +1,54 @@
+--- a/bi/powerbi/workforce_mvp_g3_d1/workforce_mvp_g3_d1.SemanticModel/definition/tables/dim_action_category.tmdl
++++ b/bi/powerbi/workforce_mvp_g3_d1/workforce_mvp_g3_d1.SemanticModel/definition/tables/dim_action_category.tmdl
+@@ -2,9 +2,13 @@
+ 	lineageTag: c08990f4-4716-4c2b-913d-0a236db71500
+ 
+ 	measure 'Prev Month Key' =
+-			
+-			VAR m = MAX ( dim_month[month_key] )
+-			RETURN CALCULATE ( MAX ( workforce_monthly[month_key] ), REMOVEFILTERS ( dim_month ), workforce_monthly[month_key] < m )
++			IF (
++			    NOT HASONEVALUE ( dim_month[month_key] ),
++			    BLANK (),
++			    VAR m = SELECTEDVALUE ( dim_month[month_key] )
++			    VAR d = EDATE ( DATE ( INT ( m / 100 ), MOD ( m, 100 ), 1 ), -1 )
++			    RETURN YEAR ( d ) * 100 + MONTH ( d )
++			)
+ 		formatString: 0
+ 		lineageTag: 78e588dd-9aa6-48ff-ba90-63d46d26701f
+ 
+--- a/bi/powerbi/workforce_mvp_g3_d1/workforce_mvp_g3_d1.SemanticModel/definition/tables/personnel_flows_monthly.tmdl
++++ b/bi/powerbi/workforce_mvp_g3_d1/workforce_mvp_g3_d1.SemanticModel/definition/tables/personnel_flows_monthly.tmdl
+@@ -9,7 +9,7 @@
+ 		formatString: #,0
+ 		lineageTag: 3f69d98d-088d-48ae-9ad4-77dc73cd9709
+ 
+-	measure 'K08 Event Difference' = IF ( ISBLANK ( [K06 Accessions] ) && ISBLANK ( [K07 Separations] ), BLANK (), [K06 Accessions] - [K07 Separations] )
++	measure 'K08 Event Difference' = IF ( ISBLANK ( [K06 Accessions] ) || ISBLANK ( [K07 Separations] ), BLANK (), [K06 Accessions] - [K07 Separations] )
+ 		formatString: #,0
+ 		lineageTag: 2bbceef9-600e-41ca-a96d-dbc7c99e90e5
+ 
+--- a/bi/powerbi/workforce_mvp_g3_d1/workforce_mvp_g3_d1.SemanticModel/definition/tables/dq_coverage_monthly.tmdl
++++ b/bi/powerbi/workforce_mvp_g3_d1/workforce_mvp_g3_d1.SemanticModel/definition/tables/dq_coverage_monthly.tmdl
+@@ -2,13 +2,14 @@
+ 	lineageTag: 63a23276-e0c0-4bda-8c58-53a1a0cdd4fb
+ 
+ 	measure 'K10 Official Coverage' =
+-			
+-			VAR e = CALCULATE ( SUM ( dq_coverage_monthly[eligible_rows] ),
+-			        dq_coverage_monthly[lookup_status] = "VERIFIED", dq_coverage_monthly[reference_coverage] = "COMPLETE" )
+-			VAR m = CALCULATE ( SUM ( dq_coverage_monthly[official_matched_rows] ),
+-			        dq_coverage_monthly[lookup_status] = "VERIFIED", dq_coverage_monthly[reference_coverage] = "COMPLETE" )
+-			RETURN
+-			IF ( HASONEVALUE ( dim_month[month_key] ) && e > 0, DIVIDE ( m, e ), BLANK () )
++			VAR scoped = HASONEVALUE ( dim_month[month_key] )
++			    && HASONEVALUE ( dq_coverage_monthly[family] )
++			    && HASONEVALUE ( dq_coverage_monthly[lookup_field] )
++			VAR verified = SELECTEDVALUE ( dq_coverage_monthly[lookup_status] ) = "VERIFIED"
++			    && SELECTEDVALUE ( dq_coverage_monthly[reference_coverage] ) = "COMPLETE"
++			VAR eligible = SELECTEDVALUE ( dq_coverage_monthly[eligible_rows] )
++			VAR matched = SELECTEDVALUE ( dq_coverage_monthly[official_matched_rows] )
++			RETURN IF ( scoped && verified && eligible > 0, DIVIDE ( matched, eligible ), BLANK () )
+ 		formatString: 0.00%;-0.00%;0.00%
+ 		lineageTag: 435d2a58-ccef-4bd8-927a-0b5498e02ae1
+ 

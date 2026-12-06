@@ -1,0 +1,8 @@
+PASS zero/BLANK, percent units/precision, metadata/version, invalid values and stable case IDs
+Wrote 17 SQL references and 9 result blocks; {'PENDING_TV4': 14, 'SQL_ONLY': 3}
+Wrote 17 SQL references and 9 result blocks; {'PASS': 1, 'PENDING_TV4': 13, 'SQL_ONLY': 3}
+Wrote 17 SQL references and 9 result blocks; {'PASS': 2, 'PENDING_TV4': 12, 'SQL_ONLY': 3}
+Wrote 17 SQL references and 9 result blocks; {'PASS': 2, 'PENDING_TV4': 12, 'SQL_ONLY': 3}
+PASS real SQL export, partial actual import, retained prior evidence/template and stale SQL rejection
+PASS benchmark refuses unmarked database before modifying indexes
+PASS disposable fixtures removed; no real DAX or TV5 sign-off created

@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "artifact": "handoff/TV3_G3/workforce_g3.dump",
+  "sha256": "3b467c0049ac56ba973ebea4952486d4052631cb71baf99d421c456c9b66dbd7",
+  "bytes": 53139,
+  "tables": {
+    "dw.dim_month": {
+      "rows": 9,
+      "canonical_sha256": "b5dbd660010b69228a7518e1a90e8bcee260a1562e147a266baebf1b4feecf38"
+    },
+    "dw.dim_agency": {
+      "rows": 521,
+      "canonical_sha256": "bfb886604990f9ac4b36b92d1480d57855b038b04aa8545246c6a82e65f7573a"
+    },
+    "dw.dim_action_category": {
+      "rows": 53,
+      "canonical_sha256": "e6f3d90fcd9be97efc41c8f476bf0535cdaf7616a7fd5ce7e079fe8d7d20f836"
+    },
+    "mart.workforce_monthly": {
+      "rows": 510,
+      "canonical_sha256": "5cea24c02ae2c2deef9439cb6bfe3642760449fb876373a964c4e809fa32bbee"
+    },
+    "mart.personnel_flows_monthly": {
+      "rows": 361,
+      "canonical_sha256": "393fbd79e010ce8768d7ef45b739352df786d17b4b02a0a059b1eaf898278281"
+    },
+    "mart.personnel_flows_category_monthly": {
+      "rows": 1697,
+      "canonical_sha256": "03544d98412f38756f2b2920f8c790723ccc73198bebd0dbdf2200275e9b3670"
+    },
+    "mart.dq_coverage_monthly": {
+      "rows": 104,
+      "canonical_sha256": "4b2dd70b9aa3774b8b9a528754d274a0554f491ce8d886bbcfa18ca7c1b02f19"
+    }
+  },
+  "comparison_scope": "Every aggregate field and natural-key relationship; surrogate allocation may differ across independent DBs"
+}

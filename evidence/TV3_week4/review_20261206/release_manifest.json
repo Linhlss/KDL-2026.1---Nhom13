@@ -1,0 +1,128 @@
+{
+  "status": "PASS",
+  "operator": "TV3 / TrTung208; Codex-assisted",
+  "started_at": "2026-12-06T15:24:47.873357+00:00",
+  "code_commit": "27d94e728892467586322f76b9edf373ffb8ce2f",
+  "code_sha256": {
+    "evidence/TV3_week4/build_sql_dax_reference.py": "d97c0397f2bf272760589569e81daff959b155026cebb03a0aedfa983496cd9d",
+    "evidence/TV3_week4/package_evidence.py": "4cd99f9b0b41d707477a2cc62cb1432eb55f1c5dfafade8137014ef23b77ebf1",
+    "evidence/TV3_week4/prepare_benchmark.py": "86d4099298a567a7618bd5876e8d12091f33879362626fb1b266303d937c0552",
+    "evidence/TV3_week4/render_current_diagrams.py": "37beeceb1c2d57481fedc1b8b86fb59647314f31e4689c1ccd4c6cd2ef583003",
+    "evidence/TV3_week4/run_acceptance.py": "59a1ae97a5fdc41f88dffb0da7317804b977e4c64a338416a0fb97bea12db3c9",
+    "evidence/TV3_week4/run_benchmark.py": "0fdabef0ca688e406429b6433a3c501fc5150a1c7ae10945dd4888b9a1cc06f1",
+    "evidence/TV3_week4/run_release_checks.py": "48524b31b7c57bcaf7a8cbfcccd0466bbc216ce2db488c3092ddb50f10372ed1",
+    "evidence/TV3_week4/sql_dax_checks.py": "2eb46ebb3656488ff34d355163274778958d8b01ba492b7f946c66b12000f586",
+    "evidence/TV3_week4/transcribe_tv4_mvp.py": "7b45793f956e375b377c7ab6c897a2534ec9f9a801b37dff0eeb27dd53f4b8de",
+    "evidence/TV3_week4/verify_delivery.py": "15880419ce02d716978e492cc02c5d186cd745dbb5be358bd494cec48274495d",
+    "evidence/TV3_week4/verify_schema.py": "0c0c2e04df89abf376e62a2cdb8b0b3bfb2027a904a7f03a6bbbd264657223b6",
+    "evidence/TV3_week4/verify_shipped_handoff.py": "174068ca397caeb309d0f8b244ea1d1117d4bb85ab51333c33a85d4273b61b4d",
+    "sql/08_dashboard_reference.sql": "e6f43e344ec9f77b423f9f2eb1f02d9ee27543cae759c25dcb832886a7617810",
+    "tests/tv3_week4_checks.py": "6f512bba844d976ab5cd28b443488920237b13c3fb6e03f233ef7ff2b1959c59"
+  },
+  "independent_qa": "PENDING_TV5",
+  "recipient_acceptance": "PENDING_TV4_TV5",
+  "commands": [
+    {
+      "step": "01_week4_regression",
+      "argv": [
+        "/Users/tranthanhtung/Documents/Study hard/Kho dữ liệu /KDL-2026.1---Nhom13-main/repo-git/.venv/bin/python",
+        "tests/tv3_week4_checks.py",
+        "--config",
+        "/Users/tranthanhtung/Documents/Study hard/Kho dữ liệu /KDL-2026.1---Nhom13-main/repo-git/configs/.env.g3.local"
+      ],
+      "exit_code": 0,
+      "seconds": 1.666
+    },
+    {
+      "step": "02_live_delivery",
+      "argv": [
+        "/Users/tranthanhtung/Documents/Study hard/Kho dữ liệu /KDL-2026.1---Nhom13-main/repo-git/.venv/bin/python",
+        "evidence/TV3_week4/verify_delivery.py",
+        "--config",
+        "/Users/tranthanhtung/Documents/Study hard/Kho dữ liệu /KDL-2026.1---Nhom13-main/repo-git/configs/.env.g3.local",
+        "--database",
+        "tv3_week4_20261205",
+        "--output",
+        ".qa/TV3_week4_20261206/release/delivery_check.json"
+      ],
+      "exit_code": 0,
+      "seconds": 0.684
+    },
+    {
+      "step": "03_schema_restore",
+      "argv": [
+        "/Users/tranthanhtung/Documents/Study hard/Kho dữ liệu /KDL-2026.1---Nhom13-main/repo-git/.venv/bin/python",
+        "evidence/TV3_week4/verify_schema.py",
+        "--config",
+        "/Users/tranthanhtung/Documents/Study hard/Kho dữ liệu /KDL-2026.1---Nhom13-main/repo-git/configs/.env.g3.local",
+        "--database",
+        "tv3_week4_20261205",
+        "--output",
+        ".qa/TV3_week4_20261206/release/schema_check.json"
+      ],
+      "exit_code": 0,
+      "seconds": 0.364
+    },
+    {
+      "step": "04_shipped_restore",
+      "argv": [
+        "/Users/tranthanhtung/Documents/Study hard/Kho dữ liệu /KDL-2026.1---Nhom13-main/repo-git/.venv/bin/python",
+        "evidence/TV3_week4/verify_shipped_handoff.py",
+        "--config",
+        "/Users/tranthanhtung/Documents/Study hard/Kho dữ liệu /KDL-2026.1---Nhom13-main/repo-git/configs/.env.g3.local",
+        "--database",
+        "tv3_week4_20261205",
+        "--output",
+        ".qa/TV3_week4_20261206/release/shipped_check.json"
+      ],
+      "exit_code": 0,
+      "seconds": 0.364
+    },
+    {
+      "step": "05_sql_reference",
+      "argv": [
+        "/Users/tranthanhtung/Documents/Study hard/Kho dữ liệu /KDL-2026.1---Nhom13-main/repo-git/.venv/bin/python",
+        "evidence/TV3_week4/build_sql_dax_reference.py",
+        "--config",
+        "/Users/tranthanhtung/Documents/Study hard/Kho dữ liệu /KDL-2026.1---Nhom13-main/repo-git/configs/.env.g3.local",
+        "--database",
+        "tv3_week4_20261205",
+        "--operator",
+        "TV3 / TrTung208; Codex-assisted"
+      ],
+      "exit_code": 0,
+      "seconds": 0.18
+    },
+    {
+      "step": "06_historical_tv4",
+      "argv": [
+        "/Users/tranthanhtung/Documents/Study hard/Kho dữ liệu /KDL-2026.1---Nhom13-main/repo-git/.venv/bin/python",
+        "evidence/TV3_week4/transcribe_tv4_mvp.py",
+        "--output-dir",
+        "reports/week4/historical_tv4_mvp"
+      ],
+      "exit_code": 0,
+      "seconds": 0.499
+    },
+    {
+      "step": "07_benchmark",
+      "argv": [
+        "/Users/tranthanhtung/Documents/Study hard/Kho dữ liệu /KDL-2026.1---Nhom13-main/repo-git/.venv/bin/python",
+        "evidence/TV3_week4/run_benchmark.py",
+        "--config",
+        "/Users/tranthanhtung/Documents/Study hard/Kho dữ liệu /KDL-2026.1---Nhom13-main/repo-git/configs/.env.g3.local",
+        "--database",
+        "tv3_week4_bench_20261206",
+        "--operator",
+        "TV3 / TrTung208; Codex-assisted",
+        "--output",
+        "reports/week4/benchmark_runs/TV3_20261206_delivery",
+        "--machine-note",
+        "TV3 technical recheck; prepared isolated sandbox, one warm-up per variant"
+      ],
+      "exit_code": 0,
+      "seconds": 10.548
+    }
+  ],
+  "finished_at": "2026-12-06T15:25:02.199106+00:00"
+}

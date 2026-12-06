@@ -1,0 +1,2 @@
+# Literal patch data preserves CRLF and context indentation from the Windows source.
+tv4_dax_boundary_fixes.patch -whitespace

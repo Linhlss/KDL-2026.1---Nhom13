@@ -1,0 +1,28 @@
+{
+  "code_version": "27d94e728892467586322f76b9edf373ffb8ce2f+working-tree",
+  "inventory_sha256": "02e46c60625e57502d423e17ebdbe95d52bca6cf32c208e735ebcd1c58556588",
+  "code_sha256": {
+    "etl/g2_pipeline 2.py": "7c155ae3566d68ce655c56da1eadbf85855759f3e422796f627e5413f6be4620",
+    "etl/g3_quality.py": "a1f73618cb206afe9fa04bf71b453485985babc5cdb79d264bc65c4c03844f21",
+    "etl/fetch_baseline.py": "d057ebfa144ae15a77ed951c96182d0e58a4d96799733588ffb64367bcaf50ab",
+    "etl/g2_model 2.py": "1a2d7f91f5b0ff28e2645ff2f728ba75bf94c52634fd9b0328ec98f83b3da9c5",
+    "etl/prototype_ingest.py": "00fdfbc7661720a6f7dc67fdd14bbfbcb2725ccdec3d6e3a4717e44db67935ab",
+    "etl/g3_pipeline.py": "0bb722d3a83efb4e21de72518907d8f27ba3837ffb5f1582a55d38b67b69d066",
+    "etl/g2_pipeline.py": "48fd39082bb4313eeb9402133132cf5fc8b731de237cb9548954bd61c5b0c0f2",
+    "etl/g2_model.py": "e15a16b3e9e51686199ac751e6b5beac822e4ca1bc17b411dd5619f3bd914a7c",
+    "etl/g3_quality 2.py": "3083f1b41bc9d6da9932a2d467ee012aee913f5e42f6e1fc21264101ec811899",
+    "etl/g2_transfer.py": "8d14de9bcd8825c8fca6175f1a7eca91dbd202a31e4392f85af53d67e1d9ff70"
+  },
+  "months": [
+    "202503",
+    "202504",
+    "202505",
+    "202506"
+  ],
+  "database": "tv3_week4_20261205",
+  "batch_size": 10000,
+  "started_at": "2026-12-05T11:51:07.164850+00:00",
+  "model_status": "PROPOSED_PENDING_TV4",
+  "status": "SUCCESS",
+  "finished_at": "2026-12-05T12:10:49.506410+00:00"
+}

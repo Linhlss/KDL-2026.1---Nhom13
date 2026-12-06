@@ -1,0 +1,42 @@
+{
+  "renderer": "native SVG from draw.io geometry",
+  "png_density_dpi": 200,
+  "diagrams": [
+    {
+      "name": "06_architecture_components",
+      "drawio_sha256": "1919b139b673afeea5c363b53951d90d4e081aee92d2ce28f08cd8fb4bd8c353",
+      "svg_sha256": "ee63c9381de070b53d25e6cb9d8aba9ebcada490548a3aba57267a26b4da081d",
+      "width": 1798,
+      "height": 1150,
+      "text_overflow": [],
+      "png_width": 4994,
+      "png_height": 3194,
+      "png_density": 200,
+      "png_sha256": "44c7ad1da33148115824dca6a81e81c2babc6e825ff4f2ad3906e0586a4037b3"
+    },
+    {
+      "name": "06_etl_data_flow",
+      "drawio_sha256": "d1db0a40ebbf697c80060d56d6f0f389544a424fd0da36aa968537dfbc6f1446",
+      "svg_sha256": "a8f62cf4e9faab2753296ee7a842ae2d7b729d7b57f4f10714805096d93aa2de",
+      "width": 1798,
+      "height": 1300,
+      "text_overflow": [],
+      "png_width": 4994,
+      "png_height": 3611,
+      "png_density": 200,
+      "png_sha256": "361e6378b3a2329a2e68f9547bc7ac986796f43081b574a084d6ec67a479958d"
+    },
+    {
+      "name": "09_dw_physical_overall",
+      "drawio_sha256": "d2d11a3f0b28074c0113f7596fced4a981d4f57fe8981fb2b52d9feaf117c96c",
+      "svg_sha256": "472caa8210e544091a4788542e1cfef066899fc48a9ff9ef9dfcdec84a212d90",
+      "width": 2600,
+      "height": 2720,
+      "text_overflow": [],
+      "png_width": 7222,
+      "png_height": 7556,
+      "png_density": 200,
+      "png_sha256": "7172f5bb6702423fc27a3fe6701efd02c8593400bf5f16fafd278f02134b5f67"
+    }
+  ]
+}

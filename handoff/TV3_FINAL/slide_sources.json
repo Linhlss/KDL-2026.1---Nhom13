@@ -1,0 +1,101 @@
+{
+  "operator": "TV3 / TrTung208; Codex-assisted",
+  "replay_started_at": "2026-12-05T11:50:38.092428+00:00",
+  "replay_finished_at": "2026-12-05T12:11:29.546570+00:00",
+  "source_commit": "27d94e728892467586322f76b9edf373ffb8ce2f",
+  "postgres_version": "PostgreSQL 18.7 (Postgres.app) on aarch64-apple-darwin23.6.0, compiled by Apple clang version 15.0.0 (clang-1500.3.9.4), 64-bit",
+  "facts": {
+    "employment": 9057997,
+    "accessions": 30782,
+    "separations": 92511
+  },
+  "source_rows": 9181290,
+  "j06": {
+    "PASS": 84,
+    "PENDING": 12
+  },
+  "quality_pass": 152,
+  "rerun_pass": 17,
+  "unknown_agency_rows": 0,
+  "cross_month_events": 593,
+  "dimensions": {
+    "dim_month": 9,
+    "dim_agency": 521,
+    "dim_action_category": 53
+  },
+  "mart_rows": {
+    "workforce_monthly": 510,
+    "personnel_flows_monthly": 361,
+    "personnel_flows_category_monthly": 1697,
+    "dq_coverage_monthly": 104
+  },
+  "benchmark": {
+    "B1/FACT": {
+      "median_ms": 227.015,
+      "runs_ms": [
+        227.015,
+        228.467,
+        225.794
+      ]
+    },
+    "B1/MART": {
+      "median_ms": 0.038,
+      "runs_ms": [
+        0.039,
+        0.038,
+        0.038
+      ]
+    },
+    "B2-SEP/BEFORE": {
+      "median_ms": 4.586,
+      "runs_ms": [
+        4.586,
+        4.714,
+        4.485
+      ]
+    },
+    "B2-SEP/AFTER": {
+      "median_ms": 0.909,
+      "runs_ms": [
+        0.979,
+        0.909,
+        0.884
+      ]
+    },
+    "B2-EMP/BEFORE": {
+      "median_ms": 176.704,
+      "runs_ms": [
+        176.704,
+        181.64,
+        174.817
+      ]
+    },
+    "B2-EMP/AFTER": {
+      "median_ms": 156.704,
+      "runs_ms": [
+        155.89,
+        156.704,
+        158.24
+      ]
+    }
+  },
+  "benchmark_hardware": {
+    "os": "macOS-27.0-arm64-arm-64bit",
+    "cpu": "Apple M3 Pro",
+    "logical_cpus": 11,
+    "ram_bytes": 19327352832,
+    "storage_probe_path": "/Users/tranthanhtung/Documents/Study hard/Kho dữ liệu /KDL-2026.1---Nhom13-main/repo-git",
+    "storage_free_bytes": 218876518400
+  },
+  "benchmark_pg_settings": {
+    "server_version": "18.7 (Postgres.app)",
+    "shared_buffers": "128MB",
+    "work_mem": "4MB",
+    "max_parallel_workers_per_gather": "2"
+  },
+  "evidence_directory": "evidence/TV3_week4/run_20261205",
+  "benchmark_directory": "reports/week4/benchmark_runs/TV3_20261206_delivery",
+  "sql_dax_manifest": "reports/week4/sql_dax_manifest.json",
+  "sql_dax_acceptance": "PENDING_TV4_TV5",
+  "freeze": "PENDING_TV1"
+}

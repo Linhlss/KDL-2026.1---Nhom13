@@ -1,0 +1,13 @@
+{
+  "01_week4_regression.log": "86366b3c833f9288148489707ca69240a66e922ecae6c0ee66e7e90e77bab278",
+  "02_live_delivery.log": "663a8f9e6927baede1a9d76e419abdbca914d6ade605c756ab2bcd73a7601c5d",
+  "03_schema_restore.log": "33f33914d628529f7fe1675b591379c289ec95e747303bd2003d9f3331d614f8",
+  "04_shipped_restore.log": "2e5defef6961aec9e10f7c44b439ef10c65df7dc8b16cd88cd4bfffe9f8b2121",
+  "05_sql_reference.log": "db4dabab816de6169a77cf83881e9b014b8e1f2fbc69893b83ff5ea29db563f7",
+  "06_historical_tv4.log": "c6749a60446f3475225136278ba3b6802b8915bc7bf8e192a6f0ea7fb139245a",
+  "07_benchmark.log": "a1a2ec71c60fefdef47eff19bff6420dc88a54fd7713d6b7ad453ec183d8be1c",
+  "delivery_check.json": "ef01049b67bd752d47b986413376b07e71f5263be4800610f92f1a46897dfd37",
+  "release_manifest.json": "99e2426b063ccdd5ba529b7a354e674177be7893e8dc5d373886b13483272c34",
+  "schema_check.json": "39d556a674f2f1af268bbfce3a0cf0eb73bbed5ad86c9f6d887d33c60dd8f28d",
+  "shipped_check.json": "40ca811c8581174a65b0e4a7caf002c6d2dd456ef472a7cc5133ef60e848d196"
+}

@@ -69,3 +69,13 @@ UNION ALL SELECT 'agency key 0 events', coalesce(sum(accessions + separations), 
 FROM mart.personnel_flows_monthly WHERE agency_key = 0
 UNION ALL SELECT 'category key 0 events', coalesce(sum(events), 0)
 FROM mart.personnel_flows_category_monthly WHERE category_key = 0;
+
+-- name: K06_K07_CATEGORY_AGENCY
+-- The category Mart supports the combined agency/category filter used on D2.
+-- Keep business codes in the grouping: Dimension surrogate keys are month-scoped.
+SELECT month_key, agency_code, family, category_code,
+       max(category_label) AS category_label, sum(events) AS events,
+       sum(source_rows) AS source_rows
+FROM mart.personnel_flows_category_monthly
+GROUP BY month_key, agency_code, family, category_code
+ORDER BY month_key, agency_code, family, category_code;
