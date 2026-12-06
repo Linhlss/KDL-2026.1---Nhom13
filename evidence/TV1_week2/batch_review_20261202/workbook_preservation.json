@@ -1,0 +1,21 @@
+{
+  "result": "PASS",
+  "literal_cells_changed": 35,
+  "unexpected_cell_changes": [],
+  "formulas_changed": 0,
+  "style_changes": 0,
+  "all_tv5_task_rows_preserved": true,
+  "J_reviewer_and_N_self_report_preserved": true,
+  "native_link_targets_verified": 10,
+  "done_total": 31,
+  "week2_done": 11,
+  "calculation_mode": "autoNoTable",
+  "iteration_enabled": true,
+  "iteration_count": 100,
+  "iteration_delta": 0.001,
+  "formula_scan": {
+    "new_or_changed_formula_violations": 0,
+    "baseline_percentage_style_findings_retained": 13,
+    "formulas_unchanged": true
+  }
+}

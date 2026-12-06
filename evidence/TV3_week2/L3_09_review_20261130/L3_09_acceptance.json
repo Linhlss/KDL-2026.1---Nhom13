@@ -1,0 +1,68 @@
+{
+  "task": "L3-09",
+  "status": "DONE",
+  "review_result": "PASS",
+  "reviewer": "Codex theo ủy quyền TV1",
+  "date": "2026-11-30",
+  "base_commit": "ad9595c965cfd723ee2868e5156a68bc1ab8c2a4",
+  "sql": {
+    "result": "PASS",
+    "source_commit": "ad9595c965cfd723ee2868e5156a68bc1ab8c2a4",
+    "private_drawio_sha256": "baa716f92c191d25c0b9ca32495392d02c30bea3e1bfc6102f1d89b10b2cbfb0",
+    "tables": 22,
+    "dw_columns": 50,
+    "mart_columns": 38,
+    "primary_keys": 21,
+    "foreign_keys": 33,
+    "fact_count": 3,
+    "dimension_count": 3,
+    "mart_count": 4,
+    "view": "audit.fk_lookup_coverage",
+    "reference_partial_index": "CREATE UNIQUE INDEX derived_ready_key ON ref.derived_lookup USING btree (relation, report_month, code) WHERE (load_status = 'READY'::text)",
+    "scope": "Physical schema source/export; not a new ETL run, business-reference approval or Power BI acceptance.",
+    "sql_database": "Disposable DB initialized from unchanged main DDL then removed"
+  },
+  "png": {
+    "result": "PASS",
+    "png_size": [
+      5200,
+      5440
+    ],
+    "source_xml_sha256": "baa716f92c191d25c0b9ca32495392d02c30bea3e1bfc6102f1d89b10b2cbfb0",
+    "embedded_xml_sha256": "baa716f92c191d25c0b9ca32495392d02c30bea3e1bfc6102f1d89b10b2cbfb0",
+    "png_sha256": "9876425c1bc8de30d37802e9f6af6bded32999f64e6967168e5e1cfafdc99276",
+    "png_bytes": 1365467,
+    "pixel_chunks_unchanged_by_xml_embedding": true,
+    "model_cells_verified": 43,
+    "label_and_vertex_geometry_match": true,
+    "edge_table_body_collisions": [],
+    "external_project_payload_transmitted": false,
+    "source_embedded_chunk": "tEXt mxfile, URI-encoded draw.io XML"
+  },
+  "render": {
+    "renderer": "Local mxGraph XML codec and browser renderer; source geometry/styles decoded, not redrawn",
+    "rendererVersion": "4.2.2",
+    "librarySource": "https://jgraph.github.io/mxgraph/javascript/mxClient.min.js",
+    "librarySha256": "776997760826fa8352f3935ebe5a7be90337bc33972861530f160f47948ea43f",
+    "documentation": "https://jgraph.github.io/mxgraph/docs/manual.html",
+    "sourceSha256": "baa716f92c191d25c0b9ca32495392d02c30bea3e1bfc6102f1d89b10b2cbfb0",
+    "width": 5200,
+    "height": 5440,
+    "scale": 2,
+    "bytes": 1318451,
+    "vertices": 22,
+    "edges": 21,
+    "externalRequestsBlocked": true,
+    "requests": [
+      "http://127.0.0.1:55170/",
+      "http://127.0.0.1:55170/mxClient.min.js"
+    ],
+    "blocked": []
+  },
+  "scope": "All three required diagram source/export pairs; physical G3 source/export corrected, historical G2 architecture/ETL preserved.",
+  "limits": [
+    "No ETL, dataset, database, Power BI, catalog/SCD, public or other task acceptance changes.",
+    "Does not replace a personal TV5 signature or close issue #30. Repo and GitHub remain unchanged.",
+    "Remote embed export was not executed after automatic review rejection. Export completed locally with external page requests blocked."
+  ]
+}

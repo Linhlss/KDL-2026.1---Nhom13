@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-02",
+  "task": "L4-06",
+  "status": "DONE",
+  "review": "PASS",
+  "reviewer": "Codex theo yêu cầu trực tiếp của người dùng",
+  "baseline_main": "3ba1f875aa995c797c861cea079528edfe819b04",
+  "evidence_revision": "592745f632d2db9bb4f8e299f0e3e49ee94e9fb3",
+  "acceptance_basis": "Người dùng chấp nhận ảnh làm bằng chứng hoàn thành MVP, không yêu cầu bàn giao PBIX để chốt L4-06.",
+  "observed": {
+    "model": "Ảnh 04: 4 quan hệ Dim→Mart, một chiều, 2 Mart và Month/Agency.",
+    "total_202504": {
+      "K01": 2271969,
+      "K06": 7153,
+      "K07": 24088
+    },
+    "AF_202504": {
+      "K01": 170447,
+      "K06": 270,
+      "K07": 1269
+    },
+    "comparison": "Số hiển thị trên ảnh total/AF khớp SQL đã kiểm độc lập cùng ngày."
+  },
+  "not_executed": [
+    "Mở PBIX",
+    "Refresh Power BI",
+    "Thao tác slicer trực tiếp",
+    "Thực thi DAX độc lập"
+  ],
+  "issue_33": "Giữ mở vì L4-05 còn sửa sơ đồ logic. L4-06 đã hoàn thành.",
+  "excluded": "Giữ nguyên toàn bộ task TV5. Không nghiệm thu full G3 hoặc public.",
+  "artifacts": [
+    {
+      "path": "evidence/TV4_week2/04_model_view.png",
+      "sha256": "1001060c3905eb31500a5e3d7b4ffae9a5d62ed98132ef42a1a21aa9a821df1d",
+      "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/592745f632d2db9bb4f8e299f0e3e49ee94e9fb3/evidence/TV4_week2/04_model_view.png"
+    },
+    {
+      "path": "evidence/TV4_week2/05_report_total.png",
+      "sha256": "71d8b610cddc00dbe953d5c3b232d198dc1baeefc1a26116c4c287eebbbc6481",
+      "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/592745f632d2db9bb4f8e299f0e3e49ee94e9fb3/evidence/TV4_week2/05_report_total.png"
+    },
+    {
+      "path": "evidence/TV4_week2/07_report_agency.png",
+      "sha256": "b5577e886747dad74f3d0ab77c7c5fddbb320c80e54be00ff35ceccd05dbd825",
+      "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/592745f632d2db9bb4f8e299f0e3e49ee94e9fb3/evidence/TV4_week2/07_report_agency.png"
+    },
+    {
+      "path": "evidence/TV4_week2/03_sql_kpi.png",
+      "sha256": "8128384b54246c76347fbaa7fcc484833a3980aa4f83319837f1343ea8aa1011",
+      "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/592745f632d2db9bb4f8e299f0e3e49ee94e9fb3/evidence/TV4_week2/03_sql_kpi.png"
+    },
+    {
+      "path": "evidence/TV4_week2/08_sql_agency_AF.png",
+      "sha256": "21759d2cef0258830e53126b576447a2da4f8a31b7a6b86590f662ca12b7851e",
+      "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/592745f632d2db9bb4f8e299f0e3e49ee94e9fb3/evidence/TV4_week2/08_sql_agency_AF.png"
+    }
+  ]
+}

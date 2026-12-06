@@ -1,0 +1,20 @@
+{
+  "result": "PASS",
+  "checks": {
+    "caption": "30/92 task DONE/PASS · Tuần 1: 20/21 · Tuần 2: 10/22 · 2026-11-30",
+    "teamRows": [
+      "TV17/2330.4%",
+      "TV29/1850.0%",
+      "TV39/1850.0%",
+      "TV43/1618.8%",
+      "TV52/1711.8%"
+    ],
+    "tracker": "d23e1f5b701be54eac0927f08c6fa3e763044341e13e41a4ec2a3a842a0602ab",
+    "total": 30,
+    "tv5": "2 / 9",
+    "overflow": false
+  },
+  "errors": [],
+  "reportModal": "PASS",
+  "externalRequestsBlocked": true
+}

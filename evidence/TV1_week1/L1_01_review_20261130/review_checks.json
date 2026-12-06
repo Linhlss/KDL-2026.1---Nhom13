@@ -1,0 +1,246 @@
+{
+  "base_commit": "587d236bf5fd215c7e32d6901c34c278eac770a2",
+  "reviewer": "Codex theo yêu cầu TV1",
+  "date": "2026-11-30",
+  "scope": "L1-01 scope/board only; administrative follow-up #64 unresolved, public deferred",
+  "passed": 31,
+  "failed": 0,
+  "total": 31,
+  "checks": [
+    {
+      "check": "Locked baseline has 12 files in four periods",
+      "result": "PASS",
+      "evidence": "docs/03_source_inventory.csv",
+      "actual": 12,
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "Baseline bytes/records in scope match inventory",
+      "result": "PASS",
+      "evidence": "docs/00_scope_decisions.md",
+      "actual": {
+        "bytes": 301504795,
+        "records": 9181290
+      },
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "Versions remain Employment v4 / events v5",
+      "result": "PASS",
+      "evidence": "docs/03_source_inventory.csv",
+      "actual": "No new dataset or periods introduced",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "Saved full-run evidence matches locked source counts",
+      "result": "PASS",
+      "evidence": "reports/week3/07_file_counts.csv",
+      "actual": "Retained evidence only; no new ETL execution",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "Teacher confirmations are retained without reopening ERD/unit",
+      "result": "PASS",
+      "evidence": "docs/00_scope_decisions.md",
+      "actual": "Reconstructed relational ERD approved; source PK/FK still need checks",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "Scope states 4 implemented Marts and original minimum 2",
+      "result": "PASS",
+      "evidence": "sql/04_create_marts.sql",
+      "actual": [
+        "workforce_monthly",
+        "personnel_flows_monthly",
+        "personnel_flows_category_monthly",
+        "dq_coverage_monthly"
+      ],
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "D1 has business question/source/period",
+      "result": "PASS",
+      "evidence": "docs/00_scope_decisions.md",
+      "actual": "D1",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "D2 has business question/source/period",
+      "result": "PASS",
+      "evidence": "docs/00_scope_decisions.md",
+      "actual": "D2",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "D3 has business question/source/period",
+      "result": "PASS",
+      "evidence": "docs/00_scope_decisions.md",
+      "actual": "D3",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "Snapshot change and event difference remain distinct",
+      "result": "PASS",
+      "evidence": "docs/00_scope_decisions.md",
+      "actual": "April figures and scope rules retained",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "P0/P1/P2 all have owner and acceptance boundaries",
+      "result": "PASS",
+      "evidence": "docs/00_scope_decisions.md",
+      "actual": "Main delivery, selected extension and optional analysis separated",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "Automatic period discovery is not falsely implemented",
+      "result": "PASS",
+      "evidence": "docs/00_scope_decisions.md",
+      "actual": "Baseline downloader does not equal auto-discovery extension",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "Five roles retain responsibility and handoff",
+      "result": "PASS",
+      "evidence": "docs/00_scope_decisions.md",
+      "actual": "TV1–TV5 unchanged; no real names invented",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "39-day plan retains all six stages",
+      "result": "PASS",
+      "evidence": "docs/00_scope_decisions.md",
+      "actual": "No project kickoff inferred from file or packet dates",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "Draft presentation allocates 40 minutes and is labeled provisional",
+      "result": "PASS",
+      "evidence": "docs/00_scope_decisions.md",
+      "actual": {
+        "minutes": [
+          6,
+          7,
+          8,
+          11,
+          5,
+          3
+        ],
+        "total": 40
+      },
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "Official schedule remains unresolved and traceable",
+      "result": "PASS",
+      "evidence": "docs/00_scope_decisions.md",
+      "actual": "Follow-up #64 remains TODO/NEED_CONFIRMATION, not completed",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "Public deferred, not accepted",
+      "result": "PASS",
+      "evidence": "docs/00_course_requirements.md",
+      "actual": "Feasibility accepted; anonymous/public not tested in this review",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "Week-1 board keeps denominator and deferred task",
+      "result": "PASS",
+      "evidence": "docs/00_task_board.md",
+      "actual": "20 accepted, 1 intentionally deferred; not all original 21 completed",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "No full course/gate acceptance inferred",
+      "result": "PASS",
+      "evidence": "docs/00_task_board.md",
+      "actual": "Task closure is scoped, not full project acceptance",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "Historical board preserved and current board separated",
+      "result": "PASS",
+      "evidence": "docs/history/00_task_board_before_L1_01_20261130.md",
+      "actual": "Old text retained; relative links adjusted for archive location",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "Internal links resolve",
+      "result": "PASS",
+      "evidence": "docs/00_scope_decisions.md",
+      "actual": [],
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "Internal links resolve",
+      "result": "PASS",
+      "evidence": "docs/00_task_board.md",
+      "actual": [],
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "Internal links resolve",
+      "result": "PASS",
+      "evidence": "docs/00_course_requirements.md",
+      "actual": [],
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "Internal links resolve",
+      "result": "PASS",
+      "evidence": "docs/00_next_steps_by_member.md",
+      "actual": [],
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "Internal links resolve",
+      "result": "PASS",
+      "evidence": "docs/history/00_task_board_before_L1_01_20261130.md",
+      "actual": [],
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "Internal links resolve",
+      "result": "PASS",
+      "evidence": "reports/L1_01_review_20261130.md",
+      "actual": [],
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "Source evidence or executable code is unchanged",
+      "result": "PASS",
+      "evidence": "evidence/TV1_week1/course_requirements_excerpt.json",
+      "actual": "0ff4118791ea606b72c1b0f40a949869a5bb881294f91fe7fedc0988614c0d43",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "Source evidence or executable code is unchanged",
+      "result": "PASS",
+      "evidence": "sql/03_dw_ddl.sql",
+      "actual": "cac8ae2ec04f78555a89e977c4e6a9e141b3b5c5d04d500a9d40849a05a7d2df",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "Source evidence or executable code is unchanged",
+      "result": "PASS",
+      "evidence": "sql/04_create_marts.sql",
+      "actual": "08fa57c1abd600a81fb8621d8c7dc26b7fc3e0c43107e919673e539ca3fe025c",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "Source evidence or executable code is unchanged",
+      "result": "PASS",
+      "evidence": "etl/g2_pipeline.py",
+      "actual": "48fd39082bb4313eeb9402133132cf5fc8b731de237cb9548954bd61c5b0c0f2",
+      "reviewer": "Codex theo yêu cầu TV1"
+    },
+    {
+      "check": "Source evidence or executable code is unchanged",
+      "result": "PASS",
+      "evidence": "etl/g2_model.py",
+      "actual": "e15a16b3e9e51686199ac751e6b5beac822e4ca1bc17b411dd5619f3bd914a7c",
+      "reviewer": "Codex theo yêu cầu TV1"
+    }
+  ]
+}

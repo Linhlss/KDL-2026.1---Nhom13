@@ -1,0 +1,2011 @@
+{
+  "phase": "database_replay",
+  "started_at": "2026-11-29T19:24:28.168529+07:00",
+  "completed_at": "2026-11-29T19:24:35.654756+07:00",
+  "python": "3.12.14",
+  "pyarrow": "26.0.1",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng",
+  "checks": [
+    {
+      "task_id": "L3-01",
+      "check": "environment_dependencies",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS",
+      "evidence": "environment_dependencies.txt",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-01",
+      "check": "environment_schemas_1",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS",
+      "evidence": "environment_schemas_1.txt",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-01",
+      "check": "environment_schemas_2",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS",
+      "evidence": "environment_schemas_2.txt",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-01",
+      "check": "All seven documented schemas exist",
+      "expected": [
+        "audit",
+        "dw",
+        "mart",
+        "ods",
+        "raw_meta",
+        "ref",
+        "staging"
+      ],
+      "actual": [
+        "audit",
+        "dw",
+        "mart",
+        "ods",
+        "raw_meta",
+        "ref",
+        "staging"
+      ],
+      "result": "PASS",
+      "evidence": "",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-01",
+      "check": "Example configuration has placeholders and no embedded password",
+      "expected": true,
+      "actual": true,
+      "result": "PASS",
+      "evidence": "",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-02",
+      "check": "load_accessions",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS",
+      "evidence": "load_accessions.txt",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-02",
+      "check": "accessions: count, unique ordinal, bounds, checksum",
+      "expected": [
+        7153,
+        7153,
+        1,
+        7153,
+        0
+      ],
+      "actual": [
+        7153,
+        7153,
+        1,
+        7153,
+        0
+      ],
+      "result": "PASS",
+      "evidence": "",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-02",
+      "check": "accessions: all raw fields are preserved as text",
+      "expected": [
+        [
+          "accession_category",
+          "text"
+        ],
+        [
+          "accession_category_code",
+          "text"
+        ],
+        [
+          "age_bracket",
+          "text"
+        ],
+        [
+          "agency",
+          "text"
+        ],
+        [
+          "agency_code",
+          "text"
+        ],
+        [
+          "agency_subelement",
+          "text"
+        ],
+        [
+          "agency_subelement_code",
+          "text"
+        ],
+        [
+          "annualized_adjusted_basic_pay",
+          "text"
+        ],
+        [
+          "appointment_not_to_exceed_date",
+          "text"
+        ],
+        [
+          "appointment_type",
+          "text"
+        ],
+        [
+          "appointment_type_code",
+          "text"
+        ],
+        [
+          "bargaining_unit",
+          "text"
+        ],
+        [
+          "bargaining_unit_code",
+          "text"
+        ],
+        [
+          "bargaining_unit_status",
+          "text"
+        ],
+        [
+          "cfo_act_agency_indicator",
+          "text"
+        ],
+        [
+          "consolidated_statistical_area",
+          "text"
+        ],
+        [
+          "consolidated_statistical_area_code",
+          "text"
+        ],
+        [
+          "core_based_statistical_area",
+          "text"
+        ],
+        [
+          "core_based_statistical_area_code",
+          "text"
+        ],
+        [
+          "count",
+          "text"
+        ],
+        [
+          "department",
+          "text"
+        ],
+        [
+          "department_code",
+          "text"
+        ],
+        [
+          "duty_station_city",
+          "text"
+        ],
+        [
+          "duty_station_code",
+          "text"
+        ],
+        [
+          "duty_station_country",
+          "text"
+        ],
+        [
+          "duty_station_country_code",
+          "text"
+        ],
+        [
+          "duty_station_county",
+          "text"
+        ],
+        [
+          "duty_station_county_code",
+          "text"
+        ],
+        [
+          "duty_station_state",
+          "text"
+        ],
+        [
+          "duty_station_state_abbreviation",
+          "text"
+        ],
+        [
+          "duty_station_state_country_territory_code",
+          "text"
+        ],
+        [
+          "education_level",
+          "text"
+        ],
+        [
+          "education_level_bracket",
+          "text"
+        ],
+        [
+          "education_level_code",
+          "text"
+        ],
+        [
+          "flsa_category",
+          "text"
+        ],
+        [
+          "flsa_category_code",
+          "text"
+        ],
+        [
+          "grade",
+          "text"
+        ],
+        [
+          "length_of_service_years",
+          "text"
+        ],
+        [
+          "locality_pay_area",
+          "text"
+        ],
+        [
+          "locality_pay_area_code",
+          "text"
+        ],
+        [
+          "nsftp_indicator",
+          "text"
+        ],
+        [
+          "occupational_category",
+          "text"
+        ],
+        [
+          "occupational_category_code",
+          "text"
+        ],
+        [
+          "occupational_group",
+          "text"
+        ],
+        [
+          "occupational_group_code",
+          "text"
+        ],
+        [
+          "occupational_series",
+          "text"
+        ],
+        [
+          "occupational_series_code",
+          "text"
+        ],
+        [
+          "pathways_group",
+          "text"
+        ],
+        [
+          "pay_basis",
+          "text"
+        ],
+        [
+          "pay_basis_code",
+          "text"
+        ],
+        [
+          "pay_plan",
+          "text"
+        ],
+        [
+          "pay_plan_code",
+          "text"
+        ],
+        [
+          "personnel_action_effective_date_yyyymm",
+          "text"
+        ],
+        [
+          "personnel_office_identifier_code",
+          "text"
+        ],
+        [
+          "position_occupied",
+          "text"
+        ],
+        [
+          "position_occupied_code",
+          "text"
+        ],
+        [
+          "service_computation_date_leave",
+          "text"
+        ],
+        [
+          "stem_occupation",
+          "text"
+        ],
+        [
+          "stem_occupation_type",
+          "text"
+        ],
+        [
+          "step_or_rate_type",
+          "text"
+        ],
+        [
+          "step_or_rate_type_code",
+          "text"
+        ],
+        [
+          "supervisory_status",
+          "text"
+        ],
+        [
+          "supervisory_status_code",
+          "text"
+        ],
+        [
+          "tenure",
+          "text"
+        ],
+        [
+          "tenure_code",
+          "text"
+        ],
+        [
+          "veteran_indicator",
+          "text"
+        ],
+        [
+          "work_schedule",
+          "text"
+        ],
+        [
+          "work_schedule_code",
+          "text"
+        ]
+      ],
+      "actual": [
+        [
+          "accession_category",
+          "text"
+        ],
+        [
+          "accession_category_code",
+          "text"
+        ],
+        [
+          "age_bracket",
+          "text"
+        ],
+        [
+          "agency",
+          "text"
+        ],
+        [
+          "agency_code",
+          "text"
+        ],
+        [
+          "agency_subelement",
+          "text"
+        ],
+        [
+          "agency_subelement_code",
+          "text"
+        ],
+        [
+          "annualized_adjusted_basic_pay",
+          "text"
+        ],
+        [
+          "appointment_not_to_exceed_date",
+          "text"
+        ],
+        [
+          "appointment_type",
+          "text"
+        ],
+        [
+          "appointment_type_code",
+          "text"
+        ],
+        [
+          "bargaining_unit",
+          "text"
+        ],
+        [
+          "bargaining_unit_code",
+          "text"
+        ],
+        [
+          "bargaining_unit_status",
+          "text"
+        ],
+        [
+          "cfo_act_agency_indicator",
+          "text"
+        ],
+        [
+          "consolidated_statistical_area",
+          "text"
+        ],
+        [
+          "consolidated_statistical_area_code",
+          "text"
+        ],
+        [
+          "core_based_statistical_area",
+          "text"
+        ],
+        [
+          "core_based_statistical_area_code",
+          "text"
+        ],
+        [
+          "count",
+          "text"
+        ],
+        [
+          "department",
+          "text"
+        ],
+        [
+          "department_code",
+          "text"
+        ],
+        [
+          "duty_station_city",
+          "text"
+        ],
+        [
+          "duty_station_code",
+          "text"
+        ],
+        [
+          "duty_station_country",
+          "text"
+        ],
+        [
+          "duty_station_country_code",
+          "text"
+        ],
+        [
+          "duty_station_county",
+          "text"
+        ],
+        [
+          "duty_station_county_code",
+          "text"
+        ],
+        [
+          "duty_station_state",
+          "text"
+        ],
+        [
+          "duty_station_state_abbreviation",
+          "text"
+        ],
+        [
+          "duty_station_state_country_territory_code",
+          "text"
+        ],
+        [
+          "education_level",
+          "text"
+        ],
+        [
+          "education_level_bracket",
+          "text"
+        ],
+        [
+          "education_level_code",
+          "text"
+        ],
+        [
+          "flsa_category",
+          "text"
+        ],
+        [
+          "flsa_category_code",
+          "text"
+        ],
+        [
+          "grade",
+          "text"
+        ],
+        [
+          "length_of_service_years",
+          "text"
+        ],
+        [
+          "locality_pay_area",
+          "text"
+        ],
+        [
+          "locality_pay_area_code",
+          "text"
+        ],
+        [
+          "nsftp_indicator",
+          "text"
+        ],
+        [
+          "occupational_category",
+          "text"
+        ],
+        [
+          "occupational_category_code",
+          "text"
+        ],
+        [
+          "occupational_group",
+          "text"
+        ],
+        [
+          "occupational_group_code",
+          "text"
+        ],
+        [
+          "occupational_series",
+          "text"
+        ],
+        [
+          "occupational_series_code",
+          "text"
+        ],
+        [
+          "pathways_group",
+          "text"
+        ],
+        [
+          "pay_basis",
+          "text"
+        ],
+        [
+          "pay_basis_code",
+          "text"
+        ],
+        [
+          "pay_plan",
+          "text"
+        ],
+        [
+          "pay_plan_code",
+          "text"
+        ],
+        [
+          "personnel_action_effective_date_yyyymm",
+          "text"
+        ],
+        [
+          "personnel_office_identifier_code",
+          "text"
+        ],
+        [
+          "position_occupied",
+          "text"
+        ],
+        [
+          "position_occupied_code",
+          "text"
+        ],
+        [
+          "service_computation_date_leave",
+          "text"
+        ],
+        [
+          "stem_occupation",
+          "text"
+        ],
+        [
+          "stem_occupation_type",
+          "text"
+        ],
+        [
+          "step_or_rate_type",
+          "text"
+        ],
+        [
+          "step_or_rate_type_code",
+          "text"
+        ],
+        [
+          "supervisory_status",
+          "text"
+        ],
+        [
+          "supervisory_status_code",
+          "text"
+        ],
+        [
+          "tenure",
+          "text"
+        ],
+        [
+          "tenure_code",
+          "text"
+        ],
+        [
+          "veteran_indicator",
+          "text"
+        ],
+        [
+          "work_schedule",
+          "text"
+        ],
+        [
+          "work_schedule_code",
+          "text"
+        ]
+      ],
+      "result": "PASS",
+      "evidence": "",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-02",
+      "check": "accessions: every loaded source cell equals Parquet",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS",
+      "evidence": "486404 source cells compared; special cases {'REDACTED': 51992, 'NULL': 13273, 'LEADING_ZERO': 30540}",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-04",
+      "check": "accessions: independently reproduce candidate-key review sample counts",
+      "expected": [
+        54,
+        265,
+        2593,
+        55,
+        20
+      ],
+      "actual": [
+        54,
+        265,
+        2593,
+        55,
+        20
+      ],
+      "result": "PASS",
+      "evidence": "docs/TV3_week1_erd_review.md (historical sample scope)",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-02",
+      "check": "sql_checks_accessions",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS",
+      "evidence": "sql_checks_accessions.txt",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-02",
+      "check": "key_profile_accessions",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS",
+      "evidence": "key_profile_accessions.txt",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-02",
+      "check": "load_employment",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS",
+      "evidence": "load_employment.txt",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-02",
+      "check": "employment: count, unique ordinal, bounds, checksum",
+      "expected": [
+        50000,
+        50000,
+        1,
+        50000,
+        0
+      ],
+      "actual": [
+        50000,
+        50000,
+        1,
+        50000,
+        0
+      ],
+      "result": "PASS",
+      "evidence": "",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-02",
+      "check": "employment: all raw fields are preserved as text",
+      "expected": [
+        [
+          "age_bracket",
+          "text"
+        ],
+        [
+          "agency",
+          "text"
+        ],
+        [
+          "agency_code",
+          "text"
+        ],
+        [
+          "agency_subelement",
+          "text"
+        ],
+        [
+          "agency_subelement_code",
+          "text"
+        ],
+        [
+          "annualized_adjusted_basic_pay",
+          "text"
+        ],
+        [
+          "appointment_type",
+          "text"
+        ],
+        [
+          "appointment_type_code",
+          "text"
+        ],
+        [
+          "bargaining_unit",
+          "text"
+        ],
+        [
+          "bargaining_unit_code",
+          "text"
+        ],
+        [
+          "bargaining_unit_status",
+          "text"
+        ],
+        [
+          "cfo_act_agency_indicator",
+          "text"
+        ],
+        [
+          "consolidated_statistical_area",
+          "text"
+        ],
+        [
+          "consolidated_statistical_area_code",
+          "text"
+        ],
+        [
+          "core_based_statistical_area",
+          "text"
+        ],
+        [
+          "core_based_statistical_area_code",
+          "text"
+        ],
+        [
+          "count",
+          "text"
+        ],
+        [
+          "department",
+          "text"
+        ],
+        [
+          "department_code",
+          "text"
+        ],
+        [
+          "duty_station_city",
+          "text"
+        ],
+        [
+          "duty_station_code",
+          "text"
+        ],
+        [
+          "duty_station_country",
+          "text"
+        ],
+        [
+          "duty_station_country_code",
+          "text"
+        ],
+        [
+          "duty_station_county",
+          "text"
+        ],
+        [
+          "duty_station_county_code",
+          "text"
+        ],
+        [
+          "duty_station_state",
+          "text"
+        ],
+        [
+          "duty_station_state_abbreviation",
+          "text"
+        ],
+        [
+          "duty_station_state_country_territory_code",
+          "text"
+        ],
+        [
+          "education_level",
+          "text"
+        ],
+        [
+          "education_level_bracket",
+          "text"
+        ],
+        [
+          "education_level_code",
+          "text"
+        ],
+        [
+          "flsa_category",
+          "text"
+        ],
+        [
+          "flsa_category_code",
+          "text"
+        ],
+        [
+          "grade",
+          "text"
+        ],
+        [
+          "length_of_service_years",
+          "text"
+        ],
+        [
+          "locality_pay_area",
+          "text"
+        ],
+        [
+          "locality_pay_area_code",
+          "text"
+        ],
+        [
+          "nsftp_indicator",
+          "text"
+        ],
+        [
+          "occupational_category",
+          "text"
+        ],
+        [
+          "occupational_category_code",
+          "text"
+        ],
+        [
+          "occupational_group",
+          "text"
+        ],
+        [
+          "occupational_group_code",
+          "text"
+        ],
+        [
+          "occupational_series",
+          "text"
+        ],
+        [
+          "occupational_series_code",
+          "text"
+        ],
+        [
+          "pay_basis",
+          "text"
+        ],
+        [
+          "pay_basis_code",
+          "text"
+        ],
+        [
+          "pay_plan",
+          "text"
+        ],
+        [
+          "pay_plan_code",
+          "text"
+        ],
+        [
+          "personnel_office_identifier_code",
+          "text"
+        ],
+        [
+          "position_occupied",
+          "text"
+        ],
+        [
+          "position_occupied_code",
+          "text"
+        ],
+        [
+          "service_computation_date_leave",
+          "text"
+        ],
+        [
+          "snapshot_yyyymm",
+          "text"
+        ],
+        [
+          "stem_occupation",
+          "text"
+        ],
+        [
+          "stem_occupation_type",
+          "text"
+        ],
+        [
+          "step_or_rate_type",
+          "text"
+        ],
+        [
+          "step_or_rate_type_code",
+          "text"
+        ],
+        [
+          "supervisory_status",
+          "text"
+        ],
+        [
+          "supervisory_status_code",
+          "text"
+        ],
+        [
+          "tenure",
+          "text"
+        ],
+        [
+          "tenure_code",
+          "text"
+        ],
+        [
+          "veteran_indicator",
+          "text"
+        ],
+        [
+          "work_schedule",
+          "text"
+        ],
+        [
+          "work_schedule_code",
+          "text"
+        ]
+      ],
+      "actual": [
+        [
+          "age_bracket",
+          "text"
+        ],
+        [
+          "agency",
+          "text"
+        ],
+        [
+          "agency_code",
+          "text"
+        ],
+        [
+          "agency_subelement",
+          "text"
+        ],
+        [
+          "agency_subelement_code",
+          "text"
+        ],
+        [
+          "annualized_adjusted_basic_pay",
+          "text"
+        ],
+        [
+          "appointment_type",
+          "text"
+        ],
+        [
+          "appointment_type_code",
+          "text"
+        ],
+        [
+          "bargaining_unit",
+          "text"
+        ],
+        [
+          "bargaining_unit_code",
+          "text"
+        ],
+        [
+          "bargaining_unit_status",
+          "text"
+        ],
+        [
+          "cfo_act_agency_indicator",
+          "text"
+        ],
+        [
+          "consolidated_statistical_area",
+          "text"
+        ],
+        [
+          "consolidated_statistical_area_code",
+          "text"
+        ],
+        [
+          "core_based_statistical_area",
+          "text"
+        ],
+        [
+          "core_based_statistical_area_code",
+          "text"
+        ],
+        [
+          "count",
+          "text"
+        ],
+        [
+          "department",
+          "text"
+        ],
+        [
+          "department_code",
+          "text"
+        ],
+        [
+          "duty_station_city",
+          "text"
+        ],
+        [
+          "duty_station_code",
+          "text"
+        ],
+        [
+          "duty_station_country",
+          "text"
+        ],
+        [
+          "duty_station_country_code",
+          "text"
+        ],
+        [
+          "duty_station_county",
+          "text"
+        ],
+        [
+          "duty_station_county_code",
+          "text"
+        ],
+        [
+          "duty_station_state",
+          "text"
+        ],
+        [
+          "duty_station_state_abbreviation",
+          "text"
+        ],
+        [
+          "duty_station_state_country_territory_code",
+          "text"
+        ],
+        [
+          "education_level",
+          "text"
+        ],
+        [
+          "education_level_bracket",
+          "text"
+        ],
+        [
+          "education_level_code",
+          "text"
+        ],
+        [
+          "flsa_category",
+          "text"
+        ],
+        [
+          "flsa_category_code",
+          "text"
+        ],
+        [
+          "grade",
+          "text"
+        ],
+        [
+          "length_of_service_years",
+          "text"
+        ],
+        [
+          "locality_pay_area",
+          "text"
+        ],
+        [
+          "locality_pay_area_code",
+          "text"
+        ],
+        [
+          "nsftp_indicator",
+          "text"
+        ],
+        [
+          "occupational_category",
+          "text"
+        ],
+        [
+          "occupational_category_code",
+          "text"
+        ],
+        [
+          "occupational_group",
+          "text"
+        ],
+        [
+          "occupational_group_code",
+          "text"
+        ],
+        [
+          "occupational_series",
+          "text"
+        ],
+        [
+          "occupational_series_code",
+          "text"
+        ],
+        [
+          "pay_basis",
+          "text"
+        ],
+        [
+          "pay_basis_code",
+          "text"
+        ],
+        [
+          "pay_plan",
+          "text"
+        ],
+        [
+          "pay_plan_code",
+          "text"
+        ],
+        [
+          "personnel_office_identifier_code",
+          "text"
+        ],
+        [
+          "position_occupied",
+          "text"
+        ],
+        [
+          "position_occupied_code",
+          "text"
+        ],
+        [
+          "service_computation_date_leave",
+          "text"
+        ],
+        [
+          "snapshot_yyyymm",
+          "text"
+        ],
+        [
+          "stem_occupation",
+          "text"
+        ],
+        [
+          "stem_occupation_type",
+          "text"
+        ],
+        [
+          "step_or_rate_type",
+          "text"
+        ],
+        [
+          "step_or_rate_type_code",
+          "text"
+        ],
+        [
+          "supervisory_status",
+          "text"
+        ],
+        [
+          "supervisory_status_code",
+          "text"
+        ],
+        [
+          "tenure",
+          "text"
+        ],
+        [
+          "tenure_code",
+          "text"
+        ],
+        [
+          "veteran_indicator",
+          "text"
+        ],
+        [
+          "work_schedule",
+          "text"
+        ],
+        [
+          "work_schedule_code",
+          "text"
+        ]
+      ],
+      "result": "PASS",
+      "evidence": "",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-02",
+      "check": "employment: every loaded source cell equals Parquet",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS",
+      "evidence": "3200000 source cells compared; special cases {'LEADING_ZERO': 202417, 'REDACTED': 320196, 'NULL': 3018}",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-04",
+      "check": "employment: independently reproduce candidate-key review sample counts",
+      "expected": [
+        31,
+        426,
+        16004,
+        55,
+        0
+      ],
+      "actual": [
+        31,
+        426,
+        16004,
+        55,
+        0
+      ],
+      "result": "PASS",
+      "evidence": "docs/TV3_week1_erd_review.md (historical sample scope)",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-02",
+      "check": "sql_checks_employment",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS",
+      "evidence": "sql_checks_employment.txt",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-02",
+      "check": "key_profile_employment",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS",
+      "evidence": "key_profile_employment.txt",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-02",
+      "check": "load_separations",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS",
+      "evidence": "load_separations.txt",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-02",
+      "check": "separations: count, unique ordinal, bounds, checksum",
+      "expected": [
+        24088,
+        24088,
+        1,
+        24088,
+        0
+      ],
+      "actual": [
+        24088,
+        24088,
+        1,
+        24088,
+        0
+      ],
+      "result": "PASS",
+      "evidence": "",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-02",
+      "check": "separations: all raw fields are preserved as text",
+      "expected": [
+        [
+          "age_bracket",
+          "text"
+        ],
+        [
+          "agency",
+          "text"
+        ],
+        [
+          "agency_code",
+          "text"
+        ],
+        [
+          "agency_subelement",
+          "text"
+        ],
+        [
+          "agency_subelement_code",
+          "text"
+        ],
+        [
+          "annualized_adjusted_basic_pay",
+          "text"
+        ],
+        [
+          "appointment_not_to_exceed_date",
+          "text"
+        ],
+        [
+          "appointment_type",
+          "text"
+        ],
+        [
+          "appointment_type_code",
+          "text"
+        ],
+        [
+          "bargaining_unit",
+          "text"
+        ],
+        [
+          "bargaining_unit_code",
+          "text"
+        ],
+        [
+          "bargaining_unit_status",
+          "text"
+        ],
+        [
+          "cfo_act_agency_indicator",
+          "text"
+        ],
+        [
+          "consolidated_statistical_area",
+          "text"
+        ],
+        [
+          "consolidated_statistical_area_code",
+          "text"
+        ],
+        [
+          "core_based_statistical_area",
+          "text"
+        ],
+        [
+          "core_based_statistical_area_code",
+          "text"
+        ],
+        [
+          "count",
+          "text"
+        ],
+        [
+          "department",
+          "text"
+        ],
+        [
+          "department_code",
+          "text"
+        ],
+        [
+          "drp_indicator",
+          "text"
+        ],
+        [
+          "duty_station_city",
+          "text"
+        ],
+        [
+          "duty_station_code",
+          "text"
+        ],
+        [
+          "duty_station_country",
+          "text"
+        ],
+        [
+          "duty_station_country_code",
+          "text"
+        ],
+        [
+          "duty_station_county",
+          "text"
+        ],
+        [
+          "duty_station_county_code",
+          "text"
+        ],
+        [
+          "duty_station_state",
+          "text"
+        ],
+        [
+          "duty_station_state_abbreviation",
+          "text"
+        ],
+        [
+          "duty_station_state_country_territory_code",
+          "text"
+        ],
+        [
+          "education_level",
+          "text"
+        ],
+        [
+          "education_level_bracket",
+          "text"
+        ],
+        [
+          "education_level_code",
+          "text"
+        ],
+        [
+          "flsa_category",
+          "text"
+        ],
+        [
+          "flsa_category_code",
+          "text"
+        ],
+        [
+          "grade",
+          "text"
+        ],
+        [
+          "length_of_service_years",
+          "text"
+        ],
+        [
+          "locality_pay_area",
+          "text"
+        ],
+        [
+          "locality_pay_area_code",
+          "text"
+        ],
+        [
+          "nsftp_indicator",
+          "text"
+        ],
+        [
+          "occupational_category",
+          "text"
+        ],
+        [
+          "occupational_category_code",
+          "text"
+        ],
+        [
+          "occupational_group",
+          "text"
+        ],
+        [
+          "occupational_group_code",
+          "text"
+        ],
+        [
+          "occupational_series",
+          "text"
+        ],
+        [
+          "occupational_series_code",
+          "text"
+        ],
+        [
+          "pathways_group",
+          "text"
+        ],
+        [
+          "pay_basis",
+          "text"
+        ],
+        [
+          "pay_basis_code",
+          "text"
+        ],
+        [
+          "pay_plan",
+          "text"
+        ],
+        [
+          "pay_plan_code",
+          "text"
+        ],
+        [
+          "personnel_action_effective_date_yyyymm",
+          "text"
+        ],
+        [
+          "personnel_office_identifier_code",
+          "text"
+        ],
+        [
+          "position_occupied",
+          "text"
+        ],
+        [
+          "position_occupied_code",
+          "text"
+        ],
+        [
+          "separation_category",
+          "text"
+        ],
+        [
+          "separation_category_code",
+          "text"
+        ],
+        [
+          "service_computation_date_leave",
+          "text"
+        ],
+        [
+          "stem_occupation",
+          "text"
+        ],
+        [
+          "stem_occupation_type",
+          "text"
+        ],
+        [
+          "step_or_rate_type",
+          "text"
+        ],
+        [
+          "step_or_rate_type_code",
+          "text"
+        ],
+        [
+          "supervisory_status",
+          "text"
+        ],
+        [
+          "supervisory_status_code",
+          "text"
+        ],
+        [
+          "tenure",
+          "text"
+        ],
+        [
+          "tenure_code",
+          "text"
+        ],
+        [
+          "veteran_indicator",
+          "text"
+        ],
+        [
+          "work_schedule",
+          "text"
+        ],
+        [
+          "work_schedule_code",
+          "text"
+        ]
+      ],
+      "actual": [
+        [
+          "age_bracket",
+          "text"
+        ],
+        [
+          "agency",
+          "text"
+        ],
+        [
+          "agency_code",
+          "text"
+        ],
+        [
+          "agency_subelement",
+          "text"
+        ],
+        [
+          "agency_subelement_code",
+          "text"
+        ],
+        [
+          "annualized_adjusted_basic_pay",
+          "text"
+        ],
+        [
+          "appointment_not_to_exceed_date",
+          "text"
+        ],
+        [
+          "appointment_type",
+          "text"
+        ],
+        [
+          "appointment_type_code",
+          "text"
+        ],
+        [
+          "bargaining_unit",
+          "text"
+        ],
+        [
+          "bargaining_unit_code",
+          "text"
+        ],
+        [
+          "bargaining_unit_status",
+          "text"
+        ],
+        [
+          "cfo_act_agency_indicator",
+          "text"
+        ],
+        [
+          "consolidated_statistical_area",
+          "text"
+        ],
+        [
+          "consolidated_statistical_area_code",
+          "text"
+        ],
+        [
+          "core_based_statistical_area",
+          "text"
+        ],
+        [
+          "core_based_statistical_area_code",
+          "text"
+        ],
+        [
+          "count",
+          "text"
+        ],
+        [
+          "department",
+          "text"
+        ],
+        [
+          "department_code",
+          "text"
+        ],
+        [
+          "drp_indicator",
+          "text"
+        ],
+        [
+          "duty_station_city",
+          "text"
+        ],
+        [
+          "duty_station_code",
+          "text"
+        ],
+        [
+          "duty_station_country",
+          "text"
+        ],
+        [
+          "duty_station_country_code",
+          "text"
+        ],
+        [
+          "duty_station_county",
+          "text"
+        ],
+        [
+          "duty_station_county_code",
+          "text"
+        ],
+        [
+          "duty_station_state",
+          "text"
+        ],
+        [
+          "duty_station_state_abbreviation",
+          "text"
+        ],
+        [
+          "duty_station_state_country_territory_code",
+          "text"
+        ],
+        [
+          "education_level",
+          "text"
+        ],
+        [
+          "education_level_bracket",
+          "text"
+        ],
+        [
+          "education_level_code",
+          "text"
+        ],
+        [
+          "flsa_category",
+          "text"
+        ],
+        [
+          "flsa_category_code",
+          "text"
+        ],
+        [
+          "grade",
+          "text"
+        ],
+        [
+          "length_of_service_years",
+          "text"
+        ],
+        [
+          "locality_pay_area",
+          "text"
+        ],
+        [
+          "locality_pay_area_code",
+          "text"
+        ],
+        [
+          "nsftp_indicator",
+          "text"
+        ],
+        [
+          "occupational_category",
+          "text"
+        ],
+        [
+          "occupational_category_code",
+          "text"
+        ],
+        [
+          "occupational_group",
+          "text"
+        ],
+        [
+          "occupational_group_code",
+          "text"
+        ],
+        [
+          "occupational_series",
+          "text"
+        ],
+        [
+          "occupational_series_code",
+          "text"
+        ],
+        [
+          "pathways_group",
+          "text"
+        ],
+        [
+          "pay_basis",
+          "text"
+        ],
+        [
+          "pay_basis_code",
+          "text"
+        ],
+        [
+          "pay_plan",
+          "text"
+        ],
+        [
+          "pay_plan_code",
+          "text"
+        ],
+        [
+          "personnel_action_effective_date_yyyymm",
+          "text"
+        ],
+        [
+          "personnel_office_identifier_code",
+          "text"
+        ],
+        [
+          "position_occupied",
+          "text"
+        ],
+        [
+          "position_occupied_code",
+          "text"
+        ],
+        [
+          "separation_category",
+          "text"
+        ],
+        [
+          "separation_category_code",
+          "text"
+        ],
+        [
+          "service_computation_date_leave",
+          "text"
+        ],
+        [
+          "stem_occupation",
+          "text"
+        ],
+        [
+          "stem_occupation_type",
+          "text"
+        ],
+        [
+          "step_or_rate_type",
+          "text"
+        ],
+        [
+          "step_or_rate_type_code",
+          "text"
+        ],
+        [
+          "supervisory_status",
+          "text"
+        ],
+        [
+          "supervisory_status_code",
+          "text"
+        ],
+        [
+          "tenure",
+          "text"
+        ],
+        [
+          "tenure_code",
+          "text"
+        ],
+        [
+          "veteran_indicator",
+          "text"
+        ],
+        [
+          "work_schedule",
+          "text"
+        ],
+        [
+          "work_schedule_code",
+          "text"
+        ]
+      ],
+      "result": "PASS",
+      "evidence": "",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-02",
+      "check": "separations: every loaded source cell equals Parquet",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS",
+      "evidence": "1662072 source cells compared; special cases {'NULL': 47309, 'LEADING_ZERO': 92691, 'REDACTED': 126966}",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-02",
+      "check": "sql_checks_separations",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS",
+      "evidence": "sql_checks_separations.txt",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-02",
+      "check": "key_profile_separations",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS",
+      "evidence": "key_profile_separations.txt",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-02",
+      "check": "rerun_accessions",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS",
+      "evidence": "rerun_accessions.txt",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-02",
+      "check": "Successful rerun preserves all rows and values",
+      "expected": [
+        7153,
+        "ef98a42ce1370ae5062903ed5f1f3865"
+      ],
+      "actual": [
+        7153,
+        "ef98a42ce1370ae5062903ed5f1f3865"
+      ],
+      "result": "PASS",
+      "evidence": "",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-02",
+      "check": "reject_wrong_checksum",
+      "expected": 1,
+      "actual": 1,
+      "result": "PASS",
+      "evidence": "reject_wrong_checksum.txt",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-02",
+      "check": "Wrong checksum leaves previous committed target unchanged",
+      "expected": [
+        7153,
+        "ef98a42ce1370ae5062903ed5f1f3865"
+      ],
+      "actual": [
+        7153,
+        "ef98a42ce1370ae5062903ed5f1f3865"
+      ],
+      "result": "PASS",
+      "evidence": "",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-02",
+      "check": "Injected post-COPY failure actually occurs",
+      "expected": true,
+      "actual": true,
+      "result": "PASS",
+      "evidence": "",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-02",
+      "check": "Transaction rollback restores all previous committed rows",
+      "expected": [
+        7153,
+        "ef98a42ce1370ae5062903ed5f1f3865"
+      ],
+      "actual": [
+        7153,
+        "ef98a42ce1370ae5062903ed5f1f3865"
+      ],
+      "result": "PASS",
+      "evidence": "",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    },
+    {
+      "task_id": "L3-01",
+      "check": "environment_final_tables",
+      "expected": 0,
+      "actual": 0,
+      "result": "PASS",
+      "evidence": "environment_final_tables.txt",
+      "reviewer": "TV5 — Codex kiểm theo yêu cầu người dùng"
+    }
+  ],
+  "postgresql": "PostgreSQL 17.12 (Homebrew) on aarch64-apple-darwin25.6.0, compiled by Apple clang version 21.0.0 (clang-2100.4.1.1), 64-bit",
+  "database": "isolated QA cluster / workforce_dw",
+  "copied_source_cells": 5348476,
+  "scope": "Week-1 prototype only, including April Separations continuation. Does not accept full G2/G3, ODS/Fact/Mart, DAX or TV4 connection."
+}

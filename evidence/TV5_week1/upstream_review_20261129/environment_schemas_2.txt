@@ -1,0 +1,17 @@
+BEGIN
+CREATE SCHEMA
+CREATE SCHEMA
+CREATE SCHEMA
+CREATE SCHEMA
+CREATE SCHEMA
+CREATE SCHEMA
+CREATE SCHEMA
+COMMIT
+
+psql:/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/sql/01_create_schemas.sql:4: NOTICE:  schema "raw_meta" already exists, skipping
+psql:/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/sql/01_create_schemas.sql:5: NOTICE:  schema "staging" already exists, skipping
+psql:/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/sql/01_create_schemas.sql:6: NOTICE:  schema "ref" already exists, skipping
+psql:/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/sql/01_create_schemas.sql:7: NOTICE:  schema "ods" already exists, skipping
+psql:/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/sql/01_create_schemas.sql:8: NOTICE:  schema "dw" already exists, skipping
+psql:/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/sql/01_create_schemas.sql:9: NOTICE:  schema "mart" already exists, skipping
+psql:/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/sql/01_create_schemas.sql:10: NOTICE:  schema "audit" already exists, skipping

@@ -1,0 +1,15 @@
+﻿id,type,name,requirement,dashboard,acceptance
+FR01,FR,Chọn đúng kỳ,"Chỉ chọn một snapshot cho D1/D3, một tháng báo cáo cho D2. Hiện kỳ và đơn vị trên trang.",D1/D2/D3,Đổi tháng và đối chiếu SQL cùng kỳ; thiếu tháng trước thì K02/K03 trống.
+FR02,FR,Lọc cơ quan xuyên kỳ,"Lọc/so sánh bằng agency_code ổn định, giữ agency_key theo từng tháng.",D1/D2/D3,"AF 202503–202504: 171.750 và 170.447 người, K02 = −1.303."
+FR03,FR,Đọc quy mô và cơ cấu,"D1 hiển thị K01 và K04, gồm Unknown trong tổng. Mẫu số K04 bỏ đúng filter Agency.",D1,202504 toàn kỳ: K01 = 2.271.969 người; tổng tỷ trọng cùng phạm vi bằng 100%.
+FR04,FR,Đọc lượt hành động,D2 tính K06/K07/K08 từ hai họ event tổng hợp riêng. Khi lọc category dùng Mart có category_key và đúng family.,D2,"202504: K06 = 7.153, K07 = 24.088, K08 = −16.935 lượt; cộng category khớp tổng."
+FR05,FR,So hai snapshot,"D3 tính K02/K03 giữa hai tháng lịch liền trước, theo cùng agency_code và phạm vi.",D3,"202504: −17.223 người, xấp xỉ −0,75%; 202503 thiếu kỳ trước nên trống."
+FR06,FR,Giữ Unknown và REDACTED,"Giữ key 0 trong tổng. Phân biệt thiếu/không tra được/REDACTED, giữ mã gốc và trạng thái lookup.",D1/D2/D3,Fixture Unknown vẫn có trong tổng; không biến REDACTED hoặc thiếu dữ liệu thành 0.
+FR07,FR,Hiển thị độ đầy đủ đúng nghĩa,K10 chính thức chỉ có khi reference VERIFIED/COMPLETE và mẫu số > 0. Tách tỷ lệ lookup DW.,D1/D2/D3,"Reference PARTIAL hoặc eligible = 0 cho kết quả BLANK, không dùng tỷ lệ DW thay thế."
+FR08,FR,Giới hạn chức năng chưa có nguồn,K05 theo nghề/địa điểm/pay plan–grade chưa bật; K09 tạm ẩn. Tháng hiệu lực chưa có slicer trên Mart hiện tại.,D1/D2/D3,Không có slicer/heatmap hoặc nhận xét nguyên nhân từ các chiều chưa triển khai. K08 không thay K02.
+NFR01,NFR,Truy vết và tái lập,"Mỗi lần nạp ghi file/version/SHA-256, code revision, run_id; mỗi dòng Fact truy được ODS bằng file_id và source_row_ordinal.",D1/D2/D3,"Đối chiếu inventory, audit và FK lineage; cùng input có cùng số liệu."
+NFR02,NFR,Bảo toàn dữ liệu,Số dòng Source–Staging–ODS–Fact giữ nguyên cho file đã nạp; rerun cùng file/hash không tạo bản ghi thừa.,D1/D2/D3,"So count từng họ/từng kỳ, kiểm PK/FK và kết quả SKIPPED của rerun."
+NFR03,NFR,Diễn giải rõ ràng,"Phân biệt người của snapshot và lượt hành động; hiện kỳ, đơn vị và hạn chế nguồn.",D1/D2/D3,"Kiểm nhãn trên ảnh D1–D3 và đối chiếu KPI Dictionary, không diễn giải K08 là thay đổi headcount."
+NFR04,NFR,Phạm vi dữ liệu BI,Power BI dùng Dimension và Mart tổng hợp theo gói được chọn. Public tiếp tục hoãn theo quyết định của người dùng.,D1/D2/D3,Kiểm danh sách bảng model và dump; chưa nghiệm thu công bố hoặc dữ liệu cấp bản ghi trên public.
+NFR05,NFR,Bàn giao kiểm được,"Có DDL, SQL tham chiếu, lệnh restore, phiên bản dữ liệu và ảnh có bộ lọc.",D1/D2/D3,L4-06 nhận ảnh model/total/AF và bảng SQL–DAX theo tiêu chí đã chốt; QA TV5 theo task riêng.
+NFR06,NFR,Đo hiệu năng có thể so,"Khi báo cáo hiệu năng, đo trước/sau trên cùng query, dữ liệu và cấu hình; ghi thời gian, kế hoạch và số lần chạy.",D1/D2/D3,Đối chiếu benchmark/runbook; không tự đặt hoặc công bố SLA chưa đo.

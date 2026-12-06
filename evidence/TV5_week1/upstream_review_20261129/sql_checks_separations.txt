@@ -1,0 +1,26 @@
+Null display is "NULL".
+ sql_count | distinct_ordinals | first_ordinal | last_ordinal | duplicate_source_keys | wrong_source_hashes 
+-----------+-------------------+---------------+--------------+-----------------------+---------------------
+     24088 |             24088 |             1 |        24088 |                     0 |                   0
+(1 row)
+
+ data_type | columns 
+-----------+---------
+ bigint    |       1
+ text      |      70
+(2 rows)
+
+             field             | nulls | empty | redacted | zero | leading_zero 
+-------------------------------+-------+-------+----------+------+--------------
+ agency_code                   |     0 |     0 |        0 |    0 |            0
+ agency_subelement_code        |     0 |     0 |        0 |    0 |            0
+ annualized_adjusted_basic_pay |   313 |     0 |     6355 |    3 |            0
+ count                         |     0 |     0 |        0 |    0 |            0
+ duty_station_code             |     0 |     0 |     6329 |    0 |         2289
+ grade                         |    13 |     0 |       20 |    0 |        12028
+ occupational_series_code      |     0 |     0 |        0 |    0 |        16589
+ pay_plan_code                 |     3 |     0 |        0 |    0 |            0
+(8 rows)
+
+PASS count, ordinal, checksum and source column types
+

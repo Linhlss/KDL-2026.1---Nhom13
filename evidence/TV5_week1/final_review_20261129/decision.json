@@ -1,0 +1,21 @@
+{
+  "recorded_date": "2026-11-29",
+  "requested_by": "TV1",
+  "executed_by": "Codex theo yêu cầu TV1",
+  "authorization_quote": "xác nhận lại tất cả những việc ngừoi 5 đã làm, sau đó cập nhật và đóng các issue, sync với dashboard và tracker",
+  "review_completed": true,
+  "accepted_tv5_tasks": ["L5-01", "L5-02"],
+  "accepted_upstream_tasks": ["L2-01", "L2-03", "L2-04", "L2-05", "L3-01", "L3-02", "L3-03", "L3-04"],
+  "partial_tv5_tasks": ["L5-04", "L5-05"],
+  "deferred_tv5_tasks": ["L5-03"],
+  "failed_upstream_tasks": ["L2-02"],
+  "issues_expected_closed": [7, 9, 10, 11, 21, 22, 23, 24, 34, 35],
+  "issues_keep_open": [8, 36, 37, 38, 39],
+  "review_evidence": [
+    "evidence/TV5_week1/package_verification.txt",
+    "evidence/TV5_week1/upstream_review_20261129/source_documents.json",
+    "evidence/TV5_week1/upstream_review_20261129/database_replay.json",
+    "reports/TV5_upstream_week1_review.md"
+  ],
+  "limits": "Nghiệm thu phạm vi tuần 1. Prototype Employment chỉ có 50.000 dòng; không coi 8 task upstream là 8 task riêng của TV5. Chưa nghiệm thu full G2/G3, FK nghiệp vụ lịch sử, SQL–DAX, benchmark hay public. Không ghi chữ ký cá nhân của TV2/TV3/TV4/TV5. Trạng thái issue thực tế lưu riêng sau khi cập nhật GitHub."
+}

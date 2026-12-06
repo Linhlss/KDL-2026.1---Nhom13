@@ -1,0 +1,25 @@
+{
+  "result": "PASS",
+  "remote_main": "a51177452aac0db9ecc735723b681446aacaa49e",
+  "verified_changed_blobs": 138,
+  "remote_tracker_sha256": "d23e1f5b701be54eac0927f08c6fa3e763044341e13e41a4ec2a3a842a0602ab",
+  "accepted_total": 30,
+  "accepted_week2": 10,
+  "closed_issues": [
+    16,
+    20,
+    25,
+    26,
+    28,
+    30
+  ],
+  "review_issues": [
+    18,
+    29,
+    33
+  ],
+  "public_issue_36": "OPEN/DEFERRED",
+  "repo_status": "",
+  "google_sheets_modified": false,
+  "published_website_modified": false
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "check": "g2_source_checks",
+    "exit_code": 0
+  },
+  {
+    "check": "g2_model_checks",
+    "exit_code": 0
+  },
+  {
+    "check": "g2_replay_checks",
+    "exit_code": 0
+  },
+  {
+    "check": "g2_coverage_checks",
+    "exit_code": 0
+  }
+]

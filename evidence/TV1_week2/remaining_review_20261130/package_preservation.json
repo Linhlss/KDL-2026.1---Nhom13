@@ -1,0 +1,346 @@
+{
+  "edited_parts": [
+    "xl/worksheets/sheet1.xml",
+    "xl/worksheets/sheet2.xml",
+    "xl/worksheets/sheet3.xml"
+  ],
+  "formula_cache_changes": [
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "E6",
+      "before": [
+        "n",
+        "24"
+      ],
+      "after": [
+        "n",
+        "29"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "I6",
+      "before": [
+        "n",
+        "0.2608695652173913"
+      ],
+      "after": [
+        "n",
+        "0.31521739130434784"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "C12",
+      "before": [
+        "n",
+        "8"
+      ],
+      "after": [
+        "n",
+        "9"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "D12",
+      "before": [
+        "n",
+        "0.4444444444444444"
+      ],
+      "after": [
+        "n",
+        "0.5"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "J12",
+      "before": [
+        "n",
+        "4"
+      ],
+      "after": [
+        "n",
+        "9"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "K12",
+      "before": [
+        "n",
+        "0.18181818181818182"
+      ],
+      "after": [
+        "n",
+        "0.4090909090909091"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "C13",
+      "before": [
+        "n",
+        "4"
+      ],
+      "after": [
+        "n",
+        "8"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "D13",
+      "before": [
+        "n",
+        "0.2222222222222222"
+      ],
+      "after": [
+        "n",
+        "0.4444444444444444"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "B22",
+      "before": [
+        "n",
+        "18"
+      ],
+      "after": [
+        "n",
+        "13"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "B36",
+      "before": [
+        "n",
+        "3"
+      ],
+      "after": [
+        "n",
+        "2"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "E36",
+      "before": [
+        "n",
+        "8"
+      ],
+      "after": [
+        "n",
+        "9"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "B37",
+      "before": [
+        "n",
+        "12"
+      ],
+      "after": [
+        "n",
+        "8"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "E37",
+      "before": [
+        "n",
+        "4"
+      ],
+      "after": [
+        "n",
+        "8"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "cell": "S38",
+      "before": [
+        "n",
+        "0"
+      ],
+      "after": [
+        "n",
+        "1"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "cell": "S51",
+      "before": [
+        "n",
+        "0"
+      ],
+      "after": [
+        "n",
+        "1"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "cell": "S52",
+      "before": [
+        "n",
+        "0"
+      ],
+      "after": [
+        "n",
+        "1"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "cell": "S53",
+      "before": [
+        "n",
+        "0"
+      ],
+      "after": [
+        "n",
+        "1"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "cell": "S54",
+      "before": [
+        "n",
+        "0"
+      ],
+      "after": [
+        "n",
+        "1"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "cell": "G10",
+      "before": [
+        "n",
+        "0"
+      ],
+      "after": [
+        "n",
+        "1"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "cell": "H10",
+      "before": [
+        "n",
+        "0"
+      ],
+      "after": [
+        "n",
+        "0.14285714285714285"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "cell": "I10",
+      "before": [
+        "str",
+        "CHƯA NGHIỆM THU"
+      ],
+      "after": [
+        "str",
+        "ĐANG TRIỂN KHAI"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "cell": "G11",
+      "before": [
+        "n",
+        "2"
+      ],
+      "after": [
+        "n",
+        "3"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "cell": "H11",
+      "before": [
+        "n",
+        "0.4"
+      ],
+      "after": [
+        "n",
+        "0.6"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "cell": "G12",
+      "before": [
+        "n",
+        "1"
+      ],
+      "after": [
+        "n",
+        "3"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "cell": "H12",
+      "before": [
+        "n",
+        "0.1"
+      ],
+      "after": [
+        "n",
+        "0.3"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "cell": "G14",
+      "before": [
+        "n",
+        "0"
+      ],
+      "after": [
+        "n",
+        "1"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "cell": "H14",
+      "before": [
+        "n",
+        "0"
+      ],
+      "after": [
+        "n",
+        "0.16666666666666666"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "cell": "I14",
+      "before": [
+        "str",
+        "CHƯA NGHIỆM THU"
+      ],
+      "after": [
+        "str",
+        "ĐANG TRIỂN KHAI"
+      ]
+    }
+  ],
+  "method": "Artifact-authored values and recalculated caches grafted into original XLSX to preserve native table relationship IDs and all unrelated ZIP parts"
+}

@@ -1,0 +1,235 @@
+{
+  "result": "PASS",
+  "independent_agency_top5": [
+    {
+      "month": "202503",
+      "rank": 1,
+      "agency": "VA",
+      "records": 474542,
+      "mart_records": 474542
+    },
+    {
+      "month": "202503",
+      "rank": 2,
+      "agency": "HS",
+      "records": 231771,
+      "mart_records": 231771
+    },
+    {
+      "month": "202503",
+      "rank": 3,
+      "agency": "AR",
+      "records": 220497,
+      "mart_records": 220497
+    },
+    {
+      "month": "202503",
+      "rank": 4,
+      "agency": "NV",
+      "records": 220459,
+      "mart_records": 220459
+    },
+    {
+      "month": "202503",
+      "rank": 5,
+      "agency": "AF",
+      "records": 171750,
+      "mart_records": 171750
+    },
+    {
+      "month": "202504",
+      "rank": 1,
+      "agency": "VA",
+      "records": 471620,
+      "mart_records": 471620
+    },
+    {
+      "month": "202504",
+      "rank": 2,
+      "agency": "HS",
+      "records": 231406,
+      "mart_records": 231406
+    },
+    {
+      "month": "202504",
+      "rank": 3,
+      "agency": "NV",
+      "records": 219664,
+      "mart_records": 219664
+    },
+    {
+      "month": "202504",
+      "rank": 4,
+      "agency": "AR",
+      "records": 219074,
+      "mart_records": 219074
+    },
+    {
+      "month": "202504",
+      "rank": 5,
+      "agency": "AF",
+      "records": 170447,
+      "mart_records": 170447
+    },
+    {
+      "month": "202505",
+      "rank": 1,
+      "agency": "VA",
+      "records": 468665,
+      "mart_records": 468665
+    },
+    {
+      "month": "202505",
+      "rank": 2,
+      "agency": "HS",
+      "records": 231082,
+      "mart_records": 231082
+    },
+    {
+      "month": "202505",
+      "rank": 3,
+      "agency": "NV",
+      "records": 219488,
+      "mart_records": 219488
+    },
+    {
+      "month": "202505",
+      "rank": 4,
+      "agency": "AR",
+      "records": 214085,
+      "mart_records": 214085
+    },
+    {
+      "month": "202505",
+      "rank": 5,
+      "agency": "AF",
+      "records": 170024,
+      "mart_records": 170024
+    },
+    {
+      "month": "202506",
+      "rank": 1,
+      "agency": "VA",
+      "records": 465883,
+      "mart_records": 465883
+    },
+    {
+      "month": "202506",
+      "rank": 2,
+      "agency": "HS",
+      "records": 229635,
+      "mart_records": 229635
+    },
+    {
+      "month": "202506",
+      "rank": 3,
+      "agency": "NV",
+      "records": 218995,
+      "mart_records": 218995
+    },
+    {
+      "month": "202506",
+      "rank": 4,
+      "agency": "AR",
+      "records": 216414,
+      "mart_records": 216414
+    },
+    {
+      "month": "202506",
+      "rank": 5,
+      "agency": "AF",
+      "records": 169002,
+      "mart_records": 169002
+    }
+  ],
+  "occupation_raw": {
+    "codes": 668,
+    "records": 2271969,
+    "missing": 0,
+    "top3": [
+      [
+        "0301",
+        109661
+      ],
+      [
+        "0610",
+        109196
+      ],
+      [
+        "2210",
+        99839
+      ]
+    ],
+    "DW_lookup_test": "PENDING: Dimension/Mart not implemented; L2-14 remains REVIEW"
+  },
+  "agency_location": {
+    "cells_checked_against_raw": 121,
+    "N": 1208824,
+    "excluded": 1063145,
+    "chi_square": 578343.3182067282,
+    "df": 100,
+    "cramers_v": 0.218731496480254,
+    "minimum_expected": 1061.2506485642243,
+    "expected_below_5": 0
+  },
+  "j02_postgresql_fixture": {
+    "rows": 8,
+    "differences": 0,
+    "version": "PostgreSQL 17.12 (Homebrew) on aarch64-apple-darwin25.6.0, compiled by Apple clang version 21.0.0 (clang-2100.4.1.1), 64-bit"
+  },
+  "existing_postgresql_regressions": {
+    "g2_source_checks.py": "PASS, exit 0; loader errors/rerun/rollback/cleanup",
+    "g2_model_checks.py": "PASS, exit 0; lookup/Unknown/period/count/category/coverage",
+    "execution": "Ran on merged worktree in disposable local databases, removed by test suite"
+  },
+  "slide_review": {
+    "slides_rendered_and_visually_read": 9,
+    "all_notes_present": true,
+    "clipping_or_overlap_found": false,
+    "native_chart_series_verified": 4,
+    "charts": [
+      {
+        "part": "ppt/slides/charts/chart1.xml",
+        "series": [
+          [
+            0.20758206,
+            0.57756554,
+            0.82836165,
+            0.9788998,
+            1.0
+          ]
+        ]
+      },
+      {
+        "part": "ppt/slides/charts/chart2.xml",
+        "series": [
+          [
+            2289192.0,
+            2271969.0,
+            2255056.0,
+            2241780.0
+          ]
+        ]
+      },
+      {
+        "part": "ppt/slides/charts/chart3.xml",
+        "series": [
+          [
+            4862.0,
+            7153.0,
+            8813.0,
+            9954.0
+          ],
+          [
+            22061.0,
+            24088.0,
+            26415.0,
+            19947.0
+          ]
+        ]
+      }
+    ],
+    "pptx_sha256": "a144a1372b09680d63991e2f0587d29d7c0c907eef9133d0b037b1accc5bfb12",
+    "native_PowerPoint_or_DAX_run": false
+  }
+}

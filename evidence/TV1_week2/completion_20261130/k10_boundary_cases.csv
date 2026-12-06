@@ -1,0 +1,10 @@
+﻿case,expected,actual,result
+VALID,66.666667,66.666667,PASS
+REAL_ZERO,0.000000,0.000000,PASS
+ZERO_ELIGIBLE,None,None,PASS
+PARTIAL_COMPLETE,None,None,PASS
+SAMPLE,None,None,PASS
+NOT_CHECKED,None,None,PASS
+WRONG_HASH,not exposed,not exposed,PASS
+INACTIVE_FILE,not exposed,not exposed,PASS
+NOT_LOADED,not exposed,not exposed,PASS

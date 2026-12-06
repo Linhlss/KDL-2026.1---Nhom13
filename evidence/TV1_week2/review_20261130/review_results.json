@@ -1,0 +1,2202 @@
+{
+  "review_date": "2026-11-30",
+  "reviewer": "Codex theo ủy quyền TV1 trong yêu cầu hiện tại",
+  "review_scope": "L1-08, L2-06, L2-08, L2-09; cập nhật bản tracker riêng; không sửa repo, issue, dashboard hoặc Google Sheets",
+  "checkout_sha": "ad9595c965cfd723ee2868e5156a68bc1ab8c2a4",
+  "source_checks": {
+    "checkout_sha": "ad9595c965cfd723ee2868e5156a68bc1ab8c2a4",
+    "files": 12,
+    "rows": 9181290,
+    "bytes": 301504795,
+    "audit_scopes": 140,
+    "audit_cells_compared": 3780,
+    "audit_mismatches": [],
+    "independent_scopes": 104,
+    "independent_failures": [],
+    "audit_statuses": {
+      "PARTIAL": 122,
+      "VERIFIED": 2,
+      "UNSUPPORTED": 16
+    },
+    "raw_kpis": [
+      {
+        "family": "employment",
+        "month": "202503",
+        "records": 2289192,
+        "sum_count": 2289192,
+        "non_one_count": 0,
+        "time_diff_rows": 0
+      },
+      {
+        "family": "employment",
+        "month": "202504",
+        "records": 2271969,
+        "sum_count": 2271969,
+        "non_one_count": 0,
+        "time_diff_rows": 0
+      },
+      {
+        "family": "employment",
+        "month": "202505",
+        "records": 2255056,
+        "sum_count": 2255056,
+        "non_one_count": 0,
+        "time_diff_rows": 0
+      },
+      {
+        "family": "employment",
+        "month": "202506",
+        "records": 2241780,
+        "sum_count": 2241780,
+        "non_one_count": 0,
+        "time_diff_rows": 0
+      },
+      {
+        "family": "accessions",
+        "month": "202503",
+        "records": 4862,
+        "sum_count": 4862,
+        "non_one_count": 0,
+        "time_diff_rows": 53
+      },
+      {
+        "family": "accessions",
+        "month": "202504",
+        "records": 7153,
+        "sum_count": 7153,
+        "non_one_count": 0,
+        "time_diff_rows": 43
+      },
+      {
+        "family": "accessions",
+        "month": "202505",
+        "records": 8813,
+        "sum_count": 8813,
+        "non_one_count": 0,
+        "time_diff_rows": 53
+      },
+      {
+        "family": "accessions",
+        "month": "202506",
+        "records": 9954,
+        "sum_count": 9954,
+        "non_one_count": 0,
+        "time_diff_rows": 120
+      },
+      {
+        "family": "separations",
+        "month": "202503",
+        "records": 22061,
+        "sum_count": 22061,
+        "non_one_count": 0,
+        "time_diff_rows": 63
+      },
+      {
+        "family": "separations",
+        "month": "202504",
+        "records": 24088,
+        "sum_count": 24088,
+        "non_one_count": 0,
+        "time_diff_rows": 61
+      },
+      {
+        "family": "separations",
+        "month": "202505",
+        "records": 26415,
+        "sum_count": 26415,
+        "non_one_count": 0,
+        "time_diff_rows": 54
+      },
+      {
+        "family": "separations",
+        "month": "202506",
+        "records": 19947,
+        "sum_count": 19947,
+        "non_one_count": 0,
+        "time_diff_rows": 146
+      }
+    ],
+    "mapping_raw_fields": 201,
+    "mapping_raw_fields_not_listed": [
+      {
+        "family": "employment",
+        "source_field": "appointment_type",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "appointment_type_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "bargaining_unit",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "bargaining_unit_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "bargaining_unit_status",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "cfo_act_agency_indicator",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "consolidated_statistical_area",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "consolidated_statistical_area_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "core_based_statistical_area",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "core_based_statistical_area_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "duty_station_country",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "duty_station_country_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "duty_station_county",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "duty_station_county_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "duty_station_state",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "duty_station_state_abbreviation",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "duty_station_state_country_territory_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "education_level",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "education_level_bracket",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "education_level_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "flsa_category",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "flsa_category_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "length_of_service_years",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "locality_pay_area",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "locality_pay_area_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "nsftp_indicator",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "occupational_category",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "occupational_category_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "pay_basis",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "pay_basis_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "personnel_office_identifier_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "position_occupied",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "position_occupied_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "service_computation_date_leave",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "stem_occupation",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "stem_occupation_type",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "step_or_rate_type",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "step_or_rate_type_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "supervisory_status",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "supervisory_status_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "tenure",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "tenure_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "veteran_indicator",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "work_schedule",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "employment",
+        "source_field": "work_schedule_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "appointment_not_to_exceed_date",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "appointment_type",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "appointment_type_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "bargaining_unit",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "bargaining_unit_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "bargaining_unit_status",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "cfo_act_agency_indicator",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "consolidated_statistical_area",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "consolidated_statistical_area_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "core_based_statistical_area",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "core_based_statistical_area_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "duty_station_country",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "duty_station_country_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "duty_station_county",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "duty_station_county_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "duty_station_state",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "duty_station_state_abbreviation",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "duty_station_state_country_territory_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "education_level",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "education_level_bracket",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "education_level_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "flsa_category",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "flsa_category_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "length_of_service_years",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "locality_pay_area",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "locality_pay_area_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "nsftp_indicator",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "occupational_category",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "occupational_category_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "pathways_group",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "pay_basis",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "pay_basis_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "personnel_office_identifier_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "position_occupied",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "position_occupied_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "service_computation_date_leave",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "stem_occupation",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "stem_occupation_type",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "step_or_rate_type",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "step_or_rate_type_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "supervisory_status",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "supervisory_status_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "tenure",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "tenure_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "veteran_indicator",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "work_schedule",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "accessions",
+        "source_field": "work_schedule_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "appointment_not_to_exceed_date",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "appointment_type",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "appointment_type_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "bargaining_unit",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "bargaining_unit_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "bargaining_unit_status",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "cfo_act_agency_indicator",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "consolidated_statistical_area",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "consolidated_statistical_area_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "core_based_statistical_area",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "core_based_statistical_area_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "drp_indicator",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "duty_station_country",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "duty_station_country_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "duty_station_county",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "duty_station_county_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "duty_station_state",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "duty_station_state_abbreviation",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "duty_station_state_country_territory_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "education_level",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "education_level_bracket",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "education_level_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "flsa_category",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "flsa_category_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "length_of_service_years",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "locality_pay_area",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "locality_pay_area_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "nsftp_indicator",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "occupational_category",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "occupational_category_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "pathways_group",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "pay_basis",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "pay_basis_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "personnel_office_identifier_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "position_occupied",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "position_occupied_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "service_computation_date_leave",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "stem_occupation",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "stem_occupation_type",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "step_or_rate_type",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "step_or_rate_type_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "supervisory_status",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "supervisory_status_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "tenure",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "tenure_code",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "veteran_indicator",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "work_schedule",
+        "dtype": "string",
+        "mapped": false
+      },
+      {
+        "family": "separations",
+        "source_field": "work_schedule_code",
+        "dtype": "string",
+        "mapped": false
+      }
+    ]
+  },
+  "database_checks": {
+    "ddl_database": "Disposable current-main DDL; dropped after review",
+    "mapping_rows": 228,
+    "mapping_absent_targets": [],
+    "mapping_blank_required": [
+      {
+        "row": 2,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 3,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 4,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 5,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 6,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 7,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 8,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 9,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 10,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 11,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 12,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 13,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 14,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 15,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 16,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 17,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 18,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 19,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 20,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 21,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 22,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 23,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 24,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 25,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 26,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 27,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 28,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 29,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 30,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 31,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 33,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 34,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 35,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 36,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 37,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 38,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 39,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 50,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 51,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 52,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 53,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 54,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 55,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 56,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 57,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 58,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 70,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 71,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 72,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 73,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 74,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 75,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 76,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 77,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 78,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 79,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 80,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 81,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 82,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 83,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 84,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 85,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 86,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 87,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 88,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 89,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 90,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 91,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 92,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 93,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 94,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 95,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 96,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 97,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 98,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 99,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 100,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 101,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 103,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 105,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 106,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 107,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 108,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 109,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 120,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 121,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 122,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 123,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 124,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 125,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 126,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 127,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 128,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 129,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 130,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 131,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 132,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 133,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 134,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 135,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 136,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 137,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 138,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 150,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 151,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 152,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 153,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 154,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 155,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 156,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 157,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 158,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 159,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 160,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 161,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 162,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 163,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 164,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 165,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 166,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 167,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 168,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 169,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 170,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 171,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 172,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 173,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 174,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 175,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 176,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 177,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 178,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 179,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 180,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 181,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 183,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 185,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 186,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 187,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 188,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 189,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 200,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 201,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 202,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 203,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 204,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 205,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 206,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 207,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 208,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 209,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 210,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 211,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 212,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 213,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 214,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 215,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 216,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 217,
+        "fields": [
+          "source_time_role"
+        ]
+      },
+      {
+        "row": 218,
+        "fields": [
+          "source_time_role"
+        ]
+      }
+    ],
+    "unique_sql": 127,
+    "sql_plan_failures": [],
+    "physical_dw_columns": 50,
+    "unmapped_dw_columns": [],
+    "source_erd_constraints": [
+      {
+        "schema": "ods",
+        "table": "ods_accessions_record",
+        "type": "f",
+        "definition": "FOREIGN KEY (file_id) REFERENCES raw_meta.source_file(file_id)"
+      },
+      {
+        "schema": "ods",
+        "table": "ods_accessions_record",
+        "type": "p",
+        "definition": "PRIMARY KEY (file_id, source_row_ordinal)"
+      },
+      {
+        "schema": "ods",
+        "table": "ods_employment_record",
+        "type": "f",
+        "definition": "FOREIGN KEY (file_id) REFERENCES raw_meta.source_file(file_id)"
+      },
+      {
+        "schema": "ods",
+        "table": "ods_employment_record",
+        "type": "p",
+        "definition": "PRIMARY KEY (file_id, source_row_ordinal)"
+      },
+      {
+        "schema": "ods",
+        "table": "ods_separations_record",
+        "type": "f",
+        "definition": "FOREIGN KEY (file_id) REFERENCES raw_meta.source_file(file_id)"
+      },
+      {
+        "schema": "ods",
+        "table": "ods_separations_record",
+        "type": "p",
+        "definition": "PRIMARY KEY (file_id, source_row_ordinal)"
+      },
+      {
+        "schema": "raw_meta",
+        "table": "source_file",
+        "type": "p",
+        "definition": "PRIMARY KEY (file_id)"
+      },
+      {
+        "schema": "raw_meta",
+        "table": "source_file",
+        "type": "u",
+        "definition": "UNIQUE (family, report_month)"
+      },
+      {
+        "schema": "raw_meta",
+        "table": "source_file",
+        "type": "u",
+        "definition": "UNIQUE (filename)"
+      },
+      {
+        "schema": "raw_meta",
+        "table": "source_file",
+        "type": "u",
+        "definition": "UNIQUE (sha256)"
+      }
+    ],
+    "database_read_only": "on",
+    "monthly_headcount": [
+      [
+        202503,
+        "2289192"
+      ],
+      [
+        202504,
+        "2271969"
+      ],
+      [
+        202505,
+        "2255056"
+      ],
+      [
+        202506,
+        "2241780"
+      ]
+    ],
+    "monthly_events": [
+      [
+        202503,
+        "4862",
+        "22061"
+      ],
+      [
+        202504,
+        "7153",
+        "24088"
+      ],
+      [
+        202505,
+        "8813",
+        "26415"
+      ],
+      [
+        202506,
+        "9954",
+        "19947"
+      ]
+    ],
+    "k10_status": [
+      [
+        "PARTIAL",
+        "COMPLETE",
+        10,
+        10
+      ],
+      [
+        "PARTIAL",
+        "NOT_CHECKED",
+        60,
+        0
+      ],
+      [
+        "PARTIAL",
+        "SAMPLE",
+        20,
+        0
+      ],
+      [
+        "UNSUPPORTED",
+        "NOT_CHECKED",
+        12,
+        0
+      ],
+      [
+        "VERIFIED",
+        "COMPLETE",
+        2,
+        2
+      ]
+    ],
+    "benign_labels_loaded": [
+      [
+        "PARTIAL",
+        493
+      ],
+      [
+        "REVIEWED_TV2",
+        28
+      ]
+    ],
+    "physical_mapping_target_missing_in_project_db": [],
+    "lineage_fk_health": [
+      {
+        "family": "employment",
+        "fact_rows": 9057997,
+        "non_one_count": 0,
+        "orphan_ods_rows": 0
+      },
+      {
+        "family": "accessions",
+        "fact_rows": 30782,
+        "non_one_count": 0,
+        "orphan_ods_rows": 0
+      },
+      {
+        "family": "separations",
+        "fact_rows": 92511,
+        "non_one_count": 0,
+        "orphan_ods_rows": 0
+      }
+    ],
+    "kpi_reference_sql": [
+      {
+        "name": "K01_K02_K03_TOTAL",
+        "rows": 4,
+        "result": "PASS"
+      },
+      {
+        "name": "K01_K02_K03_AGENCY",
+        "rows": 510,
+        "result": "PASS"
+      },
+      {
+        "name": "K04_AGENCY_SHARE",
+        "rows": 510,
+        "result": "PASS"
+      },
+      {
+        "name": "K06_K07_K08_TOTAL",
+        "rows": 4,
+        "result": "PASS"
+      },
+      {
+        "name": "K06_K07_K08_AGENCY",
+        "rows": 361,
+        "result": "PASS"
+      },
+      {
+        "name": "K06_K07_CATEGORY",
+        "rows": 52,
+        "result": "PASS"
+      },
+      {
+        "name": "K10_COVERAGE",
+        "rows": 104,
+        "result": "PASS"
+      },
+      {
+        "name": "UNKNOWN_CHECK",
+        "rows": 3,
+        "result": "PASS"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "L1-08",
+      "row": 13,
+      "owner": "TV1",
+      "status": "REVIEW",
+      "review": "FAIL",
+      "product": "docs/02_kpi_dictionary.csv",
+      "title": "Định nghĩa KPI K01–K10",
+      "verified": "K01–K04 và K06–K08 có công thức, đơn vị và kỳ đo phù hợp; số tháng 04 và phân biệt K02/K08 khớp dữ liệu nguồn. K05/K09 được hiểu là định nghĩa nghiệp vụ, không yêu cầu đã triển khai để review task này.",
+      "finding": "Bản giao vẫn tự xác định là v0 để TV2 khảo sát, chưa chốt tiêu chí tuần 2. Riêng K10 còn để TV2 nêu trường kiểm và eligible, chưa chốt rõ trong dictionary điều kiện VERIFIED/COMPLETE và việc tách tỷ lệ tham chiếu chính thức khỏi dw_*; phần đã được chốt trong dashboard specs và SQL chưa được hợp nhất vào bản định nghĩa cuối.",
+      "next": "TV1 cùng TV4 chốt một bản định nghĩa hiện hành: K10 theo file/trường; eligible loại NULL/empty/REDACTED; tử số khớp duy nhất tham chiếu chính thức đúng phạm vi; chỉ VERIFIED/COMPLETE và eligible>0 mới có tỷ lệ. Ghi K05/K09 chưa bật, thêm nguồn SQL/schema đối chiếu, bỏ tuyên bố chưa chốt tuần 2 sau khi đã thực sự chốt. Không cần chờ nghiệm thu DAX để sửa tài liệu này.",
+      "note": "Review 30/11: K01–K09 đúng hướng; chưa PASS bản chốt. K10 còn giao TV2 xác định eligible/phạm vi, chưa hợp nhất VERIFIED/COMPLETE và tách dw_* vào dictionary hiện hành. Cần TV1/TV4 chốt bản cuối; không yêu cầu K05/K09 đã chạy."
+    },
+    {
+      "id": "L2-06",
+      "row": 34,
+      "owner": "TV2",
+      "status": "DONE",
+      "review": "PASS",
+      "product": "docs/04_relationship_audit.csv",
+      "title": "Audit quan hệ trên bốn kỳ",
+      "verified": "Đọc lại 12 Parquet, kiểm metadata và SHA-256: 301.504.795 byte, 9.181.290 dòng. Tái tạo 140 dòng audit, so 3.780 ô và không có sai biệt. Truy vấn độc lập 104 phạm vi file/quan hệ khớp các số NULL/empty/REDACTED, distinct và code→label. Có script DuckDB tái chạy được; bộ kiểm reference/duplicate/orphan/K10, 24 ca lineage và ca J02 tám dòng đạt.",
+      "finding": "Nghiệm thu sản phẩm audit, không tuyên bố mọi FK nghiệp vụ hợp lệ. Giữ nguyên 122 PARTIAL, 16 UNSUPPORTED và 2 VERIFIED đúng phạm vi. Các ô reviewer=PENDING TV3/TV5 trong CSV nguồn là trạng thái lịch sử của bản nộp; biên bản này ghi lượt kiểm Codex theo ủy quyền TV1, không ký thay TV3/TV5 và không hoàn thành L5-05.",
+      "next": "TV3/TV4 dùng đúng giới hạn đã ghi; TV5 tiếp tục L5-05 kiểm trên luồng tích hợp. Không đổi mã REDACTED/thiếu thành nhãn tự tạo hoặc nâng toàn bộ quan hệ thành VERIFIED.",
+      "note": "PASS audit 30/11 qua Codex theo ủy quyền TV1: 12 file/9.181.290 dòng; 140 phạm vi, 3.780 ô tái lập và 104 phạm vi kiểm độc lập khớp. Giữ 122 PARTIAL/16 UNSUPPORTED/2 VERIFIED; không xác nhận mọi FK, không hoàn tất L5-05."
+    },
+    {
+      "id": "L2-08",
+      "row": 36,
+      "owner": "TV2",
+      "status": "DONE",
+      "review": "PASS",
+      "product": "diagrams/04_relational_source_erd.drawio",
+      "title": "ERD nguồn v1",
+      "verified": "Trang ERD v1 dùng đúng tên ba bảng ODS của DDL main; source_file có PK file_id/UQ sha256, mỗi ODS dùng PK (file_id, source_row_ordinal) và FK file_id→source_file. Ba quan hệ file–ODS ghi cardinality 1:N. Nét đứt thể hiện lookup ứng viên PARTIAL, không trình bày như FK đã xác minh. Đã mở ảnh SVG render, đọc draw.io và đối chiếu ràng buộc trong PostgreSQL tạo từ DDL main.",
+      "finding": "PASS riêng sản phẩm ERD nguồn tái cấu trúc theo R01 đã được thầy chấp thuận theo xác nhận của TV1 trong trao đổi trước. Không phải nghiệm thu OLTP nguyên gốc, mô hình DW cuối, Dimension catalog hay mọi danh mục lịch sử. Trang v0 vẫn là lịch sử. Issue #18 gộp cả mapping và handoff nên chưa đủ điều kiện đóng chỉ từ PASS L2-08.",
+      "next": "Dùng trang ERD v1 và giữ chú giải. Chốt riêng L2-09 sau khi cập nhật lookup; các xác nhận nhận bàn giao của TV3/TV4/TV5 vẫn phải ghi đúng bằng chứng, không tạo chữ ký thay.",
+      "note": "PASS ERD nguồn v1 30/11 qua Codex/TV1: tên ODS, PK/FK kỹ thuật và 1:N khớp DDL; lookup ứng viên dùng nét đứt PARTIAL, không có employee_id/Fact–Fact. Chỉ PASS ERD nguồn; #18 còn mapping/handoff nên chưa đủ điều kiện đóng."
+    },
+    {
+      "id": "L2-09",
+      "row": 37,
+      "owner": "TV2",
+      "status": "REVIEW",
+      "review": "FAIL",
+      "product": "docs/04_source_to_target_mapping.csv",
+      "title": "Source-to-target mapping",
+      "verified": "Đủ 228 dòng; không có đích schema/bảng/cột bị thiếu trong DDL main hoặc DB đang bàn giao. Bao phủ toàn bộ 50 cột của ba Fact và ba Dimension. Toàn bộ 127 câu SQL duy nhất lập được kế hoạch trên PostgreSQL cô lập. Các vai trò report/snapshot/effective tách riêng. Ô source_time_role trống ở trường phi thời gian được coi là không áp dụng, không tự tính là lỗi.",
+      "finding": "32 dòng quy tắc dựng Dimension vẫn ghi chỉ nhận unique READY. ETL main thực tế còn nhận REVIEW đã được ref.label_review duyệt trong năm nhóm BENIGN_REVIEW, xuất nhãn đã duyệt và verification_status=REVIEWED_TV2; HOLD_ORG_SCOPE, thiếu nhãn hoặc khóa mơ hồ vẫn vào Unknown. DB đang có 28 dòng dim_agency REVIEWED_TV2. Vì vậy mapping chưa mô tả đúng luồng đang bàn giao dù tên cột và SQL hợp lệ. Không đánh trượt chỉ vì trạng thái PROPOSED/PARTIAL hoặc vì 140 trường raw không thuộc Fact/Dim chưa có dòng riêng.",
+      "next": "TV2 đồng bộ quy tắc lookup/nhãn/verification_status với g2_model.py và ref.label_review; giữ các trường hợp HOLD/duplicate/blank vào Unknown. Bổ sung hoặc dẫn rõ kiểm READY, benign REVIEW và HOLD/duplicate, rồi gửi TV3/TV4 xác nhận đúng phiên bản. Không cần xây lại database.",
+      "note": "Chưa PASS: 228 dòng/50 cột DW và 127 SQL hợp lệ, nhưng 32 dòng dựng Dim vẫn ghi READY-only. ETL đã nhận benign REVIEW từ ref.label_review và gắn REVIEWED_TV2 (28 Agency). TV2 cần đồng bộ quy tắc/nhãn/kiểm ngoại lệ với bản bàn giao hiện tại."
+    }
+  ],
+  "limitations": [
+    "Không thực thi DAX/Power BI trong lượt này; không nghiệm thu PBIX hoặc SQL–DAX.",
+    "Không tạo xác nhận cá nhân của TV2/TV3/TV4/TV5; J phân công giữ nguyên.",
+    "Database dự án chỉ đọc; database DDL tạm đã xóa; không thay đổi mã hoặc bảng dữ liệu nguồn.",
+    "Public vẫn hoãn; L5-03, L5-05 và các task khác giữ nguyên."
+  ]
+}

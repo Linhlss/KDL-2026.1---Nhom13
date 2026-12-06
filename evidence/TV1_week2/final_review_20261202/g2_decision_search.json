@@ -1,0 +1,295 @@
+{
+  "date": "2026-12-02",
+  "baseline": "d263cd501b22a50692b44bce75fe0bc3b32d857d",
+  "scope": "Tìm căn cứ thống nhất G2 theo yêu cầu người dùng; chỉ đọc phần TV5, không sửa.",
+  "issue_comments": [
+    {
+      "issue": 18,
+      "comments": [
+        {
+          "author": "TungDT256",
+          "body": "Bàn giao ở PR #42, commit `2ab5b3f`.\n\nTV2 đã có mapping ODS/DW và ERD v1. Trường report month lấy từ manifest, effective và snapshot giữ vai trò riêng. Nhờ TV3/TV4 đối chiếu tên bảng/cột ứng viên với DDL G2 và bus matrix khi có. [Mapping](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/2ab5b3f244ec5f31453b33941d8f5531ad8312d0/docs/04_source_to_target_mapping.csv) · [Handoff](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/2ab5b3f244ec5f31453b33941d8f5531ad8312d0/docs/04_source_model_handoff.md)",
+          "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/18#issuecomment-7005902671"
+        },
+        {
+          "author": "TungDT256",
+          "body": "Cập nhật TV2 cho PR #42, commit `500228a`.\n\nSQL mới kiểm đủ hai chiều trên ba cặp ODS/Fact và báo riêng khóa thiếu, thừa, trùng và NULL. Đã chạy 24 ca trên DuckDB. Mapping bổ sung nhãn Dimension MVP và tử số/mẫu số K10 để TV3/TV4 đối chiếu khi có DDL và bus matrix. [Mapping](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/500228ab127b68589d7b0956b822938db270463d/docs/04_source_to_target_mapping.csv) · [Hướng dẫn](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/500228ab127b68589d7b0956b822938db270463d/evidence/TV2_week2/README.md)",
+          "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/18#issuecomment-7009739836"
+        }
+      ]
+    },
+    {
+      "issue": 29,
+      "comments": []
+    },
+    {
+      "issue": 32,
+      "comments": [
+        {
+          "author": "TungDT256",
+          "body": "### Góp ý tham khảo của TV2 về bus matrix và Dimension catalog\n\nTV2 thấy cách xác định một dòng Fact, khóa truy vết ODS và ba vai trò tháng phù hợp với DDL đối chiếu. Mình đề xuất giữ trạng thái `REVIEW` trong lúc nhóm xem các điểm dưới đây. Đây là **góp ý tham khảo**. TV3 và TV4 có thể chọn cách xử lý phù hợp với phạm vi G2/G3. [Bus matrix](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/docs/09_bus_matrix.md)\n\n1. **Lọc Agency qua nhiều tháng.** Cùng mã `AF` có `agency_key` 15 ở tháng 03/2025 và 139 ở tháng 04/2025. Có thể thử lọc theo mã Agency ổn định giữa các kỳ. Ca đối chiếu K02 tháng 04 cho `AF` là **170.447 − 171.750 = −1.303**. [Số liệu Agency G3](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3a1a6199df53cfa9ef5dbc556a146c844c378f87/reports/week3/05_kpi_agency.csv#L128)\n2. **Phạm vi D2 và nhóm Unknown.** Mart luồng hiện theo tháng báo cáo và Agency. Nếu mở phân tích theo loại hành động hoặc tháng hiệu lực, có thể dùng Fact sự kiện hoặc mở rộng Mart. Khi thử lọc category theo family, nên có ca kiểm giữ được `category_key = 0` trong tổng tương ứng. [DDL Mart](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3a1a6199df53cfa9ef5dbc556a146c844c378f87/sql/04_create_marts.sql#L12)\n3. **Ánh xạ KPI.** Có thể làm rõ K05 là tỷ trọng theo chiều nhóm, K09 là đóng góp vào thay đổi headcount giữa hai snapshot Employment. K10 tính số dòng khớp đúng một khóa tham chiếu chính thức chia cho số dòng đủ điều kiện, theo từng file và trường. Giữ trống tỷ lệ khi phạm vi tham chiếu chưa xác minh hoặc mẫu số bằng 0. [KPI Dictionary](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/docs/02_kpi_dictionary.csv) · [Quy tắc K10 của TV2](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/docs/04_source_model_handoff.md#L19)\n4. **Catalog và phạm vi đã kiểm.** Có thể ghi tỷ lệ Agency Unknown của Employment tháng 04 là **9,10% (206.687/2.271.969)**, nêu riêng bằng chứng Power BI G2 tháng 04 và PostgreSQL G3 đủ bốn kỳ. Khi mở Power BI sang nhiều kỳ, có thể thêm ca kiểm K01 theo từng snapshot. [Catalog cột](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/docs/08_dimension_columns.csv#L9) · [Kết quả G2](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/main/docs/11_mvp_k01_result.md) · [Bàn giao G3](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3a1a6199df53cfa9ef5dbc556a146c844c378f87/reports/TV3_week3_summary.md)\n\nNếu nhóm muốn rà sâu hơn, TV2 có thể cùng TV4 đối chiếu bảy nhãn Agency tháng 04 đang review. [Bằng chứng tại issue #17](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/17#issuecomment-7093229866)",
+          "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/32#issuecomment-7156099889"
+        },
+        {
+          "author": "lttung-ai",
+          "body": "TV4 phản hồi góp ý TV2 và các mục mở của TV3 (G3-D02/D03/D07):\n\n1. Lọc Agency nhiều tháng: TV4 đồng ý dùng agency_code. Đã kiểm trên G3 (restore Windows): AF tháng 04 K01 170.447, tháng 03 171.750, K02 = −1.303; slicer theo mã chạy xuyên 4 tháng dù agency_key khác nhau.\n2. D2/category: Mart hiện chỉ có tháng + agency. TV4 đề nghị TV3 thêm Mart tháng + agency + category (key 0 giữ trong tổng, có ca kiểm tương ứng). Chưa cần nghề, địa điểm, cấp bậc cho đến khi TV2 audit đủ căn cứ.\n3. KPI: K05 và K10 chưa tính được từ Mart hiện tại; K09 tạm ẩn (nhóm vắng kỳ và Unknown chưa xử lý).\n4. Catalog: đã cập nhật số dòng thực (9/493/53), tỷ lệ Unknown Employment tháng 04 9,10%.\n5. Duyệt thiết kế G3-D02: đồng ý grain (một dòng nguồn = một dòng Fact), Unknown key 0 và ba vai trò tháng. Nhãn agency/category vẫn PARTIAL (G3-D07).\nBằng chứng Windows: evidence/TV4_week3/ (PR sắp mở).",
+          "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/32#issuecomment-7215375375"
+        },
+        {
+          "author": "Linhlss",
+          "body": "@lttung-ai Dump G3 có **bản mới nhất `3b467c00…`** (53.139 byte) trong [PR #60](https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/60). Bản này thay `ec3ddf32…` và `6d85ea29…`.\n\n- **Thêm 2 Mart theo đề nghị ở trên:**\n  - `mart.personnel_flows_category_monthly` (D2, tháng × cơ quan × family × category; key 0 tính trong tổng);\n  - `mart.dq_coverage_monthly` (K10; % chính thức chỉ có khi TV2 ghi VERIFIED).\n- **Không đổi:** K01/K06/K07; Agency Unknown = 0.\n- **Hướng dẫn:** quan hệ và truy vấn tham chiếu ở `handoff/TV3_G3/README.md` và cuối `sql/07_g3_kpi.sql`.\n- **Cách lấy:** sau khi PR #60 merge thì `git pull` trên `main`; trước đó lấy từ nhánh `tv1/g3-d2-k10`.\n",
+          "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/32#issuecomment-7220652489"
+        },
+        {
+          "author": "Linhlss",
+          "body": "TV1/Codex review bổ sung #51 sau merge #60: đã đối chiếu xác nhận có sẵn của TV4 trong [PR48, docs/12_week3_result.md tại 3af3ec6](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/12_week3_result.md), gồm grain tháng × agency × family × category, restore Windows đúng dump 3b467c00… và các ca 22–28. Đã mở kiểm ảnh checksum/restore và ảnh 20_g3_report_d2_category_202504.png: tổng 7.153/24.088 khớp SQL. Vì vậy #51 đủ điều kiện nhận đầu vào category và được đóng; #52 và nghiệm thu toàn D1–D3/SQL–DAX vẫn riêng. Đây là ghi nhận chứng cứ TV4 đã gửi, không tạo xác nhận cá nhân mới của TV4/TV5.\n",
+          "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/32#issuecomment-7258147431"
+        }
+      ]
+    },
+    {
+      "issue": 43,
+      "comments": [
+        {
+          "author": "Linhlss",
+          "body": "TV1 đã tích hợp toàn bộ PR này cùng G3 (#44, #47) vào PR #49 (`tv1/g3-integration` → `main`). Mọi commit của TV3 được giữ nguyên trong lịch sử.\n\nĐã sửa 6 lỗi của lần review:\n1. **Agency Unknown giả:** 846.942 dòng thuộc 7 mã `REVIEW` (TR, IN, NN, HU, FQ, AH, HB) bị đưa vào Unknown. Pipeline nay dùng kết quả duyệt nhãn EHRI của TV2 (`ehri_label_review_131.csv`), nên Unknown = 0.\n2. **Xung đột tracker `.xlsx`:** gộp theo từng ô.\n3. J06 so Mart theo đúng vai trò thời gian.\n4. KPI theo cơ quan dùng `FULL JOIN`.\n5. Kiểm DDL chuyển giao trước khi chạy.\n6. Đọc file bằng UTF-8.\n\nTV1 đã chạy lại đủ 12 file trên DB mới:\n- 84 J06 PASS + 12 PENDING;\n- 152/152 kiểm chất lượng PASS;\n- chạy lại May 15/15 bảng không đổi;\n- dump mới `ec3ddf32…`.\n\n@TrTung208 nhờ bạn review commit `51ab0d9` trên PR #49. Từ nay làm tiếp trên `main` sau khi PR #49 được merge. Giải trình đầy đủ ở `docs/TV1_giai_trinh_tich_hop_G3.md`.\n\nPR này sẽ được đóng sau khi PR #49 merge, để tránh merge hai lần.\n",
+          "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/43#issuecomment-7219538354"
+        }
+      ]
+    },
+    {
+      "issue": 48,
+      "comments": [
+        {
+          "author": "Linhlss",
+          "body": "@lttung-ai Dump G3 đã có **bản mới**: `handoff/TV3_G3/workforce_g3.dump`, SHA-256 `ec3ddf32a29cadb8e8c2b974f79d53959b6bcda1d49017925b46a2ed0aa94cef`. Bản này thay bản `6d85ea29…` mà PR này đang dùng.\n\n- **Lý do:** bản cũ đưa 7 cơ quan (TR, IN, NN, HU, FQ, AH, HB) vào Unknown, khoảng 9% headcount. Bản mới có **Agency Unknown = 0**. Tổng K01/K06/K07 từng tháng **không đổi**; chỉ phần chia theo cơ quan thay đổi (`dim_agency` 521, Mart 510/361 nhóm).\n- **Cách lấy:**\n  - Ngay bây giờ: `git fetch && git switch tv1/g3-integration`.\n  - Sau khi PR #49 merge: `git pull` trên `main`.\n  - Hướng dẫn restore: `handoff/TV3_G3/README.md`.\n- **Cần làm:**\n  1. Restore vào database mới và làm mới PBIX.\n  2. Chụp lại các ảnh có Unknown (`07_g3_dax_unknown`, `11/12_g3_report_unknown_*`, `14_g3_sql_unknown`).\n  3. Cập nhật số Unknown cũ (206.687 / 1.591 / 1.936) trong `docs/09_bus_matrix.md` và `docs/10_dashboard_specs.md`.\n  4. Bắt đầu D1–D3. Dữ liệu hiện đủ cho K01–K04 và K06–K08. K05/K09 cần Mart mở rộng theo nghề/ngạch/địa điểm; bàn với TV3 (G3-D03).\n\nGiải trình: `docs/TV1_giai_trinh_tich_hop_G3.md` trong PR #49.\n",
+          "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/48#issuecomment-7219538922"
+        }
+      ]
+    },
+    {
+      "issue": 63,
+      "comments": [
+        {
+          "author": "TungDT256",
+          "body": "**Bàn giao của TV2 cho L4-04 tại issue #63.** Mình đã chạy lại audit trên 12 Parquet, đối chiếu 80 phạm vi với CSV, tính chéo bằng PyArrow và kiểm SHA-256 bản Duty Stations. Kết quả nằm ở commit `fde35db`. [Bản bàn giao](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/fde35dbcec954d76e52d4764bc74215bfdedf139/docs/08_tv2_dimension_audit_handoff.md) · [PR #67](https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/67)\n\n- **Nghề:** đề xuất hoãn, giữ `PARTIAL`. Cần danh mục group/series đúng kỳ và kiểm quan hệ series–group.\n- **Địa điểm:** đề xuất hoãn, giữ `PARTIAL`. 46,00% mã Employment bị `REDACTED`. Bản xuất OPM ngày 29/11/2026 chưa xác minh hiệu lực 03–06/2025.\n- **Pay Plan/Grade:** đề xuất hoãn chiều ghép. Pay Plan giữ `PARTIAL`. Grade riêng giữ `UNSUPPORTED` vì 70/224 giá trị Grade xuất hiện ở nhiều Pay Plan.\n\nNhờ TV4 dùng các giới hạn này để chốt catalog và phối hợp TV3 đối chiếu DDL, Unknown và SCD. K05, heatmap và slicer theo các chiều trên chờ bảng phục vụ và đối soát.",
+          "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/63#issuecomment-7336712053"
+        }
+      ]
+    },
+    {
+      "issue": 20,
+      "comments": [
+        {
+          "author": "TungDT256",
+          "body": "Bàn giao ở PR #42, commit `2ab5b3f`.\n\nNotebook TV2 đã chạy từ đầu đến cuối trên baseline. Có Pareto toàn bộ agency, histogram lương, MoM, hai bảng chéo Employment 202504 và ví dụ tính Chi-square/Cramér’s V. [Notebook](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/2ab5b3f244ec5f31453b33941d8f5531ad8312d0/notebooks/01_eda.ipynb) · [Báo cáo](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/2ab5b3f244ec5f31453b33941d8f5531ad8312d0/reports/05_eda_findings.md)",
+          "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/20#issuecomment-7005906781"
+        }
+      ]
+    },
+    {
+      "issue": 27,
+      "comments": [
+        {
+          "author": "TungDT256",
+          "body": "Cập nhật TV2 cho PR #42, commit `500228a`.\n\nTV2 đã bàn giao ca SQL có thể chạy trên PostgreSQL. Ca kiểm dùng 8 dòng và bao gồm mã khớp, Unknown, nhiều dòng tham chiếu, NULL, rỗng và REDACTED. Query phải trả 0 dòng lỗi. Bằng chứng DuckDB đã có để đối chiếu khi triển khai J02. [Ca kiểm và cách chạy](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/500228ab127b68589d7b0956b822938db270463d/evidence/TV2_week2/README.md)",
+          "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/27#issuecomment-7009728324"
+        },
+        {
+          "author": "TungDT256",
+          "body": "**TV2 review J02 ngày 02/12/2026 — PASS cho ca kiểm PostgreSQL và đối soát log ETL.**\n\n- PostgreSQL 18.7 chạy ca SQL của TV2, giữ đủ **8/8 dòng, 0 sai lệch**. Các ca mã khớp duy nhất, thiếu mã, khóa trùng, `NULL`, rỗng và `REDACTED` đều ra đúng trạng thái; mã gốc `001` giữ số 0 đầu.\n- Hai bộ kiểm loader J01/J02 và Fact/lookup dùng mã ETL hiện tại đều PASS. Ca Fact đưa khóa tham chiếu trùng về Unknown key `0` và giữ đủ dòng.\n- Đối chiếu 12 Parquet với lượt ETL tuần 3 đã công bố. Số dòng đọc/ghi khớp **9.181.290**, 0 dòng bị từ chối và đủ **593 lượt lệch kỳ**.\n\nNhờ TV3 đối chiếu với kết quả J02 của mình và TV5 tái lập bằng chứng độc lập. [Báo cáo và lệnh chạy lại](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/1fc440ca4c5f002a76f9abc26fd86ef4cc95be89/reports/TV2_j02_postgres_review.md) · [PR #68](https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/68) · [Đối soát tại #19](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/19#issuecomment-7336906371)",
+          "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/27#issuecomment-7336911356"
+        }
+      ]
+    },
+    {
+      "issue": 19,
+      "comments": [
+        {
+          "author": "TungDT256",
+          "body": "Bàn giao ở PR #42, commit `2ab5b3f`.\n\nDiễn tập J02 trong DuckDB chạy 48 phép kiểm trên 12 file. Giữ 9.181.290 bản ghi và đủ 593 lượt khác kỳ. Nhờ TV3 chạy lại các quy tắc trên PostgreSQL khi J02 sẵn sàng. [Trước/sau](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/2ab5b3f244ec5f31453b33941d8f5531ad8312d0/reports/07_source_quality_to_etl_rules.csv)",
+          "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/19#issuecomment-7005904516"
+        },
+        {
+          "author": "TungDT256",
+          "body": "Cập nhật TV2 cho PR #42, commit `500228a`.\n\nĐối soát trước/sau giữ nguyên số dòng từng file và tổng 9.181.290 bản ghi. Tổng lệch kỳ giữ nguyên 269 Accessions và 324 Separations. Ca J02 trên DuckDB đạt với 8 dòng thử. [Kết quả](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/500228ab127b68589d7b0956b822938db270463d/reports/07_source_quality_to_etl_rules.csv) · [Cách chạy](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/500228ab127b68589d7b0956b822938db270463d/evidence/TV2_week2/README.md)",
+          "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/19#issuecomment-7009741826"
+        },
+        {
+          "author": "TungDT256",
+          "body": "**L2-12 đã bàn giao để review** ở PR #42, commit `8f9ea8d`.\n\nĐã bổ sung `impact` cho 48 phép đo trên 12 Parquet gốc. Số dòng trước và sau đều là **9.181.290** và từng file giữ nguyên số dòng. Đủ **593** lượt lệch kỳ được giữ lại, gồm 269 Accessions và 324 Separations.\n\nSQL kiểm riêng số dòng, số ordinal phân biệt, `count`, ba trạng thái lương và trạng thái lookup. Lookup Agency dẫn xuất theo từng file giữ nguyên số dòng. Ca kiểm J02 8 dòng trên DuckDB cũng đạt, gồm mã không khớp và mã có nhiều nhãn tham chiếu.\n\nTV3 xác nhận các quy tắc trên PostgreSQL khi J02 sẵn sàng. TV5 có thể tái lập và kiểm độc lập từ cùng bộ Parquet.\n\n[CSV trước và sau](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/8f9ea8d26b529381ce4d6bf69ee2d9f7e3536448/reports/07_source_quality_to_etl_rules.csv) · [SQL chạy trên DuckDB](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/8f9ea8d26b529381ce4d6bf69ee2d9f7e3536448/sql/tests/07_l212_before_after.sql) · [Ảnh kết quả](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/8f9ea8d26b529381ce4d6bf69ee2d9f7e3536448/evidence/TV2_week2/l2_12_duckdb_before_after.png) · [Cách chạy lại](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/8f9ea8d26b529381ce4d6bf69ee2d9f7e3536448/evidence/TV2_week2/README.md)",
+          "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/19#issuecomment-7064105634"
+        },
+        {
+          "author": "TungDT256",
+          "body": "**TV2 cập nhật bằng chứng L2-11/12/13 (02/12/2026) — PASS trong phạm vi đối soát.**\n\n- Quét lại 12 Parquet và đối chiếu SHA-256, số dòng từng file, 48 dòng đo trước–sau với log ETL tuần 3. Khớp **9.181.290 dòng**, 0 dòng bị từ chối và **593 lượt lệch kỳ** (269 Accessions, 324 Separations).\n- Tất cả dòng có `count = 1`. Khớp các nhóm lương với log (14.836 `NULL`, 0 rỗng, 4.221.631 `REDACTED`, 0 lỗi chuyển kiểu). Số `Unknown` khớp giữa hai báo cáo của lượt ETL, phạm vi danh mục theo kỳ vẫn `PARTIAL`.\n- Ca J02 trên PostgreSQL 18.7 giữ đủ 8/8 dòng, 0 sai lệch. Đối soát toàn bộ 12 file dùng báo cáo ETL đã công bố.\n\nNhờ TV3 đối chiếu với J02 và TV5 xác minh độc lập rồi ghi kết luận ở issue này. [Báo cáo và lệnh chạy lại](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/1fc440ca4c5f002a76f9abc26fd86ef4cc95be89/reports/TV2_j02_postgres_review.md) · [PR #68](https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/68)",
+          "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/19#issuecomment-7336906371"
+        }
+      ]
+    }
+  ],
+  "pr_reviews": [
+    {
+      "pr": 42,
+      "reviews": []
+    },
+    {
+      "pr": 43,
+      "reviews": []
+    },
+    {
+      "pr": 45,
+      "reviews": []
+    },
+    {
+      "pr": 48,
+      "reviews": []
+    },
+    {
+      "pr": 60,
+      "reviews": [
+        {
+          "id": 6103413948,
+          "node_id": "PRR_kwDOVn2cUc8AAAABa8q0vA",
+          "user": {
+            "login": "TrTung208",
+            "id": 199340318,
+            "node_id": "U_kgDOC-GxHg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/199340318?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/TrTung208",
+            "html_url": "https://github.com/TrTung208",
+            "followers_url": "https://api.github.com/users/TrTung208/followers",
+            "following_url": "https://api.github.com/users/TrTung208/following{/other_user}",
+            "gists_url": "https://api.github.com/users/TrTung208/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/TrTung208/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/TrTung208/subscriptions",
+            "organizations_url": "https://api.github.com/users/TrTung208/orgs",
+            "repos_url": "https://api.github.com/users/TrTung208/repos",
+            "events_url": "https://api.github.com/users/TrTung208/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/TrTung208/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "body": "**TV3 / TrTung208 — đồng ý về kỹ thuật ETL của bản gộp trong PR #60 tại `160f4795476568b1f87f124a8f9115b1c5d76004`.** Review có hỗ trợ Codex. [PR #61](https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/61) bổ sung [toàn bộ bằng chứng TV3](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/tv3/review-50-53/evidence/TV3_review_50_53/README.md).\n\nGiữ đủ `lookup_state_sql()` của TV2 và `ref.label_review`/`BENIGN_REVIEW` của TV1. Cả `check_lookup_states`, `check_label_review`, `check_new_marts` được gọi; coverage snapshot/view kiểm SHA từ audit gốc. Hai cherry-pick giữ tác giả TV2 và trailer `-x` từ `aaee4ce`/`dfc3cc5`.\n\n**Kiểm độc lập trên PostgreSQL 18.7, DB mới `tv3_review53_20261129_3607ee`:**\n\n| Kiểm tra | Kết quả |\n| --- | --- |\n| 5 regression, gồm g2_coverage_checks và check_label_review | PASS, tất cả exit 0 |\n| G3 đủ 12 Parquet | exit 0; 9.181.290 dòng Fact |\n| J06 | 84 PASS + 12 DAX PENDING, không FAIL |\n| Raw/ODS, ordinal, time role, FK/constraints | 152/152 PASS |\n| Rerun May | 17/17 count/digest không đổi, gồm khóa Dim |\n| Agency Unknown | 0 |\n| SQL08 / category / K10 | PASS; category 1.697 nhóm, K10 104 dòng |\n\n**Trước/sau so với main `c372e7e`:** 15 phạm vi snapshot chung trùng nhau (định danh Source/Staging/ODS và mọi cột Dim/Fact/Mart); KPI tổng/theo cơ quan và trạng thái lookup trên baseline thật không đổi. Khác biệt là coverage audit và 2 Mart bổ sung. Không mất/nhân dòng; giữ 593 event lệch kỳ. K10 chỉ 2 dòng có tỷ lệ chính thức, 20 dòng có trạng thái DW; không biến coverage dẫn xuất thành VERIFIED.\n\nFixture riêng chứng minh ` redacted ` → REDACTED, chuỗi trắng → EMPTY, `001` map đúng, ` 001 ` vẫn UNKNOWN; mã gốc/số 0 đầu giữ nguyên. Các nhãn benign vẫn REVIEWED_TV2, HOLD/unreviewed/blank/duplicate vẫn Unknown.\n\n**Dump:** đã kiểm SHA và restore artifact PR #60 `3b467c00…` (53.139 byte, 7 bảng) trên PostgreSQL 18. Nội dung từng dòng và quan hệ khớp theo khóa tự nhiên với DB độc lập; khóa surrogate được cấp khác giữa các DB, được ghi rõ trong `comparison.json`. Không tạo thêm archive thay thế vì dữ liệu nghiệp vụ của artifact TV1 đã khớp. Trong từng DB, rerun giữ nguyên mọi khóa.\n\n@TungDT256 nhờ tự xác nhận nghiệp vụ/cách gộp. @Linhlss nhờ review hồ sơ #61 và chốt merge #60. TV3 không ký thay TV2/TV1; giữ #53 mở, giữ nhánh `codex/g2-alignment` tới khi #60 merge và TV2 đồng ý. Windows/Power BI/SQL–DAX và nghiệm thu độc lập TV5 cần kết quả riêng.\n",
+          "state": "COMMENTED",
+          "html_url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/60#pullrequestreview-6103413948",
+          "pull_request_url": "https://api.github.com/repos/Linhlss/KDL-2026.1---Nhom13/pulls/60",
+          "author_association": "COLLABORATOR",
+          "is_copilot_code_review": false,
+          "copilot_code_review_effort": null,
+          "_links": {
+            "html": {
+              "href": "https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/60#pullrequestreview-6103413948"
+            },
+            "pull_request": {
+              "href": "https://api.github.com/repos/Linhlss/KDL-2026.1---Nhom13/pulls/60"
+            }
+          },
+          "submitted_at": "2026-11-29T14:58:36Z",
+          "commit_id": "160f4795476568b1f87f124a8f9115b1c5d76004"
+        },
+        {
+          "id": 6103511215,
+          "node_id": "PRR_kwDOVn2cUc8AAAABa8wwrw",
+          "user": {
+            "login": "Linhlss",
+            "id": 215270481,
+            "node_id": "U_kgDODNTEUQ",
+            "avatar_url": "https://avatars.githubusercontent.com/u/215270481?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Linhlss",
+            "html_url": "https://github.com/Linhlss",
+            "followers_url": "https://api.github.com/users/Linhlss/followers",
+            "following_url": "https://api.github.com/users/Linhlss/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Linhlss/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Linhlss/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Linhlss/subscriptions",
+            "organizations_url": "https://api.github.com/users/Linhlss/orgs",
+            "repos_url": "https://api.github.com/users/Linhlss/repos",
+            "events_url": "https://api.github.com/users/Linhlss/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Linhlss/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "body": "Codex review theo yêu cầu trực tiếp của TV1, trên bản ghép cả ba PR với main c372e7e. Không ký thay các thành viên.\n\nPASS phạm vi backend tại head 160f4795476568b1f87f124a8f9115b1c5d76004. Đã chạy mới cả 5 regression và review_checks: 6/6 exit 0; Unknown/key 0, benign/HOLD, REDACTED, J06 time role, FULL JOIN, rollback và audit SHA được kiểm. Đối chiếu hồ sơ full-run của TV3 trong #61: hash ETL đúng head, 84 J06 PASS + 12 DAX PENDING, 152 quality PASS, rerun 17/17, 9.181.290 dòng Fact. SQL08 trên DB đầy đủ hiện có PASS. Restore thật dump 3b467c00… vào DB tạm: bảy bảng 9/521/53/510/361/1697/104 dòng, K10 104 dòng/2 tỷ lệ chính thức/20 số đo DW; category khớp K06/K07 cả bốn kỳ. Schema SQL restore PASS. Median 18 đo benchmark khớp CSV/JSON.\n\nTV2 và TV3 đã xác nhận tại #53. Đủ nhận code; #51/#52/#54–#56 vẫn giữ REVIEW cho nghiệm thu TV4/TV5 còn thiếu. Không nghiệm thu toàn G3 hoặc SQL–DAX từ merge. GitHub không cho chủ PR tự Approve; ghi kết luận bằng COMMENT.\n",
+          "state": "COMMENTED",
+          "html_url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/60#pullrequestreview-6103511215",
+          "pull_request_url": "https://api.github.com/repos/Linhlss/KDL-2026.1---Nhom13/pulls/60",
+          "author_association": "OWNER",
+          "is_copilot_code_review": false,
+          "copilot_code_review_effort": null,
+          "_links": {
+            "html": {
+              "href": "https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/60#pullrequestreview-6103511215"
+            },
+            "pull_request": {
+              "href": "https://api.github.com/repos/Linhlss/KDL-2026.1---Nhom13/pulls/60"
+            }
+          },
+          "submitted_at": "2026-11-29T15:24:00Z",
+          "commit_id": "160f4795476568b1f87f124a8f9115b1c5d76004"
+        }
+      ]
+    },
+    {
+      "pr": 61,
+      "reviews": [
+        {
+          "id": 6103511573,
+          "node_id": "PRR_kwDOVn2cUc8AAAABa8wyFQ",
+          "user": {
+            "login": "Linhlss",
+            "id": 215270481,
+            "node_id": "U_kgDODNTEUQ",
+            "avatar_url": "https://avatars.githubusercontent.com/u/215270481?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Linhlss",
+            "html_url": "https://github.com/Linhlss",
+            "followers_url": "https://api.github.com/users/Linhlss/followers",
+            "following_url": "https://api.github.com/users/Linhlss/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Linhlss/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Linhlss/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Linhlss/subscriptions",
+            "organizations_url": "https://api.github.com/users/Linhlss/orgs",
+            "repos_url": "https://api.github.com/users/Linhlss/repos",
+            "events_url": "https://api.github.com/users/Linhlss/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Linhlss/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "body": "Codex review theo yêu cầu trực tiếp của TV1, trên bản ghép cả ba PR với main c372e7e. Không ký thay các thành viên.\n\nPASS tại head 5513bc578a26a1e7e5d2eed5bf884e068bd0c4e2. Đã đọc sửa prepare_review.py: lấy TABLES từ g2_transfer, số dòng từ DB, không lấy số DB làm chứng minh dump. Đối chiếu manifest/code hash/count/digest của hai full-run và chạy lại review_checks trên bản ghép: PASS. Có bằng chứng độc lập PG18 cho #50/#53; khác khóa surrogate giữa DB đã giải thích và đối chiếu theo khóa tự nhiên.\n\nKiểm lại sau ghép: ngữ cảnh diff riêng PR61 có câu 15 bảng từ base cũ; mã ghép giữ đúng thay đổi PR60 dùng len(rerun), không cần sửa thêm. Không ghi PASS Windows/Power BI/QA full thay TV4/TV5.\n",
+          "state": "APPROVED",
+          "html_url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/61#pullrequestreview-6103511573",
+          "pull_request_url": "https://api.github.com/repos/Linhlss/KDL-2026.1---Nhom13/pulls/61",
+          "author_association": "OWNER",
+          "is_copilot_code_review": false,
+          "copilot_code_review_effort": null,
+          "_links": {
+            "html": {
+              "href": "https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/61#pullrequestreview-6103511573"
+            },
+            "pull_request": {
+              "href": "https://api.github.com/repos/Linhlss/KDL-2026.1---Nhom13/pulls/61"
+            }
+          },
+          "submitted_at": "2026-11-29T15:24:05Z",
+          "commit_id": "5513bc578a26a1e7e5d2eed5bf884e068bd0c4e2"
+        }
+      ]
+    }
+  ],
+  "files_checked": [
+    "docs/TV3_g2_model_decisions.md",
+    "docs/TV3_g3_model_review.md",
+    "reports/TV3_week2_summary.md",
+    "docs/09_bus_matrix.md",
+    "docs/11_mvp_k01_result.md",
+    "reports/TV5_week1_technical_review.md",
+    "reports/TV5_week1_summary.md"
+  ],
+  "conclusion": "Có quyết định thực thi TV3, ý kiến nguồn TV2 và xác nhận grain/time roles/Unknown/filter của TV4. Chưa tìm thấy xác nhận G2 đầy đủ hoặc ký nhận QA của TV5 trong phạm vi đã kiểm. Không kết luận trao đổi ngoài repo không tồn tại. L1-10 chưa đủ căn cứ đóng."
+}

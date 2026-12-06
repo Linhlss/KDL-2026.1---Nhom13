@@ -1,0 +1,24 @@
+{
+  "tv4_commit": "3af3ec6d97d2b48aa267db866200d458f0a7fd1e",
+  "report": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/docs/12_week3_result.md",
+  "reviewer": "Codex theo yêu cầu TV1",
+  "method": "Read TV4 report and visually inspect both original screenshots; no new Power BI runtime executed by Codex",
+  "images": [
+    {
+      "path": "evidence/TV4_week3/01_g3_checksum_restore.png",
+      "sha256": "592a152f74e9b70ab7cc3b6cff6cce94cb40f58838d8dd6ba2f254b374fc3a1c",
+      "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/evidence/TV4_week3/01_g3_checksum_restore.png"
+    },
+    {
+      "path": "evidence/TV4_week3/20_g3_report_d2_category_202504.png",
+      "sha256": "9a018ba0728d58e6ce0227a8b9f4320eb92173c3f67617155d084cf1bf3e04e5",
+      "url": "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/3af3ec6d97d2b48aa267db866200d458f0a7fd1e/evidence/TV4_week3/20_g3_report_d2_category_202504.png"
+    }
+  ],
+  "dump_sha256": "3b467c0049ac56ba973ebea4952486d4052631cb71baf99d421c456c9b66dbd7",
+  "april_category_totals": {
+    "accessions": 7153,
+    "separations": 24088
+  },
+  "issue_51": "PASS input handoff only; not full D1-D3 acceptance"
+}

@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-02",
+  "baseline_main": "d263cd501b22a50692b44bce75fe0bc3b32d857d",
+  "reviewer": "Codex theo yêu cầu trực tiếp người dùng",
+  "scope": "8 task trong annotation; mọi task/issue/PR/file TV5 giữ nguyên",
+  "newly_closed_tasks": [
+    "L1-07",
+    "L1-11",
+    "L2-11",
+    "L4-04",
+    "L4-05"
+  ],
+  "previously_closed_tasks": [
+    "L2-07",
+    "L4-06"
+  ],
+  "kept_open": [
+    "L1-10"
+  ],
+  "issues_to_close": [
+    33,
+    63
+  ],
+  "formal_counts": {
+    "done": 37,
+    "total": 92,
+    "week2_done": 17,
+    "week2_total": 22
+  },
+  "tasks": [
+    {
+      "id": "L1-07",
+      "owner": "TV1",
+      "status": "DONE",
+      "review": "PASS",
+      "evidence": [
+        "docs/02_requirements.md",
+        "docs/02_requirements_traceability.csv",
+        "diagrams/02_requirements_tree.drawio",
+        "reports/TV1_C01_C02_III1_III3.pptx"
+      ],
+      "reason": "Đủ ba persona, ba câu hỏi, 8 FR, 6 NFR có tiêu chí kiểm và cây yêu cầu tổng. Bổ sung nội dung/slide theo yêu cầu người dùng."
+    },
+    {
+      "id": "L1-10",
+      "owner": "TV1",
+      "status": "REVIEW",
+      "review": "FAIL",
+      "evidence": [
+        "docs/00_model_decisions.md",
+        "evidence/TV1_week2/final_review_20261202/g2_decision_search.json"
+      ],
+      "reason": "Đã rà issue/PR/comment/review và lập quyết định tổng hợp. Có căn cứ TV2/TV3/TV4 nhưng chưa thấy xác nhận thống nhất G2 đầy đủ/QA TV5. Không giả lập cuộc họp hoặc ký thay."
+    },
+    {
+      "id": "L1-11",
+      "owner": "TV1",
+      "status": "DONE",
+      "review": "PASS",
+      "evidence": [
+        "reports/TV1_C01_C02_III1_III3.pptx"
+      ],
+      "reason": "Đủ khối III.1 bài toán (slide 2), III.2 yêu cầu (3–8), III.3 nguồn/ERD (9–10), nguồn dẫn và notes. Không yêu cầu báo cáo dọc."
+    },
+    {
+      "id": "L2-07",
+      "owner": "TV2",
+      "status": "DONE",
+      "review": "PASS",
+      "evidence": [
+        "data/reference/verified_codebook_manifest.csv",
+        "evidence/TV1_week2/batch_review_20261202/ref_scope_checks.json"
+      ],
+      "reason": "Giữ nghiệm thu provenance/ref đã có; PARTIAL và Grade UNSUPPORTED không đổi. #17 đã đóng, không cập nhật lại issue."
+    },
+    {
+      "id": "L2-11",
+      "owner": "TV2",
+      "status": "DONE",
+      "review": "PASS",
+      "evidence": [
+        "reports/C05_L2_11_method.pptx",
+        "reports/05_categorical_method_example.md",
+        "notebooks/01_eda.ipynb",
+        "evidence/TV1_week2/final_review_20261202/L2_11_eda_executed.ipynb",
+        "evidence/TV1_week2/final_review_20261202/L2_11_method_result.json"
+      ],
+      "reason": "Có slide tính E/chi-square/V, giới hạn N/p-value và lý do tránh Pearson trên mã danh nghĩa. Notebook thực thi 3 code cells từ đầu trên đủ 12 file, không có error."
+    },
+    {
+      "id": "L4-04",
+      "owner": "TV4",
+      "status": "DONE",
+      "review": "PASS",
+      "evidence": [
+        "docs/08_dimension_catalog.csv",
+        "docs/08_dimension_columns.csv",
+        "docs/08_dimension_policy.md",
+        "docs/08_tv2_dimension_audit_handoff.md"
+      ],
+      "reason": "26 trường nguồn và 17 cột Dimension triển khai khớp DDL. Chính sách Type 1 trong kỳ khớp code upsert; chưa có SCD2. Ghi hoãn nghề/địa điểm/pay plan–grade theo audit TV2 và phản hồi TV4. Codex đối chiếu kỹ thuật, không tạo chữ ký mới TV2/TV3."
+    },
+    {
+      "id": "L4-05",
+      "owner": "TV4",
+      "status": "DONE",
+      "review": "PASS",
+      "evidence": [
+        "diagrams/09_dw_logical.drawio",
+        "diagrams/09_dw_logical.svg",
+        "docs/09_bus_matrix.md",
+        "evidence/TV1_week2/final_review_20261202/content_verification.json"
+      ],
+      "reason": "13 FK Dimension trong sơ đồ khớp DDL; có lineage composite FK về 3 ODS. Tách FK DW khỏi active/inactive Power BI, sửa 2 trường lookup event, không nối Fact–Fact."
+    },
+    {
+      "id": "L4-06",
+      "owner": "TV4",
+      "status": "DONE",
+      "review": "PASS",
+      "evidence": [
+        "evidence/TV1_week2/batch_review_20261202/screenshot_acceptance.json"
+      ],
+      "reason": "Giữ nghiệm thu MVP qua ảnh theo tiêu chí người dùng. Không chờ PBIX; không ghi đã refresh hoặc chạy DAX độc lập."
+    }
+  ],
+  "publication": "Một commit repo, sau đó #33/#63 mỗi issue sửa body/state/label trong một patch. Không comment mới, không merge PR hoặc sửa TV5."
+}

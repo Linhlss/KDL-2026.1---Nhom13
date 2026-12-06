@@ -1,0 +1,5 @@
+accessions: off-period by report month {'202503': 53, '202504': 43, '202505': 53, '202506': 120}; effective totals {'202503': 4809, '202504': 7110, '202505': 8760, '202506': 9834}; outside {'202303': 53, '202304': 43, '202305': 53, '202306': 120}
+separations: off-period by report month {'202503': 63, '202504': 61, '202505': 54, '202506': 146}; effective totals {'202503': 21998, '202504': 24027, '202505': 26361, '202506': 19801}; outside {'202303': 63, '202304': 61, '202305': 54, '202306': 146}
+DuckDB/PyArrow agree on 9,181,290 source rows from 12 files
+Checked 520 published Agency/month groups across all three KPIs
+Reconciled 36 aligned metrics and explained 0 rows omitted across 0 agency/KPI export groups

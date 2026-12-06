@@ -1,0 +1,10 @@
+{
+  "url": "https://data.opm.gov/FWD%20Data%20Dictionary.xlsx",
+  "local_file": "evidence/TV5_week1/reference/FWD_Data_Dictionary_20261129.xlsx",
+  "sha256": "9f2199915e996d2779671f2ac09eb4c737497e1e906f3b35a54eff1409ec6d52",
+  "size_bytes": 16026,
+  "retrieved_date": "2026-11-29",
+  "reviewed_at": "2026-11-29T11:26:49.152048+07:00",
+  "locators": "Sheet1 A:F; exact row per field in FWD_definitions_reviewed.csv",
+  "scope": "Current official definitions only; not evidence of complete historical allowed values for March–June 2025."
+}

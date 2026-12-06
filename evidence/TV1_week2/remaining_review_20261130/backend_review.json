@@ -1,0 +1,265 @@
+{
+  "schemas_verified": [
+    "audit",
+    "dw",
+    "mart",
+    "ods",
+    "raw_meta",
+    "ref",
+    "staging"
+  ],
+  "layer_counts": [
+    {
+      "family": "employment",
+      "layer": "staging",
+      "table": "employment_record",
+      "rows": 2271969,
+      "min_ordinal": 1,
+      "max_ordinal": 2271969,
+      "measure_sum": "2271969",
+      "result": "PASS"
+    },
+    {
+      "family": "employment",
+      "layer": "ods",
+      "table": "ods_employment_record",
+      "rows": 2271969,
+      "min_ordinal": 1,
+      "max_ordinal": 2271969,
+      "measure_sum": "2271969",
+      "result": "PASS"
+    },
+    {
+      "family": "employment",
+      "layer": "dw",
+      "table": "fact_employment_snapshot",
+      "rows": 2271969,
+      "min_ordinal": 1,
+      "max_ordinal": 2271969,
+      "measure_sum": "2271969",
+      "result": "PASS"
+    },
+    {
+      "family": "accessions",
+      "layer": "staging",
+      "table": "accessions_record",
+      "rows": 7153,
+      "min_ordinal": 1,
+      "max_ordinal": 7153,
+      "measure_sum": "7153",
+      "result": "PASS"
+    },
+    {
+      "family": "accessions",
+      "layer": "ods",
+      "table": "ods_accessions_record",
+      "rows": 7153,
+      "min_ordinal": 1,
+      "max_ordinal": 7153,
+      "measure_sum": "7153",
+      "result": "PASS"
+    },
+    {
+      "family": "accessions",
+      "layer": "dw",
+      "table": "fact_accessions",
+      "rows": 7153,
+      "min_ordinal": 1,
+      "max_ordinal": 7153,
+      "measure_sum": "7153",
+      "result": "PASS"
+    },
+    {
+      "family": "separations",
+      "layer": "staging",
+      "table": "separations_record",
+      "rows": 24088,
+      "min_ordinal": 1,
+      "max_ordinal": 24088,
+      "measure_sum": "24088",
+      "result": "PASS"
+    },
+    {
+      "family": "separations",
+      "layer": "ods",
+      "table": "ods_separations_record",
+      "rows": 24088,
+      "min_ordinal": 1,
+      "max_ordinal": 24088,
+      "measure_sum": "24088",
+      "result": "PASS"
+    },
+    {
+      "family": "separations",
+      "layer": "dw",
+      "table": "fact_separations",
+      "rows": 24088,
+      "min_ordinal": 1,
+      "max_ordinal": 24088,
+      "measure_sum": "24088",
+      "result": "PASS"
+    }
+  ],
+  "raw_ods_checks": [
+    {
+      "family": "employment",
+      "sha256": "d0bfcf7158fbd552469ec2f8df84cb0ec12c51578e6c571aa21d7c32fe203e72",
+      "source_rows": 2271969,
+      "pay_null": 4547,
+      "pay_empty": 0,
+      "pay_redacted": 1049466,
+      "other_month": 0,
+      "occupation_leading_zero": 1430757,
+      "result": "PASS"
+    },
+    {
+      "family": "accessions",
+      "sha256": "933b33c65b2553867efce924cfe87696ba5152c25d0861b5f1cb085481da72fa",
+      "source_rows": 7153,
+      "pay_null": 97,
+      "pay_empty": 0,
+      "pay_redacted": 2594,
+      "other_month": 43,
+      "occupation_leading_zero": 4477,
+      "result": "PASS"
+    },
+    {
+      "family": "separations",
+      "sha256": "b34e3a68ddd28c912f8bcbd961b3da914d6ca7e94ed20523b364f929bf9c0c5c",
+      "source_rows": 24088,
+      "pay_null": 313,
+      "pay_empty": 0,
+      "pay_redacted": 6355,
+      "other_month": 61,
+      "occupation_leading_zero": 16589,
+      "result": "PASS"
+    }
+  ],
+  "fact_rows_checked_april": 2303210,
+  "all_pk_fk_validated": true,
+  "source_ordinals_boundary_checked": 30,
+  "kpi_april": [
+    "2271969",
+    "7153",
+    "24088"
+  ],
+  "load_log_groups": [
+    {
+      "family": "accessions",
+      "job": "J00",
+      "expected_rows": 7153,
+      "actual_rows": 7153,
+      "status": "SUCCESS",
+      "runs": 1
+    },
+    {
+      "family": "accessions",
+      "job": "J01",
+      "expected_rows": 7153,
+      "actual_rows": 7153,
+      "status": "SUCCESS",
+      "runs": 1
+    },
+    {
+      "family": "accessions",
+      "job": "J02",
+      "expected_rows": 7153,
+      "actual_rows": 7153,
+      "status": "SUCCESS",
+      "runs": 1
+    },
+    {
+      "family": "employment",
+      "job": "J00",
+      "expected_rows": 2271969,
+      "actual_rows": 2271969,
+      "status": "SUCCESS",
+      "runs": 1
+    },
+    {
+      "family": "employment",
+      "job": "J01",
+      "expected_rows": 2271969,
+      "actual_rows": 2271969,
+      "status": "SUCCESS",
+      "runs": 1
+    },
+    {
+      "family": "employment",
+      "job": "J02",
+      "expected_rows": 2271969,
+      "actual_rows": 2271969,
+      "status": "SUCCESS",
+      "runs": 1
+    },
+    {
+      "family": "employment",
+      "job": "J03-J05",
+      "expected_rows": 0,
+      "actual_rows": null,
+      "status": "SUCCESS",
+      "runs": 1
+    },
+    {
+      "family": "employment",
+      "job": "J06",
+      "expected_rows": 0,
+      "actual_rows": null,
+      "status": "SUCCESS",
+      "runs": 2
+    },
+    {
+      "family": "separations",
+      "job": "J00",
+      "expected_rows": 24088,
+      "actual_rows": 24088,
+      "status": "SUCCESS",
+      "runs": 1
+    },
+    {
+      "family": "separations",
+      "job": "J01",
+      "expected_rows": 24088,
+      "actual_rows": 24088,
+      "status": "SUCCESS",
+      "runs": 1
+    },
+    {
+      "family": "separations",
+      "job": "J02",
+      "expected_rows": 24088,
+      "actual_rows": 24088,
+      "status": "SUCCESS",
+      "runs": 1
+    }
+  ],
+  "database_read_only": "on",
+  "historical_g2_dump": {
+    "sha256": "837729db8c478d0cd8a08fa7aebb0b1154f67fbfeeeff7e31483ab0a48b3bcfa",
+    "bytes": 20918,
+    "restore": "PASS",
+    "measurements": {
+      "ALL": [
+        2271969,
+        7153,
+        24088
+      ],
+      "UNKNOWN": [
+        206687,
+        1591,
+        1936
+      ],
+      "AF": [
+        170447,
+        270,
+        1269
+      ]
+    },
+    "version_scope": "Historical G2; do not compare its Unknown counts against the corrected current G3 dump"
+  },
+  "result": "PASS",
+  "limits": "Codex technical review delegated by TV1; not a TV5 signature, no new full raw load, no DAX execution or G2 gate signoff.",
+  "fact_foreign_keys": 14,
+  "fact_to_fact_fk_count": 0,
+  "month_scoped_dimension_natural_keys_verified": true
+}

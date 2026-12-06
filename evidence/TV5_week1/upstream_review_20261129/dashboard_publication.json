@@ -1,0 +1,10 @@
+{
+  "status": "succeeded",
+  "url": "https://nhom13-tv5-tien-do-tuan-1-3.linh-thao-0902.chatgpt.site",
+  "project_id": "appgprj_6b0b056cd1588191b555de71033b0d8f",
+  "commit_sha": "d326a16477d3bf6cf86bdfb336de1ef51657741d",
+  "version_id": "appgprj_6b0b056cd1588191b555de71033b0d8f~appgver_fe4596e3dfac8191bb732ab57a72385b",
+  "deployment_id": "appgdep_6b0c1d1568bc8191a3849b745582398a",
+  "audience": "owner-only; preserved by private deployment operation",
+  "live_ui_verified": "9 đầu việc · 8 đạt QA; opened #upstream-review"
+}

@@ -1,0 +1,17 @@
+{
+  "result": "PASS",
+  "source_commit": "ad9595c965cfd723ee2868e5156a68bc1ab8c2a4",
+  "private_drawio_sha256": "baa716f92c191d25c0b9ca32495392d02c30bea3e1bfc6102f1d89b10b2cbfb0",
+  "tables": 22,
+  "dw_columns": 50,
+  "mart_columns": 38,
+  "primary_keys": 21,
+  "foreign_keys": 33,
+  "fact_count": 3,
+  "dimension_count": 3,
+  "mart_count": 4,
+  "view": "audit.fk_lookup_coverage",
+  "reference_partial_index": "CREATE UNIQUE INDEX derived_ready_key ON ref.derived_lookup USING btree (relation, report_month, code) WHERE (load_status = 'READY'::text)",
+  "scope": "Physical schema source/export; not a new ETL run, business-reference approval or Power BI acceptance.",
+  "sql_database": "Disposable DB initialized from unchanged main DDL then removed"
+}

@@ -1,0 +1,304 @@
+{
+  "result": "PASS",
+  "task": "L1-09",
+  "baseline_main": "a884c2fa64ee35af83b8015609b09e247a4281fe",
+  "review_date": "2026-12-03",
+  "reviewer": "Codex theo yeu cau truc tiep, khong ky thay TV2/TV3/TV5",
+  "source_files": [
+    {
+      "filename": "employment_202503_v4.parquet",
+      "rows": 2289192,
+      "sha256": "75f9cb39d89600f61d8469749f60c5e84a9bf1d53d53f8c40369f6f65c0d4058"
+    },
+    {
+      "filename": "employment_202504_v4.parquet",
+      "rows": 2271969,
+      "sha256": "d0bfcf7158fbd552469ec2f8df84cb0ec12c51578e6c571aa21d7c32fe203e72"
+    },
+    {
+      "filename": "employment_202505_v4.parquet",
+      "rows": 2255056,
+      "sha256": "85b6acf57897fc3ee2b707cc680c0e28dc0237d4458b91e35e4fd2ba9e9c7933"
+    },
+    {
+      "filename": "employment_202506_v4.parquet",
+      "rows": 2241780,
+      "sha256": "7175959b3a5fdf059baf80597699a16f3e15a4038414f78399cb543852161fd4"
+    },
+    {
+      "filename": "accessions_202503_v5.parquet",
+      "rows": 4862,
+      "sha256": "71b9eee724556594cc11c284ade80200aff9a8cccb2b722e795c8d750c9b5245"
+    },
+    {
+      "filename": "accessions_202504_v5.parquet",
+      "rows": 7153,
+      "sha256": "933b33c65b2553867efce924cfe87696ba5152c25d0861b5f1cb085481da72fa"
+    },
+    {
+      "filename": "accessions_202505_v5.parquet",
+      "rows": 8813,
+      "sha256": "a5fdde8b4cec21d42f7381540aa243401797809b2efad6cddbd562d03fe99c4d"
+    },
+    {
+      "filename": "accessions_202506_v5.parquet",
+      "rows": 9954,
+      "sha256": "7e8456a8b5b8313d5e1763ca5cd685ed7521148c3086298283da900d971ccfab"
+    },
+    {
+      "filename": "separations_202503_v5.parquet",
+      "rows": 22061,
+      "sha256": "060843bfc41a3cf8dfb36f254e25e303fb912563253ff7cf78ec956aa505701a"
+    },
+    {
+      "filename": "separations_202504_v5.parquet",
+      "rows": 24088,
+      "sha256": "b34e3a68ddd28c912f8bcbd961b3da914d6ca7e94ed20523b364f929bf9c0c5c"
+    },
+    {
+      "filename": "separations_202505_v5.parquet",
+      "rows": 26415,
+      "sha256": "fdff45b1db43d8f76fb49a41950c46c2386f687c85326eb70281401370f891e0"
+    },
+    {
+      "filename": "separations_202506_v5.parquet",
+      "rows": 19947,
+      "sha256": "ae9a452de467c9e144236743b533d1dbc5fc81f3b6f345bce14f94eb76cf423e"
+    }
+  ],
+  "source_records": 9181290,
+  "regenerated_audit": {
+    "docs/04_relationship_audit.csv": {
+      "rows": 140,
+      "records_exact": true,
+      "sha256_main": "3c27369881086b965dedb147ed0c03e40b1e046d6e6a0169e0bbe18d1e630e39",
+      "sha256_regenerated": "3c27369881086b965dedb147ed0c03e40b1e046d6e6a0169e0bbe18d1e630e39"
+    },
+    "evidence/TV2_week2/relationship_exceptions.csv": {
+      "rows": 3909,
+      "records_exact": true,
+      "sha256_main": "5966fd525b0bf0018c3b4b8430e688f5886ac71daf9b214a037f607b5769bda4",
+      "sha256_regenerated": "5966fd525b0bf0018c3b4b8430e688f5886ac71daf9b214a037f607b5769bda4"
+    },
+    "data/reference/derived_lookup_g2.csv": {
+      "rows": 2657,
+      "records_exact": true,
+      "sha256_main": "ecb9de83f579138deecaa74b03eccc66ea12cd379dfc113aad43c8d558f205a7",
+      "sha256_regenerated": "ecb9de83f579138deecaa74b03eccc66ea12cd379dfc113aad43c8d558f205a7"
+    }
+  },
+  "independent_pyarrow": {
+    "scopes": 64,
+    "measure_fields_per_scope": 10,
+    "mismatches": 0,
+    "relations": [
+      "agency",
+      "occupational_group",
+      "occupational_series",
+      "duty_station"
+    ]
+  },
+  "employment_all_months": {
+    "agency": {
+      "tested_rows": 9057997,
+      "eligible_rows": 9057997,
+      "null_rows": 0,
+      "empty_rows": 0,
+      "redacted_rows": 0,
+      "distinct_keys_exact": 130,
+      "keys_with_multiple_labels": 0,
+      "keys_without_observed_label": 0,
+      "derived_lookup_keys": 130,
+      "derived_lookup_unmatched_rows": 0
+    },
+    "occupational_group": {
+      "tested_rows": 9057997,
+      "eligible_rows": 9057997,
+      "null_rows": 0,
+      "empty_rows": 0,
+      "redacted_rows": 0,
+      "distinct_keys_exact": 61,
+      "keys_with_multiple_labels": 0,
+      "keys_without_observed_label": 0,
+      "derived_lookup_keys": 61,
+      "derived_lookup_unmatched_rows": 0
+    },
+    "occupational_series": {
+      "tested_rows": 9057997,
+      "eligible_rows": 9057997,
+      "null_rows": 0,
+      "empty_rows": 0,
+      "redacted_rows": 0,
+      "distinct_keys_exact": 669,
+      "keys_with_multiple_labels": 0,
+      "keys_without_observed_label": 0,
+      "derived_lookup_keys": 669,
+      "derived_lookup_unmatched_rows": 0
+    },
+    "duty_station": {
+      "tested_rows": 9057997,
+      "eligible_rows": 4891276,
+      "null_rows": 0,
+      "empty_rows": 0,
+      "redacted_rows": 4166721,
+      "distinct_keys_exact": 17633,
+      "keys_with_multiple_labels": 0,
+      "keys_without_observed_label": 746,
+      "derived_lookup_keys": 16887,
+      "derived_lookup_unmatched_rows": 23631
+    }
+  },
+  "series_group_exception": {
+    "series": "*",
+    "INVALID": 4072,
+    "Invalid": 1419,
+    "not_approved_as_hierarchy": true,
+    "series_with_multiple_observed_groups": [
+      "*"
+    ]
+  },
+  "agency_label_review": {
+    "agency_month_rows": 28,
+    "classification": "ABBREVIATION",
+    "codes": [
+      "AH",
+      "FQ",
+      "HB",
+      "HU",
+      "IN",
+      "NN",
+      "TR"
+    ],
+    "DW_status": "REVIEWED_TV2",
+    "official_status": "PARTIAL"
+  },
+  "held_subelements": {
+    "codes": [
+      "AF4F",
+      "ARE1"
+    ],
+    "month_keys": 8,
+    "labels_blank": true,
+    "excluded_from_eligible_lookup": true
+  },
+  "agency_lookup_join": [
+    {
+      "family": "employment",
+      "report_month": "202503",
+      "before": 2289192,
+      "after": 2289192,
+      "unknown": 0,
+      "duplicate_eligible_keys": 0
+    },
+    {
+      "family": "employment",
+      "report_month": "202504",
+      "before": 2271969,
+      "after": 2271969,
+      "unknown": 0,
+      "duplicate_eligible_keys": 0
+    },
+    {
+      "family": "employment",
+      "report_month": "202505",
+      "before": 2255056,
+      "after": 2255056,
+      "unknown": 0,
+      "duplicate_eligible_keys": 0
+    },
+    {
+      "family": "employment",
+      "report_month": "202506",
+      "before": 2241780,
+      "after": 2241780,
+      "unknown": 0,
+      "duplicate_eligible_keys": 0
+    },
+    {
+      "family": "accessions",
+      "report_month": "202503",
+      "before": 4862,
+      "after": 4862,
+      "unknown": 0,
+      "duplicate_eligible_keys": 0
+    },
+    {
+      "family": "accessions",
+      "report_month": "202504",
+      "before": 7153,
+      "after": 7153,
+      "unknown": 0,
+      "duplicate_eligible_keys": 0
+    },
+    {
+      "family": "accessions",
+      "report_month": "202505",
+      "before": 8813,
+      "after": 8813,
+      "unknown": 0,
+      "duplicate_eligible_keys": 0
+    },
+    {
+      "family": "accessions",
+      "report_month": "202506",
+      "before": 9954,
+      "after": 9954,
+      "unknown": 0,
+      "duplicate_eligible_keys": 0
+    },
+    {
+      "family": "separations",
+      "report_month": "202503",
+      "before": 22061,
+      "after": 22061,
+      "unknown": 0,
+      "duplicate_eligible_keys": 0
+    },
+    {
+      "family": "separations",
+      "report_month": "202504",
+      "before": 24088,
+      "after": 24088,
+      "unknown": 0,
+      "duplicate_eligible_keys": 0
+    },
+    {
+      "family": "separations",
+      "report_month": "202505",
+      "before": 26415,
+      "after": 26415,
+      "unknown": 0,
+      "duplicate_eligible_keys": 0
+    },
+    {
+      "family": "separations",
+      "report_month": "202506",
+      "before": 19947,
+      "after": 19947,
+      "unknown": 0,
+      "duplicate_eligible_keys": 0
+    }
+  ],
+  "DDL_dimensions": [
+    "dim_month",
+    "dim_agency",
+    "dim_action_category"
+  ],
+  "occupation_duty_station_DW": "DEFERRED; raw fields retained in ODS; no approved hierarchy/FK added",
+  "limits": [
+    "L1-09 review is complete; this does not verify every historical codebook.",
+    "Official orphan/coverage for Occupation/Duty Station remains unavailable, not zero.",
+    "No new PostgreSQL or Power BI run; current code/DDL reviewed and existing author evidence cited.",
+    "No changes or QA acceptance for TV5; L1-10 remains REVIEW."
+  ],
+  "input_sha256": {
+    "docs/04_relationship_audit.csv": "3c27369881086b965dedb147ed0c03e40b1e046d6e6a0169e0bbe18d1e630e39",
+    "data/reference/verified_codebook_manifest.csv": "1a7eed17bf8085517fea8a6c9581e4cc754f48264e304e65eb1d7c237db24b43",
+    "data/reference/derived_lookup_g2.csv": "ecb9de83f579138deecaa74b03eccc66ea12cd379dfc113aad43c8d558f205a7",
+    "data/reference/opm_lookup_g2.csv": "e9f3ea510a58cc3253dec145c182d1878fbdbb14a3858d6f3f9085dc08369cb1",
+    "evidence/TV2_week2/ehri_label_review_131.csv": "053781ea90461a6afe14a5850b3e29b2b8093cc9722c6c6d312b42c69f162675",
+    "sql/03_dw_ddl.sql": "cac8ae2ec04f78555a89e977c4e6a9e141b3b5c5d04d500a9d40849a05a7d2df",
+    "etl/g2_model.py": "e15a16b3e9e51686199ac751e6b5beac822e4ca1bc17b411dd5619f3bd914a7c",
+    "docs/08_tv2_dimension_audit_handoff.md": "d01864652007791985a7eec219ca68f2e9dfdea15f61ae8fdef454181c5a9540"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "result": "PASS",
+  "tasks": {
+    "L1-08": "PASS",
+    "L2-09": "PASS"
+  },
+  "review_date": "2026-11-30",
+  "reviewer": "Codex theo ủy quyền TV1",
+  "source_commit": "ad9595c965cfd723ee2868e5156a68bc1ab8c2a4",
+  "checks": [
+    {
+      "check": "KPI_V1_CONTRACT",
+      "result": "PASS",
+      "details": "Ten KPI; explicit formula/eligibility/period/filter/missing/source/SQL; K05/K09 gated; K10 official numerator separated."
+    },
+    {
+      "check": "MAPPING_REGENERATION",
+      "result": "PASS",
+      "details": {
+        "rows": 228,
+        "dim_rule_rows": 32,
+        "changed_cells": 124
+      }
+    },
+    {
+      "check": "CURRENT_DDL_MAPPING",
+      "result": "PASS",
+      "details": {
+        "rows": 228,
+        "dw_columns": 50,
+        "unique_sql": 127,
+        "missing_targets": 0
+      }
+    },
+    {
+      "check": "LOOKUP_AND_LINEAGE_FIXTURES",
+      "result": "PASS",
+      "details": {
+        "synthetic_cases": 20,
+        "assertions": 100,
+        "families": 3,
+        "rerun_stable": true,
+        "report_effective_separate": true
+      }
+    },
+    {
+      "check": "K10_RUNTIME_BOUNDARIES",
+      "result": "PASS",
+      "details": {
+        "cases": 9,
+        "zero_differs_from_blank": true,
+        "percent_units_verified": true
+      }
+    },
+    {
+      "check": "CURRENT_SQL_KPI_RESULTS",
+      "result": "PASS",
+      "details": {
+        "sql_blocks": 8,
+        "headcount_april": 2271969,
+        "headcount_change": -17223,
+        "event_difference": -16935,
+        "AF_change": -1303,
+        "K10_checks": 104,
+        "K10_published": 2,
+        "project_database_read_only": true
+      }
+    },
+    {
+      "check": "DIRECT_RAW_CONTROL",
+      "result": "PASS",
+      "details": "Four source files read directly; April example and previous snapshot agree with SQL."
+    }
+  ],
+  "counts": {
+    "mapping_rows": 228,
+    "dw_columns": 50,
+    "sql_plans": 127,
+    "lookup_assertions": 100,
+    "K10_boundaries": 9
+  },
+  "limits": [
+    "PASS định nghĩa KPI và mapping; chưa nghiệm thu DAX/PBIX, K05/K09 vẫn tắt, public vẫn hoãn.",
+    "Không tạo xác nhận nhận bàn giao của TV3/TV4/TV5; issue #18 còn điều kiện handoff riêng.",
+    "Database dự án chỉ đọc; database thử đã xóa; repo không sửa."
+  ]
+}

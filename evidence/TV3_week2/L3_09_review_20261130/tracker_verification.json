@@ -1,0 +1,407 @@
+{
+  "source_sha256": "c6cc6d3fe26f3f2f9518eaa75614423721283696f007280a4741c6ac56ef351b",
+  "output_sha256": "72ee68d56e127280301f4424d1db7738a680c2124f1369f79d389bb2fd951131",
+  "review_date": "2026-11-30",
+  "changed_cells": [
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "V55",
+      "before": [
+        "value",
+        "Chưa PASS cặp physical hiện hành: draw.io G3/4 Mart nhưng PNG vẫn G2/2 Mart. Đã đủ ba sơ đồ và ảnh; README phân biệt G2/G3 nên không yêu cầu vẽ lại hai bản G2. TV3 export lại physical PNG khớp draw.io và kiểm tên bảng/PK/FK theo DDL."
+      ],
+      "after": [
+        "value",
+        "PASS L3-09 bản riêng 30/11 qua Codex/TV1: PNG 5200×5440 khớp draw.io G3, nhúng XML/SHA; SQL 22 bảng, 50 cột DW/38 Mart, 21 PK/33 FK đạt. Đường nối tránh chữ; hai bản G2 giữ lịch sử. Không nghiệm thu BI/public; repo/issue giữ nguyên."
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "M55",
+      "before": [
+        "value",
+        "REVIEW"
+      ],
+      "after": [
+        "value",
+        "DONE"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "P55",
+      "before": [
+        "value",
+        "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/outputs/Week2_remaining_review_20261130/Bien_ban_review_tuan2_con_lai_20261130.html#L3-09"
+      ],
+      "after": [
+        "value",
+        "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/outputs/L3_09_completed_20261130/Bien_ban_hoan_thien_L3_09_20261130.html"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "O55",
+      "before": [
+        "value",
+        "https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/ad9595c965cfd723ee2868e5156a68bc1ab8c2a4/diagrams/09_dw_physical_overall.drawio"
+      ],
+      "after": [
+        "value",
+        "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/outputs/L3_09_completed_20261130/files/diagrams/09_dw_physical_overall.drawio"
+      ]
+    },
+    {
+      "sheet": "92_nhiem_vu",
+      "cell": "Q55",
+      "before": [
+        "value",
+        "FAIL"
+      ],
+      "after": [
+        "value",
+        "PASS"
+      ]
+    }
+  ],
+  "all_other_cell_values_and_formulas_preserved": true,
+  "sheet_order_preserved": true,
+  "native_feature_checks": [
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "feature": "mergeCells",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "feature": "dataValidations",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "feature": "conditionalFormatting",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "feature": "autoFilter",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "feature": "tableParts",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "feature": "cols",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "feature": "pane",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "feature": "mergeCells",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "feature": "dataValidations",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "feature": "conditionalFormatting",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "feature": "autoFilter",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "feature": "tableParts",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "feature": "cols",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "feature": "pane",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "feature": "mergeCells",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "feature": "dataValidations",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "feature": "conditionalFormatting",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "feature": "autoFilter",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "feature": "tableParts",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "feature": "cols",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "feature": "pane",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet4.xml",
+      "feature": "mergeCells",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet4.xml",
+      "feature": "dataValidations",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet4.xml",
+      "feature": "conditionalFormatting",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet4.xml",
+      "feature": "autoFilter",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet4.xml",
+      "feature": "tableParts",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet4.xml",
+      "feature": "cols",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet4.xml",
+      "feature": "pane",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet5.xml",
+      "feature": "mergeCells",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet5.xml",
+      "feature": "dataValidations",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet5.xml",
+      "feature": "conditionalFormatting",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet5.xml",
+      "feature": "autoFilter",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet5.xml",
+      "feature": "tableParts",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet5.xml",
+      "feature": "cols",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet5.xml",
+      "feature": "pane",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet6.xml",
+      "feature": "mergeCells",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet6.xml",
+      "feature": "dataValidations",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet6.xml",
+      "feature": "conditionalFormatting",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet6.xml",
+      "feature": "autoFilter",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet6.xml",
+      "feature": "tableParts",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet6.xml",
+      "feature": "cols",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet6.xml",
+      "feature": "pane",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet7.xml",
+      "feature": "mergeCells",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet7.xml",
+      "feature": "dataValidations",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet7.xml",
+      "feature": "conditionalFormatting",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet7.xml",
+      "feature": "autoFilter",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet7.xml",
+      "feature": "tableParts",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet7.xml",
+      "feature": "cols",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet7.xml",
+      "feature": "pane",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet8.xml",
+      "feature": "mergeCells",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet8.xml",
+      "feature": "dataValidations",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet8.xml",
+      "feature": "conditionalFormatting",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet8.xml",
+      "feature": "autoFilter",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet8.xml",
+      "feature": "tableParts",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet8.xml",
+      "feature": "cols",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet8.xml",
+      "feature": "pane",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet9.xml",
+      "feature": "mergeCells",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet9.xml",
+      "feature": "dataValidations",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet9.xml",
+      "feature": "conditionalFormatting",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet9.xml",
+      "feature": "autoFilter",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet9.xml",
+      "feature": "tableParts",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet9.xml",
+      "feature": "cols",
+      "equal": true
+    },
+    {
+      "part": "xl/worksheets/sheet9.xml",
+      "feature": "pane",
+      "equal": true
+    }
+  ],
+  "accepted_task_caches": {
+    "L2-10": 1,
+    "L3-05": 1,
+    "L3-06": 1,
+    "L3-07": 1,
+    "L3-08": 1,
+    "L3-09": 1,
+    "L4-05": 0,
+    "L4-06": 0
+  },
+  "repository_unchanged": true,
+  "reference_checkout_unchanged": true,
+  "github_modified": false,
+  "google_sheets_modified": false,
+  "final_path": "/Users/thao/Downloads/DW_BI_Nhom13_2_tai_lieu/outputs/L3_09_completed_20261130/Progress_Tracker_DW_BI_Nhom13_HOAN_THIEN_L3_09_20261130.xlsx",
+  "accepted_total": 30,
+  "accepted_week2": 10,
+  "only_task_changed": "L3-09",
+  "unrelated_zip_parts_byte_identical": true,
+  "all_271_tracked_repo_files_unchanged": true,
+  "source_tracker_unchanged": true
+}

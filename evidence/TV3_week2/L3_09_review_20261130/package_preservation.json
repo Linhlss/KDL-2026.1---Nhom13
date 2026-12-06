@@ -1,0 +1,154 @@
+{
+  "edited_parts": [
+    "xl/worksheets/sheet1.xml",
+    "xl/worksheets/sheet2.xml",
+    "xl/worksheets/sheet3.xml"
+  ],
+  "formula_cache_changes": [
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "E6",
+      "before": [
+        "n",
+        "29"
+      ],
+      "after": [
+        "n",
+        "30"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "I6",
+      "before": [
+        "n",
+        "0.31521739130434784"
+      ],
+      "after": [
+        "n",
+        "0.32608695652173914"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "J12",
+      "before": [
+        "n",
+        "9"
+      ],
+      "after": [
+        "n",
+        "10"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "K12",
+      "before": [
+        "n",
+        "0.4090909090909091"
+      ],
+      "after": [
+        "n",
+        "0.45454545454545453"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "C13",
+      "before": [
+        "n",
+        "8"
+      ],
+      "after": [
+        "n",
+        "9"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "D13",
+      "before": [
+        "n",
+        "0.4444444444444444"
+      ],
+      "after": [
+        "n",
+        "0.5"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "B22",
+      "before": [
+        "n",
+        "13"
+      ],
+      "after": [
+        "n",
+        "12"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "B37",
+      "before": [
+        "n",
+        "8"
+      ],
+      "after": [
+        "n",
+        "7"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "cell": "E37",
+      "before": [
+        "n",
+        "8"
+      ],
+      "after": [
+        "n",
+        "9"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "cell": "S55",
+      "before": [
+        "n",
+        "0"
+      ],
+      "after": [
+        "n",
+        "1"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "cell": "G11",
+      "before": [
+        "n",
+        "3"
+      ],
+      "after": [
+        "n",
+        "4"
+      ]
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "cell": "H11",
+      "before": [
+        "n",
+        "0.6"
+      ],
+      "after": [
+        "n",
+        "0.8"
+      ]
+    }
+  ],
+  "method": "Artifact-authored values and recalculated caches grafted into original XLSX to preserve native table relationship IDs and all unrelated ZIP parts"
+}

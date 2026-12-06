@@ -1,0 +1,608 @@
+{
+  "source_commit": "ad9595c965cfd723ee2868e5156a68bc1ab8c2a4",
+  "records": [
+    {
+      "path": "diagrams/06_architecture_components.drawio",
+      "sha256": "bc0a15bf641720e34e8355306cfbb6d265e02fe89a8c4f9fa0b3839c5f2681ca",
+      "pages": [
+        {
+          "name": "Kiến trúc thành phần G2",
+          "nodes": [
+            {
+              "id": "project",
+              "text": "NHÓM 13  /  TV3 G2  /  THÁNG 04 2025"
+            },
+            {
+              "id": "title",
+              "text": "Kiến trúc thành phần G2"
+            },
+            {
+              "id": "subtitle",
+              "text": "Triển khai trên Mac TV3 và phương án bàn giao cho Power BI trên Windows"
+            },
+            {
+              "id": "mac-title",
+              "text": "MacBook M3 Pro · TV3"
+            },
+            {
+              "id": "mac-sub",
+              "text": "Python 3.12 · Postgres.app 18.7 · database workforce_dw"
+            },
+            {
+              "id": "windows-title",
+              "text": "Windows · TV4"
+            },
+            {
+              "id": "windows-sub",
+              "text": "Kết nối và DAX chờ TV4 xác nhận"
+            },
+            {
+              "id": "source",
+              "text": " |  | ĐẦU VÀO TV2 |  |  |  |  | Parquet + manifest |  |  |  | data/raw/ · 3 file 202504 | Employment v4 | Accessions / Separations v5 | TV2 inventory + SHA-256 | Bản nguồn giữ nguyên | "
+            },
+            {
+              "id": "python",
+              "text": " |  | ETL G2 |  |  |  |  | Python pipeline |  |  |  | PyArrow · batch đọc nguồn | psycopg · COPY | J00/J01/J02 | J03/J04/J05/J06 | Cấu hình .env cục bộ | "
+            },
+            {
+              "id": "postgres",
+              "text": " |  | DATABASE CỤC BỘ |  |  |  |  | PostgreSQL 18.7 |  |  |  | 127.0.0.1:5432 · workforce_dw | raw_meta / staging / ods | ref / audit | dw · 3 Fact + Dimension | mart · 2 bảng tổng hợp | "
+            },
+            {
+              "id": "powerbi",
+              "text": " |  | CHỜ TÍCH HỢP |  |  |  |  | Power BI Desktop |  |  |  | Restore PostgreSQL 18 | Đọc Mart + SQL tham chiếu | Month / agency + KPI | PBIX và ảnh model | TV5 đối soát độc lập | "
+            },
+            {
+              "id": "read-label",
+              "text": "Parquet"
+            },
+            {
+              "id": "copy-label",
+              "text": "COPY"
+            },
+            {
+              "id": "pgfoot",
+              "text": "Audit ghi run_id, file_id, số dòng, thời gian, trạng thái và ngoại lệ DQ."
+            },
+            {
+              "id": "scope",
+              "text": "DW và Mart là thiết kế MVP đề xuất, chờ TV4 duyệt grain và bus matrix."
+            },
+            {
+              "id": "repository",
+              "text": " |  | GÓI REVIEW |  |  |  |  | Repo GitHub · tv3/g2-pipeline |  |  |  | Mã ETL, DDL, log, SQL checks, sơ đồ và hướng dẫn bàn giao có phiên bản. | TV4 xác nhận restore / Power BI. TV5 chạy kiểm độc lập và kết luận G2. | "
+            },
+            {
+              "id": "footer",
+              "text": "Nét đứt biểu thị bàn giao Windows chưa được xác nhận. Bằng chứng chạy nằm trong reports và evidence/TV3_week2."
+            }
+          ],
+          "edges": [
+            {
+              "source": "source",
+              "target": "python",
+              "label": "",
+              "style": "edgeStyle=none;strokeColor=#235eaa;strokeWidth=2;endArrow=block;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;"
+            },
+            {
+              "source": "python",
+              "target": "postgres",
+              "label": "",
+              "style": "edgeStyle=none;strokeColor=#235eaa;strokeWidth=2;endArrow=block;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;"
+            },
+            {
+              "source": "postgres",
+              "target": "powerbi",
+              "label": "",
+              "style": "edgeStyle=none;strokeColor=#8b3f75;strokeWidth=2;endArrow=block;dashed=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "diagrams/06_etl_data_flow.drawio",
+      "sha256": "e361f0b67c5de6871b5bddec3a3658c9d6d7cbba44667604473c38cffdae1219",
+      "pages": [
+        {
+          "name": "Luồng ETL G2 và checkpoint",
+          "nodes": [
+            {
+              "id": "project",
+              "text": "NHÓM 13  /  TV3 G2  /  THÁNG 04 2025"
+            },
+            {
+              "id": "title",
+              "text": "Luồng ETL G2 và checkpoint"
+            },
+            {
+              "id": "subtitle",
+              "text": "Từng file có lineage, transaction và trạng thái audit để chạy lại và đối soát"
+            },
+            {
+              "id": "j00",
+              "text": " |  | FILE → METADATA |  |  |  |  | J00 · Kiểm nguồn |  |  |  | Inventory / manifest TV2 | SHA-256 + bytes + schema | Đăng ký source_file | Checkpoint file hợp lệ | "
+            },
+            {
+              "id": "j01",
+              "text": " |  | PARQUET → STAGING |  |  |  |  | J01 · Nạp Staging |  |  |  | PyArrow batch → COPY | file_id + ordinal 1-based | Transaction theo file | Checkpoint row count | "
+            },
+            {
+              "id": "j02",
+              "text": " |  | STAGING → ODS |  |  |  |  | J02 · Chuẩn hóa ODS |  |  |  | Raw + typed/status + DQ | Giữ đủ dòng nguồn | Report / effective month | Checkpoint lineage | "
+            },
+            {
+              "id": "j03",
+              "text": " |  | ODS / LOOKUP → DIM |  |  |  |  | J03 · Build Dimension |  |  |  | Month / Agency / Category | TV2 derived lookup READY | Khóa surrogate + Unknown | Chờ TV4 duyệt logic | "
+            },
+            {
+              "id": "j04",
+              "text": " |  | ODS + DIM → FACT |  |  |  |  | J04 · Build 3 Fact |  |  |  | Mỗi dòng nguồn → 1 Fact | PK file_id + ordinal | FK Dimension / time roles | Checkpoint ODS = Fact | "
+            },
+            {
+              "id": "j05",
+              "text": " |  | FACT → MART |  |  |  |  | J05 · Build 2 Mart |  |  |  | workforce_monthly | personnel_flows_monthly | Tổng hợp về month + agency | Checkpoint tổng measure | "
+            },
+            {
+              "id": "j06",
+              "text": " |  | SOURCE → SQL KPI |  |  |  |  | J06 · Đối soát |  |  |  | Nguồn / ODS / Fact / Mart | K01 / K06 / K07 kỳ 202504 | Log thực đo + code version | TV5 kiểm lại độc lập | "
+            },
+            {
+              "id": "e34label",
+              "text": "Lineage ODS → Fact"
+            },
+            {
+              "id": "audit",
+              "text": " |  | CHECKPOINT XUYÊN LUỒNG |  |  |  |  | Audit và nhánh lỗi |  |  |  | audit.load_run ghi SUCCESS / SKIPPED / FAIL theo job, file và run_id. | Lỗi rollback dữ liệu theo phạm vi file; audit FAIL được ghi độc lập. audit.dq_issue giữ ngoại lệ có lineage. | "
+            },
+            {
+              "id": "errlabel",
+              "text": "Sai checksum / schema / file thiếu / lỗi nạp → FAIL + bảo toàn lượt hợp lệ"
+            },
+            {
+              "id": "footer",
+              "text": "Bước Power BI trên Windows và đối soát SQL–DAX chờ TV4/TV5. J03–J05 theo mô hình đề xuất chờ duyệt."
+            }
+          ],
+          "edges": [
+            {
+              "source": "j00",
+              "target": "j01",
+              "label": "",
+              "style": "edgeStyle=none;strokeColor=#235eaa;strokeWidth=2;endArrow=block;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;"
+            },
+            {
+              "source": "j01",
+              "target": "j02",
+              "label": "",
+              "style": "edgeStyle=none;strokeColor=#235eaa;strokeWidth=2;endArrow=block;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;"
+            },
+            {
+              "source": "j02",
+              "target": "j03",
+              "label": "",
+              "style": "edgeStyle=none;strokeColor=#235eaa;strokeWidth=2;endArrow=block;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;"
+            },
+            {
+              "source": "j03",
+              "target": "j04",
+              "label": "",
+              "style": "edgeStyle=none;strokeColor=#235eaa;strokeWidth=2;endArrow=block;dashed=0;exitX=0.5;exitY=1;entryX=1;entryY=0.5;"
+            },
+            {
+              "source": "j04",
+              "target": "j05",
+              "label": "",
+              "style": "edgeStyle=none;strokeColor=#235eaa;strokeWidth=2;endArrow=block;dashed=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;"
+            },
+            {
+              "source": "j05",
+              "target": "j06",
+              "label": "",
+              "style": "edgeStyle=none;strokeColor=#235eaa;strokeWidth=2;endArrow=block;dashed=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;"
+            },
+            {
+              "source": "j00",
+              "target": "audit",
+              "label": "",
+              "style": "edgeStyle=none;strokeColor=#a64b3a;strokeWidth=2;endArrow=block;dashed=1;exitX=0.5;exitY=1;entryX=0;entryY=0.5;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "diagrams/09_dw_physical_overall.drawio",
+      "sha256": "5e4d5d0510d9a7af8bd196616bf36efa933abb7c4504e182d17aa93b6f94ea0b",
+      "pages": [
+        {
+          "name": "Mô hình vật lý tổng thể G3",
+          "nodes": [
+            {
+              "id": "project",
+              "text": "NHÓM 13  /  TV3 G3  /  THÁNG 03–06 2025  /  CẬP NHẬT TV1 27/11/2026"
+            },
+            {
+              "id": "title",
+              "text": "Mô hình vật lý tổng thể G3"
+            },
+            {
+              "id": "subtitle",
+              "text": "Khóa, grain, vai trò tháng và các bảng thực thi theo DDL TV3 · Thiết kế đề xuất chờ TV4 duyệt"
+            },
+            {
+              "id": "source_file",
+              "text": " |  | FILE / VERSION |  |  |  |  | raw_meta.source_file |  |  |  | PK file_id bigint | family · report_month · version | filename UNIQUE · sha256 UNIQUE | schema_hash · size_bytes · row_count | is_active · status | "
+            },
+            {
+              "id": "month",
+              "text": " |  | DIMENSION THỜI GIAN |  |  |  |  | dw.dim_month |  |  |  | PK month_key integer (YYYYMM) | yyyymm UNIQUE | calendar_year · calendar_month | Unknown month_key = 0 | "
+            },
+            {
+              "id": "agency",
+              "text": " |  | DERIVED LOOKUP THEO KỲ |  |  |  |  | dw.dim_agency |  |  |  | PK agency_key bigint | FK month_key → dim_month | UQ (month_key, agency_code) | agency_label · provenance | verification_status = PARTIAL | "
+            },
+            {
+              "id": "category",
+              "text": " |  | CATEGORY ACCESSIONS / SEPARATIONS |  |  |  |  | dw.dim_action_category |  |  |  | PK category_key bigint | FK month_key → dim_month | UQ (month_key, family, category_code) | category_label · provenance | verification_status = PARTIAL | "
+            },
+            {
+              "id": "staging",
+              "text": " |  | GRAIN MỖI DÒNG NGUỒN |  |  |  |  | staging · 3 bảng record |  |  |  | employment_record | accessions_record · separations_record | PK (file_id, source_row_ordinal) | FK file_id → source_file | 64 / 68 / 69 cột raw dạng text | "
+            },
+            {
+              "id": "ods",
+              "text": " |  | LINEAGE 1-BASED |  |  |  |  | ods · 3 bảng nguồn |  |  |  | ods_employment_record | ods_accessions_record | ods_separations_record | PK (file_id, source_row_ordinal) | FK file_id → source_file | Raw + report_month + effective_month | count_value · pay_value · pay_state | dq_flags text[] | "
+            },
+            {
+              "id": "fact_e",
+              "text": " |  | GRAIN 1 FACT ROW / 1 SOURCE ROW |  |  |  |  | dw.fact_employment_snapshot |  |  |  | PK (file_id, source_row_ordinal) | FK cùng khóa → ods_employment_record | FK report_month_key → dim_month | FK snapshot_month_key → dim_month | FK agency_key → dim_agency | agency_code · agency_lookup_state | count_value bigint · dq_flags text[] | "
+            },
+            {
+              "id": "fact_a",
+              "text": " |  | GRAIN 1 FACT ROW / 1 SOURCE ROW |  |  |  |  | dw.fact_accessions |  |  |  | PK (file_id, source_row_ordinal) | FK cùng khóa → ods_accessions_record | FK report_month_key → dim_month | FK effective_month_key → dim_month | FK agency_key → dim_agency | FK category_key → dim_action_category | agency / category code + lookup_state | count_value bigint · dq_flags text[] | "
+            },
+            {
+              "id": "fact_s",
+              "text": " |  | GRAIN 1 FACT ROW / 1 SOURCE ROW |  |  |  |  | dw.fact_separations |  |  |  | PK (file_id, source_row_ordinal) | FK cùng khóa → ods_separations_record | FK report_month_key → dim_month | FK effective_month_key → dim_month | FK agency_key → dim_agency | FK category_key → dim_action_category | agency / category code + lookup_state | count_value bigint · dq_flags text[] | "
+            },
+            {
+              "id": "workforce",
+              "text": " |  | GRAIN SNAPSHOT MONTH + AGENCY |  |  |  |  | mart.workforce_monthly |  |  |  | PK (month_key, agency_key) | FK month_key → dim_month | FK agency_key → dim_agency | headcount · source_rows bigint | agency_code · agency_label | "
+            },
+            {
+              "id": "flows",
+              "text": " |  | GRAIN REPORT MONTH + AGENCY |  |  |  |  | mart.personnel_flows_monthly |  |  |  | PK (month_key, agency_key) | FK month_key → dim_month · agency_key → dim_agency | accessions · separations · net_actions · source_rows | agency_code · agency_label | Tổng hợp từng Fact event rồi UNION ALL | "
+            },
+            {
+              "id": "lookup",
+              "text": " |  | LOOKUP / PHẠM VI THAM CHIẾU PARTIAL |  |  |  |  | ref.derived_lookup |  |  |  | UQ (relation, report_month, code) | Partial unique index khi load_status = READY | Nguồn CSV TV2 · provenance DERIVED_LOOKUP | Dùng nhãn duy nhất; mã khác vào Unknown | Unknown Dimension key = 0 | "
+            },
+            {
+              "id": "audit_run",
+              "text": " |  | AUDIT LƯỢT CHẠY |  |  |  |  | audit.load_run |  |  |  | PK run_id uuid · FK file_id → raw_meta.source_file | job · expected_rows · actual_rows · duration_seconds · code_version | status RUNNING / SUCCESS / SKIPPED / FAIL · error | "
+            },
+            {
+              "id": "audit_dq",
+              "text": " |  | AUDIT CHẤT LƯỢNG |  |  |  |  | audit.dq_issue |  |  |  | PK issue_id bigint · FK run_id → audit.load_run · FK file_id → source_file | source_row_ordinal · column_name · rule_id · details · affected_rows | Ngoại lệ giữ được vị trí nguồn và lượt chạy tạo ra phát hiện. | "
+            },
+            {
+              "id": "fklegend",
+              "text": "Nét liền 1 → n theo FK, lineage ODS → Fact là 1 → 0..1. Nét đứt là tổng hợp. Trường raw đầy đủ nằm trong SQL DDL. Viền xanh lá: bảng thêm ngày 27/11/2026 (PR #49, #60)."
+            },
+            {
+              "id": "label_review",
+              "text": " |  | MỚI 27/11 · TV2 LABEL REVIEW |  |  |  |  | ref.label_review |  |  |  | PK (relation, report_month, code) | review_result · proposed_display_label | REVIEW + kết quả lành tính → dim_agency | verification_status = REVIEWED_TV2 | HOLD_ORG_SCOPE giữ Unknown | "
+            },
+            {
+              "id": "lookup_cov",
+              "text": " |  | MỚI 27/11 · TV2 K10 AUDIT |  |  |  |  | audit.lookup_coverage_snapshot |  |  |  | PK (family, report_month, source_sha256, lookup_field) | lookup_status · reference_coverage | eligible_rows · matched_rows | VIEW audit.fk_lookup_coverage | = snapshot ⨝ source_file đang hoạt động | "
+            },
+            {
+              "id": "category_mart",
+              "text": " |  | MỚI 27/11 · GRAIN REPORT MONTH + AGENCY + FAMILY + CATEGORY |  |  |  |  | mart.personnel_flows_category_monthly |  |  |  | PK (month_key, agency_key, family, category_key) | FK → dim_month, dim_agency, dim_action_category | events · source_rows bigint | aggregate từng event Fact rồi UNION ALL | key 0 nằm trong tổng (D2) | "
+            },
+            {
+              "id": "dq_mart",
+              "text": " |  | MỚI 27/11 · GRAIN MONTH + FAMILY + FIELD |  |  |  |  | mart.dq_coverage_monthly |  |  |  | PK (month_key, family, lookup_field) | FK month_key → dim_month | official_matched_rows · official_coverage_pct | (chỉ khi VERIFIED/COMPLETE) | dw_total/matched/unknown/null/empty/redacted (K10) | "
+            }
+          ],
+          "edges": [
+            {
+              "source": "month",
+              "target": "fact_e",
+              "label": "",
+              "style": "edgeStyle=none;strokeColor=#235eaa;strokeWidth=2;endArrow=block;dashed=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;"
+            },
+            {
+              "source": "month",
+              "target": "fact_a",
+              "label": "",
+              "style": "edgeStyle=none;strokeColor=#235eaa;strokeWidth=2;endArrow=block;dashed=0;exitX=0.5;exitY=1;entryX=0.2;entryY=0;"
+            },
+            {
+              "source": "month",
+              "target": "fact_s",
+              "label": "",
+              "style": "edgeStyle=none;strokeColor=#235eaa;strokeWidth=2;endArrow=block;dashed=0;exitX=0.5;exitY=1;entryX=0.2;entryY=0;"
+            },
+            {
+              "source": "agency",
+              "target": "fact_e",
+              "label": "",
+              "style": "edgeStyle=none;strokeColor=#28756d;strokeWidth=2;endArrow=block;dashed=0;exitX=0.5;exitY=1;entryX=0.7;entryY=0;"
+            },
+            {
+              "source": "agency",
+              "target": "fact_a",
+              "label": "",
+              "style": "edgeStyle=none;strokeColor=#28756d;strokeWidth=2;endArrow=block;dashed=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;"
+            },
+            {
+              "source": "agency",
+              "target": "fact_s",
+              "label": "",
+              "style": "edgeStyle=none;strokeColor=#28756d;strokeWidth=2;endArrow=block;dashed=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;"
+            },
+            {
+              "source": "category",
+              "target": "fact_a",
+              "label": "",
+              "style": "edgeStyle=none;strokeColor=#8b3f75;strokeWidth=2;endArrow=block;dashed=0;exitX=0.5;exitY=1;entryX=0.7;entryY=0;"
+            },
+            {
+              "source": "category",
+              "target": "fact_s",
+              "label": "",
+              "style": "edgeStyle=none;strokeColor=#8b3f75;strokeWidth=2;endArrow=block;dashed=0;exitX=0.5;exitY=1;entryX=0.8;entryY=0;"
+            },
+            {
+              "source": "source_file",
+              "target": "staging",
+              "label": "",
+              "style": "edgeStyle=none;strokeColor=#52647a;strokeWidth=2;endArrow=block;dashed=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;"
+            },
+            {
+              "source": "source_file",
+              "target": "ods",
+              "label": "",
+              "style": "edgeStyle=none;strokeColor=#52647a;strokeWidth=2;endArrow=block;dashed=0;exitX=0;exitY=0.5;entryX=0;entryY=0.5;"
+            },
+            {
+              "source": "ods",
+              "target": "fact_e",
+              "label": "",
+              "style": "edgeStyle=none;strokeColor=#52647a;strokeWidth=2;endArrow=block;dashed=0;exitX=1;exitY=0.355;entryX=0;entryY=0.5;"
+            },
+            {
+              "source": "ods",
+              "target": "fact_a",
+              "label": "",
+              "style": "edgeStyle=none;strokeColor=#52647a;strokeWidth=2;endArrow=block;dashed=0;exitX=0.5;exitY=1;entryX=0;entryY=0.82;"
+            },
+            {
+              "source": "ods",
+              "target": "fact_s",
+              "label": "",
+              "style": "edgeStyle=none;strokeColor=#52647a;strokeWidth=2;endArrow=block;dashed=0;exitX=0.5;exitY=1;entryX=1;entryY=0.82;"
+            },
+            {
+              "source": "fact_e",
+              "target": "workforce",
+              "label": "",
+              "style": "edgeStyle=none;strokeColor=#235eaa;strokeWidth=2;endArrow=block;dashed=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;"
+            },
+            {
+              "source": "fact_a",
+              "target": "flows",
+              "label": "",
+              "style": "edgeStyle=none;strokeColor=#235eaa;strokeWidth=2;endArrow=block;dashed=1;exitX=0.5;exitY=1;entryX=0.33;entryY=0;"
+            },
+            {
+              "source": "fact_s",
+              "target": "flows",
+              "label": "",
+              "style": "edgeStyle=none;strokeColor=#235eaa;strokeWidth=2;endArrow=block;dashed=1;exitX=0.5;exitY=1;entryX=0.656;entryY=0;"
+            },
+            {
+              "source": "label_review",
+              "target": "agency",
+              "label": "",
+              "style": "edgeStyle=orthogonalEdgeStyle;strokeColor=#2e7d32;strokeWidth=2;endArrow=block;dashed=1;"
+            },
+            {
+              "source": "fact_a",
+              "target": "category_mart",
+              "label": "",
+              "style": "edgeStyle=orthogonalEdgeStyle;strokeColor=#2e7d32;strokeWidth=2;endArrow=block;dashed=1;"
+            },
+            {
+              "source": "fact_s",
+              "target": "category_mart",
+              "label": "",
+              "style": "edgeStyle=orthogonalEdgeStyle;strokeColor=#2e7d32;strokeWidth=2;endArrow=block;dashed=1;"
+            },
+            {
+              "source": "lookup_cov",
+              "target": "dq_mart",
+              "label": "",
+              "style": "edgeStyle=orthogonalEdgeStyle;strokeColor=#2e7d32;strokeWidth=2;endArrow=block;dashed=1;"
+            },
+            {
+              "source": "fact_e",
+              "target": "dq_mart",
+              "label": "",
+              "style": "edgeStyle=orthogonalEdgeStyle;strokeColor=#2e7d32;strokeWidth=2;endArrow=block;dashed=1;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "diagrams/09_dw_logical.drawio",
+      "sha256": "b9b525c7f01cc9c256e00c22f30aa0aa1f16c6fca4365366919b5ea738e9af78",
+      "pages": [
+        {
+          "name": "Mô hình logic DW G2 (bus matrix)",
+          "nodes": [
+            {
+              "id": "n1",
+              "text": "NHÓM 13  /  TV4  /  L4-03–L4-05"
+            },
+            {
+              "id": "n2",
+              "text": "Mô hình logic DW G2 theo bus matrix"
+            },
+            {
+              "id": "n3",
+              "text": "Ba Fact nối qua Dimension dùng chung; không có quan hệ Fact–Fact. Dựa trên DDL TV3 (PR #43, PROPOSED) · trạng thái REVIEW, chưa PASS"
+            },
+            {
+              "id": "n4",
+              "text": " |  | DIMENSION · 3 vai trò thời gian |  |  |  |  | dim_month |  |  |  | PK month_key integer (0 = Unknown) | yyyymm · calendar_year · calendar_month | Vai trò: snapshot · report · effective | Hierarchy: calendar_year → calendar_month | "
+            },
+            {
+              "id": "n5",
+              "text": " |  | DIMENSION · chỉ cho Fact sự kiện |  |  |  |  | dim_action_category |  |  |  | PK category_key bigint (0 = Unknown) | month_key FK · family · category_code | category_label · provenance · verification_status | family: accessions / separations / unknown | "
+            },
+            {
+              "id": "n6",
+              "text": " |  | FACT · snapshot (bán cộng dồn) |  |  |  |  | fact_employment_snapshot |  |  |  | Grain: 1 dòng nguồn Employment | PK (file_id, source_row_ordinal) | snapshot_month_key FK → dim_month  [role: snapshot] | report_month_key FK → dim_month  [role: report, truy vết] | agency_key FK → dim_agency | count_value · agency_lookup_state · dq_flags | KPI: K01–K05, K09 | "
+            },
+            {
+              "id": "n7",
+              "text": " |  | FACT · sự kiện (cộng dồn) |  |  |  |  | fact_accessions |  |  |  | Grain: 1 dòng nguồn Accessions | PK (file_id, source_row_ordinal) | report_month_key FK → dim_month  [role: report, mặc định] | effective_month_key FK → dim_month  [role: effective, USERELATIONSHIP] | agency_key FK → dim_agency | category_key FK → dim_action_category | count_value · lookup_state · dq_flags | KPI: K06, K08 | "
+            },
+            {
+              "id": "n8",
+              "text": " |  | FACT · sự kiện (cộng dồn) |  |  |  |  | fact_separations |  |  |  | Grain: 1 dòng nguồn Separations | PK (file_id, source_row_ordinal) | report_month_key FK → dim_month  [role: report, mặc định] | effective_month_key FK → dim_month  [role: effective, USERELATIONSHIP] | agency_key FK → dim_agency | category_key FK → dim_action_category | count_value · lookup_state · dq_flags | KPI: K07, K08 | "
+            },
+            {
+              "id": "n9",
+              "text": " |  | DIMENSION · theo tháng báo cáo |  |  |  |  | dim_agency |  |  |  | PK agency_key bigint (0 = Unknown) | month_key FK · agency_code · agency_label | provenance · verification_status  (PARTIAL) | UNIQUE (month_key, agency_code) | Chưa có hierarchy (chờ TV2 xác minh) | "
+            },
+            {
+              "id": "e10",
+              "text": "snapshot_month_key"
+            },
+            {
+              "id": "e11",
+              "text": "report_month_key"
+            },
+            {
+              "id": "e12",
+              "text": "report_month_key"
+            },
+            {
+              "id": "e13",
+              "text": "category_key"
+            },
+            {
+              "id": "e14",
+              "text": "category_key"
+            },
+            {
+              "id": "e15",
+              "text": "agency_key"
+            },
+            {
+              "id": "e16",
+              "text": "agency_key"
+            },
+            {
+              "id": "e17",
+              "text": "agency_key"
+            },
+            {
+              "id": "n18",
+              "text": " |  | Quy tắc đọc sơ đồ |  |  |  | • Nối Fact chỉ qua Dimension (tháng, agency, category). | • effective_month là quan hệ không hoạt động; dùng USERELATIONSHIP. | • Key 0 = Unknown, giữ trong tổng toàn kỳ và hiện riêng khi lọc. | • Mart (workforce_monthly, personnel_flows_monthly) gộp từ các Fact này theo tháng + agency. | • Không đếm người duy nhất: nguồn không có mã nhân viên. | "
+            },
+            {
+              "id": "n19",
+              "text": " |  | Chưa có trong DW G2 |  |  |  | pay_plan + grade (grade UNSUPPORTED khi dùng riêng) · duty_station (~46% REDACTED) · occupation · age / education / appointment. | Chỉ thêm khi TV2 audit đủ căn cứ; xem 08_dimension_groups.drawio. | "
+            }
+          ],
+          "edges": [
+            {
+              "source": "n4",
+              "target": "n6",
+              "label": "snapshot_month_key",
+              "style": "endArrow=ERmany;startArrow=ERmandOne;endFill=0;startFill=0;strokeColor=#235eaa;strokeWidth=2;fontFamily=Arial;fontSize=13;fontColor=#235eaa;labelBackgroundColor=#ffffff;html=1;"
+            },
+            {
+              "source": "n4",
+              "target": "n7",
+              "label": "report_month_key",
+              "style": "endArrow=ERmany;startArrow=ERmandOne;endFill=0;startFill=0;strokeColor=#235eaa;strokeWidth=2;fontFamily=Arial;fontSize=13;fontColor=#235eaa;labelBackgroundColor=#ffffff;html=1;"
+            },
+            {
+              "source": "n4",
+              "target": "n8",
+              "label": "report_month_key",
+              "style": "endArrow=ERmany;startArrow=ERmandOne;endFill=0;startFill=0;strokeColor=#235eaa;strokeWidth=2;fontFamily=Arial;fontSize=13;fontColor=#235eaa;labelBackgroundColor=#ffffff;html=1;"
+            },
+            {
+              "source": "n5",
+              "target": "n7",
+              "label": "category_key",
+              "style": "endArrow=ERmany;startArrow=ERmandOne;endFill=0;startFill=0;strokeColor=#c0680f;strokeWidth=2;fontFamily=Arial;fontSize=13;fontColor=#c0680f;labelBackgroundColor=#ffffff;html=1;"
+            },
+            {
+              "source": "n5",
+              "target": "n8",
+              "label": "category_key",
+              "style": "endArrow=ERmany;startArrow=ERmandOne;endFill=0;startFill=0;strokeColor=#c0680f;strokeWidth=2;fontFamily=Arial;fontSize=13;fontColor=#c0680f;labelBackgroundColor=#ffffff;html=1;"
+            },
+            {
+              "source": "n9",
+              "target": "n6",
+              "label": "agency_key",
+              "style": "endArrow=ERmany;startArrow=ERmandOne;endFill=0;startFill=0;strokeColor=#1c7c54;strokeWidth=2;fontFamily=Arial;fontSize=13;fontColor=#1c7c54;labelBackgroundColor=#ffffff;html=1;"
+            },
+            {
+              "source": "n9",
+              "target": "n7",
+              "label": "agency_key",
+              "style": "endArrow=ERmany;startArrow=ERmandOne;endFill=0;startFill=0;strokeColor=#1c7c54;strokeWidth=2;fontFamily=Arial;fontSize=13;fontColor=#1c7c54;labelBackgroundColor=#ffffff;html=1;"
+            },
+            {
+              "source": "n9",
+              "target": "n8",
+              "label": "agency_key",
+              "style": "endArrow=ERmany;startArrow=ERmandOne;endFill=0;startFill=0;strokeColor=#1c7c54;strokeWidth=2;fontFamily=Arial;fontSize=13;fontColor=#1c7c54;labelBackgroundColor=#ffffff;html=1;"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "conclusions": {
+    "L3-09": {
+      "result": "FAIL",
+      "verified": "Architecture/ETL/physical exist and serve distinct purposes; physical draw.io includes four Marts.",
+      "reasons": [
+        "Physical PNG opened: still G2 April/two Marts while its current draw.io is G3 March–June/four Marts. The current source/export pair does not match."
+      ],
+      "next": "Export the physical PNG from the current draw.io and compare names/keys with DDL. Architecture/ETL G2 are explicitly scoped in diagrams/README.md; do not require rewriting them just because current G3 has four Marts."
+    },
+    "L4-05": {
+      "result": "FAIL",
+      "verified": "Logical model has three Fact grains, shared Dimensions, technical keys, no direct Fact–Fact edges.",
+      "reasons": [
+        "Diagram presents effective_month as an inactive relationship/USERELATIONSHIP inside the DW logic. PostgreSQL FKs have no active/inactive role; current Power BI loads Marts without effective_month.",
+        "Event Fact boxes use generic lookup_state rather than actual agency_lookup_state and category_lookup_state. Needs a precise mapping or an explicit shorthand legend for physical handoff."
+      ],
+      "next": "TV4 align logical drawing with current bus matrix/DDL: show both actual lookup-state fields; separate enforced DW month FKs from optional future Power BI role configuration. No requirement to finish deferred Dimensions here."
+    },
+    "L4-06": {
+      "result": "INCOMPLETE_REVIEW",
+      "verified": "Opened total/AF Power BI screenshots; they match independently restored historical G2 dump SQL. Original DAX SUM expressions exist.",
+      "reasons": [
+        "PBIX is explicitly kept outside repo in PR48; no PBIX/PBIP/PBIT found in shared workspace or a download link in PR48/#33.",
+        "Cannot open report, refresh, change/reset slicers or independently run DAX on the delivered PBIX. SQL plus screenshots do not meet the PBIX handoff requirement."
+      ],
+      "next": "TV4 provide exact MVP PBIX via existing private handoff with hash/version. TV5 or TV1 review on Windows: total, Unknown, AF, reset filters, SQL–DAX. Public remains deferred. No need to rebuild the dashboard."
+    }
+  },
+  "scope_clarification": "Checked diagrams/README.md against issue #30: G2 and G3 are explicitly distinguished; corrected earlier overbroad criticism."
+}

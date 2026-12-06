@@ -1,0 +1,102 @@
+{
+  "reviewer": "Codex, user-requested review; not a personal TV5 sign-off",
+  "families": {
+    "employment": {
+      "layers": {
+        "source": 2271969,
+        "staging": 2271969,
+        "ods": 2271969,
+        "fact": 2271969
+      },
+      "raw_ods_metrics": {
+        "rows": 2271969,
+        "invalid_count": 0,
+        "pay_null": 4547,
+        "pay_empty": 0,
+        "pay_redacted": 1049466,
+        "other_month": 0
+      },
+      "lineage_difference": 0,
+      "agency_unknown": 0,
+      "masked_values_wrongly_numeric": 0,
+      "status": "PASS"
+    },
+    "accessions": {
+      "layers": {
+        "source": 7153,
+        "staging": 7153,
+        "ods": 7153,
+        "fact": 7153
+      },
+      "raw_ods_metrics": {
+        "rows": 7153,
+        "invalid_count": 0,
+        "pay_null": 97,
+        "pay_empty": 0,
+        "pay_redacted": 2594,
+        "other_month": 43
+      },
+      "lineage_difference": 0,
+      "agency_unknown": 0,
+      "masked_values_wrongly_numeric": 0,
+      "status": "PASS"
+    },
+    "separations": {
+      "layers": {
+        "source": 24088,
+        "staging": 24088,
+        "ods": 24088,
+        "fact": 24088
+      },
+      "raw_ods_metrics": {
+        "rows": 24088,
+        "invalid_count": 0,
+        "pay_null": 313,
+        "pay_empty": 0,
+        "pay_redacted": 6355,
+        "other_month": 61
+      },
+      "lineage_difference": 0,
+      "agency_unknown": 0,
+      "masked_values_wrongly_numeric": 0,
+      "status": "PASS"
+    }
+  },
+  "server_version": "17.12 (Homebrew)",
+  "schemas": [
+    "audit",
+    "dw",
+    "mart",
+    "ods",
+    "raw_meta",
+    "ref",
+    "staging"
+  ],
+  "pk_fk_constraints": {
+    "count": 40,
+    "not_validated": 0
+  },
+  "total_kpis": [
+    "2271969",
+    "7153",
+    "24088",
+    "-16935"
+  ],
+  "af_kpis": [
+    "170447",
+    "270",
+    "1269",
+    "-999"
+  ],
+  "postgres_j02_fixture": {
+    "fixture_rows": 8,
+    "differences": 0,
+    "status": "PASS"
+  },
+  "result": "PASS",
+  "limitations": [
+    "Only April 2025 was freshly loaded; does not assert full G3 replay.",
+    "SQL and screenshots do not execute DAX or refresh PBIX.",
+    "Does not supply personal TV5 sign-off or verified historical business catalogs."
+  ]
+}
