@@ -1,0 +1,18 @@
+SELECT effective_month_key, sum(count_value) AS events
+FROM dw.fact_separations WHERE agency_code = 'TR'
+GROUP BY effective_month_key
+
+HashAggregate  (cost=2238.62..2238.72 rows=8 width=36) (actual time=0.939..0.940 rows=8.00 loops=1)
+  Group Key: effective_month_key
+  Batches: 1  Memory Usage: 32kB
+  Buffers: shared hit=1248
+  ->  Bitmap Heap Scan on fact_separations  (cost=71.66..2208.06 rows=6112 width=12) (actual time=0.118..0.493 rows=6240.00 loops=1)
+        Recheck Cond: (agency_code = 'TR'::text)
+        Heap Blocks: exact=1241
+        Buffers: shared hit=1248
+        ->  Bitmap Index Scan on bench_sep_agency  (cost=0.00..70.13 rows=6112 width=0) (actual time=0.081..0.081 rows=6240.00 loops=1)
+              Index Cond: (agency_code = 'TR'::text)
+              Index Searches: 1
+              Buffers: shared hit=7
+Planning Time: 0.011 ms
+Execution Time: 0.943 ms

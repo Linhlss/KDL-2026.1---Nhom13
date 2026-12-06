@@ -1,127 +1,178 @@
-# Runbook cuối — Kho dữ liệu nhân sự liên bang (G3, 12 Parquet 03–06/2025)
+# Runbook G3 và tiếp nhận tuần 4
 
-**Bản gộp ngày 27/11/2026 (TV1, issue #56).** Đây là **một runbook duy nhất** cho bản trên `main`, đi từ nhận nguồn tới dump bàn giao, benchmark và đối chiếu SQL–DAX.
-- **Chi tiết G3 (cách đọc từng file kết quả, phục hồi lỗi):** [`TV3_week3_runbook.md`](TV3_week3_runbook.md), phụ lục B.
-- **Lệnh G2 tháng 04 cũ:** phụ lục A ở cuối file này.
-- **Bối cảnh các sửa đổi:** [giải trình TV1](TV1_giai_trinh_tich_hop_G3.md).
+**TV3 cập nhật 06/12/2026.** Dùng mã từ một commit/PR đã xác định, 12 Parquet tháng 03–06/2025 và cấu hình của máy chạy. [Catalog/SCD](08_dimension_policy.md) chốt grain và các chiều đang hoãn. [Gói bàn giao](../handoff/TV3_FINAL/README.md) chỉ tới artifact, checksum và bằng chứng theo từng người chạy.
 
-## 1. Môi trường
+## 1. Chốt phiên bản và môi trường
 
-| Thành phần | Yêu cầu | Ghi chú |
-|---|---|---|
-| PostgreSQL | ≥ 16; nhóm dùng 18 (Windows/Postgres.app) | Lượt chạy kiểm chứng 27/11 dùng 17.12. Mã dùng `pg_input_is_valid` (có từ 16) |
-| Python | ≥ 3.11; nhóm dùng 3.12 | `pip install -r requirements.txt` |
-| Nguồn | 12 Parquet theo [`docs/03_source_inventory.csv`](03_source_inventory.csv) | Thư mục phẳng hoặc `<raw-dir>/<family>/<file>` |
-| Quyền DB | Role có `CREATEDB`, kết nối được DB `postgres` | Các bộ regression tạo rồi tự xóa DB tạm |
-
-Cấu hình cục bộ: chép `configs/.env.example` thành `configs/.env.g3.local` (bị Git bỏ qua, **không commit**). Điền `PGHOST/PGPORT/PGUSER/PGPASSWORD`, `PGDATABASE` (tên DB mới) và `RAW_DATA_DIR`. Các lệnh `psql`/`createdb`/`pg_dump` không đọc file này, nên phải truyền `-h -p -U` hoặc dùng pgpass.
+- Ghi commit, operator, mục đích chạy, máy/OS, Python, PostgreSQL và phiên bản report/model.
+- Python 3.11 trở lên; lượt TV3 dùng 3.12.16. Cài `requirements.txt` và kiểm `pip check`.
+- PostgreSQL phải hỗ trợ các hàm trong ETL (mã hiện dùng tính năng từ 16). Lượt TV3 đã chạy trên 18.7; dump/schema gốc tạo trên 17.12. Nhóm chốt phiên bản máy demo ở #57 và kiểm thực tế trên máy đó.
+- Có `psql`, `pg_dump`, `pg_restore` trong PATH; role kết nối DB `postgres` và có CREATEDB. `pg_restore --list handoff/TV3_G3/workforce_g3.dump` phải đọc được artifact trước khi restore.
+- Dùng tên DB ASCII mới cho từng lượt. Runner không reset DB đã tồn tại. Một DB G3 trong lượt TV3 chiếm khoảng 19 GB; benchmark dùng thêm bản sao riêng.
 
 ```sh
-# macOS
-python3.12 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt && .venv/bin/python -m pip check
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m pip check
+cp configs/.env.example configs/.env.g3.local
 ```
 
 ```powershell
-# Windows
-py -3.12 -m venv .venv; .\.venv\Scripts\python.exe -m pip install -r requirements.txt; .\.venv\Scripts\python.exe -m pip check
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+if ($LASTEXITCODE -ne 0) { throw 'Install failed' }
+.\.venv\Scripts\python.exe -m pip check
+if ($LASTEXITCODE -ne 0) { throw 'Dependency check failed' }
+Copy-Item .\configs\.env.example .\configs\.env.g3.local
 ```
 
-Các lệnh bên dưới viết cho macOS (`.venv/bin/python`). Trên Windows, thay bằng `.\.venv\Scripts\python.exe`, thêm `if ($LASTEXITCODE -ne 0) { throw }` sau mỗi lệnh, và đặt `git config core.autocrlf false` trước khi checkout.
+Điền `PGHOST`, `PGPORT`, `PGUSER`, `PGPASSWORD` và `RAW_DATA_DIR` trong config cục bộ; không commit config/mật khẩu. Python đọc `--config`. Các CLI PostgreSQL gọi riêng không tự đọc dotenv, cần libpq/pgpass hoặc `-h -p -U` phù hợp. Các script runner đã truyền config vào môi trường subprocess mà không ghi mật khẩu vào log.
 
-## 2. Nhận và kiểm nguồn
+## 2. Chạy đầy đủ từ Parquet trên DB sạch
+
+`run_acceptance.py` thực hiện: kiểm nguồn/hash → 5 regression cô lập → G3 12 file → J06/quality/rerun → SQL08 → tạo/restore dump mới → restore schema và so định nghĩa. Output phải là thư mục mới. Dùng tên operator thực tế.
 
 ```sh
-.venv/bin/python etl/fetch_baseline.py --raw-dir <thư mục 12 Parquet>
+.venv/bin/python -u evidence/TV3_week4/run_acceptance.py \
+  --config configs/.env.g3.local --operator 'TV3 / tên người chạy' \
+  --purpose local_validation --database tv3_g3_run01 \
+  --raw-dir data/raw --output .qa/TV3/run01
 ```
 
-Script kiểm SHA-256, bytes, số dòng, số cột, schema hash và kiểu text của cả 12 file. Lệch bất kỳ điểm nào là dừng, không ghi đè. Kỳ vọng: 12 dòng `VERIFIED`.
+```powershell
+$Python = '.\.venv\Scripts\python.exe'
+& $Python -u evidence/TV3_week4/run_acceptance.py --config configs/.env.g3.local --operator 'TV5 / ten-nguoi-chay' --purpose recipient_replay --database tv5_g3_run01 --raw-dir data/raw --output .qa/TV5/run01 --machine-note 'May nhan, OS va vi tri PostgreSQL thuc te'
+if ($LASTEXITCODE -ne 0) { throw 'Replay failed; inspect logs' }
+```
 
-## 3. Regression trên dữ liệu giả (5 bộ, phải exit 0)
+Runner kiểm file có sẵn hoặc nhận đúng mirror trong inventory. Nguồn thay hash/version bị từ chối; không sửa manifest để bỏ qua lỗi. Config `--raw-dir` nhận thư mục phẳng hoặc theo family.
+
+| Phép kiểm | Kỳ vọng baseline hiện hành |
+| --- | --- |
+| Source = Staging = ODS = Fact | 12 file; 9.181.290 dòng |
+| Employment / Accessions / Separations | 9.057.997 / 30.782 / 92.511 |
+| J06 | 84 PASS + 12 DAX PENDING |
+| Quality | 152/152 PASS |
+| Rerun May | 17/17 phạm vi snapshot không đổi |
+| Agency Unknown | 0 dòng |
+| Dimension Month / Agency / Category | 9 / 521 / 53 |
+| Mart workforce / flows / category / coverage | 510 / 361 / 1.697 / 104 |
+
+Snapshot đối chiếu định danh Source/Staging/ODS và toàn bộ cột của Dim/Fact/Mart theo thứ tự PK. Audit/timestamp vận hành có thêm lượt mới. Lượt TV3 không thay cho người nhận tự chạy hay nghiệm thu TV5.
+
+## 3. Đọc kết quả và xử lý lỗi
+
+Trong output có `acceptance_manifest.json`, log từng bước và `reports/`. Manifest ghi argv, exit code, thời gian, môi trường và hash script/inventory. Chỉ đọc kết quả là PASS khi lệnh kết thúc exit 0 và manifest PASS. Một file trạng thái RUNNING không tự chứng minh tiến trình còn sống; theo đúng PID/session của lệnh đã khởi chạy.
+
+- Regression cố ý tạo lỗi thiếu file/COPY/count: log có thông báo FAIL của ca âm nhưng toàn bộ bộ kiểm phải exit 0.
+- Runner dừng ở bước lỗi, giữ DB/log để chẩn đoán. Không ghi đè output; lần kiểm sạch tiếp theo dùng DB và output mới.
+- Pipeline riêng có thể chạy lại trên DB đang có theo phụ lục B; file hợp lệ giữ hash sẽ SKIPPED. Giữ log lỗi lịch sử và không gọi nhánh skip là đã kiểm thành công một bản republish thật.
+- Thay key/grain/tên cột hoặc phạm vi KPI phải có nhóm thống nhất theo #54. Cập nhật hướng dẫn sau khi người nhận chỉ ra bước cần hỏi thêm.
+
+Các lệnh riêng để kiểm lại bước schema và artifact đang phát hành:
 
 ```sh
-for t in g3_full_checks g2_source_checks g2_model_checks g2_replay_checks g2_coverage_checks; do
-  .venv/bin/python -u tests/$t.py --config configs/.env.g3.local || break
-done
+.venv/bin/python evidence/TV3_week4/verify_schema.py --config configs/.env.g3.local --database tv3_g3_run01 --output .qa/TV3/schema.json
+.venv/bin/python evidence/TV3_week4/verify_shipped_handoff.py --config configs/.env.g3.local --database tv3_g3_run01 --output .qa/TV3/shipped.json
 ```
 
-`g2_model_checks` phải có các dòng: `PASS TV2-reviewed REVIEW agency loads…`, `PASS Fact lookup states…` và `PASS category Mart keeps key 0…`.
+Schema checker so relation, cột/kiểu/default/identity, ràng buộc, index và VIEW sau restore. PostgreSQL 18 còn liệt kê NOT NULL trong `pg_constraint`, nên tổng loại ràng buộc khác báo cáo PostgreSQL 17; so cùng định nghĩa/phiên bản, không chỉ so một tổng đếm.
 
-## 4. Nạp đủ 12 file, chạy lại May, kiểm chất lượng (khoảng 25 phút trên Apple M1)
+## 4. Bàn giao Power BI và vai trò thời gian
+
+[README G3](../handoff/TV3_G3/README.md) có SHA và lệnh restore artifact hiện hành. Artifact gồm **3 Dimension + 4 Mart**, không chứa Staging/ODS/Fact. Khóa surrogate có thể khác giữa hai DB dựng độc lập; khi kiểm artifact với DB khác, so cả nội dung và quan hệ theo khóa tự nhiên. Rerun trong cùng DB phải giữ nguyên khóa.
+
+- K01 dùng snapshot month, không cộng bốn snapshot thành số người duy nhất.
+- K06/K07 dùng report month; effective month vẫn giữ trong Fact để giải thích sự kiện khác kỳ.
+- K02/K03 đối chiếu cùng agency_code qua các tháng; thiếu kỳ trước trả NULL/BLANK.
+- K04 bỏ lọc agency ở mẫu số và giữ các bộ lọc còn được mô hình hỗ trợ.
+- K10 chính thức chỉ có khi VERIFIED/COMPLETE và eligible > 0. `official_coverage_pct` trong Mart là thang 0–100; khối SQL K10 xuất tỷ lệ 0–1. Các cột `dw_*` là trạng thái tra mã thực tế, không thay độ phủ chính thức.
+- Nghề/địa điểm/Pay Plan–Grade đang hoãn. K05 chưa triển khai, K09 đang ẩn theo phạm vi hiện hành.
+
+## 5. SQL–DAX: xuất SQL, nhận actual và giữ bằng chứng
 
 ```sh
-createdb -h 127.0.0.1 -U <role> workforce_dw_g3_<tên>          # luôn dùng DB MỚI
-.venv/bin/python -u etl/g3_pipeline.py --config configs/.env.g3.local \
-  --database workforce_dw_g3_<tên> --raw-dir <thư mục 12 Parquet> \
-  --report-dir .qa/<người chạy>/run01 --verify-rerun --quality-check
+.venv/bin/python evidence/TV3_week4/build_sql_dax_reference.py \
+  --config configs/.env.g3.local --database tv3_g3_run01 \
+  --operator 'TV3 / tên người chạy' --output-dir .qa/TV3/sql_run01
 ```
 
-Bản chính thức trên repo dùng `--report-dir reports/week3`. Reviewer dùng `.qa/…` (Git bỏ qua). **Kỳ vọng:**
+Output gồm 9 khối SQL đầy đủ, bảng `sql_dax_reference.csv`, template actual và manifest. Bộ ca mẫu hiện có 283 dòng: đủ bốn tháng, tổng/các agency VA/TR/IN/AF, category và bộ lọc kết hợp, 104 dòng coverage; 3 dòng UNKNOWN là SQL_ONLY. Đây là bộ SQL kiểm được, chưa tự xác nhận bao phủ mọi tương tác của report cuối. TV4/TV5 chốt danh sách ca đang hiển thị ở #54/#39/#70.
 
-| Kiểm tra | Giá trị |
-|---|---|
-| Số dòng Source = Staging = ODS = Fact | 9.181.290 (Employment 9.057.997; Accessions 30.782; Separations 92.511) |
-| J06 (`07_reconciliation.csv`) | 84 PASS + 12 PENDING (DAX) |
-| `09_quality_checks.csv` | 152/152 PASS |
-| Rerun May (`TV3_week3_rerun_results.csv`) | 17/17 bảng PASS |
-| Agency Unknown (`09_source_quality.csv`) | 0 trên cả 12 file |
-| Dimension / Mart | `dim_agency` 521; `workforce_monthly` 510; `personnel_flows_monthly` 361; `personnel_flows_category_monthly` 1.697; `dq_coverage_monthly` 104 |
+TV4 hoặc TV5 sao chép `sql_dax_actuals_template.csv` sang file riêng rồi điền:
 
-## 5. Kiểm SQL
+| Cột | Cách điền |
+| --- | --- |
+| case_id | Giữ ID của bộ lọc đã chốt |
+| dax_value | Số thực tế; không nhập dấu phân cách hàng nghìn |
+| dax_is_blank | `true` cho BLANK, `false` cho số; ô trống chưa phải bằng chứng BLANK |
+| value_unit | `count`, `ratio` (0–1), hoặc `percent` (0–100) |
+| display_decimals | Số chữ số thập phân của số đang đọc |
+| operator | Người đã trực tiếp chạy/đọc DAX |
+| report_version | Phiên bản report/model đang dùng |
+| data_version | Giống phiên bản dữ liệu đã chốt trong bảng SQL |
+| evidence | Đường dẫn ảnh/log đủ thấy số và filter, hoặc URL truy cập được |
 
 ```sh
-psql -X -v ON_ERROR_STOP=1 -h 127.0.0.1 -U <role> -d workforce_dw_g3_<tên> -f sql/tests/08_g3_full_baseline.sql
-psql -X -v ON_ERROR_STOP=1 -h 127.0.0.1 -U <role> -d workforce_dw_g3_<tên> -f sql/07_g3_kpi.sql
+.venv/bin/python evidence/TV3_week4/build_sql_dax_reference.py \
+  --config configs/.env.g3.local --database tv3_g3_run01 \
+  --output-dir .qa/TV3/sql_run01 --actuals .qa/TV4/actuals.csv
 ```
 
-Assertion phải in `PASS 12-file …, category Mart and K10 Mart baseline`. KPI tháng 04: K01 2.271.969; K02 −17.223; K06 7.153; K07 24.088; K08 −16.935.
+Nhập một phần giữ actual đã có ở các ca khác. Lệnh không ghi đè template đã tạo. Nếu SQL đổi ở ca đã có DAX, xuất thư mục mới và tái kiểm; actual khác data_version là STALE_VERSION. Thiếu actual/metadata giữ PENDING, count so chính xác, tỷ lệ so theo đơn vị và độ làm tròn đã ghi. Các ca ngoài report ghi quyết định phạm vi riêng; không tự biến thành PASS. Bằng chứng TV5 độc lập và phản hồi TV4 vẫn cần người tương ứng ghi nhận.
 
-## 6. Tạo dump bàn giao cho TV4 và kiểm restore
+`data_version` của dòng là phiên bản SQL; `dax_data_version` giữ riêng phiên bản actual đã nhận. Xuất lại bảng không được đổi actual cũ thành phiên bản mới, kể cả khi hai kết quả số giống nhau. Regression tuần 4 kiểm hai lượt xuất liên tiếp cho trường hợp này.
+
+Ảnh MVP cũ của TV4 được đối chiếu riêng trong `reports/week4/historical_tv4_mvp/`; không nhập các giá trị đó vào actual của D1–D3 mới. Muốn tái lập phép chép ảnh từ một clone chỉ có nhánh TV3, nhận đối tượng Git nguồn trước: `git fetch origin a9f1b78791196ef1f5ad56cc05ce8c43fbced3ec`. Script giữ URL/hash ảnh gốc và không suy ra filter K10 không nhìn thấy.
+
+## 6. Benchmark trên DB riêng, giữ lịch sử từng lượt
+
+Nguồn cho benchmark là DB G3 đầy đủ có Fact, không chỉ aggregate. Đóng các kết nối vào DB nguồn trước khi clone; script không ngắt kết nối của người khác. Cả source identity và SQL08 phải khớp trước khi copy.
 
 ```sh
-.venv/bin/python -u evidence/TV3_week3/verify_handoff.py --config configs/.env.g3.local \
-  --database workforce_dw_g3_<tên> --target workforce_g3_transfer_<tên> --dump db_dumps/workforce_g3.dump
+.venv/bin/python evidence/TV3_week4/prepare_benchmark.py --config configs/.env.g3.local --source tv3_g3_run01 --target tv3_bench_run01 --output .qa/TV3/bench_prepare.json
+.venv/bin/python evidence/TV3_week4/run_benchmark.py --config configs/.env.g3.local --database tv3_bench_run01 --operator 'TV3 / tên người chạy' --output .qa/TV3/bench_run01
 ```
 
-Script làm các bước sau:
-1. Kiểm DDL chuyển giao khớp `03/04` (`g2_transfer.check_transfer_ddl`).
-2. Chép 3 Dimension và 4 Mart sang DB chuyển giao.
-3. `pg_dump -Fc`, rồi restore vào DB tạm.
-4. So **từng dòng** 7 bảng; kiểm KPI 4 tháng và kiểm Mart category = K06/K07.
+Trên Windows thay Python như mục 2 và kiểm `$LASTEXITCODE` sau từng lệnh. TV5 tự chạy bằng operator/tên của mình trên máy mình; lệnh chỉ nhận DB sandbox được script prepare đánh dấu. Không giả tên TV5 cho lượt TV3.
 
-Khi bàn giao, chép `db_dumps/workforce_g3.dump` và `.sha256` vào `handoff/TV3_G3/`, rồi cập nhật [README bàn giao](../handoff/TV3_G3/README.md): checksum, số byte, số dòng. TV4 restore theo đúng README đó.
+Mỗi biến thể có một lần warm-up rồi ít nhất 3 lần đo. Lưu JSON plan từng lần, EXPLAIN text, kết quả truy vấn, cấu hình CPU/RAM/OS/PostgreSQL, cache protocol, commit và operator. B1 kiểm EXCEPT hai chiều; B2 kiểm trước/sau bằng nhau. Index thử nghiệm được xóa ở finally; nếu ngắt cưỡng bức, kiểm DB trước khi chạy lại. Output cũ bị từ chối để giữ lịch sử.
 
-## 7. Bằng chứng, benchmark và đối chiếu SQL–DAX
+Lượt TV1 cũ nằm ở `reports/week4/benchmark_results.csv`. Lượt TV3 mới và lượt TV5 sau này để thư mục riêng trong `reports/week4/benchmark_runs/`; báo cáo so sánh đọc đúng operator/máy. CSV/JSON cũ không thay cho một lượt TV5 thực chạy.
+
+## 7. Backup và checksum
+
+| Bản | Nội dung | Đường dẫn/phạm vi |
+| --- | --- | --- |
+| Aggregate | 7 bảng cho Power BI | `handoff/TV3_G3/` + SHA-256 |
+| Schema-only | 7 schema, 22 bảng, 1 view | `handoff/TV3_schema/` + SHA-256 |
+| DB đầy đủ | Raw/Staging/ODS/Fact/Mart và audit | Lưu cục bộ/kênh riêng, không commit; ghi vị trí thật trong biên bản giao nhận |
+
+Ví dụ tạo backup đầy đủ từ DB đã kiểm:
 
 ```sh
-.venv/bin/python -u evidence/TV3_week3/prepare_review.py --database workforce_dw_g3_<tên> --operator "<người chạy>"
-.venv/bin/python -u evidence/TV3_week4/run_benchmark.py --database <DB benchmark RIÊNG> --operator "<người chạy>"
-.venv/bin/python -u evidence/TV3_week4/build_sql_dax_reference.py --database <DB đã restore dump>
+pg_dump -h 127.0.0.1 -p 5432 -U <role> -d <DB-full> -Fc --no-owner --no-acl -f <noi-luu-rieng>/workforce_full.dump
+shasum -a 256 <noi-luu-rieng>/workforce_full.dump
+pg_restore --list <noi-luu-rieng>/workforce_full.dump
 ```
 
-- **`prepare_review.py`:**
-  - Kiểm hash code khớp lượt chạy; 20 báo cáo G2 giữ nguyên byte; 593 dòng event lệch kỳ được giữ.
-  - Ghi `evidence/TV3_week3/00`–`08` và `reports/TV3_week3_summary.md`. Cần các log `.qa/TV3_G3/00`–`08_*.txt` từ các bước 2–5.
-- **`run_benchmark.py`:** tạo rồi xóa index, nên **không** chạy trên DB bàn giao. Kết quả: `reports/week4/benchmark_results.csv` và [báo cáo](../reports/TV3_week4_benchmark.md).
-- **`build_sql_dax_reference.py`:** đọc `sql/08_dashboard_reference.sql` (read-only), xuất `reports/week4/sql_dax_reference.csv` để TV4 điền cột `dax_value`.
+Windows dùng `Get-FileHash -Algorithm SHA256`. Restore vào **DB mới** bằng `pg_restore --no-owner --no-acl --exit-on-error`, kiểm số liệu theo mục 2/4. Gói final ghi rõ bản nào đã restore thực tế và bản nào mới được tạo/kiểm checksum; không đánh đồng hai phạm vi.
 
-## 8. Backup
+## 8. Rà hình và sơ đồ
 
-- **Chỉ schema** (đã có trong repo): [`handoff/TV3_schema/workforce_schema.sql`](../handoff/TV3_schema/README.md).
-- **DB đầy đủ** (vài GB, **không commit**):
-  - Tạo: `pg_dump -Fc -d workforce_dw_g3_<tên> -f <ổ cá nhân>/workforce_full.dump`, rồi `shasum -a 256`.
-  - Restore: `pg_restore --no-owner --no-acl --exit-on-error`.
+Ba nguồn `.drawio` ở `diagrams/06_architecture_components`, `06_etl_data_flow`, `09_dw_physical_overall` có bản SVG chữ native và PNG 200 dpi. Manifest render ghi hash, kích thước và kiểm text overflow. Mở `.drawio`/SVG để phóng to và chỉnh sửa; không thu nhỏ sơ đồ vật lý nhiều bảng đến mức mất khả năng đọc nhãn.
 
-## 9. Lỗi thường gặp
+Bộ xuất nội bộ đọc đúng geometry/text của các nguồn hiện có. Khi thêm loại shape khác, cập nhật renderer hoặc xuất lại bằng diagrams.net và kiểm ảnh. Rà hình trực quan sau mỗi lần xuất; kiểm tự động không thay cho việc đọc hình.
 
-| Hiện tượng | Nguyên nhân / cách xử lý |
-|---|---|
-| `fetch_baseline` báo mismatch | File khác bản TV2. Không sửa hash; lấy lại đúng file từ mirror trong inventory |
-| `Source identity/version conflict` | DB đã có file khác cùng family/tháng. Dùng DB mới; chỉ đổi version khi nhóm đã quyết định |
-| `verify_week1`/LF lỗi trên Windows | `git config core.autocrlf false` rồi checkout lại |
-| `06_g2_transfer.sql differs from 03/04` | Sửa DDL Mart ở `04_create_marts.sql` thì phải chép y hệt sang `06_g2_transfer.sql` |
-| `Category Mart does not reconcile` | Lỗi dựng Mart; dừng lại, giữ DB để đọc `audit.load_run`, báo TV3 |
-| Pipeline FAIL giữa chừng | File đã commit vẫn giữ; file lỗi được rollback. Đọc `run_manifest.json` và `audit.load_run`; sửa nguyên nhân rồi chạy lại cùng lệnh (file đúng sẽ được bỏ qua) |
+## 9. Người nhận, demo và chốt phiên bản
 
+Kiểm lại thành phẩm đã dựng dùng `evidence/TV3_week4/run_release_checks.py`; lệnh đầy đủ ở [gói TV3_FINAL](../handoff/TV3_FINAL/README.md). Runner ghi riêng regression, hash bằng chứng/mã ETL, số Fact hiện tại, sơ đồ so DDL, schema/dump restore, SQL, đối chiếu ảnh lịch sử và benchmark. Lượt này dùng DB đã có; không thay cho lượt `run_acceptance.py` từ DB sạch.
+
+- #56: TV4/TV5 trực tiếp dựng từ Parquet theo runbook, lưu manifest/log và bước hướng dẫn phải sửa.
+- #57: TV1/TV4/TV5 chốt máy, PostgreSQL và bản demo; TV3 chạy/giải thích pipeline, TV4 đo refresh và DAX, TV5 nghiệm thu hiệu năng độc lập. Có thể dùng chung lượt #56 nếu đúng người chạy và đủ phạm vi.
+- #58: dùng danh mục/checksum và bộ slide kỹ thuật trong `handoff/TV3_FINAL/`; TV1 ghép vào bài chính, TV5 xác nhận tái lập.
+
+Chỉ tạo tag freeze sau khi TV1 xác nhận. Kết quả chưa chạy hoặc chưa có actual giữ PENDING; phần hoãn ghi theo quyết định nhóm. Bản giao kỹ thuật TV3 không tự chốt các gate độc lập này.
 
 ## Phụ lục B — Runbook G3 chi tiết
 

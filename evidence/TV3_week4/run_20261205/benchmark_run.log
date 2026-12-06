@@ -1,0 +1,51 @@
+{
+  "B1/FACT": {
+    "median_ms": 231.224,
+    "runs_ms": [
+      234.229,
+      228.983,
+      231.224
+    ]
+  },
+  "B1/MART": {
+    "median_ms": 0.038,
+    "runs_ms": [
+      0.042,
+      0.038,
+      0.037
+    ]
+  },
+  "B2-SEP/BEFORE": {
+    "median_ms": 4.576,
+    "runs_ms": [
+      4.72,
+      4.576,
+      4.512
+    ]
+  },
+  "B2-SEP/AFTER": {
+    "median_ms": 0.982,
+    "runs_ms": [
+      1.085,
+      0.982,
+      0.949
+    ]
+  },
+  "B2-EMP/BEFORE": {
+    "median_ms": 181.144,
+    "runs_ms": [
+      187.689,
+      181.144,
+      180.277
+    ]
+  },
+  "B2-EMP/AFTER": {
+    "median_ms": 160.448,
+    "runs_ms": [
+      160.485,
+      158.823,
+      160.448
+    ]
+  }
+}
+PASS measured benchmark; this operator run is retained separately from independent TV5 acceptance

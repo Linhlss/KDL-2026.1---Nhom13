@@ -94,3 +94,13 @@ python -m unittest discover -s tests -p test_run_qa.py -v
 Bộ này dùng các tiến trình Python nhỏ trong thư mục tạm để kiểm truyền mã lỗi, stdout/stderr, thiếu config/phụ thuộc/script, đường dẫn, tách lượt chạy, chọn nhóm, ngắt lượt và chế độ tối ưu Python. Đây là kiểm hợp đồng của runner, không thay cho chạy ba bộ regression PostgreSQL.
 
 Hồ sơ kiểm phiên bản ngày 30/11/2026: [evidence/run_qa_20261130/README.md](evidence/run_qa_20261130/README.md).
+
+## Bộ kiểm hỗ trợ TV3 tuần 4
+
+```sh
+python tests/tv3_week4_checks.py --config configs/.env.qa.local
+```
+
+Bộ kiểm tạo DB tạm và kiểm SQL export thực, BLANK/0, ratio/percent, metadata, ID bộ lọc, import actual một phần, giữ bằng chứng/template và từ chối chạy benchmark trên DB không có marker sandbox. Ca version đổi hai lần xuất liên tiếp phải giữ STALE_VERSION và `dax_data_version` gốc, kể cả khi SQL number không đổi.
+
+Actual dùng trong bộ kiểm là fixture tổng hợp, không được ghi vào bảng đối soát thật hoặc gọi là kết quả TV4/TV5. [Runbook giao nhận](../docs/07_runbook.md) và [runner kiểm gói](../evidence/TV3_week4/run_release_checks.py) mô tả phần kiểm trên G3 thật; [bằng chứng TV3](../evidence/TV3_week4/review_20261206/release_manifest.json) có phạm vi và người chạy riêng.

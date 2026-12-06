@@ -1,5 +1,9 @@
 # Federal Workforce Intelligence — Nhóm 13
 
+## Bàn giao TV3 tuần 4 — 06/12/2026
+
+[Gói tiếp nhận TV3](handoff/TV3_FINAL/README.md) gồm runbook, SQL–DAX 283 ca, benchmark thực đo, sơ đồ 200 dpi, kiểm schema/dump restore, 8 slide kỹ thuật và checksum. [Báo cáo thực hiện](reports/TV3_week4_summary.md) phân biệt bằng chứng TV3, 30 giá trị từ ảnh MVP cũ của TV4 và các xác nhận bản D1–D3/QA/người nhận còn chờ. #54–#56 giữ REVIEW; không đổi tổng task DONE hoặc nghiệm thu TV5 trong lần bàn giao này.
+
 ## Tiến độ hiện tại — 03/12/2026
 
 **43/92 task DONE/PASS (46,7%)**, tuần 2 **18/22 (81,8%)**. Đã review và chốt **L1-09** về Agency, Occupation và Duty Station: audit/lookup được kiểm lại, giữ PARTIAL và hoãn FK/hierarchy thiếu căn cứ. [Kết luận L1-09](reports/L1_09_review_20261203.md) · [Tracker](Progress_Tracker_DW_BI_Nhom13_5_5_tuan.xlsx) · [Board](docs/00_task_board.md).

@@ -1,5 +1,26 @@
 # Benchmark L3-15 — Fact vs Mart và trước/sau index
 
+## Lượt TV3 giao ngày 06/12/2026
+
+**Người chạy:** TV3 / TrTung208, có hỗ trợ Codex. Đây là lượt đo thật trên DB benchmark riêng `tv3_week4_bench_20261206`, không thay cho TV5 tự chạy. [Manifest](week4/benchmark_runs/TV3_20261206_delivery/benchmark_manifest.json), [18 phép đo](week4/benchmark_runs/TV3_20261206_delivery/benchmark_results.csv) và toàn bộ plan/kết quả truy vấn nằm cùng thư mục. Lượt TV3 trước đó được giữ riêng, không ghi đè dữ liệu TV1.
+
+Máy Apple M3 Pro, 11 logical CPU, RAM 18 GiB, macOS; PostgreSQL 18.7, `shared_buffers=128MB`, `work_mem=4MB`, `max_parallel_workers_per_gather=2`. Một lần warm-up rồi ba lần đo/biến thể, không reset cache OS; không có phiên hoạt động khác được ghi nhận khi bắt đầu đo. Thông tin vị trí lưu/free space có trong manifest; chưa tách tác động riêng của thiết bị lưu trữ.
+
+| Test | Biến thể | Ba lần đo, ms | Trung vị, ms |
+| --- | --- | --- | ---: |
+| B1 | FACT | 227,015; 228,467; 225,794 | 227,015 |
+| B1 | MART | 0,039; 0,038; 0,038 | 0,038 |
+| B2-SEP | BEFORE | 4,586; 4,714; 4,485 | 4,586 |
+| B2-SEP | AFTER | 0,979; 0,909; 0,884 | 0,909 |
+| B2-EMP | BEFORE | 176,704; 181,640; 174,817 | 176,704 |
+| B2-EMP | AFTER | 155,890; 156,704; 158,240 | 156,704 |
+
+B1 kiểm `EXCEPT` hai chiều = 0. B2 so kết quả trước/sau bằng nhau. Mọi index thử nghiệm đã được xóa khỏi DB sandbox khi kết thúc. Lượt này Mart nhanh hơn khoảng **5.974 lần**, index Separations khoảng **5,05 lần**, index Employment khoảng **1,13 lần**. Đây là đo SQL cache nóng trên một máy; chưa đo refresh/tương tác Power BI.
+
+Index Employment nhanh hơn nhẹ ở lượt TV3 nhưng chậm hơn ở lượt TV1 bên dưới. Kết luận cần dựa vào plan và điều kiện máy, không dùng một lượt đo để khẳng định index luôn có lợi. Không đưa index thử nghiệm vào DDL bàn giao. **TV5 cần lượt đo độc lập với operator/cấu hình/plan riêng.**
+
+## Lượt TV1 trước đó — giữ để đối chiếu lịch sử
+
 **Issue:** #55. **Người chạy:** TV1 (Linh), thay TV3 theo phân công lại ngày 27/11/2026. **TV5 cần chạy lại độc lập** để nghiệm thu.
 
 - **Máy:** Apple M1 (8 nhân, 16 GB RAM), macOS.

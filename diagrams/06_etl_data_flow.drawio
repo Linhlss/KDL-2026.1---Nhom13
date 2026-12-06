@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
 <mxfile host="app.diagrams.net">
-  <diagram id="06_etl_data_flow" name="Luồng ETL G2 và checkpoint">
+  <diagram id="06_etl_data_flow" name="Luồng ETL G3 và checkpoint">
     <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1800" pageHeight="1330" background="#f7f9fc">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="project" parent="1" vertex="1" value="NHÓM 13  /  TV3 G2  /  THÁNG 04 2025" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#235eaa;fontStyle=1;">
+        <mxCell id="project" parent="1" vertex="1" value="NHÓM 13 / TV3 G3 / 12 FILE 03–06/2025" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#235eaa;fontStyle=1;">
           <mxGeometry x="52" y="30" width="1696" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="title" parent="1" vertex="1" value="Luồng ETL G2 và checkpoint" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=39;fontColor=#16273d;fontStyle=1;">
+        <mxCell id="title" parent="1" vertex="1" value="Luồng ETL G3 và checkpoint" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=39;fontColor=#16273d;fontStyle=1;">
           <mxGeometry x="52" y="75" width="1696" height="55" as="geometry" />
         </mxCell>
         <mxCell id="subtitle" parent="1" vertex="1" value="Từng file có lineage, transaction và trạng thái audit để chạy lại và đối soát" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=21;fontColor=#52647a;fontStyle=0;">
@@ -23,7 +23,7 @@
         <mxCell id="j02" parent="1" vertex="1" value="&lt;font style=&quot;font-size:15px&quot; color=&quot;#235eaa&quot;&gt;&lt;b&gt;STAGING → ODS&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:23px&quot; color=&quot;#16273d&quot;&gt;&lt;b&gt;J02 · Chuẩn hóa ODS&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:20px&quot; color=&quot;#52647a&quot;&gt;Raw + typed/status + DQ&lt;br&gt;Giữ đủ dòng nguồn&lt;br&gt;Report / effective month&lt;br&gt;Checkpoint lineage&lt;/font&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;">
           <mxGeometry x="930" y="250" width="375" height="240" as="geometry" />
         </mxCell>
-        <mxCell id="j03" parent="1" vertex="1" value="&lt;font style=&quot;font-size:15px&quot; color=&quot;#235eaa&quot;&gt;&lt;b&gt;ODS / LOOKUP → DIM&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:23px&quot; color=&quot;#16273d&quot;&gt;&lt;b&gt;J03 · Build Dimension&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:19px&quot; color=&quot;#52647a&quot;&gt;Month / Agency / Category&lt;br&gt;TV2 derived lookup READY&lt;br&gt;Khóa surrogate + Unknown&lt;br&gt;Chờ TV4 duyệt logic&lt;/font&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;">
+        <mxCell id="j03" parent="1" vertex="1" value="&lt;font style=&quot;font-size:15px&quot; color=&quot;#235eaa&quot;&gt;&lt;b&gt;REF / ODS → DIM&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:23px&quot; color=&quot;#16273d&quot;&gt;&lt;b&gt;J03 · Build Dimension&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:19px&quot; color=&quot;#52647a&quot;&gt;Month / Agency / Category&lt;br&gt;derived_lookup + label_review&lt;br&gt;READY / REVIEW benign hợp lệ&lt;br&gt;HOLD / mã lỗi giữ Unknown&lt;br&gt;Coverage audit gắn SHA nguồn&lt;/font&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;">
           <mxGeometry x="1365" y="250" width="375" height="240" as="geometry" />
         </mxCell>
         <mxCell id="e01" parent="1" edge="1" source="j00" target="j01" style="edgeStyle=none;strokeColor=#235eaa;strokeWidth=2;endArrow=block;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
@@ -38,10 +38,10 @@
         <mxCell id="j04" parent="1" vertex="1" value="&lt;font style=&quot;font-size:15px&quot; color=&quot;#235eaa&quot;&gt;&lt;b&gt;ODS + DIM → FACT&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:23px&quot; color=&quot;#16273d&quot;&gt;&lt;b&gt;J04 · Build 3 Fact&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:19px&quot; color=&quot;#52647a&quot;&gt;Mỗi dòng nguồn → 1 Fact&lt;br&gt;PK file_id + ordinal&lt;br&gt;FK Dimension / time roles&lt;br&gt;Checkpoint ODS = Fact&lt;/font&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;">
           <mxGeometry x="930" y="665" width="375" height="240" as="geometry" />
         </mxCell>
-        <mxCell id="j05" parent="1" vertex="1" value="&lt;font style=&quot;font-size:15px&quot; color=&quot;#235eaa&quot;&gt;&lt;b&gt;FACT → MART&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:23px&quot; color=&quot;#16273d&quot;&gt;&lt;b&gt;J05 · Build 2 Mart&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:18px&quot; color=&quot;#52647a&quot;&gt;workforce_monthly&lt;br&gt;personnel_flows_monthly&lt;br&gt;Tổng hợp về month + agency&lt;br&gt;Checkpoint tổng measure&lt;/font&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;">
+        <mxCell id="j05" parent="1" vertex="1" value="&lt;font style=&quot;font-size:15px&quot; color=&quot;#235eaa&quot;&gt;&lt;b&gt;FACT → MART&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:23px&quot; color=&quot;#16273d&quot;&gt;&lt;b&gt;J05 · Build 4 Mart&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:19px&quot; color=&quot;#52647a&quot;&gt;Workforce / personnel flows&lt;br&gt;Category cho D2&lt;br&gt;DQ coverage cho K10&lt;br&gt;Aggregate riêng từng Fact&lt;br&gt;Kiểm tổng và grain&lt;/font&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;">
           <mxGeometry x="495" y="665" width="375" height="240" as="geometry" />
         </mxCell>
-        <mxCell id="j06" parent="1" vertex="1" value="&lt;font style=&quot;font-size:15px&quot; color=&quot;#235eaa&quot;&gt;&lt;b&gt;SOURCE → SQL KPI&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:23px&quot; color=&quot;#16273d&quot;&gt;&lt;b&gt;J06 · Đối soát&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:19px&quot; color=&quot;#52647a&quot;&gt;Nguồn / ODS / Fact / Mart&lt;br&gt;K01 / K06 / K07 kỳ 202504&lt;br&gt;Log thực đo + code version&lt;br&gt;TV5 kiểm lại độc lập&lt;/font&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;">
+        <mxCell id="j06" parent="1" vertex="1" value="&lt;font style=&quot;font-size:15px&quot; color=&quot;#235eaa&quot;&gt;&lt;b&gt;SOURCE → SQL KPI&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:23px&quot; color=&quot;#16273d&quot;&gt;&lt;b&gt;J06 · Đối soát bốn kỳ&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:19px&quot; color=&quot;#52647a&quot;&gt;Source / ODS / Fact / Mart&lt;br&gt;Snapshot vs report/effective&lt;br&gt;84 PASS + 12 DAX PENDING&lt;br&gt;Quality 152 + rerun 17 bảng&lt;br&gt;Log thực đo theo version&lt;/font&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;">
           <mxGeometry x="60" y="665" width="375" height="240" as="geometry" />
         </mxCell>
         <mxCell id="e34" parent="1" edge="1" source="j03" target="j04" style="edgeStyle=none;strokeColor=#235eaa;strokeWidth=2;endArrow=block;dashed=0;exitX=0.5;exitY=1;entryX=1;entryY=0.5;">
@@ -75,7 +75,7 @@
         <mxCell id="errlabel" parent="1" vertex="1" value="Sai checksum / schema / file thiếu / lỗi nạp → FAIL + bảo toàn lượt hợp lệ" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=18;fontColor=#a64b3a;fontStyle=0;">
           <mxGeometry x="58" y="585" width="850" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="footer" parent="1" vertex="1" value="Bước Power BI trên Windows và đối soát SQL–DAX chờ TV4/TV5. J03–J05 theo mô hình đề xuất chờ duyệt." style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=19;fontColor=#52647a;fontStyle=0;">
+        <mxCell id="footer" parent="1" vertex="1" value="SQL–DAX cần actual TV4/TV5. Rerun cùng hash bỏ qua nạp nguồn; rebuild May phải giữ count/digest." style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=19;fontColor=#52647a;fontStyle=0;">
           <mxGeometry x="60" y="1220" width="1680" height="30" as="geometry" />
         </mxCell>
       </root>
