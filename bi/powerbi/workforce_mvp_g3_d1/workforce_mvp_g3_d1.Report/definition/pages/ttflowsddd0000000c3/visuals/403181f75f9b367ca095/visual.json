@@ -21,7 +21,7 @@
                   {
                     "value": "Lượt là số bản ghi hành động, không phải số người. Tháng là tháng báo cáo của file, tháng hiệu lực có thể khác. Chênh lệch này không bằng thay đổi headcount giữa hai snapshot.",
                     "textStyle": {
-                      "fontSize": "12pt",
+                      "fontSize": "10pt",
                       "color": "#26323f"
                     }
                   }

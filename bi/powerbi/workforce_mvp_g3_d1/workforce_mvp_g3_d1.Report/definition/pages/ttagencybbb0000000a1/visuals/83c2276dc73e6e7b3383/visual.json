@@ -21,7 +21,7 @@
                   {
                     "value": "Người là số bản ghi Employment của snapshot cuối tháng. Thiếu một kỳ thì thay đổi để trống, không tính bằng 0. Kỳ trước là tháng lịch liền trước.",
                     "textStyle": {
-                      "fontSize": "12pt",
+                      "fontSize": "10pt",
                       "color": "#26323f"
                     }
                   }
