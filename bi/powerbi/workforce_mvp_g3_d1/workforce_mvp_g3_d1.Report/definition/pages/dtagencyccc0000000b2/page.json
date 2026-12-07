@@ -68,7 +68,8 @@
             "Property": "agency_code"
           }
         },
-        "type": "Categorical"
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
       }
     ]
   }
