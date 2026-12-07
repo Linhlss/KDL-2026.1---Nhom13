@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Cách đọc. Thay đổi là hiệu hai snapshot cùng phạm vi lọc, không cho biết nguyên nhân vì không có lịch sử từng nhân viên. Màu chỉ mức giảm, không phải đánh giá tốt hay xấu. Cơ quan thiếu một kỳ hiện trống kèm cảnh báo, không suy thành 0. Mức đóng góp từng nhóm (K09) tạm ẩn cho đến khi đối soát.",
+                    "value": "Cách đọc. Thay đổi là hiệu hai snapshot cùng phạm vi lọc, không nêu nguyên nhân; ô trống nghĩa là thiếu một kỳ, không phải 0.",
                     "textStyle": {
                       "fontSize": "12pt",
                       "color": "#26323f"

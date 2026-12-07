@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Cách đọc. Headcount và thay đổi là snapshot cuối tháng (người). Tiếp nhận và rời cơ quan là lượt theo tháng báo cáo, hai nguồn khác nhau nên không cộng trừ với nhau. Tháng thiếu dữ liệu hiển thị trống, không phải 0.",
+                    "value": "Cách đọc. Headcount là snapshot cuối tháng (người); tiếp nhận và rời là lượt theo tháng báo cáo, không cộng trừ với headcount. Trống = thiếu dữ liệu.",
                     "textStyle": {
                       "fontSize": "12pt",
                       "color": "#26323f"

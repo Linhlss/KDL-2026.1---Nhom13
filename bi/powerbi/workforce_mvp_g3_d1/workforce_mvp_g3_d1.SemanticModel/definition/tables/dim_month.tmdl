@@ -36,6 +36,14 @@ table dim_month
 
 		annotation SummarizationSetBy = Automatic
 
+	column month_label = IF ( dim_month[month_key] = 0, "Không rõ", FORMAT ( dim_month[calendar_month], "00" ) & "/" & FORMAT ( dim_month[calendar_year], "0" ) )
+		dataType: string
+		lineageTag: 3b0c1a52-7d0e-4f6b-9a41-5e2f8d6c7a10
+		summarizeBy: none
+		sortByColumn: month_key
+
+		annotation SummarizationSetBy = Automatic
+
 	partition dim_month = m
 		mode: import
 		source =

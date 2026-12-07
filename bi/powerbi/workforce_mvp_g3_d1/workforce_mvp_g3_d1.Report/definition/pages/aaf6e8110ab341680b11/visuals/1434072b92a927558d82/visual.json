@@ -59,7 +59,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Cơ quan (mã agency_code)'"
+                  "Value": "'Cơ quan (mã)'"
                 }
               }
             },
@@ -196,7 +196,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Bộ lọc Cơ quan (mã agency_code)'"
+                  "Value": "'Bộ lọc Cơ quan (mã)'"
                 }
               }
             }

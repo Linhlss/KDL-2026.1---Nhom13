@@ -97,12 +97,20 @@ table dim_action_category
 
 		annotation SummarizationSetBy = Automatic
 
+	column family_label = SWITCH ( LOWER ( dim_action_category[family] ), "accessions", "Tiếp nhận", "separations", "Rời cơ quan", dim_action_category[family] )
+		dataType: string
+		lineageTag: 6c1d2b73-8e1f-4a7c-8b52-6f3a9e7d8b21
+		summarizeBy: none
+		sortByColumn: family
+
+		annotation SummarizationSetBy = Automatic
+
 	hierarchy 'Loại hành động'
 		lineageTag: dab0a441-c889-4c4a-8e24-83cfa8845e6a
 
-		level family
+		level family_label
 			lineageTag: 2429d804-ebc7-438d-b619-8cec8a4a6d15
-			column: family
+			column: family_label
 
 		level category_label
 			lineageTag: 59f52967-3a0e-4107-8d79-e6027b308390

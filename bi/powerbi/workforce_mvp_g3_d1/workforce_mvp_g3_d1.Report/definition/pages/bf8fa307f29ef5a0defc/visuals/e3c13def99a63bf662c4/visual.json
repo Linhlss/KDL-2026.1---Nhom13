@@ -28,11 +28,11 @@
                       "Hierarchy": "Loại hành động"
                     }
                   },
-                  "Level": "family"
+                  "Level": "family_label"
                 }
               },
-              "queryRef": "dim_action_category.Loại hành động.family",
-              "nativeQueryRef": "family",
+              "queryRef": "dim_action_category.Loại hành động.family_label",
+              "nativeQueryRef": "family_label",
               "active": true
             },
             {

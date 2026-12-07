@@ -23,11 +23,11 @@
                       "Entity": "dim_month"
                     }
                   },
-                  "Property": "month_key"
+                  "Property": "month_label"
                 }
               },
-              "queryRef": "dim_month.month_key",
-              "nativeQueryRef": "month_key",
+              "queryRef": "dim_month.month_label",
+              "nativeQueryRef": "month_label",
               "active": true
             }
           ]
@@ -86,7 +86,7 @@
                                   "Source": "d"
                                 }
                               },
-                              "Property": "month_key"
+                              "Property": "month_label"
                             }
                           }
                         ],
@@ -94,7 +94,7 @@
                           [
                             {
                               "Literal": {
-                                "Value": "202504L"
+                                "Value": "'04/2025'"
                               }
                             }
                           ]

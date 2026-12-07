@@ -23,11 +23,11 @@
                       "Entity": "dim_action_category"
                     }
                   },
-                  "Property": "family"
+                  "Property": "family_label"
                 }
               },
-              "queryRef": "dim_action_category.family",
-              "nativeQueryRef": "family",
+              "queryRef": "dim_action_category.family_label",
+              "nativeQueryRef": "family_label",
               "active": true
             }
           ]
@@ -59,7 +59,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Loại hành động (family)'"
+                  "Value": "'Loại hành động'"
                 }
               }
             },
@@ -196,7 +196,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Bộ lọc Loại hành động (family)'"
+                  "Value": "'Bộ lọc Loại hành động'"
                 }
               }
             }

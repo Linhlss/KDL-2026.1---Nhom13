@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Cách đọc. Mỗi lượt là một bản ghi hành động, không phải một người duy nhất. K08 = tiếp nhận − rời cơ quan theo lượt, khác với thay đổi headcount giữa hai snapshot. Số liệu theo tháng báo cáo (tháng của file); tháng hiệu lực có thể khác. Slicer Loại hành động chỉ lọc biểu đồ theo loại.",
+                    "value": "Cách đọc. Mỗi lượt là một bản ghi hành động, không phải một người; K08 = tiếp nhận − rời theo lượt, khác thay đổi headcount.",
                     "textStyle": {
                       "fontSize": "12pt",
                       "color": "#26323f"
