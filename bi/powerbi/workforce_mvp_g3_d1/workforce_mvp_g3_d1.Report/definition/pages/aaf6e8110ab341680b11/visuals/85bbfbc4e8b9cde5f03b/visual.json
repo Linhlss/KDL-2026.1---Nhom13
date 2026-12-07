@@ -222,7 +222,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Người · để trống nếu không có cơ quan giảm'"
+                  "Value": "'Người · trống nếu không có cơ quan giảm'"
                 }
               }
             },

@@ -222,7 +222,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'% so với kỳ trước · để trống nếu không có cơ quan giảm'"
+                  "Value": "'% so với kỳ trước · trống nếu không giảm'"
                 }
               }
             },
