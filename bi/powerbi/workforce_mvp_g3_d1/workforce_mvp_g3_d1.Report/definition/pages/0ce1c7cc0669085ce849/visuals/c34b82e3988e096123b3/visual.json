@@ -166,7 +166,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Thay đổi so với tháng trước (người): ▼ Giảm so với tháng trước'"
+                  "Value": "'Thay đổi so với tháng trước (người): Lệch so với tháng liền trước'"
                 }
               }
             }

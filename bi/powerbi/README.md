@@ -25,17 +25,19 @@ K01 2,271,969 · K02 −17,223 · K03 −0.75% · K06 7,153 · K07 24,088 · K08
 ## Sửa theo review của TV1 (PR #71)
 | Mục | Thay đổi | Trạng thái |
 |---|---|---|
-| BI-01 | `Prev Month Key` dùng `EDATE` lấy đúng tháng lịch liền trước; `K01 Prev` BLANK khi thiếu kỳ, nên K02/K03/`Period Status` đúng | Đã sửa, **chưa kiểm trong Desktop** |
+| BI-01 | `Prev Month Key` dùng `EDATE` lấy đúng tháng lịch liền trước; `K01 Prev` BLANK khi thiếu kỳ, nên K02/K03/`Period Status` đúng | Đã sửa; kiểm trong Desktop: BO tháng 202505 cho K01 Prev trống, K02/K03 trống, trạng thái *Thiếu một kỳ* (đạt) |
 | BI-02 | Bỏ khoảng cố định 2,2–2,3 triệu của trục Y biểu đồ đường D1 | Đã sửa |
 | BI-03 | Biểu đồ đường D1 và các biểu đồ theo tháng sắp theo `month_key` tăng dần | Đã sửa |
-| BI-04 | Thêm `K02 Decline`, `K03 Decline` (chỉ trả giá trị khi âm); hai Top 10 giảm lọc theo measure này + TopN + *is not blank* | Đã sửa, **chưa kiểm** (AG tháng 04 phải ra trống) |
-| BI-05 | Slicer tháng D1 và D3 cùng sync group `snapshot_month`; D2 độc lập | Đã sửa, **chưa kiểm** |
-| BI-06 | Slicer tháng chỉ liệt kê 202503–202506 (bộ lọc mức visual); giữ chọn một tháng bắt buộc | Đã sửa; hành vi nút *Xóa bộ lọc* **cần kiểm** (QA-09) |
+| BI-04 | Thêm `K02 Decline`, `K03 Decline` (chỉ trả giá trị khi âm); hai Top 10 giảm lọc theo measure này + TopN + *is not blank* | Đã sửa; kiểm: AG tháng 202504 (+738) cho hai Top 10 trống (đạt) |
+| BI-05 | Slicer tháng D1 và D3 cùng sync group `snapshot_month`; D2 độc lập | Đã sửa; kiểm: danh sách tháng và đồng bộ D1→D3 (đạt) |
+| BI-06 | Slicer tháng chỉ liệt kê 202503–202506 (bộ lọc mức visual); giữ chọn một tháng bắt buộc | Đã sửa; nút *Xóa bộ lọc* đưa về 202504 và All (đạt, QA-09) |
 | BI-07 | `MoM Color`: vàng `#E9A23B` đổi `#8A4B00`, xám `#9AA0A6` đổi `#5B6877` (đạt tương phản chữ) | Đã sửa |
 | BI-08 | Nhãn `MM/YYYY`, phân biệt 0 và BLANK cho flows | **Chưa làm** (cần cột tính trong model, bàn với TV3) |
 | BI-09 | Tooltip, drill-through D3, K10 | **Chưa làm** |
 
-File visual, page đã kiểm hợp lệ với JSON schema Microsoft (`visualContainer` 2.13.0, `page` 2.1.0, `pagesMetadata` 1.1.0). Việc này chưa thay thế kiểm bằng Power BI Desktop.
+File visual, page đã kiểm hợp lệ với JSON schema Microsoft (`visualContainer` 2.13.0, `page` 2.1.0, `pagesMetadata` 1.1.0). Các ca AG, BO và Xóa bộ lọc đã chạy thật trong Power BI Desktop (TV4, 07/12/2026); bằng chứng độc lập vẫn cần TV5.
+
+Sửa thêm ngoài danh sách: thẻ K02 không còn chữ "Giảm" và icon mũi tên xuống cố định (sai khi cơ quan tăng, ví dụ AG +738); thay bằng icon hai chiều và dòng "Lệch so với kỳ liền trước".
 
 ## Chưa làm / hạn chế (nhờ review góp ý)
 - Chưa có trang tooltip và trang drill-through (BI-09).

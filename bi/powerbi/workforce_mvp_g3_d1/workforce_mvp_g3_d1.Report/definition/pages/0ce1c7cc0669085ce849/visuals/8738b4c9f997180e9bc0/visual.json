@@ -20,7 +20,7 @@
                 "ResourcePackageItem": {
                   "PackageName": "RegisteredResources",
                   "PackageType": 1,
-                  "ItemName": "ic_d1_trenddown.png"
+                  "ItemName": "ic_d1_updown.png"
                 }
               }
             }

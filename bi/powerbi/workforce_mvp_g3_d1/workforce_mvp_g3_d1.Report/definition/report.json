@@ -95,6 +95,11 @@
           "type": "Image"
         },
         {
+          "name": "ic_d1_updown.png",
+          "path": "ic_d1_updown.png",
+          "type": "Image"
+        },
+        {
           "name": "ic_d1_userminus.png",
           "path": "ic_d1_userminus.png",
           "type": "Image"
@@ -135,6 +140,11 @@
           "type": "Image"
         },
         {
+          "name": "ic_d2_updown.png",
+          "path": "ic_d2_updown.png",
+          "type": "Image"
+        },
+        {
           "name": "ic_d2_userminus.png",
           "path": "ic_d2_userminus.png",
           "type": "Image"
@@ -172,6 +182,11 @@
         {
           "name": "ic_d3_trenddown.png",
           "path": "ic_d3_trenddown.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d3_updown.png",
+          "path": "ic_d3_updown.png",
           "type": "Image"
         },
         {

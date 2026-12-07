@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "▼ Giảm so với tháng trước",
+                    "value": "Lệch so với tháng liền trước",
                     "textStyle": {
                       "fontSize": "11pt",
                       "color": "#4a5663"

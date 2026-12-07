@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "▼ Giảm so với kỳ trước",
+                    "value": "Lệch so với kỳ liền trước",
                     "textStyle": {
                       "fontSize": "11pt",
                       "color": "#4a5663"

@@ -166,7 +166,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Thay đổi K02 (người): ▼ Giảm so với kỳ trước'"
+                  "Value": "'Thay đổi K02 (người): Lệch so với kỳ liền trước'"
                 }
               }
             }
