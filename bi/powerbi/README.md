@@ -33,14 +33,15 @@ K01 2,271,969 · K02 −17,223 · K03 −0.75% · K06 7,153 · K07 24,088 · K08
 | BI-06 | Slicer tháng chỉ liệt kê 202503–202506 (bộ lọc mức visual); giữ chọn một tháng bắt buộc | Đã sửa; nút *Xóa bộ lọc* đưa về 202504 và All (đạt, QA-09) |
 | BI-07 | `MoM Color`: vàng `#E9A23B` đổi `#8A4B00`, xám `#9AA0A6` đổi `#5B6877` (đạt tương phản chữ) | Đã sửa |
 | BI-08 | Nhãn `MM/YYYY`, phân biệt 0 và BLANK cho flows | **Chưa làm** (cần cột tính trong model, bàn với TV3) |
-| BI-09 | Tooltip, drill-through D3, K10 | **Chưa làm** |
+| BI-09 | 2 trang tooltip (`Tooltip cơ quan` cho D1/D3, `Tooltip luồng nhân sự` cho D2) kèm đơn vị, phạm vi, cách đọc thiếu kỳ; trang drill-through `Chi tiết cơ quan` từ D3 (headcount, K02, flows theo tháng, bảng chi tiết). D2 giữ drill `family → category`. K05/K09/K10 vẫn hoãn theo đặc tả | Đã làm, **chưa kiểm trong Desktop** (QA-14) |
 
 File visual, page đã kiểm hợp lệ với JSON schema Microsoft (`visualContainer` 2.13.0, `page` 2.1.0, `pagesMetadata` 1.1.0). Các ca AG, BO và Xóa bộ lọc đã chạy thật trong Power BI Desktop (TV4, 07/12/2026); bằng chứng độc lập vẫn cần TV5.
 
 Sửa thêm ngoài danh sách: thẻ K02 không còn chữ "Giảm" và icon mũi tên xuống cố định (sai khi cơ quan tăng, ví dụ AG +738); thay bằng icon hai chiều và dòng "Lệch so với kỳ liền trước".
 
 ## Chưa làm / hạn chế (nhờ review góp ý)
-- Chưa có trang tooltip và trang drill-through (BI-09).
+- Ba trang phụ (hai tooltip, một drill-through) hiện thành tab trong Desktop nhưng được đặt `HiddenInViewMode`, nên không hiện trong menu khi xem hoặc publish.
+- K05, K09, K10 chưa hiển thị (hoãn theo đặc tả).
 - Nhãn loại hành động `accessions` / `separations` là giá trị gốc tiếng Anh.
 - Trục tháng hiển thị `202504`, chưa đổi sang `04/2025` (BI-08).
 - Không dự báo / mùa vụ / YoY vì chỉ có 4 kỳ (quy tắc 8 trong spec dashboard).
