@@ -5,6 +5,7 @@ from io import BytesIO
 import json
 from pathlib import Path
 import subprocess
+from tempfile import TemporaryDirectory
 from zipfile import ZipFile, ZIP_DEFLATED, ZipInfo
 
 from prepare_demo import ROOT, REPORT
@@ -20,14 +21,20 @@ PACKAGE_PATHS = (
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--ref", default="HEAD")
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
-    commit = subprocess.check_output(["git", "rev-parse", "--verify", "--end-of-options", f"{args.ref}^{{commit}}"],
+    commit = subprocess.check_output(["git", "rev-parse", "--verify", "HEAD"],
                                      cwd=ROOT, text=True).strip()
     archive = subprocess.check_output(["git", "archive", "--format=zip", commit, "--", *PACKAGE_PATHS], cwd=ROOT)
     with ZipFile(BytesIO(archive)) as source:
         payload = {name: source.read(name) for name in source.namelist() if not name.endswith("/")}
+    with TemporaryDirectory(prefix="g5-bundle-", dir=args.output.parent) as work:
+        bundle = Path(work) / "Nhom13_G5.bundle"
+        subprocess.run(["git", "bundle", "create", str(bundle.resolve()), "HEAD"], cwd=ROOT, check=True)
+        bundle_head = subprocess.check_output(["git", "bundle", "list-heads", str(bundle.resolve())], text=True).split()[0]
+        if bundle_head != commit:
+            raise ValueError("The checkout changed while building the package")
+        payload[bundle.name] = bundle.read_bytes()
     manifest = {
         "schema": "nhom13.g5.demo.v1", "commit": commit, "database_baseline": "handoff/G5_TECHNICAL/demo_database.json",
         "files": {name: sha256(data).hexdigest() for name, data in sorted(payload.items())},

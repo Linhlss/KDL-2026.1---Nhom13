@@ -35,7 +35,7 @@ K01 2,271,969 · K02 −17,223 · K03 −0.75% · K06 7,153 · K07 24,088 · K08
 | BI-08 | Dùng nhãn `MM/YYYY` sắp theo khóa tháng. Dùng hàng audit agency đã khớp hash với file active và LOADED. Kiểm phạm vi cơ quan–kỳ trước khi trả 0, kể cả khi file hợp lệ rỗng. K08 trống nếu thiếu một vế. D1–D3 có mốc làm mới mô hình theo UTC. | Có trong bản G5. Đối chiếu mỗi lượt chạy với dump đã ghim. |
 | BI-09 | Tooltip cho D1–D3. D2 giữ drill `family → category`. Trang `Chi tiết cơ quan` giữ cơ quan và kỳ từ D3, ghi kỳ ngay trên thẻ. Ba biểu đồ và bảng dùng một trục tháng nội bộ để giữ lịch sử bốn kỳ của cơ quan. K05/K09/K10 vẫn hoãn theo đặc tả. | Đã chỉnh trong mã nguồn cục bộ. **Chờ kiểm trên Power BI Desktop** (QA-14). |
 
-File visual, page đã kiểm hợp lệ với JSON schema Microsoft (`visualContainer` 2.13.0, `page` 2.1.0, `pagesMetadata` 1.1.0). Các ca AG, BO và Xóa bộ lọc đã chạy thật trong Power BI Desktop (TV4, 07/12/2026); bằng chứng độc lập vẫn cần TV5.
+File visual, page đã kiểm hợp lệ với JSON schema Microsoft (`visualContainer` 2.13.0, `page` 2.1.0, `pagesMetadata` 1.1.0, `report` 3.3.0). Các ca AG, BO và Xóa bộ lọc đã chạy thật trong Power BI Desktop (TV4, 07/12/2026); bằng chứng độc lập vẫn cần TV5.
 
 Sửa thêm ngoài danh sách: thẻ K02 không còn chữ "Giảm" và icon mũi tên xuống cố định (sai khi cơ quan tăng, ví dụ AG +738); thay bằng icon hai chiều và dòng "Lệch so với kỳ liền trước".
 

@@ -10,7 +10,7 @@ py .\handoff\G5_TECHNICAL\prepare_demo.py --user postgres --prompt-password --re
 
 Lệnh kiểm đúng nội dung 7 bảng và checksum. Nếu máy có database khác cùng tên, dùng một cụm PostgreSQL thử nghiệm sạch trên cổng 5432. Lệnh bảo toàn dữ liệu của database có sẵn.
 
-Mở `bi\powerbi\workforce_mvp_g3_d1\workforce_mvp_g3_d1.pbip`, chọn **Refresh** và nhập công cụ xác thực PostgreSQL của máy. Đo thời gian từ lúc bấm Refresh đến khi hoàn tất. D1–D3 dùng mốc refresh UTC ở chân trang. Để giữ gói gốc dùng chung, làm việc và lưu kết quả trong một bản sao nếu cần lưu Power BI sau khi thử.
+Mở `bi\powerbi\workforce_mvp_g3_d1\workforce_mvp_g3_d1.pbip`, chọn **Refresh** và nhập thông tin đăng nhập PostgreSQL của máy. Đo thời gian từ lúc bấm Refresh đến khi hoàn tất. D1–D3 dùng mốc refresh UTC ở chân trang. Để giữ gói gốc dùng chung, làm việc và lưu kết quả trong một bản sao nếu cần lưu Power BI sau khi thử.
 
 ## Kiểm kết quả trên cùng phiên bản
 
@@ -28,3 +28,12 @@ py .\handoff\G5_TECHNICAL\qa_dax.py compare --batch D1_D3 --actuals .\qa\actuals
 ```
 
 `K10_104_model_only.dax` dùng tương tự với `--batch K10`; K10 vẫn thuộc kiểm mô hình. Lưu ảnh D1–D3 và các bước trong [bảng kiểm giao diện](dashboard_checklist.csv) theo từng người chạy. Chạy truy vấn DAX và kiểm thao tác trên giao diện là hai lượt kiểm riêng.
+
+## Mã nguồn ETL và kho dữ liệu
+
+Gói chứa `Nhom13_G5.bundle` với cùng commit đã ghim. TV3/TV5 có thể clone ngay cả khi ngoại tuyến, rồi mở `handoff/G5_TECHNICAL/README.md` để dựng lại và kiểm kho. File Parquet lấy theo inventory từ nguồn của nhóm.
+
+```powershell
+git clone -c core.autocrlf=false .\Nhom13_G5.bundle .\Nhom13_G5
+git -C .\Nhom13_G5 rev-parse HEAD
+```

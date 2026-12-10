@@ -8,4 +8,4 @@ Một bản dùng chung gồm PBIP D1–D3, dump aggregate PostgreSQL, bảng SQ
 - **Benchmark** dùng [SQL và hướng dẫn TV3](../../reports/TV3_week4_benchmark.md) trên database benchmark riêng. Giữ timestamp, máy, kết quả đối chiếu, số đo và EXPLAIN của từng lượt.
 - **K10** để trong mô hình và kiểm bằng lượt riêng. KPI, chiều và phương án công bố giữ đúng phạm vi đã thống nhất của nhóm.
 
-Tạo đúng bộ ZIP từ commit cần kiểm bằng `python handoff/G5_TECHNICAL/build_demo.py --ref <commit> --output Nhom13_G5_Technical.zip`. Lệnh chỉ đọc dữ liệu tracked tại commit và ghi tệp kết quả mới. Gói dùng chung được kiểm theo dump `3b467c00…`. Nếu đổi dump hoặc PBIP, phải tạo phiên bản khác và đối soát lại, vì actual của phiên bản cũ không dùng để kết luận bản mới.
+Checkout commit cần kiểm trong một bản Git có đủ lịch sử, rồi chạy `python handoff/G5_TECHNICAL/build_demo.py --output Nhom13_G5_Technical.zip`. Bộ ZIP gồm PBIP mở trực tiếp và Git bundle cùng commit để dựng lại ETL/kho. Gói dùng chung được kiểm theo dump `3b467c00…`. Nếu đổi dump hoặc PBIP, phải tạo phiên bản khác và đối soát lại, vì actual của phiên bản cũ không dùng để kết luận bản mới.
