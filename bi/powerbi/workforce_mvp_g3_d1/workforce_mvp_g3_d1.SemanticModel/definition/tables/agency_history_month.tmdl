@@ -1,0 +1,104 @@
+table agency_history_month
+	isHidden
+	lineageTag: 8a1524a6-403a-56f1-9fa0-da9e1a27af35
+
+	column month_key
+		dataType: int64
+		isNameInferred
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: [month_key]
+		lineageTag: baa69595-4079-5eb4-963d-564f40b0094e
+
+	column month_label
+		dataType: string
+		isNameInferred
+		summarizeBy: none
+		sourceColumn: [month_label]
+		sortByColumn: month_key
+		lineageTag: f8e63731-78cf-5157-956b-6380e7a50f0e
+
+	measure 'History Headcount' =
+			VAR HistoryMonth = SELECTEDVALUE ( agency_history_month[month_key] )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( HistoryMonth ),
+			        CALCULATE ( [K01 Headcount], REMOVEFILTERS ( dim_month ),
+			            TREATAS ( { HistoryMonth }, dim_month[month_key] ) )
+			    )
+		formatString: #,0
+		lineageTag: 92734051-de22-5982-b697-4ad983f33b1a
+
+	measure 'History Change' =
+			VAR HistoryMonth = SELECTEDVALUE ( agency_history_month[month_key] )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( HistoryMonth ),
+			        CALCULATE ( [K02 Change], REMOVEFILTERS ( dim_month ),
+			            TREATAS ( { HistoryMonth }, dim_month[month_key] ) )
+			    )
+		formatString: #,0
+		lineageTag: 8c7625ad-e8c8-5bed-a9f9-070cbaf21a60
+
+	measure 'History MoM %' =
+			VAR HistoryMonth = SELECTEDVALUE ( agency_history_month[month_key] )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( HistoryMonth ),
+			        CALCULATE ( [K03 MoM %], REMOVEFILTERS ( dim_month ),
+			            TREATAS ( { HistoryMonth }, dim_month[month_key] ) )
+			    )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 1928c7b2-67cf-5662-869e-20c6dcc03a9e
+
+	measure 'History Accessions' =
+			VAR HistoryMonth = SELECTEDVALUE ( agency_history_month[month_key] )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( HistoryMonth ),
+			        CALCULATE ( [K06 Accessions], REMOVEFILTERS ( dim_month ),
+			            TREATAS ( { HistoryMonth }, dim_month[month_key] ) )
+			    )
+		formatString: #,0
+		lineageTag: c748a169-32b1-5171-99aa-c02d5301c4a3
+
+	measure 'History Separations' =
+			VAR HistoryMonth = SELECTEDVALUE ( agency_history_month[month_key] )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( HistoryMonth ),
+			        CALCULATE ( [K07 Separations], REMOVEFILTERS ( dim_month ),
+			            TREATAS ( { HistoryMonth }, dim_month[month_key] ) )
+			    )
+		formatString: #,0
+		lineageTag: c12c19d7-4837-50f0-abda-344fdf9814c0
+
+	measure 'History Event Difference' =
+			VAR HistoryMonth = SELECTEDVALUE ( agency_history_month[month_key] )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( HistoryMonth ),
+			        CALCULATE ( [K08 Event Difference], REMOVEFILTERS ( dim_month ),
+			            TREATAS ( { HistoryMonth }, dim_month[month_key] ) )
+			    )
+		formatString: #,0
+		lineageTag: f336ee6f-0506-5d59-9783-14d20659e672
+
+	measure 'History Period Status' =
+			VAR HistoryMonth = SELECTEDVALUE ( agency_history_month[month_key] )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( HistoryMonth ),
+			        CALCULATE ( [Period Status], REMOVEFILTERS ( dim_month ),
+			            TREATAS ( { HistoryMonth }, dim_month[month_key] ) )
+			    )
+		lineageTag: b07458fc-e0dc-5065-ba4e-dcdb39ee51f4
+
+	partition agency_history_month = calculated
+		mode: import
+		source =
+				SELECTCOLUMNS (
+				    FILTER ( dim_month, dim_month[month_key] >= 202503 && dim_month[month_key] <= 202506 ),
+				    "month_key", dim_month[month_key],
+				    "month_label", dim_month[month_label]
+				)

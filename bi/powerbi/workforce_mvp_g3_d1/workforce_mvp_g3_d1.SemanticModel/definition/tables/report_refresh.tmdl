@@ -1,0 +1,21 @@
+table report_refresh
+	isHidden
+	lineageTag: bb16cc6f-a72a-5bb9-8dd5-e486d82c67eb
+
+	column refreshed_at_utc
+		dataType: dateTime
+		isNameInferred
+		summarizeBy: none
+		sourceColumn: [refreshed_at_utc]
+		lineageTag: f3872329-a7f4-5eb6-931f-d95ff83a861d
+
+	measure 'Model Refresh Note' =
+			VAR RefreshedAt = MAX ( report_refresh[refreshed_at_utc] )
+			RETURN
+			    IF ( ISBLANK ( RefreshedAt ), "Chưa có thời điểm làm mới",
+			        "Làm mới mô hình: " & FORMAT ( RefreshedAt, "dd/MM/yyyy HH:mm" ) & " UTC" )
+		lineageTag: e1901c5d-ce3b-5f22-9c33-274d643ce3dc
+
+	partition report_refresh = calculated
+		mode: import
+		source = ROW ( "refreshed_at_utc", UTCNOW () )

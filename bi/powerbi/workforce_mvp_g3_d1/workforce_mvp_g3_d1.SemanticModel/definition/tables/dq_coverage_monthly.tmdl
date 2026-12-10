@@ -1,0 +1,150 @@
+table dq_coverage_monthly
+	lineageTag: 63a23276-e0c0-4bda-8c58-53a1a0cdd4fb
+
+	measure 'K10 Official Coverage' =
+			
+			VAR e = CALCULATE ( SUM ( dq_coverage_monthly[eligible_rows] ),
+			        KEEPFILTERS ( dq_coverage_monthly[lookup_status] = "VERIFIED" ),
+			        KEEPFILTERS ( dq_coverage_monthly[reference_coverage] = "COMPLETE" ) )
+			VAR m = CALCULATE ( SUM ( dq_coverage_monthly[official_matched_rows] ),
+			        KEEPFILTERS ( dq_coverage_monthly[lookup_status] = "VERIFIED" ),
+			        KEEPFILTERS ( dq_coverage_monthly[reference_coverage] = "COMPLETE" ) )
+			RETURN
+			IF ( HASONEVALUE ( dim_month[month_key] ) &&
+			     HASONEVALUE ( dq_coverage_monthly[family] ) &&
+			     HASONEVALUE ( dq_coverage_monthly[lookup_field] ) && e > 0, DIVIDE ( m, e ) )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 435d2a58-ccef-4bd8-927a-0b5498e02ae1
+
+	column month_key
+		dataType: int64
+		formatString: 0
+		lineageTag: db6bb3df-3223-4ac5-94f6-2e37f48ba147
+		summarizeBy: none
+		sourceColumn: month_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column family
+		dataType: string
+		lineageTag: cf82f104-62f7-4909-96b4-02b1924bc2bd
+		summarizeBy: none
+		sourceColumn: family
+
+		annotation SummarizationSetBy = Automatic
+
+	column lookup_field
+		dataType: string
+		lineageTag: 5e1133d0-cb0f-4092-bb1d-4a221afa0563
+		summarizeBy: none
+		sourceColumn: lookup_field
+
+		annotation SummarizationSetBy = Automatic
+
+	column lookup_status
+		dataType: string
+		lineageTag: 2b6278bb-da53-4a7b-883d-f3f0355f0665
+		summarizeBy: none
+		sourceColumn: lookup_status
+
+		annotation SummarizationSetBy = Automatic
+
+	column reference_coverage
+		dataType: string
+		lineageTag: c542035b-8731-45c6-a4b8-f084f0739c09
+		summarizeBy: none
+		sourceColumn: reference_coverage
+
+		annotation SummarizationSetBy = Automatic
+
+	column eligible_rows
+		dataType: int64
+		formatString: 0
+		lineageTag: ee93a520-1b3e-4815-afd3-7f976dd0db0f
+		summarizeBy: sum
+		sourceColumn: eligible_rows
+
+		annotation SummarizationSetBy = Automatic
+
+	column official_matched_rows
+		dataType: int64
+		formatString: 0
+		lineageTag: 4c29b246-bf86-4d33-ac76-3eee54b6ff10
+		summarizeBy: sum
+		sourceColumn: official_matched_rows
+
+		annotation SummarizationSetBy = Automatic
+
+	column official_coverage_pct
+		dataType: double
+		lineageTag: e0be433b-3a9a-4fa5-b87e-9868634a88a0
+		summarizeBy: sum
+		sourceColumn: official_coverage_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dw_total_rows
+		dataType: int64
+		formatString: 0
+		lineageTag: 2638e723-62e4-41e6-b467-e721e603175d
+		summarizeBy: sum
+		sourceColumn: dw_total_rows
+
+		annotation SummarizationSetBy = Automatic
+
+	column dw_matched_rows
+		dataType: int64
+		formatString: 0
+		lineageTag: 0ea46d0e-2674-4901-b466-d95457992a03
+		summarizeBy: sum
+		sourceColumn: dw_matched_rows
+
+		annotation SummarizationSetBy = Automatic
+
+	column dw_unknown_rows
+		dataType: int64
+		formatString: 0
+		lineageTag: 4182a73f-f0c8-45e5-b5c5-bddf764a2c5b
+		summarizeBy: sum
+		sourceColumn: dw_unknown_rows
+
+		annotation SummarizationSetBy = Automatic
+
+	column dw_null_rows
+		dataType: int64
+		formatString: 0
+		lineageTag: 360c5162-6524-4ff6-9657-34d1750ae757
+		summarizeBy: sum
+		sourceColumn: dw_null_rows
+
+		annotation SummarizationSetBy = Automatic
+
+	column dw_empty_rows
+		dataType: int64
+		formatString: 0
+		lineageTag: 8ea46f15-dd75-4028-9eeb-d6f46ce36893
+		summarizeBy: sum
+		sourceColumn: dw_empty_rows
+
+		annotation SummarizationSetBy = Automatic
+
+	column dw_redacted_rows
+		dataType: int64
+		formatString: 0
+		lineageTag: 4f2f4086-65b8-481a-b7a8-8794e2856823
+		summarizeBy: sum
+		sourceColumn: dw_redacted_rows
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dq_coverage_monthly = m
+		mode: import
+		source =
+				let
+				  Source = PostgreSQL.Database("localhost:5432", "workforce_g3b_tv4"),
+				  #"Navigation 1" = Source{[Schema = "mart", Item = "dq_coverage_monthly"]}[Data]
+				in
+				  #"Navigation 1"
+

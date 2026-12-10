@@ -21,7 +21,7 @@ SHA-256 kỳ vọng:
 
 ## Restore trên Windows
 
-Mở PowerShell tại gốc repo. Cần PostgreSQL 18 và các lệnh `createdb`, `pg_restore`, `psql` trong PATH. Thay `TV4_ROLE` bằng role thực tế; chọn database mới. Các lệnh CLI hỏi mật khẩu theo cấu hình server, không tự đọc file dotenv.
+Mở PowerShell tại gốc repo. Cần PostgreSQL 18 và các lệnh `createdb`, `pg_restore`, `psql` trong PATH. Thay `TV4_ROLE` bằng role thực tế; chọn database mới. PBIP của PR #71 cố định `localhost:5432/workforce_g3b_tv4`. Các lệnh CLI hỏi mật khẩu theo cấu hình server.
 
 ```powershell
 $Dump = '.\handoff\TV3_G3\workforce_g3.dump'
@@ -31,14 +31,14 @@ if ($Actual -ne $Expected) { throw 'SHA-256 không khớp, dừng restore.' }
 pg_restore --list $Dump
 if ($LASTEXITCODE -ne 0) { throw 'Không đọc được archive.' }
 $PgRole = 'TV4_ROLE'
-$Database = 'workforce_g3_tv4'
-createdb -h 127.0.0.1 -p 5432 -U $PgRole $Database
+$Database = 'workforce_g3b_tv4'
+createdb -h localhost -p 5432 -U $PgRole $Database
 if ($LASTEXITCODE -ne 0) { throw 'Cần database đích mới; kiểm tra tên và quyền trước khi tiếp tục.' }
-pg_restore -h 127.0.0.1 -p 5432 -U $PgRole -d $Database --no-owner --no-acl --exit-on-error $Dump
+pg_restore -h localhost -p 5432 -U $PgRole -d $Database --no-owner --no-acl --single-transaction --exit-on-error $Dump
 if ($LASTEXITCODE -ne 0) { throw 'Restore thất bại.' }
-psql -X -v ON_ERROR_STOP=1 -h 127.0.0.1 -p 5432 -U $PgRole -d $Database -c "SELECT 'dw.dim_month' AS table_name,count(*) FROM dw.dim_month UNION ALL SELECT 'dw.dim_agency',count(*) FROM dw.dim_agency UNION ALL SELECT 'dw.dim_action_category',count(*) FROM dw.dim_action_category UNION ALL SELECT 'mart.workforce_monthly',count(*) FROM mart.workforce_monthly UNION ALL SELECT 'mart.personnel_flows_monthly',count(*) FROM mart.personnel_flows_monthly;"
+psql -X -v ON_ERROR_STOP=1 -h localhost -p 5432 -U $PgRole -d $Database -c "SELECT 'dw.dim_month' AS table_name,count(*) FROM dw.dim_month UNION ALL SELECT 'dw.dim_agency',count(*) FROM dw.dim_agency UNION ALL SELECT 'dw.dim_action_category',count(*) FROM dw.dim_action_category UNION ALL SELECT 'mart.workforce_monthly',count(*) FROM mart.workforce_monthly UNION ALL SELECT 'mart.personnel_flows_monthly',count(*) FROM mart.personnel_flows_monthly UNION ALL SELECT 'mart.personnel_flows_category_monthly',count(*) FROM mart.personnel_flows_category_monthly UNION ALL SELECT 'mart.dq_coverage_monthly',count(*) FROM mart.dq_coverage_monthly;"
 if ($LASTEXITCODE -ne 0) { throw 'Kiểm count thất bại.' }
-psql -X -v ON_ERROR_STOP=1 -h 127.0.0.1 -p 5432 -U $PgRole -d $Database -f .\sql\07_g3_kpi.sql
+psql -X -v ON_ERROR_STOP=1 -h localhost -p 5432 -U $PgRole -d $Database -f .\sql\07_g3_kpi.sql
 if ($LASTEXITCODE -ne 0) { throw 'Kiểm SQL KPI thất bại.' }
 ```
 

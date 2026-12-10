@@ -1,0 +1,91 @@
+name: G5 Warehouse
+on:
+  push:
+    branches: [codex/technical-freeze-g5]
+    paths:
+      - .github/workflows/g5-warehouse.yml
+      - etl/**
+      - sql/**
+      - tests/**
+      - evidence/TV3_week4/*.py
+      - docs/03_source_inventory.csv
+      - data/**
+      - requirements.txt
+      - handoff/TV3_G3/**
+      - handoff/G5_TECHNICAL/audit_warehouse.py
+      - handoff/G5_TECHNICAL/verify_parquet_kpis.py
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 85
+    env:
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Prepare an isolated PostgreSQL cluster
+        run: |
+          set -euo pipefail
+          df -h "$RUNNER_TEMP"
+          # These preinstalled SDKs are unused in this disposable Linux job.
+          if (( $(df --output=avail -B1 "$RUNNER_TEMP" | tail -1) < 26000000000 )); then
+            sudo rm -rf /usr/local/lib/android /opt/ghc /usr/share/dotnet
+          fi
+          df -h "$RUNNER_TEMP"
+          pg_bin=$(find /usr/lib/postgresql -name initdb -path '*/bin/initdb' | sort -V | tail -1 | xargs dirname)
+          echo "$pg_bin" >> "$GITHUB_PATH"
+          pg="$RUNNER_TEMP/g5-postgres"
+          mkdir "$pg"
+          "$pg_bin/initdb" -D "$pg/data" -U g5_reviewer -A trust --no-locale -E UTF8 > "$pg/init.log"
+          "$pg_bin/pg_ctl" -D "$pg/data" -l "$pg/server.log" -o "-h '' -k $pg -p 55432 -c wal_compression=on" -w start
+          cat > "$pg/.env.local" <<CONFIG
+          PGHOST=$pg
+          PGPORT=55432
+          PGUSER=g5_reviewer
+          PGDATABASE=workforce_g5_ci
+          CONFIG
+          "$pg_bin/psql" -XqAt -h "$pg" -p 55432 -U g5_reviewer -d postgres -c 'select version()'
+          python -m pip install -r requirements.txt
+          python -m pip check
+      - name: Replay the 12 Parquets from a clean database
+        run: |
+          python evidence/TV3_week4/run_acceptance.py \
+            --config "$RUNNER_TEMP/g5-postgres/.env.local" \
+            --operator "GitHub Actions QA" --purpose local_validation \
+            --machine-note "Disposable Ubuntu runner for a clean technical replay" \
+            --database workforce_g5_ci --raw-dir "$RUNNER_TEMP/g5-sources" --output qa-g5/replay
+      - name: Verify SQL and measure Fact versus Mart
+        run: |
+          set -euo pipefail
+          cfg="$RUNNER_TEMP/g5-postgres/.env.local"
+          unset PGHOST PGPORT PGUSER PGDATABASE PGPASSWORD
+          export PGHOST="$RUNNER_TEMP/g5-postgres" PGPORT=55432 PGUSER=g5_reviewer
+          python evidence/TV3_week4/verify_shipped_handoff.py --config "$cfg" --database workforce_g5_ci --output qa-g5/shipped_check.json
+          python evidence/TV3_week4/build_sql_dax_reference.py --config "$cfg" --database workforce_g5_ci --operator "GitHub Actions QA" --output-dir qa-g5/sql
+          python handoff/G5_TECHNICAL/verify_parquet_kpis.py --raw "$RUNNER_TEMP/g5-sources" --tv3 . --output qa-g5/parquet
+          # This database was created for this job and is never shared with a report.
+          psql -X -v ON_ERROR_STOP=1 -d postgres -c "COMMENT ON DATABASE workforce_g5_ci IS 'TV3 isolated benchmark sandbox';"
+          python evidence/TV3_week4/run_benchmark.py --config "$cfg" --database workforce_g5_ci --operator "GitHub Actions QA" --output qa-g5/benchmark
+          git diff --exit-code
+      - name: Keep technical QA evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: g5-warehouse-evidence
+          if-no-files-found: warn
+          path: |
+            qa-g5/replay/*.log
+            qa-g5/replay/*.json
+            qa-g5/replay/reports/07_file_counts.csv
+            qa-g5/replay/reports/07_reconciliation.csv
+            qa-g5/replay/reports/09_quality_checks.csv
+            qa-g5/replay/reports/TV3_week3_rerun_results.csv
+            qa-g5/benchmark/
+            qa-g5/parquet/
+            qa-g5/shipped_check.json
+            qa-g5/sql/sql_dax_manifest.json

@@ -1,0 +1,53 @@
+{
+  "status": "PASS_STATIC_REVIEW_AND_PATCH_APPLIES",
+  "source_commit": "74f05a31c1a8853cd57356c4a56ac255b75bba6a",
+  "source_sha256": {
+    "bi/powerbi/workforce_mvp_g3_d1/workforce_mvp_g3_d1.SemanticModel/definition/tables/dim_action_category.tmdl": "5e7406469925f7a2fd94a079c316310dc713befa5693e71ef4ffd1eace8bdbb6",
+    "bi/powerbi/workforce_mvp_g3_d1/workforce_mvp_g3_d1.SemanticModel/definition/tables/personnel_flows_monthly.tmdl": "8386859ef43298280d48465a3f653e0cdc5fb18a43ff092e30eb1837870871ed",
+    "bi/powerbi/workforce_mvp_g3_d1/workforce_mvp_g3_d1.SemanticModel/definition/tables/dq_coverage_monthly.tmdl": "d00eced9de4a40b8fa631b5c1b8b10fe060b1e3d946604bc8d2bf00aea68374f"
+  },
+  "relationships": [
+    [
+      "personnel_flows_monthly.agency_key",
+      "dim_agency.agency_key"
+    ],
+    [
+      "personnel_flows_monthly.month_key",
+      "dim_month.month_key"
+    ],
+    [
+      "workforce_monthly.agency_key",
+      "dim_agency.agency_key"
+    ],
+    [
+      "workforce_monthly.month_key",
+      "dim_month.month_key"
+    ],
+    [
+      "personnel_flows_category_monthly.month_key",
+      "dim_month.month_key"
+    ],
+    [
+      "personnel_flows_category_monthly.agency_key",
+      "dim_agency.agency_key"
+    ],
+    [
+      "personnel_flows_category_monthly.category_key",
+      "dim_action_category.category_key"
+    ],
+    [
+      "dq_coverage_monthly.month_key",
+      "dim_month.month_key"
+    ]
+  ],
+  "relationship_count": 8,
+  "measures_patched": [
+    "Prev Month Key",
+    "K08 Event Difference",
+    "K10 Official Coverage"
+  ],
+  "patch_sha256": "30a390c34d7e00e7c8b0b6cf66cc5d950ec7d4743c09b85f3056155ccf5cd7f5",
+  "validation_scope": "Eight model relationships and git apply --check on exact source files. DAX has not been executed.",
+  "dax_runtime": "PENDING_TV4",
+  "independent_qa": "PENDING_TV5"
+}

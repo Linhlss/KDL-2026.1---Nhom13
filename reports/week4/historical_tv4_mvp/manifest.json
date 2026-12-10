@@ -1,0 +1,16 @@
+{
+  "status": "30_MATCH_HISTORICAL_TV4_SCREENSHOTS",
+  "source_commit": "a9f1b78791196ef1f5ad56cc05ce8c43fbced3ec",
+  "source_images_sha256": {
+    "06_g3_dax_AF_202504.png": "b1a6610f8d8ba62e18d316b16a82573253a2d0d02efdbc9cfea6400c91a99989",
+    "21b_g3_report_k10_202504.png": "037e9289a16898cde4c7c568946eb291920e410ff8e34b50346a88247623f7a7",
+    "15_g3_report_total_202503.png": "294b1b758c9a605534e6b1b208bbeca7a1e9dcfb45fd743a0fbb5d9407428bd2",
+    "01_g3_checksum_restore.png": "592a152f74e9b70ab7cc3b6cff6cce94cb40f58838d8dd6ba2f254b374fc3a1c"
+  },
+  "data_version": "G3:3b467c0049ac56ba973ebea4952486d4052631cb71baf99d421c456c9b66dbd7",
+  "observation_method": "Manual transcription after visual inspection of full screenshots",
+  "scope": "Prior workforce_mvp_g3 only, not the new D1-D3 report at PR71",
+  "independent_qa": "PENDING_TV5",
+  "new_report_acceptance": "PENDING_TV4_TV5",
+  "excluded": "K10 screenshot lacks family/lookup_field filter provenance; no per-field value inferred"
+}

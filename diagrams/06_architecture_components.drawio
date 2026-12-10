@@ -1,26 +1,26 @@
 <?xml version='1.0' encoding='utf-8'?>
 <mxfile host="app.diagrams.net">
-  <diagram id="06_architecture_components" name="Kiến trúc thành phần G2">
+  <diagram id="06_architecture_components" name="Kiến trúc thành phần G3">
     <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1800" pageHeight="1120" background="#f7f9fc">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="project" parent="1" vertex="1" value="NHÓM 13  /  TV3 G2  /  THÁNG 04 2025" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#235eaa;fontStyle=1;">
+        <mxCell id="project" parent="1" vertex="1" value="NHÓM 13 / TV3 G3 / 12 FILE 03–06/2025" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#235eaa;fontStyle=1;">
           <mxGeometry x="52" y="30" width="1696" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="title" parent="1" vertex="1" value="Kiến trúc thành phần G2" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=39;fontColor=#16273d;fontStyle=1;">
+        <mxCell id="title" parent="1" vertex="1" value="Kiến trúc thành phần G3" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=39;fontColor=#16273d;fontStyle=1;">
           <mxGeometry x="52" y="75" width="1696" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="subtitle" parent="1" vertex="1" value="Triển khai trên Mac TV3 và phương án bàn giao cho Power BI trên Windows" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=21;fontColor=#52647a;fontStyle=0;">
+        <mxCell id="subtitle" parent="1" vertex="1" value="Nguồn, xử lý, kho dữ liệu và gói Power BI có cùng version/checksum" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=21;fontColor=#52647a;fontStyle=0;">
           <mxGeometry x="52" y="135" width="1696" height="36" as="geometry" />
         </mxCell>
         <mxCell id="mac" parent="1" vertex="1" value="" style="rounded=1;arcSize=5;fillColor=#edf3fc;strokeColor=#c4d1e1;strokeWidth=2;">
           <mxGeometry x="52" y="208" width="1270" height="620" as="geometry" />
         </mxCell>
-        <mxCell id="mac-title" parent="1" vertex="1" value="MacBook M3 Pro · TV3" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=23;fontColor=#16273d;fontStyle=1;">
+        <mxCell id="mac-title" parent="1" vertex="1" value="Máy chạy ETL · TV3 / người nhận" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=23;fontColor=#16273d;fontStyle=1;">
           <mxGeometry x="74" y="229" width="1226" height="32" as="geometry" />
         </mxCell>
-        <mxCell id="mac-sub" parent="1" vertex="1" value="Python 3.12 · Postgres.app 18.7 · database workforce_dw" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=18;fontColor=#52647a;fontStyle=0;">
+        <mxCell id="mac-sub" parent="1" vertex="1" value="Python 3.12 · PostgreSQL theo cấu hình đã chốt" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=18;fontColor=#52647a;fontStyle=0;">
           <mxGeometry x="74" y="269" width="1226" height="30" as="geometry" />
         </mxCell>
         <mxCell id="windows" parent="1" vertex="1" value="" style="rounded=1;arcSize=5;fillColor=#faf1f7;strokeColor=#dcc4d6;strokeWidth=2;">
@@ -29,19 +29,19 @@
         <mxCell id="windows-title" parent="1" vertex="1" value="Windows · TV4" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=23;fontColor=#16273d;fontStyle=1;">
           <mxGeometry x="1372" y="229" width="354" height="32" as="geometry" />
         </mxCell>
-        <mxCell id="windows-sub" parent="1" vertex="1" value="Kết nối và DAX chờ TV4 xác nhận" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=18;fontColor=#52647a;fontStyle=0;">
+        <mxCell id="windows-sub" parent="1" vertex="1" value="MVP đã nhận, DAX chờ TV4/TV5" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=18;fontColor=#52647a;fontStyle=0;">
           <mxGeometry x="1372" y="269" width="354" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="source" parent="1" vertex="1" value="&lt;font style=&quot;font-size:15px&quot; color=&quot;#235eaa&quot;&gt;&lt;b&gt;ĐẦU VÀO TV2&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:23px&quot; color=&quot;#16273d&quot;&gt;&lt;b&gt;Parquet + manifest&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:19px&quot; color=&quot;#52647a&quot;&gt;data/raw/ · 3 file 202504&lt;br&gt;Employment v4&lt;br&gt;Accessions / Separations v5&lt;br&gt;TV2 inventory + SHA-256&lt;br&gt;Bản nguồn giữ nguyên&lt;/font&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;">
+        <mxCell id="source" parent="1" vertex="1" value="&lt;font style=&quot;font-size:15px&quot; color=&quot;#235eaa&quot;&gt;&lt;b&gt;ĐẦU VÀO TV2&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:23px&quot; color=&quot;#16273d&quot;&gt;&lt;b&gt;Parquet + manifest&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:19px&quot; color=&quot;#52647a&quot;&gt;data/raw/ · 12 file 03–06/2025&lt;br&gt;Employment v4&lt;br&gt;Accessions / Separations v5&lt;br&gt;Inventory + SHA-256 từng file&lt;br&gt;9.181.290 dòng qua bốn kỳ&lt;/font&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;">
           <mxGeometry x="78" y="345" width="320" height="300" as="geometry" />
         </mxCell>
-        <mxCell id="python" parent="1" vertex="1" value="&lt;font style=&quot;font-size:15px&quot; color=&quot;#235eaa&quot;&gt;&lt;b&gt;ETL G2&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:23px&quot; color=&quot;#16273d&quot;&gt;&lt;b&gt;Python pipeline&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:19px&quot; color=&quot;#52647a&quot;&gt;PyArrow · batch đọc nguồn&lt;br&gt;psycopg · COPY&lt;br&gt;J00/J01/J02&lt;br&gt;J03/J04/J05/J06&lt;br&gt;Cấu hình .env cục bộ&lt;/font&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;">
+        <mxCell id="python" parent="1" vertex="1" value="&lt;font style=&quot;font-size:15px&quot; color=&quot;#235eaa&quot;&gt;&lt;b&gt;ETL G3&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:23px&quot; color=&quot;#16273d&quot;&gt;&lt;b&gt;Python pipeline&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:19px&quot; color=&quot;#52647a&quot;&gt;PyArrow · batch đọc nguồn&lt;br&gt;psycopg · COPY&lt;br&gt;J00/J01/J02&lt;br&gt;J03/J04/J05/J06&lt;br&gt;Config cục bộ, không vào Git&lt;/font&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;">
           <mxGeometry x="460" y="345" width="330" height="300" as="geometry" />
         </mxCell>
-        <mxCell id="postgres" parent="1" vertex="1" value="&lt;font style=&quot;font-size:15px&quot; color=&quot;#235eaa&quot;&gt;&lt;b&gt;DATABASE CỤC BỘ&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:23px&quot; color=&quot;#16273d&quot;&gt;&lt;b&gt;PostgreSQL 18.7&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:19px&quot; color=&quot;#52647a&quot;&gt;127.0.0.1:5432 · workforce_dw&lt;br&gt;raw_meta / staging / ods&lt;br&gt;ref / audit&lt;br&gt;dw · 3 Fact + Dimension&lt;br&gt;mart · 2 bảng tổng hợp&lt;/font&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;">
+        <mxCell id="postgres" parent="1" vertex="1" value="&lt;font style=&quot;font-size:15px&quot; color=&quot;#235eaa&quot;&gt;&lt;b&gt;7 SCHEMA&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:23px&quot; color=&quot;#16273d&quot;&gt;&lt;b&gt;PostgreSQL&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:19px&quot; color=&quot;#52647a&quot;&gt;raw_meta / staging / ods&lt;br&gt;ref / audit&lt;br&gt;dw · 3 Fact + 3 Dimension&lt;br&gt;mart · 4 bảng tổng hợp&lt;br&gt;run_id + file_id + ordinal&lt;/font&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;">
           <mxGeometry x="852" y="345" width="440" height="300" as="geometry" />
         </mxCell>
-        <mxCell id="powerbi" parent="1" vertex="1" value="&lt;font style=&quot;font-size:15px&quot; color=&quot;#8b3f75&quot;&gt;&lt;b&gt;CHỜ TÍCH HỢP&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:23px&quot; color=&quot;#16273d&quot;&gt;&lt;b&gt;Power BI Desktop&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:19px&quot; color=&quot;#52647a&quot;&gt;Restore PostgreSQL 18&lt;br&gt;Đọc Mart + SQL tham chiếu&lt;br&gt;Month / agency + KPI&lt;br&gt;PBIX và ảnh model&lt;br&gt;TV5 đối soát độc lập&lt;/font&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;">
+        <mxCell id="powerbi" parent="1" vertex="1" value="&lt;font style=&quot;font-size:15px&quot; color=&quot;#235eaa&quot;&gt;&lt;b&gt;TV4 / TV5&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:23px&quot; color=&quot;#16273d&quot;&gt;&lt;b&gt;Power BI Desktop&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:19px&quot; color=&quot;#52647a&quot;&gt;Restore aggregate 7 bảng&lt;br&gt;Month / agency / category&lt;br&gt;SQL tham chiếu cùng filter&lt;br&gt;K10 chính thức có điều kiện&lt;br&gt;Actual DAX và QA độc lập&lt;/font&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;">
           <mxGeometry x="1375" y="345" width="348" height="300" as="geometry" />
         </mxCell>
         <mxCell id="read" parent="1" edge="1" source="source" target="python" style="edgeStyle=none;strokeColor=#235eaa;strokeWidth=2;endArrow=block;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
@@ -62,13 +62,13 @@
         <mxCell id="pgfoot" parent="1" vertex="1" value="Audit ghi run_id, file_id, số dòng, thời gian, trạng thái và ngoại lệ DQ." style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=20;fontColor=#52647a;fontStyle=0;">
           <mxGeometry x="80" y="699" width="1200" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="scope" parent="1" vertex="1" value="DW và Mart là thiết kế MVP đề xuất, chờ TV4 duyệt grain và bus matrix." style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=20;fontColor=#52647a;fontStyle=0;">
+        <mxCell id="scope" parent="1" vertex="1" value="Grain và phạm vi theo catalog/SCD đã chốt; nghề, địa điểm và Pay Plan–Grade đang hoãn." style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=20;fontColor=#52647a;fontStyle=0;">
           <mxGeometry x="80" y="741" width="1200" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="repository" parent="1" vertex="1" value="&lt;font style=&quot;font-size:15px&quot; color=&quot;#235eaa&quot;&gt;&lt;b&gt;GÓI REVIEW&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:23px&quot; color=&quot;#16273d&quot;&gt;&lt;b&gt;Repo GitHub · tv3/g2-pipeline&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:20px&quot; color=&quot;#52647a&quot;&gt;Mã ETL, DDL, log, SQL checks, sơ đồ và hướng dẫn bàn giao có phiên bản.&lt;br&gt;TV4 xác nhận restore / Power BI. TV5 chạy kiểm độc lập và kết luận G2.&lt;/font&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;">
+        <mxCell id="repository" parent="1" vertex="1" value="&lt;font style=&quot;font-size:15px&quot; color=&quot;#235eaa&quot;&gt;&lt;b&gt;GÓI BÀN GIAO&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:23px&quot; color=&quot;#16273d&quot;&gt;&lt;b&gt;Repo GitHub · main + PR theo issue&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:19px&quot; color=&quot;#52647a&quot;&gt;Mã ETL/DDL/tests, manifest, log, sơ đồ, runbook và checksum.&lt;br&gt;TV3 cung cấp SQL; TV4 điền DAX; TV5 tự kiểm; TV1 chốt bản demo.&lt;/font&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=18;spacingLeft=18;fillColor=white;strokeColor=#c4d1e1;strokeWidth=2;fontFamily=Arial;">
           <mxGeometry x="52" y="875" width="1696" height="160" as="geometry" />
         </mxCell>
-        <mxCell id="footer" parent="1" vertex="1" value="Nét đứt biểu thị bàn giao Windows chưa được xác nhận. Bằng chứng chạy nằm trong reports và evidence/TV3_week2." style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=18;fontColor=#52647a;fontStyle=0;">
+        <mxCell id="footer" parent="1" vertex="1" value="Nét đứt: chuyển giao aggregate. Lượt dựng từ Parquet và SQL–DAX có bằng chứng riêng theo người chạy." style="text;html=1;align=left;verticalAlign=top;spacing=0;fontFamily=Arial;fontSize=18;fontColor=#52647a;fontStyle=0;">
           <mxGeometry x="52" y="1070" width="1696" height="30" as="geometry" />
         </mxCell>
       </root>

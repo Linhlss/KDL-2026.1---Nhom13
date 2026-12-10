@@ -1,0 +1,109 @@
+{
+  "postgres": {
+    "host": "localhost",
+    "port": 5432,
+    "database": "workforce_g3b_tv4"
+  },
+  "dump_sha256": "3b467c0049ac56ba973ebea4952486d4052631cb71baf99d421c456c9b66dbd7",
+  "database_tables": {
+    "dw.dim_month": {
+      "rows": 9,
+      "digest": "687b919f5613de079a255ff02fdf76e5e39b8cc7b7fc233fa8c7c8056238b0ca"
+    },
+    "dw.dim_agency": {
+      "rows": 521,
+      "digest": "fb62222f1bbeb308c8df2d8ad6404457abadfb34e48ea883c4e66099d3d18f4a"
+    },
+    "dw.dim_action_category": {
+      "rows": 53,
+      "digest": "d2ef2973347a28456f3006d3b8c9f47b4b6e9c113a277c3a05ffbc179cf58004"
+    },
+    "mart.workforce_monthly": {
+      "rows": 510,
+      "digest": "6d93aaec78c5a10ba9115be6617d27576b41aa91a06bd9c6ef71416d0e885e01"
+    },
+    "mart.personnel_flows_monthly": {
+      "rows": 361,
+      "digest": "ec04d30770a24aade9e62c1851023f63bfa7435e7d69722af222046a3f44452b"
+    },
+    "mart.personnel_flows_category_monthly": {
+      "rows": 1697,
+      "digest": "0969fbc8eef8d0588a98f0c905f1762f06d419c0c67dece6dd22b7e264732207"
+    },
+    "mart.dq_coverage_monthly": {
+      "rows": 104,
+      "digest": "b56f07ebdcc6602eee32b814c1f70f979520203905b280ee7f7990b48fd98871"
+    }
+  },
+  "database_columns": {
+    "mart.personnel_flows_category_monthly": {
+      "family": "text",
+      "agency_key": "bigint",
+      "source_rows": "bigint",
+      "agency_code": "text",
+      "category_code": "text",
+      "events": "bigint",
+      "agency_label": "text",
+      "month_key": "integer",
+      "category_key": "bigint",
+      "category_label": "text"
+    },
+    "dw.dim_agency": {
+      "agency_key": "bigint",
+      "verification_status": "text",
+      "agency_label": "text",
+      "agency_code": "text",
+      "month_key": "integer",
+      "provenance": "text"
+    },
+    "mart.personnel_flows_monthly": {
+      "accessions": "bigint",
+      "agency_key": "bigint",
+      "month_key": "integer",
+      "agency_label": "text",
+      "net_actions": "bigint",
+      "agency_code": "text",
+      "source_rows": "bigint",
+      "separations": "bigint"
+    },
+    "mart.workforce_monthly": {
+      "agency_code": "text",
+      "agency_label": "text",
+      "month_key": "integer",
+      "source_rows": "bigint",
+      "headcount": "bigint",
+      "agency_key": "bigint"
+    },
+    "dw.dim_action_category": {
+      "category_key": "bigint",
+      "month_key": "integer",
+      "category_label": "text",
+      "provenance": "text",
+      "category_code": "text",
+      "family": "text",
+      "verification_status": "text"
+    },
+    "mart.dq_coverage_monthly": {
+      "eligible_rows": "bigint",
+      "official_coverage_pct": "numeric",
+      "official_matched_rows": "bigint",
+      "dw_total_rows": "bigint",
+      "dw_redacted_rows": "bigint",
+      "lookup_field": "text",
+      "month_key": "integer",
+      "lookup_status": "text",
+      "family": "text",
+      "dw_null_rows": "bigint",
+      "dw_matched_rows": "bigint",
+      "dw_unknown_rows": "bigint",
+      "reference_coverage": "text",
+      "dw_empty_rows": "bigint"
+    },
+    "dw.dim_month": {
+      "month_key": "integer",
+      "calendar_month": "integer",
+      "calendar_year": "integer",
+      "yyyymm": "text"
+    }
+  }
+}

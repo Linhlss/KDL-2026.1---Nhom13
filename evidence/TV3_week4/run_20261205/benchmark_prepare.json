@@ -1,0 +1,8 @@
+{
+  "source": "tv3_week4_20261205",
+  "target": "tv3_week4_bench_20261206",
+  "created_at": "2026-12-05T20:18:02.914941+00:00",
+  "marker": "TV3 isolated benchmark sandbox",
+  "inventory_sha256": "02e46c60625e57502d423e17ebdbe95d52bca6cf32c208e735ebcd1c58556588",
+  "source_baseline": "PASS"
+}

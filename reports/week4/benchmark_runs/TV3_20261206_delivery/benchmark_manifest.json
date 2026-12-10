@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "operator": "TV3 / TrTung208; Codex-assisted",
+  "database": "tv3_week4_bench_20261206",
+  "hardware": {
+    "os": "macOS-27.0-arm64-arm-64bit",
+    "cpu": "Apple M3 Pro",
+    "logical_cpus": 11,
+    "ram_bytes": 19327352832,
+    "storage_probe_path": "/Users/tranthanhtung/Documents/Study hard/Kho dữ liệu /KDL-2026.1---Nhom13-main/repo-git",
+    "storage_free_bytes": 218876518400
+  },
+  "machine_note": "TV3 technical recheck; prepared isolated sandbox, one warm-up per variant",
+  "code_commit": "27d94e728892467586322f76b9edf373ffb8ce2f",
+  "sql_sha256": "9cc17a95df015f03eec15759321e3f37e258ca4264925061c35f6a5324633c38",
+  "code_sha256": {
+    "evidence/TV3_week4/run_benchmark.py": "0fdabef0ca688e406429b6433a3c501fc5150a1c7ae10945dd4888b9a1cc06f1",
+    "evidence/TV3_week4/prepare_benchmark.py": "86d4099298a567a7618bd5876e8d12091f33879362626fb1b266303d937c0552",
+    "etl/g2_pipeline.py": "48fd39082bb4313eeb9402133132cf5fc8b731de237cb9548954bd61c5b0c0f2"
+  },
+  "started_at": "2026-12-06T15:24:51.781398+00:00",
+  "independent_tv5_acceptance": "PENDING_TV5",
+  "pg_settings": {
+    "server_version": "18.7 (Postgres.app)",
+    "shared_buffers": "128MB",
+    "work_mem": "4MB",
+    "max_parallel_workers_per_gather": "2"
+  },
+  "other_active_sessions": [],
+  "b1_equal": true,
+  "B2-SEP_equal": true,
+  "B2-EMP_equal": true,
+  "remaining_benchmark_indexes": [],
+  "summary": {
+    "B1/FACT": {
+      "median_ms": 227.015,
+      "runs_ms": [
+        227.015,
+        228.467,
+        225.794
+      ]
+    },
+    "B1/MART": {
+      "median_ms": 0.038,
+      "runs_ms": [
+        0.039,
+        0.038,
+        0.038
+      ]
+    },
+    "B2-SEP/BEFORE": {
+      "median_ms": 4.586,
+      "runs_ms": [
+        4.586,
+        4.714,
+        4.485
+      ]
+    },
+    "B2-SEP/AFTER": {
+      "median_ms": 0.909,
+      "runs_ms": [
+        0.979,
+        0.909,
+        0.884
+      ]
+    },
+    "B2-EMP/BEFORE": {
+      "median_ms": 176.704,
+      "runs_ms": [
+        176.704,
+        181.64,
+        174.817
+      ]
+    },
+    "B2-EMP/AFTER": {
+      "median_ms": 156.704,
+      "runs_ms": [
+        155.89,
+        156.704,
+        158.24
+      ]
+    }
+  },
+  "finished_at": "2026-12-06T15:25:02.164226+00:00"
+}

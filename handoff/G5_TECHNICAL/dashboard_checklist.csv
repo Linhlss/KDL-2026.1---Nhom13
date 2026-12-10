@@ -1,0 +1,12 @@
+id,page,steps,expected,actual,status,evidence
+UI-01,D1–D3,"Mở PBIP và Refresh; ghi phiên bản Power BI và thời gian","Đủ 7 bảng nguồn; chân ba trang hiện cùng thời điểm UTC; bộ lọc không đổi mốc refresh",,PENDING,
+UI-02,D1,"04/2025 và All; đọc tổng và đường xu hướng","2.271.969 người; thay đổi −17.223; đường từ 03 đến 06/2025",,PENDING,
+UI-03,D1,"Chọn AF 04/2025; quan sát đường xu hướng","170.447 người; đường thấy đủ bốn kỳ và trục Y phù hợp cơ quan",,PENDING,
+UI-04,D2,"04/2025 và All; xem biểu đồ luồng","7.153 / 24.088 / −16.935 lượt",,PENDING,
+UI-05,D2,"Chọn AA tháng 04/2025","0 / 0 / 0 vì có cả hai họ nguồn và có snapshot AA",,PENDING,
+UI-06,D2,"Chọn AF tháng 04; đi sâu Nhóm hành động xuống Loại hành động","270 / 1.269 / −999; biểu đồ loại hiển thị category và dùng đơn vị lượt",,PENDING,
+UI-07,D3,"Chọn BO tháng 05/2025; xem so kỳ","529 người; kỳ trước thiếu, K02 và K03 trống và có chỉ báo",,PENDING,
+UI-08,D1/D3,"Đổi tháng D1 rồi mở D3; bấm Xóa bộ lọc ở D3","D1/D3 đồng bộ; đặt lại 04/2025 và All; D2 giữ kỳ riêng",,PENDING,
+UI-09,D1–D3,"Rê trên điểm dữ liệu của tooltip cơ quan và tooltip luồng","Đúng cơ quan/kỳ, đơn vị người hoặc lượt và cách đọc kỳ thiếu",,PENDING,
+UI-10,D3,"Từ hàng AF tháng 04, mở Chi tiết cơ quan rồi quay lại","Giữ AF và kỳ gốc 04/2025; trục lịch sử 03–06/2025 đủ bốn kỳ; Quay lại còn đúng bộ lọc",,PENDING,
+UI-11,D3,"Thử cơ quan AG tháng 04/2025 trong xếp hạng giảm","AG tăng 738 người; hai Top 10 giảm bỏ AG",,PENDING,

@@ -1,0 +1,6 @@
+EVALUATE
+SUMMARIZECOLUMNS (
+    TREATAS ( { 202504 }, dim_month[month_key] ),
+    "K01", [K01 Headcount], "K01_Prev", [K01 Prev], "K02", [K02 Change], "K03", [K03 MoM %],
+    "K06", [K06 Accessions], "K07", [K07 Separations], "K08", [K06 Accessions] - [K07 Separations]
+)

@@ -1,0 +1,22 @@
+{
+  "tested_at": "2026-12-06T15:24:51.110857+00:00",
+  "operator": "TV3 / TrTung208; Codex-assisted",
+  "database": "tv3_week4_20261205",
+  "postgres_version": "18.7 (Postgres.app)",
+  "declared_data_version": "G3:3b467c0049ac56ba973ebea4952486d4052631cb71baf99d421c456c9b66dbd7",
+  "reference_rows": 283,
+  "status_counts": {
+    "PENDING_TV4": 280,
+    "SQL_ONLY": 3
+  },
+  "code_commit": "27d94e728892467586322f76b9edf373ffb8ce2f",
+  "sql_sha256": "e6f43e344ec9f77b423f9f2eb1f02d9ee27543cae759c25dcb832886a7617810",
+  "code_sha256": {
+    "evidence/TV3_week4/build_sql_dax_reference.py": "d97c0397f2bf272760589569e81daff959b155026cebb03a0aedfa983496cd9d",
+    "evidence/TV3_week4/sql_dax_checks.py": "2eb46ebb3656488ff34d355163274778958d8b01ba492b7f946c66b12000f586",
+    "etl/g2_pipeline.py": "48fd39082bb4313eeb9402133132cf5fc8b731de237cb9548954bd61c5b0c0f2"
+  },
+  "actuals_sha256": null,
+  "report_scope": "PENDING_TV4_CONFIRMATION",
+  "independent_qa": "PENDING_TV5"
+}

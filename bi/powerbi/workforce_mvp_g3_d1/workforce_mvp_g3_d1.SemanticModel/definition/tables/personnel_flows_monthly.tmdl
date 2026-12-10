@@ -1,0 +1,116 @@
+table personnel_flows_monthly
+	lineageTag: bc341320-d08b-4c60-964d-6afe280619e9
+
+	/// The agency-code audit row comes from an active, loaded source with matching SHA-256.
+	measure 'K06 Accessions' =
+			VAR loadedSource =
+			    CALCULATE ( COUNTROWS ( dq_coverage_monthly ),
+			        dq_coverage_monthly[lookup_field] = "agency_code",
+			        dq_coverage_monthly[family] = "accessions" )
+			VAR events = SUM ( personnel_flows_monthly[accessions] )
+			RETURN
+			    IF ( HASONEVALUE ( dim_month[month_key] ) && loadedSource > 0,
+			        IF ( NOT ISBLANK ( events ) || NOT ISBLANK ( [K01 Headcount] ), COALESCE ( events, 0 ) ) )
+		formatString: #,0
+		lineageTag: 78e799d7-1b43-4a8a-b484-64dae2060e5d
+
+	measure 'K07 Separations' =
+			VAR loadedSource =
+			    CALCULATE ( COUNTROWS ( dq_coverage_monthly ),
+			        dq_coverage_monthly[lookup_field] = "agency_code",
+			        dq_coverage_monthly[family] = "separations" )
+			VAR events = SUM ( personnel_flows_monthly[separations] )
+			RETURN
+			    IF ( HASONEVALUE ( dim_month[month_key] ) && loadedSource > 0,
+			        IF ( NOT ISBLANK ( events ) || NOT ISBLANK ( [K01 Headcount] ), COALESCE ( events, 0 ) ) )
+		formatString: #,0
+		lineageTag: 3f69d98d-088d-48ae-9ad4-77dc73cd9709
+
+	measure 'K08 Event Difference' = IF ( NOT ISBLANK ( [K06 Accessions] ) && NOT ISBLANK ( [K07 Separations] ), [K06 Accessions] - [K07 Separations] )
+		formatString: #,0
+		lineageTag: 2bbceef9-600e-41ca-a96d-dbc7c99e90e5
+
+	measure 'K08 Color' = VAR k = [K08 Event Difference] RETURN IF ( ISBLANK ( k ) || k = 0, "#5B6877", IF ( k < 0, "#B3261E", "#1E6B34" ) )
+		lineageTag: df595623-3df5-42ca-b39f-8cc43287f212
+
+	column month_key
+		dataType: int64
+		formatString: 0
+		lineageTag: ea8f949d-5457-431e-82c2-791baaf999dc
+		summarizeBy: none
+		sourceColumn: month_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column agency_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 04d21a42-6ade-4ca8-97a7-6ed2f35f52a8
+		summarizeBy: none
+		sourceColumn: agency_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column agency_code
+		dataType: string
+		lineageTag: eb6faadd-14fe-4eaf-98a6-5195590dbe34
+		summarizeBy: none
+		sourceColumn: agency_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column agency_label
+		dataType: string
+		lineageTag: fa7099d7-395a-424c-bd8f-a76ee6feda18
+		summarizeBy: none
+		sourceColumn: agency_label
+
+		annotation SummarizationSetBy = Automatic
+
+	column accessions
+		dataType: int64
+		formatString: 0
+		lineageTag: a6dd9bb5-44ee-4b97-bf6e-8bf9db19adf6
+		summarizeBy: sum
+		sourceColumn: accessions
+
+		annotation SummarizationSetBy = Automatic
+
+	column separations
+		dataType: int64
+		formatString: 0
+		lineageTag: b0cad2a0-bdcc-4450-8284-23bd34982a67
+		summarizeBy: sum
+		sourceColumn: separations
+
+		annotation SummarizationSetBy = Automatic
+
+	column net_actions
+		dataType: int64
+		formatString: 0
+		lineageTag: 4e01966e-54d6-493b-adf9-fee9f6e3d6cb
+		summarizeBy: sum
+		sourceColumn: net_actions
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_rows
+		dataType: int64
+		formatString: 0
+		lineageTag: 8a63fc10-ca8c-4035-ac25-25a8a07b65cd
+		summarizeBy: sum
+		sourceColumn: source_rows
+
+		annotation SummarizationSetBy = Automatic
+
+	partition personnel_flows_monthly = m
+		mode: import
+		source =
+				let
+				  Source = PostgreSQL.Database("localhost:5432", "workforce_g3b_tv4"),
+				  #"Navigation 1" = Source{[Schema = "mart", Item = "personnel_flows_monthly"]}[Data]
+				in
+				  #"Navigation 1"
+
+	annotation PBI_ResultType = Table
+
