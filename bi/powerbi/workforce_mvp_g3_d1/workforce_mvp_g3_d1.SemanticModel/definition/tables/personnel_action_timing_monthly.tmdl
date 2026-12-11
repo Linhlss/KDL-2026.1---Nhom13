@@ -1,0 +1,90 @@
+table personnel_action_timing_monthly
+	lineageTag: 4a0a4a18-43c1-4c7a-8c65-befb91a7d2f4
+
+	measure 'Lượt theo tháng báo cáo' =
+			CALCULATE (
+			    SUM ( personnel_action_timing_monthly[actions] ),
+			    KEEPFILTERS ( TREATAS ( VALUES ( timing_period[month_key] ), personnel_action_timing_monthly[report_month_key] ) )
+			)
+		formatString: #,0
+
+	measure 'Lượt theo tháng hiệu lực' =
+			CALCULATE (
+			    SUM ( personnel_action_timing_monthly[actions] ),
+			    KEEPFILTERS ( TREATAS ( VALUES ( timing_period[month_key] ), personnel_action_timing_monthly[effective_month_key] ) )
+			)
+		formatString: #,0
+
+	measure 'Lượt lệch kỳ' =
+			CALCULATE (
+			    [Lượt theo tháng báo cáo],
+			    KEEPFILTERS ( FILTER ( personnel_action_timing_monthly,
+			        personnel_action_timing_monthly[effective_month_key] > 0 &&
+			        personnel_action_timing_monthly[effective_month_key] <> personnel_action_timing_monthly[report_month_key] ) )
+			)
+		formatString: #,0
+
+	measure 'Lượt thiếu kỳ hiệu lực' =
+			CALCULATE ( [Lượt theo tháng báo cáo], KEEPFILTERS ( personnel_action_timing_monthly[effective_month_key] = 0 ) )
+		formatString: #,0
+
+	measure 'Tỷ lệ lệch kỳ' =
+			DIVIDE ( COALESCE ( [Lượt lệch kỳ], 0 ), [Lượt theo tháng báo cáo] - [Lượt thiếu kỳ hiệu lực] )
+		formatString: 0.00%
+
+	measure 'Lượt cần đối chiếu' =
+			VAR N = [Lượt lệch kỳ] + [Lượt thiếu kỳ hiệu lực]
+			RETURN IF ( N > 0, N )
+		formatString: #,0
+
+	column report_month_key
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: report_month_key
+
+	column effective_month_key
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: effective_month_key
+
+	column family
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: family
+
+	column actions
+		dataType: int64
+		isHidden
+		summarizeBy: sum
+		sourceColumn: actions
+
+	column report_month_label =
+			FORMAT ( MOD ( [report_month_key], 100 ), "00" ) & "/" & FORMAT ( INT ( [report_month_key] / 100 ), "0000" )
+		dataType: string
+		sortByColumn: report_month_key
+		summarizeBy: none
+
+	column effective_month_label =
+			IF ( [effective_month_key] = 0, "Không rõ",
+			    FORMAT ( MOD ( [effective_month_key], 100 ), "00" ) & "/" & FORMAT ( INT ( [effective_month_key] / 100 ), "0000" ) )
+		dataType: string
+		sortByColumn: effective_month_key
+		summarizeBy: none
+
+	column family_label = IF ( [family] = "accessions", "Tiếp nhận", "Rời cơ quan" )
+		dataType: string
+		summarizeBy: none
+
+	partition personnel_action_timing_monthly = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("localhost:5432", "workforce_g5_extensions"),
+				    Timing = Source{[Schema = "mart", Item = "personnel_action_timing_monthly"]}[Data]
+				in
+				    Timing
+
+	annotation PBI_ResultType = Table

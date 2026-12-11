@@ -18,7 +18,7 @@ BENIGN_REVIEW = ("ABBREVIATION", "FORMATTING", "TEXT_VARIANT", "DOCUMENTED_RENAM
                  "APOSTROPHE_REPAIR")
 
 
-def build_model(conn, month):
+def build_model(conn, month, *, derive_release_labels=False):
     """Build one report month; caller owns the surrounding transaction and audit."""
     month = str(month)
     if not re.fullmatch(r"[0-9]{4}(0[1-9]|1[0-2])", month):
@@ -76,6 +76,9 @@ def build_model(conn, month):
         cur.execute(
             "CREATE UNIQUE INDEX ON g2_ready_lookup(relation, report_month, code)"
         )
+        if derive_release_labels:
+            cur.execute((ROOT / "sql/12_opm_release_lookup.sql").read_text(encoding="utf-8"),
+                        {"month": month})
         cur.execute(
             "INSERT INTO dw.dim_month(month_key, yyyymm, calendar_year, calendar_month) "
             "VALUES (%s, %s, %s, %s) ON CONFLICT DO NOTHING",
@@ -165,6 +168,7 @@ def build_model(conn, month):
         )
         build_category_mart(cur)
         build_dq_coverage_mart(cur)
+        cur.execute("SELECT mart.refresh_personnel_action_timing_monthly()")
         cur.execute(
             "SELECT coalesce(sum(headcount),0), count(*) FROM mart.workforce_monthly "
             "WHERE month_key=%s", (month_key,),
@@ -257,11 +261,14 @@ def build_dq_coverage_mart(cur):
         "coalesce(sum(n) FILTER (WHERE state = 'EMPTY'), 0) AS empty, "
         "coalesce(sum(n) FILTER (WHERE state = 'REDACTED'), 0) AS redacted "
         "FROM states GROUP BY 1, 2, 3) "
-        "SELECT c.report_month::integer, c.family, c.lookup_field, c.lookup_status, "
-        "c.reference_coverage, c.eligible_rows, c.matched_rows, c.coverage_pct, "
+        "SELECT coalesce(c.report_month::integer, o.month_key), coalesce(c.family, o.family), "
+        "coalesce(c.lookup_field, o.lookup_field), coalesce(c.lookup_status, 'PARTIAL'), "
+        "coalesce(c.reference_coverage, 'NOT_CHECKED'), "
+        "coalesce(c.eligible_rows, o.total - o.nul - o.empty - o.redacted), "
+        "c.matched_rows, c.coverage_pct, "
         "o.total, o.matched, o.unknown, o.nul, o.empty, o.redacted "
         "FROM audit.fk_lookup_coverage c JOIN dw.dim_month m ON m.month_key = c.report_month::integer "
-        "LEFT JOIN observed o ON o.month_key = c.report_month::integer "
+        "FULL JOIN observed o ON o.month_key = c.report_month::integer "
         "AND o.family = c.family AND o.lookup_field = c.lookup_field"
     )
 

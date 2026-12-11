@@ -102,7 +102,7 @@ table personnel_flows_category_monthly
 		mode: import
 		source =
 				let
-				  Source = PostgreSQL.Database("localhost:5432", "workforce_g3b_tv4"),
+				  Source = PostgreSQL.Database("localhost:5432", "workforce_g5_extensions"),
 				  #"Navigation 1" = Source{[Schema = "mart", Item = "personnel_flows_category_monthly"]}[Data]
 				in
 				  #"Navigation 1"

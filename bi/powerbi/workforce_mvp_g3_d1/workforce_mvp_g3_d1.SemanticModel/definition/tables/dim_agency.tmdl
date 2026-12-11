@@ -61,7 +61,7 @@ table dim_agency
 		mode: import
 		source =
 				let
-				  Source = PostgreSQL.Database("localhost:5432", "workforce_g3b_tv4"),
+				  Source = PostgreSQL.Database("localhost:5432", "workforce_g5_extensions"),
 				  #"Navigation 1" = Source{[Schema = "dw", Item = "dim_agency"]}[Data]
 				in
 				  #"Navigation 1"

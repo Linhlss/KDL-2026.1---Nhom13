@@ -9,7 +9,7 @@ model Model
 
 annotation __PBI_TimeIntelligenceEnabled = 1
 
-annotation PBI_QueryOrder = ["dim_action_category","dim_agency","dim_month","personnel_flows_monthly","workforce_monthly","dq_coverage_monthly","personnel_flows_category_monthly"]
+annotation PBI_QueryOrder = ["dim_action_category","dim_agency","dim_month","personnel_flows_monthly","workforce_monthly","dq_coverage_monthly","personnel_flows_category_monthly","personnel_action_timing_monthly"]
 
 annotation PBI_ProTooling = ["DaxQueryView_Desktop","DevMode"]
 
@@ -23,6 +23,9 @@ ref table personnel_flows_category_monthly
 
 ref table agency_history_month
 ref table report_refresh
+
+ref table personnel_action_timing_monthly
+ref table timing_period
 
 ref cultureInfo en-US
 

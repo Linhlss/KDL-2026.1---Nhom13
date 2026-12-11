@@ -44,11 +44,19 @@ table dim_month
 
 		annotation SummarizationSetBy = Automatic
 
+	column has_report_data =
+			VAR Period = dim_month[month_key]
+			RETURN CONTAINS ( workforce_monthly, workforce_monthly[month_key], Period ) ||
+			       CONTAINS ( personnel_flows_monthly, personnel_flows_monthly[month_key], Period )
+		dataType: boolean
+		isHidden
+		summarizeBy: none
+
 	partition dim_month = m
 		mode: import
 		source =
 				let
-				  Source = PostgreSQL.Database("localhost:5432", "workforce_g3b_tv4"),
+				  Source = PostgreSQL.Database("localhost:5432", "workforce_g5_extensions"),
 				  #"Navigation 1" = Source{[Schema = "dw", Item = "dim_month"]}[Data]
 				in
 				  #"Navigation 1"

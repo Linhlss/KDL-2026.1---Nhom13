@@ -98,7 +98,7 @@ table agency_history_month
 		mode: import
 		source =
 				SELECTCOLUMNS (
-				    FILTER ( dim_month, dim_month[month_key] >= 202503 && dim_month[month_key] <= 202506 ),
+				    FILTER ( dim_month, dim_month[has_report_data] ),
 				    "month_key", dim_month[month_key],
 				    "month_label", dim_month[month_label]
 				)

@@ -277,7 +277,7 @@
                 "Entity": "dim_month"
               }
             },
-            "Property": "month_label"
+            "Property": "has_report_data"
           }
         },
         "type": "Categorical",
@@ -302,7 +302,7 @@
                             "Source": "d"
                           }
                         },
-                        "Property": "month_label"
+                        "Property": "has_report_data"
                       }
                     }
                   ],
@@ -310,28 +310,7 @@
                     [
                       {
                         "Literal": {
-                          "Value": "'03/2025'"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'04/2025'"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'05/2025'"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'06/2025'"
+                          "Value": "true"
                         }
                       }
                     ]
