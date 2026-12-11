@@ -11,7 +11,7 @@
     "suppressData": false,
     "suppressDisplay": true,
     "suppressActiveSection": true,
-    "applyOnlyToTargetVisuals": false
+    "applyOnlyToTargetVisuals": true
   },
   "explorationState": {
     "version": "1.3",
