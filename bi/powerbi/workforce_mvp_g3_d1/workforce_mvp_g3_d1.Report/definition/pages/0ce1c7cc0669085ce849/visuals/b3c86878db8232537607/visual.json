@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Tháng nào hiển thị số ghi nhận cuối tháng đó. Chuỗi bốn tháng cho thấy diễn biến ngắn hạn.",
+                    "value": "Tháng nào hiển thị số ghi nhận cuối tháng đó. Xem diễn biến ngắn hạn trên các kỳ đã nạp.",
                     "textStyle": {
                       "fontSize": "12pt",
                       "color": "#26323f"

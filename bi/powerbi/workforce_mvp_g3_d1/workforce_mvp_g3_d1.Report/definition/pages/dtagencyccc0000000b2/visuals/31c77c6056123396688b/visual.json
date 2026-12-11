@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Các biểu đồ và bảng hiển thị lịch sử bốn tháng của cơ quan. Tháng thiếu dữ liệu hoặc thiếu kỳ trước hiển thị trống.",
+                    "value": "Các biểu đồ và bảng hiển thị những kỳ đã nạp của cơ quan. Tháng thiếu dữ liệu hoặc thiếu kỳ trước hiển thị trống.",
                     "textStyle": {
                       "fontSize": "12pt",
                       "color": "#26323f"
