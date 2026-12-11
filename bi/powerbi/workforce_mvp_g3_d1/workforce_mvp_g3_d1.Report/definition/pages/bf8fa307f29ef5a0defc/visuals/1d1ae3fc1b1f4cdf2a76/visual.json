@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "1d1ae3fc1b1f4cdf2a76",
   "position": {
-    "x": 24,
-    "y": 632,
+    "x": 86.8,
+    "y": 944,
     "z": 36000,
     "height": 24,
-    "width": 1232,
+    "width": 1170.4,
     "tabOrder": 36000
   },
   "visual": {
@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Một lượt là một bản ghi hành động. Số liệu theo tháng báo cáo của file. Bộ lọc Nhóm hành động chỉ áp dụng cho biểu đồ Theo loại hành động.",
+                    "value": "Một lượt là một bản ghi hành động. Số liệu theo tháng báo cáo của file. Bộ lọc Nhóm hành động áp dụng cho biểu đồ và bảng chi tiết loại hành động.",
                     "textStyle": {
                       "fontSize": "12pt",
                       "color": "#26323f"

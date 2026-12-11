@@ -25,3 +25,7 @@ Mở `bi/powerbi/workforce_mvp_g3_d1/workforce_mvp_g3_d1.pbip` trong Power BI De
 - Biểu đồ và hai thẻ đầu áp cùng các tháng lịch đang chọn lên từng trường. Bảng bên phải liệt kê nhóm lệch tháng và nhóm không rõ tháng hiệu lực trong các file của kỳ báo cáo đã chọn.
 - Tỷ lệ lệch dùng số lượt có đủ tháng hiệu lực làm mẫu số. Bảng giữ riêng trường hợp không rõ để người xem thấy mẫu số. Chênh lệch chỉ phản ánh hai mốc thời gian trong dữ liệu.
 - Mart `personnel_action_timing_monthly` gộp riêng `fact_accessions` và `fact_separations` ở mức tháng báo cáo, tháng hiệu lực và họ hành động. D4 dùng hai bộ lọc độc lập với D1–D3.
+
+## Bố cục D1–D3 cập nhật theo v16
+
+Các trang D1–D3 dùng menu dọc, khung 1280 × 1050 và hai bảng chi tiết từ [bản v16 của TV4](https://github.com/Linhlss/KDL-2026.1---Nhom13/commit/90ca2307ed0e3e43bb0f455e9db2bb3cc5518faf). Menu mở được D4. Bảng theo tháng dùng các kỳ đã nạp vào kho và theo bộ lọc cơ quan. D3 chỉ đưa cơ quan có mức tăng dương vào bảng tăng. Bộ lọc nhóm hành động trên D2 áp dụng cho biểu đồ và bảng chi tiết loại hành động.

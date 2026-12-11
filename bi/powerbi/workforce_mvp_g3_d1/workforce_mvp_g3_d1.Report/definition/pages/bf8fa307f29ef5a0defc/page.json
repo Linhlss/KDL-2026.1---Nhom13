@@ -2,8 +2,8 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
   "name": "bf8fa307f29ef5a0defc",
   "displayName": "D2 Luồng nhân sự",
-  "displayOption": "FitToPage",
-  "height": 720,
+  "displayOption": "FitToWidth",
+  "height": 1050,
   "width": 1280,
   "objects": {
     "background": [
@@ -50,6 +50,11 @@
     {
       "source": "609cada31763c3da5276",
       "target": "d770d5790c1ab5d57ccc",
+      "type": "NoFilter"
+    },
+    {
+      "source": "92498063a14fd94a0616",
+      "target": "ee0985a73f192082ac7a",
       "type": "NoFilter"
     }
   ]

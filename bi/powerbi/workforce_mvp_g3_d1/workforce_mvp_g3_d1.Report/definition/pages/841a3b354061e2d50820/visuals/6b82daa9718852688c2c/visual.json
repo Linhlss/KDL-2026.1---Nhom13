@@ -46,7 +46,7 @@
             }
           },
           "selector": {
-            "metadata": "personnel_flows_monthly.K06 Accessions"
+            "metadata": "personnel_action_timing_monthly.Lượt theo tháng báo cáo"
           }
         }
       ],
@@ -87,7 +87,7 @@
             }
           },
           "selector": {
-            "metadata": "personnel_flows_monthly.K06 Accessions"
+            "metadata": "personnel_action_timing_monthly.Lượt theo tháng báo cáo"
           }
         }
       ],

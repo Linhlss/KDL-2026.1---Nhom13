@@ -46,7 +46,7 @@
             }
           },
           "selector": {
-            "metadata": "personnel_flows_monthly.K06 Accessions"
+            "metadata": "personnel_action_timing_monthly.Tỷ lệ lệch kỳ"
           }
         }
       ],
@@ -87,7 +87,7 @@
             }
           },
           "selector": {
-            "metadata": "personnel_flows_monthly.K06 Accessions"
+            "metadata": "personnel_action_timing_monthly.Tỷ lệ lệch kỳ"
           }
         }
       ],
