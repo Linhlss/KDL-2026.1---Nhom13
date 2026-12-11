@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "checks": 9,
+  "before_count": {
+    "Sources": 15,
+    "Fact employment": 11282441,
+    "Fact accessions": 38542,
+    "Fact separations": 115151,
+    "Workforce Mart": 640,
+    "Flows Mart": 448,
+    "Category Mart": 2106,
+    "Lookup Mart": 109,
+    "Timing Mart": 20
+  },
+  "after_count": {
+    "Sources": 15,
+    "Fact employment": 11282441,
+    "Fact accessions": 38542,
+    "Fact separations": 115151,
+    "Workforce Mart": 640,
+    "Flows Mart": 448,
+    "Category Mart": 2106,
+    "Lookup Mart": 109,
+    "Timing Mart": 20
+  },
+  "delta_rows": 0,
+  "snapshot_sha256": "fc23df672a51b7b074dcda09d48d70c98c6257ae3c6b3cbdf4c0815f425d6e93"
+}

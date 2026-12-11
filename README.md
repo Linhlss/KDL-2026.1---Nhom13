@@ -1,5 +1,9 @@
 # Federal Workforce Intelligence — Nhóm 13
 
+## Bản G5 để chuẩn bị báo cáo · 12/12/2026
+
+[Mở gói bàn giao G5](handoff/G5_REPORT/README.md) để tải PBIP v16 tích hợp, xem ảnh D1–D4 đã kiểm, sơ đồ tiến độ và phần slide từng thành viên phụ trách.
+
 ## Bản kỹ thuật dùng chung G5
 
 [Bắt đầu với PBIP, database, chạy lại ETL và bộ kiểm kỹ thuật](handoff/G5_TECHNICAL/README.md).

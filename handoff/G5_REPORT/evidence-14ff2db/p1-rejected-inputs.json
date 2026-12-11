@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "case": "count",
+      "status": "REJECTED",
+      "error": "Invalid count in accessions_202507_v5.parquet"
+    },
+    {
+      "case": "personnel_action_effective_date_yyyymm",
+      "status": "REJECTED",
+      "error": "Invalid month in accessions_202507_v5.parquet"
+    },
+    {
+      "case": "existing version differs",
+      "status": "VERSION_REVIEW"
+    }
+  ]
+}

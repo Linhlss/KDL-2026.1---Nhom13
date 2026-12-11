@@ -1,0 +1,726 @@
+{
+  "discovery": {
+    "started_at": "2026-12-11T09:29:22.412231+00:00",
+    "code_version": "1240ab356193b1b5d6479a5316604920642002bd",
+    "catalog": "https://data.opm.gov/api/v1/files",
+    "mode": "discover",
+    "through": "202507",
+    "files": [],
+    "loader_sha256": "f63599f78d5335472b672dde61626f0fdb936fd27d851a947561d8ac53975857",
+    "plan": [
+      {
+        "month": "202503",
+        "status": "LOADED",
+        "loaded_versions": {
+          "employment": "v4",
+          "accessions": "v5",
+          "separations": "v5"
+        },
+        "versions_for_review": [],
+        "releases": {
+          "employment": {
+            "family": "employment",
+            "report_month": "202503",
+            "version": "v4",
+            "filename": "employment_202503_v4.parquet",
+            "catalog_filename": "employment_202503_4",
+            "published_at": "2026-10-03T22:40:33.038Z",
+            "source_url": "https://data.opm.gov/api/v1/files/employment/2025/03/4/download"
+          },
+          "accessions": {
+            "family": "accessions",
+            "report_month": "202503",
+            "version": "v5",
+            "filename": "accessions_202503_v5.parquet",
+            "catalog_filename": "accessions_202503_5",
+            "published_at": "2026-10-01T22:58:57.047Z",
+            "source_url": "https://data.opm.gov/api/v1/files/accessions/2025/03/5/download"
+          },
+          "separations": {
+            "family": "separations",
+            "report_month": "202503",
+            "version": "v5",
+            "filename": "separations_202503_v5.parquet",
+            "catalog_filename": "separations_202503_5",
+            "published_at": "2026-10-01T23:42:31.718Z",
+            "source_url": "https://data.opm.gov/api/v1/files/separations/2025/03/5/download"
+          }
+        }
+      },
+      {
+        "month": "202504",
+        "status": "LOADED",
+        "loaded_versions": {
+          "employment": "v4",
+          "accessions": "v5",
+          "separations": "v5"
+        },
+        "versions_for_review": [],
+        "releases": {
+          "employment": {
+            "family": "employment",
+            "report_month": "202504",
+            "version": "v4",
+            "filename": "employment_202504_v4.parquet",
+            "catalog_filename": "employment_202504_4",
+            "published_at": "2026-10-03T22:59:56.153Z",
+            "source_url": "https://data.opm.gov/api/v1/files/employment/2025/04/4/download"
+          },
+          "accessions": {
+            "family": "accessions",
+            "report_month": "202504",
+            "version": "v5",
+            "filename": "accessions_202504_v5.parquet",
+            "catalog_filename": "accessions_202504_5",
+            "published_at": "2026-10-01T23:02:12.498Z",
+            "source_url": "https://data.opm.gov/api/v1/files/accessions/2025/04/5/download"
+          },
+          "separations": {
+            "family": "separations",
+            "report_month": "202504",
+            "version": "v5",
+            "filename": "separations_202504_v5.parquet",
+            "catalog_filename": "separations_202504_5",
+            "published_at": "2026-10-01T23:46:07.125Z",
+            "source_url": "https://data.opm.gov/api/v1/files/separations/2025/04/5/download"
+          }
+        }
+      },
+      {
+        "month": "202505",
+        "status": "LOADED",
+        "loaded_versions": {
+          "employment": "v4",
+          "accessions": "v5",
+          "separations": "v5"
+        },
+        "versions_for_review": [],
+        "releases": {
+          "employment": {
+            "family": "employment",
+            "report_month": "202505",
+            "version": "v4",
+            "filename": "employment_202505_v4.parquet",
+            "catalog_filename": "employment_202505_4",
+            "published_at": "2026-10-03T23:19:50.629Z",
+            "source_url": "https://data.opm.gov/api/v1/files/employment/2025/05/4/download"
+          },
+          "accessions": {
+            "family": "accessions",
+            "report_month": "202505",
+            "version": "v5",
+            "filename": "accessions_202505_v5.parquet",
+            "catalog_filename": "accessions_202505_5",
+            "published_at": "2026-10-01T23:04:57.633Z",
+            "source_url": "https://data.opm.gov/api/v1/files/accessions/2025/05/5/download"
+          },
+          "separations": {
+            "family": "separations",
+            "report_month": "202505",
+            "version": "v5",
+            "filename": "separations_202505_v5.parquet",
+            "catalog_filename": "separations_202505_5",
+            "published_at": "2026-10-01T23:49:52.302Z",
+            "source_url": "https://data.opm.gov/api/v1/files/separations/2025/05/5/download"
+          }
+        }
+      },
+      {
+        "month": "202506",
+        "status": "LOADED",
+        "loaded_versions": {
+          "employment": "v4",
+          "accessions": "v5",
+          "separations": "v5"
+        },
+        "versions_for_review": [],
+        "releases": {
+          "employment": {
+            "family": "employment",
+            "report_month": "202506",
+            "version": "v4",
+            "filename": "employment_202506_v4.parquet",
+            "catalog_filename": "employment_202506_4",
+            "published_at": "2026-10-03T23:40:26.085Z",
+            "source_url": "https://data.opm.gov/api/v1/files/employment/2025/06/4/download"
+          },
+          "accessions": {
+            "family": "accessions",
+            "report_month": "202506",
+            "version": "v5",
+            "filename": "accessions_202506_v5.parquet",
+            "catalog_filename": "accessions_202506_5",
+            "published_at": "2026-10-01T23:08:03.472Z",
+            "source_url": "https://data.opm.gov/api/v1/files/accessions/2025/06/5/download"
+          },
+          "separations": {
+            "family": "separations",
+            "report_month": "202506",
+            "version": "v5",
+            "filename": "separations_202506_v5.parquet",
+            "catalog_filename": "separations_202506_5",
+            "published_at": "2026-10-01T23:53:18.297Z",
+            "source_url": "https://data.opm.gov/api/v1/files/separations/2025/06/5/download"
+          }
+        }
+      },
+      {
+        "month": "202507",
+        "status": "READY",
+        "loaded_versions": {},
+        "versions_for_review": [],
+        "releases": {
+          "employment": {
+            "family": "employment",
+            "report_month": "202507",
+            "version": "v4",
+            "filename": "employment_202507_v4.parquet",
+            "catalog_filename": "employment_202507_4",
+            "published_at": "2026-10-04T00:00:36.932Z",
+            "source_url": "https://data.opm.gov/api/v1/files/employment/2025/07/4/download"
+          },
+          "accessions": {
+            "family": "accessions",
+            "report_month": "202507",
+            "version": "v5",
+            "filename": "accessions_202507_v5.parquet",
+            "catalog_filename": "accessions_202507_5",
+            "published_at": "2026-10-01T23:10:58.492Z",
+            "source_url": "https://data.opm.gov/api/v1/files/accessions/2025/07/5/download"
+          },
+          "separations": {
+            "family": "separations",
+            "report_month": "202507",
+            "version": "v5",
+            "filename": "separations_202507_v5.parquet",
+            "catalog_filename": "separations_202507_5",
+            "published_at": "2026-10-01T23:56:33.234Z",
+            "source_url": "https://data.opm.gov/api/v1/files/separations/2025/07/5/download"
+          }
+        }
+      }
+    ],
+    "status": "DISCOVERED",
+    "finished_at": "2026-12-11T09:29:25.772099+00:00"
+  },
+  "first_apply": {
+    "started_at": "2026-12-11T09:29:26.288423+00:00",
+    "code_version": "1240ab356193b1b5d6479a5316604920642002bd",
+    "catalog": "https://data.opm.gov/api/v1/files",
+    "mode": "apply",
+    "through": "202507",
+    "files": [
+      {
+        "family": "employment",
+        "report_month": "202507",
+        "version": "v4",
+        "filename": "employment_202507_v4.parquet",
+        "catalog_filename": "employment_202507_4",
+        "published_at": "2026-10-04T00:00:36.932Z",
+        "source_url": "https://data.opm.gov/api/v1/files/employment/2025/07/4/download",
+        "size_bytes": "72373682",
+        "row_count": "2224444",
+        "column_count": "64",
+        "schema_hash": "3db90cf1c8ccf3c7",
+        "sha256": "1878a97925dd9232e701f6624e9ec0718b91722c42c4dd291de2a508d8026d38",
+        "missing_business_month": 0,
+        "other_business_month": 0
+      },
+      {
+        "family": "accessions",
+        "report_month": "202507",
+        "version": "v5",
+        "filename": "accessions_202507_v5.parquet",
+        "catalog_filename": "accessions_202507_5",
+        "published_at": "2026-10-01T23:10:58.492Z",
+        "source_url": "https://data.opm.gov/api/v1/files/accessions/2025/07/5/download",
+        "size_bytes": "313636",
+        "row_count": "7760",
+        "column_count": "68",
+        "schema_hash": "dca4a4847730400f",
+        "sha256": "18955760520fab91bc9b858311f499c9fbd6c4f4322b48a17b37eb37ff45ebe8",
+        "missing_business_month": 0,
+        "other_business_month": 66
+      },
+      {
+        "family": "separations",
+        "report_month": "202507",
+        "version": "v5",
+        "filename": "separations_202507_v5.parquet",
+        "catalog_filename": "separations_202507_5",
+        "published_at": "2026-10-01T23:56:33.234Z",
+        "source_url": "https://data.opm.gov/api/v1/files/separations/2025/07/5/download",
+        "size_bytes": "917911",
+        "row_count": "22640",
+        "column_count": "69",
+        "schema_hash": "613a69c235596411",
+        "sha256": "d08f2f2afdbab11bac6eabf1ca98a14b99c413be087f824c1064d579d09125d6",
+        "missing_business_month": 0,
+        "other_business_month": 66
+      }
+    ],
+    "loader_sha256": "f63599f78d5335472b672dde61626f0fdb936fd27d851a947561d8ac53975857",
+    "plan": [
+      {
+        "month": "202503",
+        "status": "LOADED",
+        "loaded_versions": {
+          "employment": "v4",
+          "accessions": "v5",
+          "separations": "v5"
+        },
+        "versions_for_review": [],
+        "releases": {
+          "employment": {
+            "family": "employment",
+            "report_month": "202503",
+            "version": "v4",
+            "filename": "employment_202503_v4.parquet",
+            "catalog_filename": "employment_202503_4",
+            "published_at": "2026-10-03T22:40:33.038Z",
+            "source_url": "https://data.opm.gov/api/v1/files/employment/2025/03/4/download"
+          },
+          "accessions": {
+            "family": "accessions",
+            "report_month": "202503",
+            "version": "v5",
+            "filename": "accessions_202503_v5.parquet",
+            "catalog_filename": "accessions_202503_5",
+            "published_at": "2026-10-01T22:58:57.047Z",
+            "source_url": "https://data.opm.gov/api/v1/files/accessions/2025/03/5/download"
+          },
+          "separations": {
+            "family": "separations",
+            "report_month": "202503",
+            "version": "v5",
+            "filename": "separations_202503_v5.parquet",
+            "catalog_filename": "separations_202503_5",
+            "published_at": "2026-10-01T23:42:31.718Z",
+            "source_url": "https://data.opm.gov/api/v1/files/separations/2025/03/5/download"
+          }
+        }
+      },
+      {
+        "month": "202504",
+        "status": "LOADED",
+        "loaded_versions": {
+          "employment": "v4",
+          "accessions": "v5",
+          "separations": "v5"
+        },
+        "versions_for_review": [],
+        "releases": {
+          "employment": {
+            "family": "employment",
+            "report_month": "202504",
+            "version": "v4",
+            "filename": "employment_202504_v4.parquet",
+            "catalog_filename": "employment_202504_4",
+            "published_at": "2026-10-03T22:59:56.153Z",
+            "source_url": "https://data.opm.gov/api/v1/files/employment/2025/04/4/download"
+          },
+          "accessions": {
+            "family": "accessions",
+            "report_month": "202504",
+            "version": "v5",
+            "filename": "accessions_202504_v5.parquet",
+            "catalog_filename": "accessions_202504_5",
+            "published_at": "2026-10-01T23:02:12.498Z",
+            "source_url": "https://data.opm.gov/api/v1/files/accessions/2025/04/5/download"
+          },
+          "separations": {
+            "family": "separations",
+            "report_month": "202504",
+            "version": "v5",
+            "filename": "separations_202504_v5.parquet",
+            "catalog_filename": "separations_202504_5",
+            "published_at": "2026-10-01T23:46:07.125Z",
+            "source_url": "https://data.opm.gov/api/v1/files/separations/2025/04/5/download"
+          }
+        }
+      },
+      {
+        "month": "202505",
+        "status": "LOADED",
+        "loaded_versions": {
+          "employment": "v4",
+          "accessions": "v5",
+          "separations": "v5"
+        },
+        "versions_for_review": [],
+        "releases": {
+          "employment": {
+            "family": "employment",
+            "report_month": "202505",
+            "version": "v4",
+            "filename": "employment_202505_v4.parquet",
+            "catalog_filename": "employment_202505_4",
+            "published_at": "2026-10-03T23:19:50.629Z",
+            "source_url": "https://data.opm.gov/api/v1/files/employment/2025/05/4/download"
+          },
+          "accessions": {
+            "family": "accessions",
+            "report_month": "202505",
+            "version": "v5",
+            "filename": "accessions_202505_v5.parquet",
+            "catalog_filename": "accessions_202505_5",
+            "published_at": "2026-10-01T23:04:57.633Z",
+            "source_url": "https://data.opm.gov/api/v1/files/accessions/2025/05/5/download"
+          },
+          "separations": {
+            "family": "separations",
+            "report_month": "202505",
+            "version": "v5",
+            "filename": "separations_202505_v5.parquet",
+            "catalog_filename": "separations_202505_5",
+            "published_at": "2026-10-01T23:49:52.302Z",
+            "source_url": "https://data.opm.gov/api/v1/files/separations/2025/05/5/download"
+          }
+        }
+      },
+      {
+        "month": "202506",
+        "status": "LOADED",
+        "loaded_versions": {
+          "employment": "v4",
+          "accessions": "v5",
+          "separations": "v5"
+        },
+        "versions_for_review": [],
+        "releases": {
+          "employment": {
+            "family": "employment",
+            "report_month": "202506",
+            "version": "v4",
+            "filename": "employment_202506_v4.parquet",
+            "catalog_filename": "employment_202506_4",
+            "published_at": "2026-10-03T23:40:26.085Z",
+            "source_url": "https://data.opm.gov/api/v1/files/employment/2025/06/4/download"
+          },
+          "accessions": {
+            "family": "accessions",
+            "report_month": "202506",
+            "version": "v5",
+            "filename": "accessions_202506_v5.parquet",
+            "catalog_filename": "accessions_202506_5",
+            "published_at": "2026-10-01T23:08:03.472Z",
+            "source_url": "https://data.opm.gov/api/v1/files/accessions/2025/06/5/download"
+          },
+          "separations": {
+            "family": "separations",
+            "report_month": "202506",
+            "version": "v5",
+            "filename": "separations_202506_v5.parquet",
+            "catalog_filename": "separations_202506_5",
+            "published_at": "2026-10-01T23:53:18.297Z",
+            "source_url": "https://data.opm.gov/api/v1/files/separations/2025/06/5/download"
+          }
+        }
+      },
+      {
+        "month": "202507",
+        "status": "READY",
+        "loaded_versions": {},
+        "versions_for_review": [],
+        "releases": {
+          "employment": {
+            "family": "employment",
+            "report_month": "202507",
+            "version": "v4",
+            "filename": "employment_202507_v4.parquet",
+            "catalog_filename": "employment_202507_4",
+            "published_at": "2026-10-04T00:00:36.932Z",
+            "source_url": "https://data.opm.gov/api/v1/files/employment/2025/07/4/download"
+          },
+          "accessions": {
+            "family": "accessions",
+            "report_month": "202507",
+            "version": "v5",
+            "filename": "accessions_202507_v5.parquet",
+            "catalog_filename": "accessions_202507_5",
+            "published_at": "2026-10-01T23:10:58.492Z",
+            "source_url": "https://data.opm.gov/api/v1/files/accessions/2025/07/5/download"
+          },
+          "separations": {
+            "family": "separations",
+            "report_month": "202507",
+            "version": "v5",
+            "filename": "separations_202507_v5.parquet",
+            "catalog_filename": "separations_202507_5",
+            "published_at": "2026-10-01T23:56:33.234Z",
+            "source_url": "https://data.opm.gov/api/v1/files/separations/2025/07/5/download"
+          }
+        }
+      }
+    ],
+    "applied_month": "202507",
+    "model": {
+      "model_status": "PROPOSED_PENDING_TV4",
+      "month": "202507",
+      "facts": {
+        "employment": {
+          "rows": 2224444,
+          "measure_sum": 2224444,
+          "unknown_agency_rows": 0
+        },
+        "accessions": {
+          "rows": 7760,
+          "measure_sum": 7760,
+          "unknown_agency_rows": 0
+        },
+        "separations": {
+          "rows": 22640,
+          "measure_sum": 22640,
+          "unknown_agency_rows": 0
+        }
+      },
+      "marts": {
+        "headcount": 2224444,
+        "accessions": 7760,
+        "separations": 22640,
+        "workforce_groups": 130,
+        "flow_groups": 87,
+        "category_groups": 409,
+        "dq_coverage_rows": 5
+      }
+    },
+    "status": "APPLIED",
+    "finished_at": "2026-12-11T09:36:28.502426+00:00"
+  },
+  "repeat_apply": {
+    "started_at": "2026-12-11T09:37:31.085618+00:00",
+    "code_version": "14ff2db22ca83f776f62fefe67a189859c2331cb",
+    "catalog": "https://data.opm.gov/api/v1/files",
+    "mode": "apply",
+    "through": "202507",
+    "files": [],
+    "loader_sha256": "f63599f78d5335472b672dde61626f0fdb936fd27d851a947561d8ac53975857",
+    "plan": [
+      {
+        "month": "202503",
+        "status": "LOADED",
+        "loaded_versions": {
+          "employment": "v4",
+          "accessions": "v5",
+          "separations": "v5"
+        },
+        "versions_for_review": [],
+        "releases": {
+          "employment": {
+            "family": "employment",
+            "report_month": "202503",
+            "version": "v4",
+            "filename": "employment_202503_v4.parquet",
+            "catalog_filename": "employment_202503_4",
+            "published_at": "2026-10-03T22:40:33.038Z",
+            "source_url": "https://data.opm.gov/api/v1/files/employment/2025/03/4/download"
+          },
+          "accessions": {
+            "family": "accessions",
+            "report_month": "202503",
+            "version": "v5",
+            "filename": "accessions_202503_v5.parquet",
+            "catalog_filename": "accessions_202503_5",
+            "published_at": "2026-10-01T22:58:57.047Z",
+            "source_url": "https://data.opm.gov/api/v1/files/accessions/2025/03/5/download"
+          },
+          "separations": {
+            "family": "separations",
+            "report_month": "202503",
+            "version": "v5",
+            "filename": "separations_202503_v5.parquet",
+            "catalog_filename": "separations_202503_5",
+            "published_at": "2026-10-01T23:42:31.718Z",
+            "source_url": "https://data.opm.gov/api/v1/files/separations/2025/03/5/download"
+          }
+        }
+      },
+      {
+        "month": "202504",
+        "status": "LOADED",
+        "loaded_versions": {
+          "employment": "v4",
+          "accessions": "v5",
+          "separations": "v5"
+        },
+        "versions_for_review": [],
+        "releases": {
+          "employment": {
+            "family": "employment",
+            "report_month": "202504",
+            "version": "v4",
+            "filename": "employment_202504_v4.parquet",
+            "catalog_filename": "employment_202504_4",
+            "published_at": "2026-10-03T22:59:56.153Z",
+            "source_url": "https://data.opm.gov/api/v1/files/employment/2025/04/4/download"
+          },
+          "accessions": {
+            "family": "accessions",
+            "report_month": "202504",
+            "version": "v5",
+            "filename": "accessions_202504_v5.parquet",
+            "catalog_filename": "accessions_202504_5",
+            "published_at": "2026-10-01T23:02:12.498Z",
+            "source_url": "https://data.opm.gov/api/v1/files/accessions/2025/04/5/download"
+          },
+          "separations": {
+            "family": "separations",
+            "report_month": "202504",
+            "version": "v5",
+            "filename": "separations_202504_v5.parquet",
+            "catalog_filename": "separations_202504_5",
+            "published_at": "2026-10-01T23:46:07.125Z",
+            "source_url": "https://data.opm.gov/api/v1/files/separations/2025/04/5/download"
+          }
+        }
+      },
+      {
+        "month": "202505",
+        "status": "LOADED",
+        "loaded_versions": {
+          "employment": "v4",
+          "accessions": "v5",
+          "separations": "v5"
+        },
+        "versions_for_review": [],
+        "releases": {
+          "employment": {
+            "family": "employment",
+            "report_month": "202505",
+            "version": "v4",
+            "filename": "employment_202505_v4.parquet",
+            "catalog_filename": "employment_202505_4",
+            "published_at": "2026-10-03T23:19:50.629Z",
+            "source_url": "https://data.opm.gov/api/v1/files/employment/2025/05/4/download"
+          },
+          "accessions": {
+            "family": "accessions",
+            "report_month": "202505",
+            "version": "v5",
+            "filename": "accessions_202505_v5.parquet",
+            "catalog_filename": "accessions_202505_5",
+            "published_at": "2026-10-01T23:04:57.633Z",
+            "source_url": "https://data.opm.gov/api/v1/files/accessions/2025/05/5/download"
+          },
+          "separations": {
+            "family": "separations",
+            "report_month": "202505",
+            "version": "v5",
+            "filename": "separations_202505_v5.parquet",
+            "catalog_filename": "separations_202505_5",
+            "published_at": "2026-10-01T23:49:52.302Z",
+            "source_url": "https://data.opm.gov/api/v1/files/separations/2025/05/5/download"
+          }
+        }
+      },
+      {
+        "month": "202506",
+        "status": "LOADED",
+        "loaded_versions": {
+          "employment": "v4",
+          "accessions": "v5",
+          "separations": "v5"
+        },
+        "versions_for_review": [],
+        "releases": {
+          "employment": {
+            "family": "employment",
+            "report_month": "202506",
+            "version": "v4",
+            "filename": "employment_202506_v4.parquet",
+            "catalog_filename": "employment_202506_4",
+            "published_at": "2026-10-03T23:40:26.085Z",
+            "source_url": "https://data.opm.gov/api/v1/files/employment/2025/06/4/download"
+          },
+          "accessions": {
+            "family": "accessions",
+            "report_month": "202506",
+            "version": "v5",
+            "filename": "accessions_202506_v5.parquet",
+            "catalog_filename": "accessions_202506_5",
+            "published_at": "2026-10-01T23:08:03.472Z",
+            "source_url": "https://data.opm.gov/api/v1/files/accessions/2025/06/5/download"
+          },
+          "separations": {
+            "family": "separations",
+            "report_month": "202506",
+            "version": "v5",
+            "filename": "separations_202506_v5.parquet",
+            "catalog_filename": "separations_202506_5",
+            "published_at": "2026-10-01T23:53:18.297Z",
+            "source_url": "https://data.opm.gov/api/v1/files/separations/2025/06/5/download"
+          }
+        }
+      },
+      {
+        "month": "202507",
+        "status": "LOADED",
+        "loaded_versions": {
+          "employment": "v4",
+          "accessions": "v5",
+          "separations": "v5"
+        },
+        "versions_for_review": [],
+        "releases": {
+          "employment": {
+            "family": "employment",
+            "report_month": "202507",
+            "version": "v4",
+            "filename": "employment_202507_v4.parquet",
+            "catalog_filename": "employment_202507_4",
+            "published_at": "2026-10-04T00:00:36.932Z",
+            "source_url": "https://data.opm.gov/api/v1/files/employment/2025/07/4/download"
+          },
+          "accessions": {
+            "family": "accessions",
+            "report_month": "202507",
+            "version": "v5",
+            "filename": "accessions_202507_v5.parquet",
+            "catalog_filename": "accessions_202507_5",
+            "published_at": "2026-10-01T23:10:58.492Z",
+            "source_url": "https://data.opm.gov/api/v1/files/accessions/2025/07/5/download"
+          },
+          "separations": {
+            "family": "separations",
+            "report_month": "202507",
+            "version": "v5",
+            "filename": "separations_202507_v5.parquet",
+            "catalog_filename": "separations_202507_5",
+            "published_at": "2026-10-01T23:56:33.234Z",
+            "source_url": "https://data.opm.gov/api/v1/files/separations/2025/07/5/download"
+          }
+        }
+      }
+    ],
+    "status": "NO_NEW_MONTH",
+    "finished_at": "2026-12-11T09:37:34.343554+00:00"
+  },
+  "database_comparison": {
+    "status": "PASS",
+    "checks": 9,
+    "before_count": {
+      "Sources": 15,
+      "Fact employment": 11282441,
+      "Fact accessions": 38542,
+      "Fact separations": 115151,
+      "Workforce Mart": 640,
+      "Flows Mart": 448,
+      "Category Mart": 2106,
+      "Lookup Mart": 109,
+      "Timing Mart": 20
+    },
+    "after_count": {
+      "Sources": 15,
+      "Fact employment": 11282441,
+      "Fact accessions": 38542,
+      "Fact separations": 115151,
+      "Workforce Mart": 640,
+      "Flows Mart": 448,
+      "Category Mart": 2106,
+      "Lookup Mart": 109,
+      "Timing Mart": 20
+    },
+    "delta_rows": 0,
+    "snapshot_sha256": "fc23df672a51b7b074dcda09d48d70c98c6257ae3c6b3cbdf4c0815f425d6e93"
+  }
+}

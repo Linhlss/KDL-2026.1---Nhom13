@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "base_g5": "14ff2db22ca83f776f62fefe67a189859c2331cb",
+  "tv4_v16": "90ca2307ed0e3e43bb0f455e9db2bb3cc5518faf",
+  "commit": "1244a93d9b1beea9b2b6259c69b77217261533b2",
+  "main_pages": {
+    "D1": {
+      "width": 1280,
+      "height": 1050,
+      "navigation": 4,
+      "new_tables": 2
+    },
+    "D2": {
+      "width": 1280,
+      "height": 1050,
+      "navigation": 4,
+      "new_tables": 2
+    },
+    "D3": {
+      "width": 1280,
+      "height": 1050,
+      "navigation": 4,
+      "new_tables": 2
+    }
+  },
+  "etl_sql_and_model_unchanged": true,
+  "d4_data_and_controls_preserved": true,
+  "existing_filter_tooltip_drillthrough_and_bookmark_bindings_preserved": true
+}

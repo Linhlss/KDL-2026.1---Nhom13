@@ -1,0 +1,20 @@
+{
+    "headers":  [
+                    "[month]",
+                    "[headcount]",
+                    "[accessions]",
+                    "[separations]",
+                    "[available]",
+                    "[history_periods]"
+                ],
+    "rows":  [
+                 [
+                     202507,
+                     2224444,
+                     7760,
+                     22640,
+                     true,
+                     5
+                 ]
+             ]
+}
