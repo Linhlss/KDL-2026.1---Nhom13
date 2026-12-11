@@ -3,10 +3,10 @@
   "name": "6f7b9c0ad01f0e1567c3",
   "position": {
     "x": 8,
-    "y": 36,
+    "y": 60,
     "z": 60001,
-    "height": 40,
-    "width": 150,
+    "height": 80,
+    "width": 172,
     "tabOrder": 60001
   },
   "visual": {
@@ -80,7 +80,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             },
@@ -114,6 +114,58 @@
               "expr": {
                 "Literal": {
                   "Value": "'Tiếp nhận (lượt)'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Tiếp nhận (lượt)'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1B2430'"
+                    }
+                  }
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'center'"
                 }
               }
             }

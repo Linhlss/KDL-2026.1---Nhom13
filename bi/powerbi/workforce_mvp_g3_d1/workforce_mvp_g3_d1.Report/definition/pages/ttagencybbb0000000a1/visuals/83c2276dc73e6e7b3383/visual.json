@@ -3,10 +3,10 @@
   "name": "83c2276dc73e6e7b3383",
   "position": {
     "x": 8,
-    "y": 162,
+    "y": 305,
     "z": 51000,
-    "height": 72,
-    "width": 304,
+    "height": 56,
+    "width": 352,
     "tabOrder": 51000
   },
   "visual": {
@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Người là số bản ghi Employment của snapshot cuối tháng. Thiếu một kỳ thì thay đổi để trống, không tính bằng 0. Kỳ trước là tháng lịch liền trước.",
+                    "value": "Kỳ trước là tháng lịch liền trước. Thiếu một kỳ thì để trống phần thay đổi.",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#26323f"
