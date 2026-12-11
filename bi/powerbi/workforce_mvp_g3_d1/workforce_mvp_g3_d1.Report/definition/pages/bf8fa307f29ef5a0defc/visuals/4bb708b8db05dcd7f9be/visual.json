@@ -158,14 +158,21 @@
             "type": {
               "expr": {
                 "Literal": {
-                  "Value": "'ClearAllSlicers'"
+                  "Value": "'Bookmark'"
+                }
+              }
+            },
+            "bookmark": {
+              "expr": {
+                "Literal": {
+                  "Value": "'22c8db6ee6795a729d33'"
                 }
               }
             },
             "tooltipPlaceholderText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Clear all slicers on this page'"
+                  "Value": "'Về tháng 04/2025 và bỏ các bộ lọc trên trang'"
                 }
               }
             }
