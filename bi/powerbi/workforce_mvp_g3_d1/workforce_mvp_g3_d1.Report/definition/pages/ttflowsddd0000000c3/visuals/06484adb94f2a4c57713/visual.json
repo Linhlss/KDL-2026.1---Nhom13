@@ -3,91 +3,46 @@
   "name": "06484adb94f2a4c57713",
   "position": {
     "x": 8,
-    "y": 6,
+    "y": 3,
     "z": 60000,
-    "height": 120,
+    "height": 32,
     "width": 304,
     "tabOrder": 60000
   },
   "visual": {
-    "visualType": "multiRowCard",
+    "visualType": "card",
     "query": {
       "queryState": {
         "Values": {
           "projections": [
             {
               "field": {
-                "Column": {
+                "Measure": {
                   "Expression": {
                     "SourceRef": {
                       "Entity": "dim_agency"
                     }
                   },
-                  "Property": "agency_code"
+                  "Property": "Detail Selection"
                 }
               },
-              "queryRef": "dim_agency.agency_code",
-              "nativeQueryRef": "agency_code",
+              "queryRef": "dim_agency.Detail Selection",
+              "nativeQueryRef": "Detail Selection",
               "active": true,
-              "displayName": "Cơ quan"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "personnel_flows_monthly"
-                    }
-                  },
-                  "Property": "K06 Accessions"
-                }
-              },
-              "queryRef": "personnel_flows_monthly.K06 Accessions",
-              "nativeQueryRef": "K06 Accessions",
-              "displayName": "Tiếp nhận (lượt)"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "personnel_flows_monthly"
-                    }
-                  },
-                  "Property": "K07 Separations"
-                }
-              },
-              "queryRef": "personnel_flows_monthly.K07 Separations",
-              "nativeQueryRef": "K07 Separations",
-              "displayName": "Rời cơ quan (lượt)"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "personnel_flows_monthly"
-                    }
-                  },
-                  "Property": "K08 Event Difference"
-                }
-              },
-              "queryRef": "personnel_flows_monthly.K08 Event Difference",
-              "nativeQueryRef": "K08 Event Difference",
-              "displayName": "Chênh lệch (lượt)"
+              "displayName": "Cơ quan và kỳ"
             }
           ]
         }
       }
     },
     "objects": {
-      "dataLabels": [
+      "labels": [
         {
           "properties": {
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "12D"
+                  "Value": "14D"
                 }
               }
             },
@@ -96,22 +51,43 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1B2430'"
+                      "Value": "'#173E50'"
                     }
                   }
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
                 }
               }
             }
           }
         }
       ],
-      "cardTitle": [
+      "categoryLabels": [
         {
           "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
+                  "Value": "9D"
                 }
               }
             },
@@ -131,46 +107,19 @@
       ]
     },
     "visualContainerObjects": {
-      "background": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "border": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          }
-        }
-      ],
       "general": [
         {
           "properties": {
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Thông tin luồng nhân sự theo cơ quan'"
+                  "Value": "'Cơ quan và kỳ'"
                 }
               }
             }
           }
         }
       ]
-    },
-    "drillFilterOtherVisuals": true
+    }
   }
 }

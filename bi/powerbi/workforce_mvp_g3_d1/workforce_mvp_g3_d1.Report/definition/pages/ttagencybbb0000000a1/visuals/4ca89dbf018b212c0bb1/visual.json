@@ -3,136 +3,46 @@
   "name": "4ca89dbf018b212c0bb1",
   "position": {
     "x": 8,
-    "y": 6,
+    "y": 3,
     "z": 50000,
-    "height": 150,
+    "height": 32,
     "width": 304,
     "tabOrder": 50000
   },
   "visual": {
-    "visualType": "multiRowCard",
+    "visualType": "card",
     "query": {
       "queryState": {
         "Values": {
           "projections": [
             {
               "field": {
-                "Column": {
+                "Measure": {
                   "Expression": {
                     "SourceRef": {
                       "Entity": "dim_agency"
                     }
                   },
-                  "Property": "agency_code"
+                  "Property": "Detail Selection"
                 }
               },
-              "queryRef": "dim_agency.agency_code",
-              "nativeQueryRef": "agency_code",
+              "queryRef": "dim_agency.Detail Selection",
+              "nativeQueryRef": "Detail Selection",
               "active": true,
-              "displayName": "Cơ quan"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "dim_action_category"
-                    }
-                  },
-                  "Property": "K01 Prev"
-                }
-              },
-              "queryRef": "dim_action_category.K01 Prev",
-              "nativeQueryRef": "K01 Prev",
-              "displayName": "Kỳ trước (người)"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "workforce_monthly"
-                    }
-                  },
-                  "Property": "K01 Headcount"
-                }
-              },
-              "queryRef": "workforce_monthly.K01 Headcount",
-              "nativeQueryRef": "K01 Headcount",
-              "displayName": "Kỳ này (người)"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "dim_action_category"
-                    }
-                  },
-                  "Property": "K02 Change"
-                }
-              },
-              "queryRef": "dim_action_category.K02 Change",
-              "nativeQueryRef": "K02 Change",
-              "displayName": "Thay đổi (người)"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "dim_action_category"
-                    }
-                  },
-                  "Property": "K03 MoM %"
-                }
-              },
-              "queryRef": "dim_action_category.K03 MoM %",
-              "nativeQueryRef": "K03 MoM %",
-              "displayName": "Thay đổi (%)"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "workforce_monthly"
-                    }
-                  },
-                  "Property": "Period Status"
-                }
-              },
-              "queryRef": "workforce_monthly.Period Status",
-              "nativeQueryRef": "Period Status",
-              "displayName": "Trạng thái"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "dim_action_category"
-                    }
-                  },
-                  "Property": "K04 Agency Share"
-                }
-              },
-              "queryRef": "dim_action_category.K04 Agency Share",
-              "nativeQueryRef": "K04 Agency Share",
-              "displayName": "Tỷ trọng liên bang"
+              "displayName": "Cơ quan và kỳ"
             }
           ]
         }
       }
     },
     "objects": {
-      "dataLabels": [
+      "labels": [
         {
           "properties": {
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "12D"
+                  "Value": "14D"
                 }
               }
             },
@@ -141,22 +51,43 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1B2430'"
+                      "Value": "'#173E50'"
                     }
                   }
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
                 }
               }
             }
           }
         }
       ],
-      "cardTitle": [
+      "categoryLabels": [
         {
           "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
+                  "Value": "9D"
                 }
               }
             },
@@ -176,46 +107,19 @@
       ]
     },
     "visualContainerObjects": {
-      "background": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "border": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          }
-        }
-      ],
       "general": [
         {
           "properties": {
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Thông tin cơ quan theo kỳ đang chọn'"
+                  "Value": "'Cơ quan và kỳ'"
                 }
               }
             }
           }
         }
       ]
-    },
-    "drillFilterOtherVisuals": true
+    }
   }
 }

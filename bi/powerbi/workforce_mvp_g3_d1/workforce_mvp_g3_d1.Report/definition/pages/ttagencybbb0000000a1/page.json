@@ -35,6 +35,7 @@
   "visibility": "HiddenInViewMode",
   "pageBinding": {
     "name": "tt_agency",
-    "type": "Tooltip"
+    "type": "Tooltip",
+    "acceptsFilterContext": "Default"
   }
 }
