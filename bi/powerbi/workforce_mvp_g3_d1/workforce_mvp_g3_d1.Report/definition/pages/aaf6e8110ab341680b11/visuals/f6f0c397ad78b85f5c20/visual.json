@@ -2,30 +2,102 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "f6f0c397ad78b85f5c20",
   "position": {
-    "x": 816,
-    "y": 14,
+    "x": 0,
+    "y": 0,
     "z": 3000,
-    "height": 32,
-    "width": 440,
+    "height": 720,
+    "width": 72,
     "tabOrder": 3000
   },
   "visual": {
-    "visualType": "pageNavigator",
-    "drillFilterOtherVisuals": true,
-    "visualContainerObjects": {
-      "general": [
+    "visualType": "shape",
+    "objects": {
+      "shape": [
         {
           "properties": {
-            "altText": {
+            "tileShape": {
               "expr": {
                 "Literal": {
-                  "Value": "'Điều hướng giữa các trang D1, D2, D3'"
+                  "Value": "'rectangle'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "rotation": [
+        {
+          "properties": {
+            "shapeAngle": {
+              "expr": {
+                "Literal": {
+                  "Value": "0L"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "fill": [
+        {
+          "properties": {
+            "fillColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#13233A'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ],
+      "outline": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
                 }
               }
             }
           }
         }
       ]
-    }
-  }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "howCreated": "InsertVisualButton"
 }

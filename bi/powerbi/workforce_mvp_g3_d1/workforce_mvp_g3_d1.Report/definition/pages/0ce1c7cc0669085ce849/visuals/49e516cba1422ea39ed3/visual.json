@@ -2,18 +2,37 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "49e516cba1422ea39ed3",
   "position": {
-    "x": 969,
-    "y": 158,
-    "z": 42000,
-    "height": 36,
-    "width": 200,
-    "tabOrder": 42000
+    "x": 837.0,
+    "y": 164,
+    "z": 40000,
+    "height": 34,
+    "width": 111.9,
+    "tabOrder": 40000
   },
   "visual": {
-    "visualType": "cardVisual",
+    "visualType": "areaChart",
     "query": {
       "queryState": {
-        "Data": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_month"
+                    }
+                  },
+                  "Property": "month_label"
+                }
+              },
+              "queryRef": "dim_month.month_label",
+              "nativeQueryRef": "month_label",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
           "projections": [
             {
               "field": {
@@ -23,18 +42,35 @@
                       "Entity": "dim_action_category"
                     }
                   },
-                  "Property": "K04 Agency Share"
+                  "Property": "K03 MoM %"
                 }
               },
-              "queryRef": "dim_action_category.K04 Agency Share",
-              "nativeQueryRef": "K04 Agency Share"
+              "queryRef": "dim_action_category.K03 MoM %",
+              "nativeQueryRef": "K03 MoM %"
             }
           ]
         }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "dim_month"
+                  }
+                },
+                "Property": "month_label"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
       }
     },
     "objects": {
-      "label": [
+      "legend": [
         {
           "properties": {
             "show": {
@@ -44,66 +80,75 @@
                 }
               }
             }
-          },
-          "selector": {
-            "metadata": "dim_action_category.K04 Agency Share"
           }
         }
       ],
-      "value": [
+      "categoryAxis": [
         {
           "properties": {
-            "labelDisplayUnits": {
+            "show": {
               "expr": {
                 "Literal": {
-                  "Value": "1D"
+                  "Value": "false"
                 }
               }
-            },
-            "fontSize": {
+            }
+          }
+        }
+      ],
+      "valueAxis": [
+        {
+          "properties": {
+            "show": {
               "expr": {
                 "Literal": {
-                  "Value": "26D"
+                  "Value": "false"
                 }
               }
-            },
-            "bold": {
+            }
+          }
+        }
+      ],
+      "gridlines": [
+        {
+          "properties": {
+            "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
-            },
-            "fontColor": {
+            }
+          }
+        }
+      ],
+      "labels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dataPoint": [
+        {
+          "properties": {
+            "fill": {
               "solid": {
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1B2430'"
+                      "Value": "'#1F3A5F'"
                     }
                   }
                 }
               }
             }
-          },
-          "selector": {
-            "metadata": "dim_action_category.K04 Agency Share"
-          }
-        }
-      ],
-      "outline": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          },
-          "selector": {
-            "id": "default"
           }
         }
       ]
@@ -118,13 +163,6 @@
                   "Value": "false"
                 }
               }
-            },
-            "text": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Headcount tháng 04/2025 (người)'"
-                }
-              }
             }
           }
         }
@@ -132,10 +170,23 @@
       "subTitle": [
         {
           "properties": {
-            "text": {
+            "show": {
               "expr": {
                 "Literal": {
-                  "Value": "'Số bản ghi của một snapshot'"
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
@@ -161,7 +212,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Tỷ trọng cơ quan được chọn (%): Chọn 1 cơ quan, ví dụ AF = 7.5%'"
+                  "Value": "'Xu hướng 4 tháng: Thay đổi theo tháng (%)'"
                 }
               }
             }
@@ -170,5 +221,83 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "ee17afe22373fbf7b4c7",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_month"
+              }
+            },
+            "Property": "month_key"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "d",
+              "Entity": "dim_month",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "d"
+                          }
+                        },
+                        "Property": "month_key"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "202503L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "202504L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "202505L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "202506L"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }

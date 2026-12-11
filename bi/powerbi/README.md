@@ -46,3 +46,6 @@ Sửa thêm ngoài danh sách: thẻ K02 không còn chữ "Giảm" và icon mũ
 - Cột tính mới `month_label` và `family_label` chỉ có giá trị sau khi **Refresh** trong Power BI Desktop (cần PostgreSQL local).
 - Không dự báo / mùa vụ / YoY vì chỉ có 4 kỳ (quy tắc 8 trong spec dashboard).
 - Publish to web do TV4 thực hiện sau khi review xong.
+
+## Giao diện v15
+Thanh menu dọc bên trái (nút D1/D2/D3, trang đang chọn tô màu), thẻ KPI có sparkline 4 tháng (không bị slicer tháng lọc) và biểu tượng nhỏ, thẻ/biểu đồ có bóng nhẹ. Thuộc tính `dropShadow` và nút điều hướng cần xác nhận hiển thị trong Power BI Desktop.

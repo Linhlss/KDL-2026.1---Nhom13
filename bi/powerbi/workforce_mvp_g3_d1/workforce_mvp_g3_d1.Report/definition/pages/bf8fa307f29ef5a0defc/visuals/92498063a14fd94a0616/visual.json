@@ -2,71 +2,54 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "92498063a14fd94a0616",
   "position": {
-    "x": 646,
-    "y": 68,
-    "z": 6000,
-    "height": 56,
-    "width": 299,
-    "tabOrder": 6000
+    "x": 8,
+    "y": 176,
+    "z": 7000,
+    "height": 46,
+    "width": 56,
+    "tabOrder": 7000
   },
   "visual": {
-    "visualType": "slicer",
-    "query": {
-      "queryState": {
-        "Values": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "dim_action_category"
-                    }
-                  },
-                  "Property": "family_label"
-                }
-              },
-              "queryRef": "dim_action_category.family_label",
-              "nativeQueryRef": "family_label",
-              "active": true
-            }
-          ]
-        }
-      }
-    },
+    "visualType": "actionButton",
     "objects": {
-      "data": [
+      "icon": [
         {
           "properties": {
-            "mode": {
+            "show": {
               "expr": {
                 "Literal": {
-                  "Value": "'Dropdown'"
+                  "Value": "false"
                 }
               }
             }
           }
         }
       ],
-      "general": [
+      "text": [
         {
-          "properties": {}
-        }
-      ],
-      "header": [
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        },
         {
           "properties": {
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Loại hành động'"
+                  "Value": "'D2'"
                 }
               }
             },
-            "textSize": {
+            "horizontalAlignment": {
               "expr": {
                 "Literal": {
-                  "Value": "11D"
+                  "Value": "'center'"
                 }
               }
             },
@@ -82,22 +65,9 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1F7A70'"
+                      "Value": "'#FFFFFF'"
                     }
                   }
-                }
-              }
-            }
-          }
-        }
-      ],
-      "items": [
-        {
-          "properties": {
-            "textSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "14D"
                 }
               }
             },
@@ -107,59 +77,14 @@
                   "Value": "14D"
                 }
               }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#1B2430'"
-                    }
-                  }
-                }
-              }
-            },
-            "background": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#FFFFFF'"
-                    }
-                  }
-                }
-              }
             }
-          }
-        }
-      ]
-    },
-    "visualContainerObjects": {
-      "background": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "color": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#FFFFFF'"
-                    }
-                  }
-                }
-              }
-            }
+          },
+          "selector": {
+            "id": "default"
           }
         }
       ],
-      "border": [
+      "outline": [
         {
           "properties": {
             "show": {
@@ -168,8 +93,12 @@
                   "Value": "true"
                 }
               }
-            },
-            "color": {
+            }
+          }
+        },
+        {
+          "properties": {
+            "lineColor": {
               "solid": {
                 "color": {
                   "expr": {
@@ -179,11 +108,63 @@
                   }
                 }
               }
-            },
-            "radius": {
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ],
+      "fill": [
+        {
+          "properties": {
+            "fillColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1F7A70'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "visualLink": [
+        {
+          "properties": {
+            "show": {
               "expr": {
                 "Literal": {
-                  "Value": "8D"
+                  "Value": "true"
+                }
+              }
+            },
+            "type": {
+              "expr": {
+                "Literal": {
+                  "Value": "'PageNavigation'"
+                }
+              }
+            },
+            "tooltipPlaceholderText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'D2 Luồng NS'"
+                }
+              }
+            },
+            "navigationSection": {
+              "expr": {
+                "Literal": {
+                  "Value": "'bf8fa307f29ef5a0defc'"
                 }
               }
             }
@@ -196,7 +177,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Bộ lọc Loại hành động'"
+                  "Value": "'Chuyển đến trang D2 Luồng NS'"
                 }
               }
             }
@@ -205,5 +186,6 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  }
+  },
+  "howCreated": "InsertVisualButton"
 }

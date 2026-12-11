@@ -2,32 +2,82 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "2a11bd75d900dd236391",
   "position": {
-    "x": 24,
-    "y": 690,
-    "z": 35000,
-    "height": 24,
-    "width": 1232,
-    "tabOrder": 35000
+    "x": 927.0,
+    "y": 140,
+    "z": 34000,
+    "height": 26,
+    "width": 24.6,
+    "tabOrder": 34000
   },
   "visual": {
-    "visualType": "textbox",
+    "visualType": "image",
     "objects": {
       "general": [
         {
           "properties": {
-            "paragraphs": [
-              {
-                "textRuns": [
-                  {
-                    "value": "Nguồn: OPM EHRI, snapshot 03–06/2025 · Mart workforce_monthly · Kỳ dữ liệu mới nhất: 06/2025",
-                    "textStyle": {
-                      "fontSize": "11pt",
-                      "color": "#4a5663"
-                    }
-                  }
-                ]
+            "imageUrl": {
+              "expr": {
+                "ResourcePackageItem": {
+                  "PackageName": "RegisteredResources",
+                  "PackageType": 1,
+                  "ItemName": "ic_d3_updown.png"
+                }
               }
-            ]
+            }
+          }
+        }
+      ],
+      "imageScaling": [
+        {
+          "properties": {
+            "imageScalingType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Fit'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Biểu tượng: Thay đổi K02 (người)'"
+                }
+              }
+            }
           }
         }
       ]

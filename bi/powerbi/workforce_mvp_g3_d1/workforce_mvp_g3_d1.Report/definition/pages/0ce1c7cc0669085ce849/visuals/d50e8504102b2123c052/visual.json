@@ -2,47 +2,63 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "d50e8504102b2123c052",
   "position": {
-    "x": 893,
-    "y": 160,
-    "z": 38000,
-    "height": 38,
-    "width": 38,
-    "tabOrder": 38000
+    "x": 677.7,
+    "y": 134,
+    "z": 36000,
+    "height": 88,
+    "width": 3.8,
+    "tabOrder": 36000
   },
   "visual": {
-    "visualType": "image",
+    "visualType": "shape",
     "objects": {
-      "general": [
+      "shape": [
         {
           "properties": {
-            "imageUrl": {
+            "tileShape": {
               "expr": {
-                "ResourcePackageItem": {
-                  "PackageName": "RegisteredResources",
-                  "PackageType": 1,
-                  "ItemName": "ic_d1_percent.png"
+                "Literal": {
+                  "Value": "'rectangle'"
                 }
               }
             }
           }
         }
       ],
-      "imageScaling": [
+      "rotation": [
         {
           "properties": {
-            "imageScalingType": {
+            "shapeAngle": {
               "expr": {
                 "Literal": {
-                  "Value": "'Fit'"
+                  "Value": "0L"
                 }
               }
             }
           }
         }
-      ]
-    },
-    "visualContainerObjects": {
-      "background": [
+      ],
+      "fill": [
+        {
+          "properties": {
+            "fillColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1F3A5F'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ],
+      "outline": [
         {
           "properties": {
             "show": {
@@ -52,9 +68,14 @@
                 }
               }
             }
+          },
+          "selector": {
+            "id": "default"
           }
         }
-      ],
+      ]
+    },
+    "visualContainerObjects": {
       "border": [
         {
           "properties": {
@@ -64,17 +85,11 @@
                   "Value": "false"
                 }
               }
-            }
-          }
-        }
-      ],
-      "general": [
-        {
-          "properties": {
-            "altText": {
+            },
+            "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "'Biểu tượng: Thay đổi theo tháng (%)'"
+                  "Value": "0D"
                 }
               }
             }
@@ -83,5 +98,6 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  }
+  },
+  "howCreated": "InsertVisualButton"
 }

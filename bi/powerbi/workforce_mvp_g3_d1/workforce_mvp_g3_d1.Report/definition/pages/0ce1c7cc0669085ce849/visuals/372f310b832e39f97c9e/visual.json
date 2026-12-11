@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "372f310b832e39f97c9e",
   "position": {
-    "x": 1204,
-    "y": 160,
-    "z": 44000,
-    "height": 38,
-    "width": 38,
-    "tabOrder": 44000
+    "x": 927.0,
+    "y": 140,
+    "z": 41000,
+    "height": 26,
+    "width": 24.6,
+    "tabOrder": 41000
   },
   "visual": {
     "visualType": "image",
@@ -20,7 +20,7 @@
                 "ResourcePackageItem": {
                   "PackageName": "RegisteredResources",
                   "PackageType": 1,
-                  "ItemName": "ic_d1_pie.png"
+                  "ItemName": "ic_d1_percent.png"
                 }
               }
             }
@@ -74,7 +74,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Biểu tượng: Tỷ trọng cơ quan được chọn (%)'"
+                  "Value": "'Biểu tượng: Thay đổi theo tháng (%)'"
                 }
               }
             }

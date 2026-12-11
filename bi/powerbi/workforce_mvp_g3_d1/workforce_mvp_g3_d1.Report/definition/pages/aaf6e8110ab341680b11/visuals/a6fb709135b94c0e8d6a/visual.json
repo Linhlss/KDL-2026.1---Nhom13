@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "a6fb709135b94c0e8d6a",
+  "position": {
+    "x": 88.0,
+    "y": 690,
+    "z": 46000,
+    "height": 24,
+    "width": 1168.0,
+    "tabOrder": 46000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Nguồn: OPM EHRI, snapshot 03–06/2025 · Mart workforce_monthly · Kỳ dữ liệu mới nhất: 06/2025",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#4a5663"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

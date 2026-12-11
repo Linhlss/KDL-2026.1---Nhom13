@@ -2,89 +2,51 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "c34b82e3988e096123b3",
   "position": {
-    "x": 347,
-    "y": 158,
-    "z": 30000,
-    "height": 36,
-    "width": 200,
-    "tabOrder": 30000
+    "x": 382.8,
+    "y": 134,
+    "z": 29000,
+    "height": 88,
+    "width": 3.8,
+    "tabOrder": 29000
   },
   "visual": {
-    "visualType": "cardVisual",
-    "query": {
-      "queryState": {
-        "Data": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "dim_action_category"
-                    }
-                  },
-                  "Property": "K02 Change"
-                }
-              },
-              "queryRef": "dim_action_category.K02 Change",
-              "nativeQueryRef": "K02 Change"
-            }
-          ]
-        }
-      }
-    },
+    "visualType": "shape",
     "objects": {
-      "label": [
+      "shape": [
         {
           "properties": {
-            "show": {
+            "tileShape": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "'rectangle'"
                 }
               }
             }
-          },
-          "selector": {
-            "metadata": "dim_action_category.K02 Change"
           }
         }
       ],
-      "value": [
+      "rotation": [
         {
           "properties": {
-            "labelDisplayUnits": {
+            "shapeAngle": {
               "expr": {
                 "Literal": {
-                  "Value": "1D"
+                  "Value": "0L"
                 }
               }
-            },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "26D"
-                }
-              }
-            },
-            "bold": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "fontColor": {
+            }
+          }
+        }
+      ],
+      "fill": [
+        {
+          "properties": {
+            "fillColor": {
               "solid": {
                 "color": {
                   "expr": {
-                    "Measure": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "workforce_monthly"
-                        }
-                      },
-                      "Property": "MoM Color"
+                    "Literal": {
+                      "Value": "'#1F3A5F'"
                     }
                   }
                 }
@@ -92,7 +54,7 @@
             }
           },
           "selector": {
-            "metadata": "dim_action_category.K02 Change"
+            "id": "default"
           }
         }
       ],
@@ -114,39 +76,6 @@
       ]
     },
     "visualContainerObjects": {
-      "title": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "text": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Headcount tháng 04/2025 (người)'"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "subTitle": [
-        {
-          "properties": {
-            "text": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Số bản ghi của một snapshot'"
-                }
-              }
-            }
-          }
-        }
-      ],
       "border": [
         {
           "properties": {
@@ -156,17 +85,11 @@
                   "Value": "false"
                 }
               }
-            }
-          }
-        }
-      ],
-      "general": [
-        {
-          "properties": {
-            "altText": {
+            },
+            "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "'Thay đổi so với tháng trước (người): Lệch so với tháng liền trước'"
+                  "Value": "0D"
                 }
               }
             }
@@ -175,5 +98,6 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  }
+  },
+  "howCreated": "InsertVisualButton"
 }
