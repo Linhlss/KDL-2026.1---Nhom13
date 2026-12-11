@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "d9249e09f7a99debdb5b",
   "position": {
-    "x": 1000.0,
-    "y": 232,
-    "z": 43000,
-    "height": 388,
-    "width": 256.0,
-    "tabOrder": 43000
+    "x": 750,
+    "y": 172,
+    "z": 41000,
+    "height": 260,
+    "width": 518,
+    "tabOrder": 41000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -177,7 +177,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "13D"
+                  "Value": "12D"
                 }
               }
             },
@@ -193,7 +193,18 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1B2430'"
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "background": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1F7A70'"
                     }
                   }
                 }
@@ -344,46 +355,6 @@
               "expr": {
                 "Literal": {
                   "Value": "90D"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "general": [
-        {
-          "properties": {
-            "altText": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Top 10 cơ quan rời đi'"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "visualTooltip": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "type": {
-              "expr": {
-                "Literal": {
-                  "Value": "'ReportPage'"
-                }
-              }
-            },
-            "section": {
-              "expr": {
-                "Literal": {
-                  "Value": "'ttflowsddd0000000c3'"
                 }
               }
             }

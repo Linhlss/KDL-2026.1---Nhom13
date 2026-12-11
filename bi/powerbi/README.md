@@ -49,3 +49,6 @@ Sửa thêm ngoài danh sách: thẻ K02 không còn chữ "Giảm" và icon mũ
 
 ## Giao diện v15
 Thanh menu dọc bên trái (nút D1/D2/D3, trang đang chọn tô màu), thẻ/biểu đồ có bóng nhẹ. Mỗi trang cao 1050 và cuộn dọc (FitToWidth); phần dưới có 2 bảng chi tiết mỗi trang (D1: theo cơ quan, theo tháng; D2: theo cơ quan, theo loại hành động; D3: cơ quan tăng nhiều nhất, theo tháng). Đã thử sparkline trong thẻ KPI nhưng hiển thị lỗi nên bỏ.
+
+## Giao diện v17
+Bố cục theo mẫu tham chiếu: sidebar màu bên trái (tiêu đề, slicer, nút xóa bộ lọc, cách đọc, nguồn), nút chuyển trang D1/D2/D3 nằm ngang phía trên, thông điệp một dòng, 4 thẻ KPI có dải tiêu đề màu, lưới 6 biểu đồ mỗi trang (2 cột). Tiêu đề biểu đồ có nền màu. Thêm measure `K02 Growth`, `K03 Growth` (chỉ dương) cho top tăng. Trang cuộn dọc (cao 996).

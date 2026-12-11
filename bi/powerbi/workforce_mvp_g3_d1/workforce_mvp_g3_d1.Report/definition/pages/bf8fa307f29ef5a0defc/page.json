@@ -3,7 +3,7 @@
   "name": "bf8fa307f29ef5a0defc",
   "displayName": "D2 Luồng nhân sự",
   "displayOption": "FitToWidth",
-  "height": 1050,
+  "height": 996,
   "width": 1280,
   "objects": {
     "background": [
@@ -17,6 +17,13 @@
                     "Value": "'#F3F5F8'"
                   }
                 }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
               }
             }
           }

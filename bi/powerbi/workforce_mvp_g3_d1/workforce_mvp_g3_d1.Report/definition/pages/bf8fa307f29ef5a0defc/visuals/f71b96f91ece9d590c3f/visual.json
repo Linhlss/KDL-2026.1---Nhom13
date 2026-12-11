@@ -1,0 +1,54 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "f71b96f91ece9d590c3f",
+  "position": {
+    "x": 220,
+    "y": 46,
+    "z": 15000,
+    "height": 26,
+    "width": 1048,
+    "tabOrder": 15000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Lượt rời cơ quan lớn hơn lượt tiếp nhận ở cả 4 kỳ báo cáo (04/2025: 24,088 so với 7,153 lượt)",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#1F7A70",
+                      "fontFamily": "Segoe UI",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -35,6 +35,14 @@ table dim_action_category
 		formatString: 0.00%;-0.00%;0.00%
 		lineageTag: 60381a9e-5c00-5a7b-933b-d3a23d3d1336
 
+	measure 'K02 Growth' = VAR k = [K02 Change] RETURN IF ( NOT ISBLANK ( k ) && k > 0, k )
+		formatString: #,0
+		lineageTag: 25a4dc0a-33aa-521f-9a4f-b50d8b92525d
+
+	measure 'K03 Growth' = VAR k = [K03 MoM %] RETURN IF ( NOT ISBLANK ( k ) && k > 0, k )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: c45d636e-6e91-5143-ab02-e08ab1898539
+
 	measure 'K04 Agency Share' = DIVIDE ( [K01 Headcount], CALCULATE ( [K01 Headcount], REMOVEFILTERS ( dim_agency ) ) )
 		formatString: 0.0%;-0.0%;0.0%
 		lineageTag: 4690f155-5959-484d-ae8b-e95a954bd25c

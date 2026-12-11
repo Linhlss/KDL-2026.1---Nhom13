@@ -3,7 +3,7 @@
   "name": "0ce1c7cc0669085ce849",
   "displayName": "D1 Tổng quan",
   "displayOption": "FitToWidth",
-  "height": 1050,
+  "height": 996,
   "width": 1280,
   "objects": {
     "background": [
@@ -17,6 +17,13 @@
                     "Value": "'#F3F5F8'"
                   }
                 }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
               }
             }
           }
@@ -54,7 +61,7 @@
     },
     {
       "source": "02e27b588f73cede339c",
-      "target": "2e947d7bf25356bd98af",
+      "target": "0b85fb889c1cc2242ff9",
       "type": "NoFilter"
     }
   ]
