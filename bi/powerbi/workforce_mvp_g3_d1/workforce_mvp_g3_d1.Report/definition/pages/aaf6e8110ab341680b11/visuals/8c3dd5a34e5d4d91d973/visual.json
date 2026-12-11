@@ -2,37 +2,18 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "8c3dd5a34e5d4d91d973",
   "position": {
-    "x": 247.3,
-    "y": 164,
-    "z": 19000,
-    "height": 34,
-    "width": 111.9,
-    "tabOrder": 19000
+    "x": 99.4,
+    "y": 158,
+    "z": 18000,
+    "height": 36,
+    "width": 189.6,
+    "tabOrder": 18000
   },
   "visual": {
-    "visualType": "areaChart",
+    "visualType": "cardVisual",
     "query": {
       "queryState": {
-        "Category": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "dim_month"
-                    }
-                  },
-                  "Property": "month_label"
-                }
-              },
-              "queryRef": "dim_month.month_label",
-              "nativeQueryRef": "month_label",
-              "active": true
-            }
-          ]
-        },
-        "Y": {
+        "Data": {
           "projections": [
             {
               "field": {
@@ -50,27 +31,10 @@
             }
           ]
         }
-      },
-      "sortDefinition": {
-        "sort": [
-          {
-            "field": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "dim_month"
-                  }
-                },
-                "Property": "month_label"
-              }
-            },
-            "direction": "Ascending"
-          }
-        ]
       }
     },
     "objects": {
-      "legend": [
+      "label": [
         {
           "properties": {
             "show": {
@@ -80,75 +44,66 @@
                 }
               }
             }
+          },
+          "selector": {
+            "metadata": "dim_action_category.K01 Prev"
           }
         }
       ],
-      "categoryAxis": [
+      "value": [
         {
           "properties": {
-            "show": {
+            "labelDisplayUnits": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "1D"
                 }
               }
-            }
-          }
-        }
-      ],
-      "valueAxis": [
-        {
-          "properties": {
-            "show": {
+            },
+            "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "26D"
                 }
               }
-            }
-          }
-        }
-      ],
-      "gridlines": [
-        {
-          "properties": {
-            "show": {
+            },
+            "bold": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
-            }
-          }
-        }
-      ],
-      "labels": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "dataPoint": [
-        {
-          "properties": {
-            "fill": {
+            },
+            "fontColor": {
               "solid": {
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#B45309'"
+                      "Value": "'#1B2430'"
                     }
                   }
                 }
               }
             }
+          },
+          "selector": {
+            "metadata": "dim_action_category.K01 Prev"
+          }
+        }
+      ],
+      "outline": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
           }
         }
       ]
@@ -163,6 +118,13 @@
                   "Value": "false"
                 }
               }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Headcount tháng 04/2025 (người)'"
+                }
+              }
             }
           }
         }
@@ -170,23 +132,10 @@
       "subTitle": [
         {
           "properties": {
-            "show": {
+            "text": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "background": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
+                  "Value": "'Số bản ghi của một snapshot'"
                 }
               }
             }
@@ -212,7 +161,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Xu hướng 4 tháng: Headcount kỳ trước (người)'"
+                  "Value": "'Headcount kỳ trước (người): Snapshot cuối tháng liền trước'"
                 }
               }
             }
@@ -221,83 +170,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "8b0ed053aeb785fcaa65",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dim_month"
-              }
-            },
-            "Property": "month_key"
-          }
-        },
-        "type": "Categorical",
-        "filter": {
-          "Version": 2,
-          "From": [
-            {
-              "Name": "d",
-              "Entity": "dim_month",
-              "Type": 0
-            }
-          ],
-          "Where": [
-            {
-              "Condition": {
-                "In": {
-                  "Expressions": [
-                    {
-                      "Column": {
-                        "Expression": {
-                          "SourceRef": {
-                            "Source": "d"
-                          }
-                        },
-                        "Property": "month_key"
-                      }
-                    }
-                  ],
-                  "Values": [
-                    [
-                      {
-                        "Literal": {
-                          "Value": "202503L"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "202504L"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "202505L"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "202506L"
-                        }
-                      }
-                    ]
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      }
-    ]
   }
 }

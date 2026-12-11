@@ -3,7 +3,7 @@
   "name": "796e137f7d071e08f428",
   "position": {
     "x": 88.0,
-    "y": 690,
+    "y": 1020,
     "z": 13000,
     "height": 24,
     "width": 1168.0,
@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Nguồn: OPM EHRI, snapshot 03–06/2025 · Mart workforce_monthly · Làm mới dữ liệu: [ngày]",
+                    "value": "Nguồn: OPM EHRI, snapshot 03–06/2025 · Mart workforce_monthly · Kỳ dữ liệu mới nhất: 06/2025",
                     "textStyle": {
                       "fontSize": "11pt",
                       "color": "#4a5663"

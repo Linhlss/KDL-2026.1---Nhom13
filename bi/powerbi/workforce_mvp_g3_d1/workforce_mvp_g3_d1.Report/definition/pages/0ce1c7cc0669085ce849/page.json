@@ -2,8 +2,8 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
   "name": "0ce1c7cc0669085ce849",
   "displayName": "D1 Tổng quan",
-  "displayOption": "FitToPage",
-  "height": 720,
+  "displayOption": "FitToWidth",
+  "height": 1050,
   "width": 1280,
   "objects": {
     "background": [
@@ -54,22 +54,7 @@
     },
     {
       "source": "02e27b588f73cede339c",
-      "target": "bbbf3f1f2ad7a17ba719",
-      "type": "NoFilter"
-    },
-    {
-      "source": "02e27b588f73cede339c",
-      "target": "de669a42411f57e2b9f3",
-      "type": "NoFilter"
-    },
-    {
-      "source": "02e27b588f73cede339c",
-      "target": "49e516cba1422ea39ed3",
-      "type": "NoFilter"
-    },
-    {
-      "source": "02e27b588f73cede339c",
-      "target": "8ab08005afb4212beae3",
+      "target": "2e947d7bf25356bd98af",
       "type": "NoFilter"
     }
   ]

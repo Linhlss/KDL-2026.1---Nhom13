@@ -2,8 +2,8 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
   "name": "bf8fa307f29ef5a0defc",
   "displayName": "D2 Luồng nhân sự",
-  "displayOption": "FitToPage",
-  "height": 720,
+  "displayOption": "FitToWidth",
+  "height": 1050,
   "width": 1280,
   "objects": {
     "background": [
@@ -43,28 +43,13 @@
   },
   "visualInteractions": [
     {
-      "source": "937a7ed772669478c36a",
-      "target": "5df9ec2d7a77ecfebdff",
+      "source": "1f3a929e0b5cde3675b7",
+      "target": "fa155818873072ebcf8c",
       "type": "NoFilter"
     },
     {
-      "source": "937a7ed772669478c36a",
-      "target": "ce49f94b1ec24540b4b1",
-      "type": "NoFilter"
-    },
-    {
-      "source": "937a7ed772669478c36a",
-      "target": "d4cd2cf49c878398f54b",
-      "type": "NoFilter"
-    },
-    {
-      "source": "937a7ed772669478c36a",
-      "target": "52822727fcfb91f112ba",
-      "type": "NoFilter"
-    },
-    {
-      "source": "937a7ed772669478c36a",
-      "target": "1d1ae3fc1b1f4cdf2a76",
+      "source": "1f3a929e0b5cde3675b7",
+      "target": "66b6d5546606eeb80875",
       "type": "NoFilter"
     }
   ]

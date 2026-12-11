@@ -2,145 +2,53 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "f3a114fb4ce0e07304a4",
   "position": {
-    "x": 689.1,
-    "y": 158,
-    "z": 31000,
-    "height": 36,
-    "width": 147.9,
-    "tabOrder": 31000
+    "x": 911.9,
+    "y": 160,
+    "z": 32000,
+    "height": 38,
+    "width": 36.0,
+    "tabOrder": 32000
   },
   "visual": {
-    "visualType": "cardVisual",
-    "query": {
-      "queryState": {
-        "Data": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "dim_action_category"
-                    }
-                  },
-                  "Property": "K02 Change"
-                }
-              },
-              "queryRef": "dim_action_category.K02 Change",
-              "nativeQueryRef": "K02 Change"
-            }
-          ]
-        }
-      }
-    },
+    "visualType": "image",
     "objects": {
-      "label": [
+      "general": [
         {
           "properties": {
-            "show": {
+            "imageUrl": {
               "expr": {
-                "Literal": {
-                  "Value": "false"
+                "ResourcePackageItem": {
+                  "PackageName": "RegisteredResources",
+                  "PackageType": 1,
+                  "ItemName": "ic_d3_updown.png"
                 }
               }
             }
-          },
-          "selector": {
-            "metadata": "dim_action_category.K02 Change"
           }
         }
       ],
-      "value": [
+      "imageScaling": [
         {
           "properties": {
-            "labelDisplayUnits": {
+            "imageScalingType": {
               "expr": {
                 "Literal": {
-                  "Value": "1D"
-                }
-              }
-            },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "24D"
-                }
-              }
-            },
-            "bold": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Measure": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "workforce_monthly"
-                        }
-                      },
-                      "Property": "MoM Color"
-                    }
-                  }
+                  "Value": "'Fit'"
                 }
               }
             }
-          },
-          "selector": {
-            "metadata": "dim_action_category.K02 Change"
-          }
-        }
-      ],
-      "outline": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          },
-          "selector": {
-            "id": "default"
           }
         }
       ]
     },
     "visualContainerObjects": {
-      "title": [
+      "background": [
         {
           "properties": {
             "show": {
               "expr": {
                 "Literal": {
                   "Value": "false"
-                }
-              }
-            },
-            "text": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Headcount tháng 04/2025 (người)'"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "subTitle": [
-        {
-          "properties": {
-            "text": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Số bản ghi của một snapshot'"
                 }
               }
             }
@@ -166,7 +74,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Thay đổi K02 (người): Lệch so với kỳ liền trước'"
+                  "Value": "'Biểu tượng: Thay đổi K02 (người)'"
                 }
               }
             }

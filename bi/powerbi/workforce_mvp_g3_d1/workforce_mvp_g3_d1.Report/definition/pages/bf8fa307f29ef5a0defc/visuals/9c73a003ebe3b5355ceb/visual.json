@@ -2,7 +2,7 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "9c73a003ebe3b5355ceb",
   "position": {
-    "x": 677.7,
+    "x": 382.8,
     "y": 68,
     "z": 13000,
     "height": 56,
@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dim_action_category"
+                      "Entity": "dim_agency"
                     }
                   },
-                  "Property": "family_label"
+                  "Property": "agency_code"
                 }
               },
-              "queryRef": "dim_action_category.family_label",
-              "nativeQueryRef": "family_label",
+              "queryRef": "dim_agency.agency_code",
+              "nativeQueryRef": "agency_code",
               "active": true
             }
           ]
@@ -59,7 +59,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Loại hành động'"
+                  "Value": "'Cơ quan'"
                 }
               }
             },
@@ -196,7 +196,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Bộ lọc Loại hành động'"
+                  "Value": "'Bộ lọc Cơ quan'"
                 }
               }
             }

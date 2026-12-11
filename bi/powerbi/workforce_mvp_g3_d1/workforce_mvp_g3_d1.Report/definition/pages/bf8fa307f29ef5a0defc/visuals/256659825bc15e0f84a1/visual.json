@@ -2,41 +2,32 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "256659825bc15e0f84a1",
   "position": {
-    "x": 1221.9,
-    "y": 140,
-    "z": 41000,
-    "height": 26,
-    "width": 24.6,
-    "tabOrder": 41000
+    "x": 88.0,
+    "y": 962,
+    "z": 44000,
+    "height": 50,
+    "width": 1168.0,
+    "tabOrder": 44000
   },
   "visual": {
-    "visualType": "image",
+    "visualType": "textbox",
     "objects": {
       "general": [
         {
           "properties": {
-            "imageUrl": {
-              "expr": {
-                "ResourcePackageItem": {
-                  "PackageName": "RegisteredResources",
-                  "PackageType": 1,
-                  "ItemName": "ic_d2_calendar.png"
-                }
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Cách đọc. Mỗi lượt là một bản ghi hành động, không phải một người; K08 = tiếp nhận − rời theo lượt, khác thay đổi headcount.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#26323f"
+                    }
+                  }
+                ]
               }
-            }
-          }
-        }
-      ],
-      "imageScaling": [
-        {
-          "properties": {
-            "imageScalingType": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Fit'"
-                }
-              }
-            }
+            ]
           }
         }
       ]
@@ -48,33 +39,18 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
-            }
-          }
-        }
-      ],
-      "border": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "general": [
-        {
-          "properties": {
-            "altText": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Biểu tượng: Kỳ báo cáo đang chọn'"
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#DDEEEB'"
+                    }
+                  }
                 }
               }
             }

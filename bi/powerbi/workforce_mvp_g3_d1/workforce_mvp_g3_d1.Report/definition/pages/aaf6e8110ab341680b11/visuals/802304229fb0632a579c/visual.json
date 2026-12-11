@@ -2,41 +2,32 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "802304229fb0632a579c",
   "position": {
-    "x": 1221.9,
-    "y": 140,
-    "z": 41000,
-    "height": 26,
-    "width": 24.6,
-    "tabOrder": 41000
+    "x": 88.0,
+    "y": 962,
+    "z": 42000,
+    "height": 50,
+    "width": 1168.0,
+    "tabOrder": 42000
   },
   "visual": {
-    "visualType": "image",
+    "visualType": "textbox",
     "objects": {
       "general": [
         {
           "properties": {
-            "imageUrl": {
-              "expr": {
-                "ResourcePackageItem": {
-                  "PackageName": "RegisteredResources",
-                  "PackageType": 1,
-                  "ItemName": "ic_d3_percent.png"
-                }
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Cách đọc. Thay đổi là hiệu hai snapshot cùng phạm vi lọc, không nêu nguyên nhân; ô trống nghĩa là thiếu một kỳ, không phải 0.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#26323f"
+                    }
+                  }
+                ]
               }
-            }
-          }
-        }
-      ],
-      "imageScaling": [
-        {
-          "properties": {
-            "imageScalingType": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Fit'"
-                }
-              }
-            }
+            ]
           }
         }
       ]
@@ -48,33 +39,18 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
-            }
-          }
-        }
-      ],
-      "border": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "general": [
-        {
-          "properties": {
-            "altText": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Biểu tượng: Thay đổi theo tháng K03 (%)'"
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F6E9D3'"
+                    }
+                  }
                 }
               }
             }

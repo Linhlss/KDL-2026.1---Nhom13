@@ -2,84 +2,51 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "ad66d8a3fb3b36a88d2e",
   "position": {
-    "x": 99.4,
-    "y": 158,
-    "z": 17000,
-    "height": 36,
-    "width": 147.9,
-    "tabOrder": 17000
+    "x": 88.0,
+    "y": 134,
+    "z": 16000,
+    "height": 88,
+    "width": 3.8,
+    "tabOrder": 16000
   },
   "visual": {
-    "visualType": "cardVisual",
-    "query": {
-      "queryState": {
-        "Data": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "dim_action_category"
-                    }
-                  },
-                  "Property": "K01 Prev"
-                }
-              },
-              "queryRef": "dim_action_category.K01 Prev",
-              "nativeQueryRef": "K01 Prev"
-            }
-          ]
-        }
-      }
-    },
+    "visualType": "shape",
     "objects": {
-      "label": [
+      "shape": [
         {
           "properties": {
-            "show": {
+            "tileShape": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "'rectangle'"
                 }
               }
             }
-          },
-          "selector": {
-            "metadata": "dim_action_category.K01 Prev"
           }
         }
       ],
-      "value": [
+      "rotation": [
         {
           "properties": {
-            "labelDisplayUnits": {
+            "shapeAngle": {
               "expr": {
                 "Literal": {
-                  "Value": "1D"
+                  "Value": "0L"
                 }
               }
-            },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "24D"
-                }
-              }
-            },
-            "bold": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "fontColor": {
+            }
+          }
+        }
+      ],
+      "fill": [
+        {
+          "properties": {
+            "fillColor": {
               "solid": {
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1B2430'"
+                      "Value": "'#B45309'"
                     }
                   }
                 }
@@ -87,7 +54,7 @@
             }
           },
           "selector": {
-            "metadata": "dim_action_category.K01 Prev"
+            "id": "default"
           }
         }
       ],
@@ -109,39 +76,6 @@
       ]
     },
     "visualContainerObjects": {
-      "title": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "text": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Headcount tháng 04/2025 (người)'"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "subTitle": [
-        {
-          "properties": {
-            "text": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Số bản ghi của một snapshot'"
-                }
-              }
-            }
-          }
-        }
-      ],
       "border": [
         {
           "properties": {
@@ -151,17 +85,11 @@
                   "Value": "false"
                 }
               }
-            }
-          }
-        }
-      ],
-      "general": [
-        {
-          "properties": {
-            "altText": {
+            },
+            "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "'Headcount kỳ trước (người): Snapshot cuối tháng liền trước'"
+                  "Value": "0D"
                 }
               }
             }
@@ -170,5 +98,6 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  }
+  },
+  "howCreated": "InsertVisualButton"
 }

@@ -3,11 +3,11 @@
   "name": "9a5fa18cd7a88549c5d1",
   "position": {
     "x": 8,
-    "y": 176,
-    "z": 7000,
+    "y": 84,
+    "z": 6000,
     "height": 46,
     "width": 56,
-    "tabOrder": 7000
+    "tabOrder": 6000
   },
   "visual": {
     "visualType": "actionButton",
@@ -42,7 +42,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'D2'"
+                  "Value": "'D1'"
                 }
               }
             },
@@ -157,14 +157,14 @@
             "tooltipPlaceholderText": {
               "expr": {
                 "Literal": {
-                  "Value": "'D2 Luồng NS'"
+                  "Value": "'D1 Tổng quan'"
                 }
               }
             },
             "navigationSection": {
               "expr": {
                 "Literal": {
-                  "Value": "'bf8fa307f29ef5a0defc'"
+                  "Value": "'0ce1c7cc0669085ce849'"
                 }
               }
             }
@@ -177,7 +177,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Chuyển đến trang D2 Luồng NS'"
+                  "Value": "'Chuyển đến trang D1 Tổng quan'"
                 }
               }
             }

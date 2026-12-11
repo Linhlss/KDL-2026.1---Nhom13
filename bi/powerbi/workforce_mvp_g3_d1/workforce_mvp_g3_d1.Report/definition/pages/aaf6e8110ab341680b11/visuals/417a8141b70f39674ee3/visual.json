@@ -3,11 +3,11 @@
   "name": "417a8141b70f39674ee3",
   "position": {
     "x": 2,
-    "y": 224,
-    "z": 8000,
+    "y": 132,
+    "z": 7000,
     "height": 18,
     "width": 68,
-    "tabOrder": 8000
+    "tabOrder": 7000
   },
   "visual": {
     "visualType": "textbox",
@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Luồng NS",
+                    "value": "Tổng quan",
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold",
                       "fontSize": "9pt",

@@ -3,7 +3,7 @@
   "name": "b3c86878db8232537607",
   "position": {
     "x": 88.0,
-    "y": 632,
+    "y": 962,
     "z": 12000,
     "height": 50,
     "width": 1168.0,
@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Cách đọc. Headcount là số bản ghi Employment của một snapshot cuối tháng, không cộng các tháng và không đồng nghĩa một người duy nhất qua các tháng. Chỉ có 4 kỳ nên đường xu thế chỉ nói về ngắn hạn, không kết luận mùa vụ hay dự báo.",
+                    "value": "Cách đọc. Headcount là số bản ghi Employment cuối mỗi tháng, không cộng các tháng; chỉ có 4 kỳ nên xu thế chỉ nói về ngắn hạn.",
                     "textStyle": {
                       "fontSize": "12pt",
                       "color": "#26323f"

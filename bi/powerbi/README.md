@@ -48,4 +48,4 @@ Sửa thêm ngoài danh sách: thẻ K02 không còn chữ "Giảm" và icon mũ
 - Publish to web do TV4 thực hiện sau khi review xong.
 
 ## Giao diện v15
-Thanh menu dọc bên trái (nút D1/D2/D3, trang đang chọn tô màu), thẻ KPI có sparkline 4 tháng (không bị slicer tháng lọc) và biểu tượng nhỏ, thẻ/biểu đồ có bóng nhẹ. Thuộc tính `dropShadow` và nút điều hướng cần xác nhận hiển thị trong Power BI Desktop.
+Thanh menu dọc bên trái (nút D1/D2/D3, trang đang chọn tô màu), thẻ/biểu đồ có bóng nhẹ. Mỗi trang cao 1050 và cuộn dọc (FitToWidth); phần dưới có 2 bảng chi tiết mỗi trang (D1: theo cơ quan, theo tháng; D2: theo cơ quan, theo loại hành động; D3: cơ quan tăng nhiều nhất, theo tháng). Đã thử sparkline trong thẻ KPI nhưng hiển thị lỗi nên bỏ.

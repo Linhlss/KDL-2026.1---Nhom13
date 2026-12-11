@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "8b0ed053aeb785fcaa65",
+  "position": {
+    "x": 99.4,
+    "y": 196,
+    "z": 19000,
+    "height": 20,
+    "width": 256.0,
+    "tabOrder": 19000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Snapshot cuối tháng liền trước",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#4a5663"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

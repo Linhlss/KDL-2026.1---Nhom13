@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "9abece234312aa3179a9",
   "position": {
-    "x": 689.1,
-    "y": 196,
-    "z": 39000,
+    "x": 983.9,
+    "y": 140,
+    "z": 41000,
     "height": 20,
-    "width": 256.0,
-    "tabOrder": 39000
+    "width": 213.3,
+    "tabOrder": 41000
   },
   "visual": {
     "visualType": "textbox",
@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Giữ 2 chữ số vì mức đổi dưới 1%",
+                    "value": "Tỷ trọng cơ quan được chọn (%)",
                     "textStyle": {
                       "fontSize": "11pt",
                       "color": "#4a5663"

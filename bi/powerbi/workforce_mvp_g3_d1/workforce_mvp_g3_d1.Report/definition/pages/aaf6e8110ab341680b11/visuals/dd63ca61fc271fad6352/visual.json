@@ -3,11 +3,11 @@
   "name": "dd63ca61fc271fad6352",
   "position": {
     "x": 8,
-    "y": 268,
-    "z": 9000,
+    "y": 176,
+    "z": 8000,
     "height": 46,
     "width": 56,
-    "tabOrder": 9000
+    "tabOrder": 8000
   },
   "visual": {
     "visualType": "actionButton",
@@ -42,7 +42,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'D3'"
+                  "Value": "'D2'"
                 }
               }
             },
@@ -65,7 +65,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#FFFFFF'"
+                      "Value": "'#C9D3E0'"
                     }
                   }
                 }
@@ -103,7 +103,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#B45309'"
+                      "Value": "'#2B3F5C'"
                     }
                   }
                 }
@@ -123,7 +123,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#B45309'"
+                      "Value": "'#1D3150'"
                     }
                   }
                 }
@@ -157,14 +157,14 @@
             "tooltipPlaceholderText": {
               "expr": {
                 "Literal": {
-                  "Value": "'D3 Thay đổi'"
+                  "Value": "'D2 Luồng NS'"
                 }
               }
             },
             "navigationSection": {
               "expr": {
                 "Literal": {
-                  "Value": "'aaf6e8110ab341680b11'"
+                  "Value": "'bf8fa307f29ef5a0defc'"
                 }
               }
             }
@@ -177,7 +177,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Chuyển đến trang D3 Thay đổi'"
+                  "Value": "'Chuyển đến trang D2 Luồng NS'"
                 }
               }
             }
