@@ -2,39 +2,116 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "83117531cc979e4f3f6e",
   "position": {
-    "x": 220.0,
-    "y": 78,
+    "x": 925.3,
+    "y": 8,
     "z": 15000,
-    "height": 84,
-    "width": 253.0,
+    "height": 34,
+    "width": 342.7,
     "tabOrder": 15000
   },
   "visual": {
-    "visualType": "shape",
+    "visualType": "actionButton",
     "objects": {
-      "shape": [
+      "icon": [
         {
           "properties": {
-            "tileShape": {
+            "show": {
               "expr": {
                 "Literal": {
-                  "Value": "'rectangle'"
+                  "Value": "false"
                 }
               }
             }
           }
         }
       ],
-      "rotation": [
+      "text": [
         {
           "properties": {
-            "shapeAngle": {
+            "show": {
               "expr": {
                 "Literal": {
-                  "Value": "0L"
+                  "Value": "true"
                 }
               }
             }
+          }
+        },
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'D3 · Thay đổi'"
+                }
+              }
+            },
+            "horizontalAlignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'center'"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#26323F'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ],
+      "outline": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        },
+        {
+          "properties": {
+            "lineColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#C9D3E0'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
           }
         }
       ],
@@ -57,54 +134,10 @@
             "id": "default"
           }
         }
-      ],
-      "outline": [
-        {
-          "properties": {
-            "lineColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#DDE3EA'"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "id": "default"
-          }
-        }
       ]
     },
     "visualContainerObjects": {
-      "border": [
-        {
-          "properties": {
-            "radius": {
-              "expr": {
-                "Literal": {
-                  "Value": "6D"
-                }
-              }
-            },
-            "color": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#DDE3EA'"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      ],
-      "dropShadow": [
+      "visualLink": [
         {
           "properties": {
             "show": {
@@ -114,56 +147,37 @@
                 }
               }
             },
-            "preset": {
+            "type": {
               "expr": {
                 "Literal": {
-                  "Value": "'Custom'"
+                  "Value": "'PageNavigation'"
                 }
               }
             },
-            "position": {
+            "tooltipPlaceholderText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Outer'"
+                  "Value": "'D3 · Thay đổi'"
                 }
               }
             },
-            "color": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#1F2D3D'"
-                    }
-                  }
-                }
-              }
-            },
-            "transparency": {
+            "navigationSection": {
               "expr": {
                 "Literal": {
-                  "Value": "90D"
+                  "Value": "'aaf6e8110ab341680b11'"
                 }
               }
-            },
-            "shadowBlur": {
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "8D"
-                }
-              }
-            },
-            "shadowDistance": {
-              "expr": {
-                "Literal": {
-                  "Value": "2D"
-                }
-              }
-            },
-            "angle": {
-              "expr": {
-                "Literal": {
-                  "Value": "90D"
+                  "Value": "'Chuyển đến trang D2 Luồng NS'"
                 }
               }
             }

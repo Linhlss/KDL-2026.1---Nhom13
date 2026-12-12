@@ -3,9 +3,9 @@
   "name": "1a3722feca00132b3c8f",
   "position": {
     "x": 14,
-    "y": 684,
+    "y": 454,
     "z": 10000,
-    "height": 26,
+    "height": 140,
     "width": 182,
     "tabOrder": 10000
   },
@@ -19,12 +19,11 @@
               {
                 "textRuns": [
                   {
-                    "value": "Nhóm 13 · DW/BI MI4214 · TV4 (BI)",
+                    "value": "Mỗi lượt là một bản ghi hành động, không phải một người; K08 = tiếp nhận − rời theo lượt, khác thay đổi headcount.",
                     "textStyle": {
-                      "fontSize": "8pt",
-                      "color": "#FFFFFF",
-                      "fontFamily": "Segoe UI",
-                      "fontWeight": "bold"
+                      "fontSize": "9pt",
+                      "color": "#E8EEF5",
+                      "fontFamily": "Segoe UI"
                     }
                   }
                 ]

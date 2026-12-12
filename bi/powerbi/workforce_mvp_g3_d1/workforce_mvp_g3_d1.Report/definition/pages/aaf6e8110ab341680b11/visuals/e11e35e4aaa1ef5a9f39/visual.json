@@ -1,13 +1,13 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
-  "name": "39eb92107eff2afd3f89",
+  "name": "e11e35e4aaa1ef5a9f39",
   "position": {
-    "x": 573.3,
-    "y": 716,
-    "z": 43000,
+    "x": 926.7,
+    "y": 690,
+    "z": 45000,
     "height": 250,
     "width": 341.3,
-    "tabOrder": 43000
+    "tabOrder": 45000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -42,12 +42,12 @@
                       "Entity": "dim_action_category"
                     }
                   },
-                  "Property": "K02 Growth"
+                  "Property": "K03 Growth"
                 }
               },
-              "queryRef": "dim_action_category.K02 Growth",
-              "nativeQueryRef": "K02 Growth",
-              "displayName": "Thay đổi"
+              "queryRef": "dim_action_category.K03 Growth",
+              "nativeQueryRef": "K03 Growth",
+              "displayName": "Thay đổi %"
             }
           ]
         }
@@ -62,7 +62,7 @@
                     "Entity": "dim_action_category"
                   }
                 },
-                "Property": "K02 Growth"
+                "Property": "K03 Growth"
               }
             },
             "direction": "Descending"
@@ -107,7 +107,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2E7D32'"
+                      "Value": "'#1F7A70'"
                     }
                   }
                 }
@@ -170,7 +170,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Top 10 tăng nhiều nhất'"
+                  "Value": "'Top 10 tăng nhanh nhất'"
                 }
               }
             },
@@ -233,7 +233,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Người · trống nếu không có cơ quan tăng'"
+                  "Value": "'% so với kỳ trước · trống nếu không tăng'"
                 }
               }
             },
@@ -249,7 +249,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#5B6877'"
+                      "Value": "'#DCE4EE'"
                     }
                   }
                 }
@@ -423,7 +423,7 @@
                                 "Source": "w"
                               }
                             },
-                            "Property": "K02 Growth"
+                            "Property": "K03 Growth"
                           }
                         }
                       }
@@ -476,7 +476,7 @@
                 "Entity": "dim_action_category"
               }
             },
-            "Property": "K02 Growth"
+            "Property": "K03 Growth"
           }
         },
         "type": "Advanced",
@@ -503,7 +503,7 @@
                               "Source": "d"
                             }
                           },
-                          "Property": "K02 Growth"
+                          "Property": "K03 Growth"
                         }
                       },
                       "Right": {

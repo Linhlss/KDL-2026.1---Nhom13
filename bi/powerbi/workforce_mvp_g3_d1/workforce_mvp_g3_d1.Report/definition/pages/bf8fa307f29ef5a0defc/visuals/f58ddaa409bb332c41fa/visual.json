@@ -2,7 +2,7 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "f58ddaa409bb332c41fa",
   "position": {
-    "x": 925.3,
+    "x": 220.0,
     "y": 8,
     "z": 13000,
     "height": 34,
@@ -42,7 +42,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'D3 · Thay đổi'"
+                  "Value": "'D1 · Tổng quan'"
                 }
               }
             },
@@ -157,14 +157,14 @@
             "tooltipPlaceholderText": {
               "expr": {
                 "Literal": {
-                  "Value": "'D3 · Thay đổi'"
+                  "Value": "'D1 · Tổng quan'"
                 }
               }
             },
             "navigationSection": {
               "expr": {
                 "Literal": {
-                  "Value": "'aaf6e8110ab341680b11'"
+                  "Value": "'0ce1c7cc0669085ce849'"
                 }
               }
             }

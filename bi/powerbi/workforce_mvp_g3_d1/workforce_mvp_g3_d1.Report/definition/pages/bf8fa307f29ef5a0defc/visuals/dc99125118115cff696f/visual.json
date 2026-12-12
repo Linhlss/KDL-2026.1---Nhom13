@@ -1,13 +1,13 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
-  "name": "79668e0c090bf189d513",
+  "name": "dc99125118115cff696f",
   "position": {
-    "x": 220,
-    "y": 716,
-    "z": 42000,
+    "x": 926.7,
+    "y": 690,
+    "z": 46000,
     "height": 250,
     "width": 341.3,
-    "tabOrder": 42000
+    "tabOrder": 46000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -42,12 +42,12 @@
                       "Entity": "personnel_flows_monthly"
                     }
                   },
-                  "Property": "K06 Accessions"
+                  "Property": "K08 Event Difference"
                 }
               },
-              "queryRef": "personnel_flows_monthly.K06 Accessions",
-              "nativeQueryRef": "K06 Accessions",
-              "displayName": "Tiếp nhận"
+              "queryRef": "personnel_flows_monthly.K08 Event Difference",
+              "nativeQueryRef": "K08 Event Difference",
+              "displayName": "Chênh lệch"
             }
           ]
         }
@@ -62,10 +62,10 @@
                     "Entity": "personnel_flows_monthly"
                   }
                 },
-                "Property": "K06 Accessions"
+                "Property": "K08 Event Difference"
               }
             },
-            "direction": "Descending"
+            "direction": "Ascending"
           }
         ],
         "isDefaultSort": true
@@ -107,7 +107,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1F7A70'"
+                      "Value": "'#B3261E'"
                     }
                   }
                 }
@@ -170,7 +170,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Top 10 cơ quan tiếp nhận'"
+                  "Value": "'Top 10 thiếu hụt tiếp nhận − rời'"
                 }
               }
             },
@@ -233,7 +233,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Lượt · tháng đang chọn'"
+                  "Value": "'Lượt · K08 âm lớn nhất'"
                 }
               }
             },
@@ -249,7 +249,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#5B6877'"
+                      "Value": "'#DCE4EE'"
                     }
                   }
                 }
@@ -415,7 +415,7 @@
                     ],
                     "OrderBy": [
                       {
-                        "Direction": 2,
+                        "Direction": 1,
                         "Expression": {
                           "Measure": {
                             "Expression": {
@@ -423,7 +423,7 @@
                                 "Source": "w"
                               }
                             },
-                            "Property": "K06 Accessions"
+                            "Property": "K08 Event Difference"
                           }
                         }
                       }
@@ -476,7 +476,7 @@
                 "Entity": "personnel_flows_monthly"
               }
             },
-            "Property": "K06 Accessions"
+            "Property": "K08 Event Difference"
           }
         },
         "type": "Advanced",
@@ -503,7 +503,7 @@
                               "Source": "d"
                             }
                           },
-                          "Property": "K06 Accessions"
+                          "Property": "K08 Event Difference"
                         }
                       },
                       "Right": {

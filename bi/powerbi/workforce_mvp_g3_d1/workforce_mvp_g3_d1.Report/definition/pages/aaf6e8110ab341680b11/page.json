@@ -3,7 +3,7 @@
   "name": "aaf6e8110ab341680b11",
   "displayName": "D3 Thay đổi",
   "displayOption": "FitToWidth",
-  "height": 980,
+  "height": 954,
   "width": 1280,
   "objects": {
     "background": [
@@ -51,7 +51,7 @@
   "visualInteractions": [
     {
       "source": "79c97875a616d77071b5",
-      "target": "b3ef2db0fe9ac63e91ec",
+      "target": "b4d43be19f28f7f99b17",
       "type": "NoFilter"
     }
   ]

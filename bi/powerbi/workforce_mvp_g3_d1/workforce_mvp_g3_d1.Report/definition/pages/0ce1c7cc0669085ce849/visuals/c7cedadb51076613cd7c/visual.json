@@ -1,16 +1,16 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
-  "name": "0b85fb889c1cc2242ff9",
+  "name": "c7cedadb51076613cd7c",
   "position": {
-    "x": 220,
-    "y": 716,
-    "z": 42000,
+    "x": 926.7,
+    "y": 690,
+    "z": 45000,
     "height": 250,
     "width": 341.3,
-    "tabOrder": 42000
+    "tabOrder": 45000
   },
   "visual": {
-    "visualType": "clusteredColumnChart",
+    "visualType": "clusteredBarChart",
     "query": {
       "queryState": {
         "Category": {
@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dim_month"
+                      "Entity": "dim_agency"
                     }
                   },
-                  "Property": "month_label"
+                  "Property": "agency_code"
                 }
               },
-              "queryRef": "dim_month.month_label",
-              "nativeQueryRef": "month_label",
+              "queryRef": "dim_agency.agency_code",
+              "nativeQueryRef": "agency_code",
               "active": true
             }
           ]
@@ -42,12 +42,12 @@
                       "Entity": "dim_action_category"
                     }
                   },
-                  "Property": "K03 MoM %"
+                  "Property": "K02 Growth"
                 }
               },
-              "queryRef": "dim_action_category.K03 MoM %",
-              "nativeQueryRef": "K03 MoM %",
-              "displayName": "Thay đổi %"
+              "queryRef": "dim_action_category.K02 Growth",
+              "nativeQueryRef": "K02 Growth",
+              "displayName": "Thay đổi"
             }
           ]
         }
@@ -56,18 +56,19 @@
         "sort": [
           {
             "field": {
-              "Column": {
+              "Measure": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "dim_month"
+                    "Entity": "dim_action_category"
                   }
                 },
-                "Property": "month_label"
+                "Property": "K02 Growth"
               }
             },
-            "direction": "Ascending"
+            "direction": "Descending"
           }
-        ]
+        ],
+        "isDefaultSort": true
       }
     },
     "objects": {
@@ -98,20 +99,24 @@
           }
         }
       ],
-      "valueAxis": [
+      "dataPoint": [
         {
           "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#2E7D32'"
+                    }
+                  }
                 }
               }
             }
           }
         }
       ],
-      "gridlines": [
+      "valueAxis": [
         {
           "properties": {
             "show": {
@@ -130,44 +135,20 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
+                  "Value": "11D"
                 }
               }
             }
           }
         }
       ],
-      "dataPoint": [
-        {
-          "properties": {
-            "fill": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#B3261E'"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      ],
-      "legend": [
+      "gridlines": [
         {
           "properties": {
             "show": {
               "expr": {
                 "Literal": {
                   "Value": "false"
-                }
-              }
-            },
-            "position": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Top'"
                 }
               }
             }
@@ -189,7 +170,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Tỷ lệ thay đổi theo tháng'"
+                  "Value": "'Top 10 tăng nhiều nhất'"
                 }
               }
             },
@@ -252,7 +233,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'% so với tháng trước'"
+                  "Value": "'Người · trống nếu không có cơ quan tăng'"
                 }
               }
             },
@@ -268,7 +249,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#5B6877'"
+                      "Value": "'#DCE4EE'"
                     }
                   }
                 }
@@ -386,24 +367,76 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "93cb729f1931c09ce220",
+        "name": "2fafe950c2227e972bb4",
         "field": {
           "Column": {
             "Expression": {
               "SourceRef": {
-                "Entity": "dim_month"
+                "Entity": "dim_agency"
               }
             },
-            "Property": "month_key"
+            "Property": "agency_code"
           }
         },
-        "type": "Categorical",
+        "type": "TopN",
         "filter": {
           "Version": 2,
           "From": [
             {
+              "Name": "subquery",
+              "Expression": {
+                "Subquery": {
+                  "Query": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "d",
+                        "Entity": "dim_agency",
+                        "Type": 0
+                      },
+                      {
+                        "Name": "w",
+                        "Entity": "dim_action_category",
+                        "Type": 0
+                      }
+                    ],
+                    "Select": [
+                      {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "d"
+                            }
+                          },
+                          "Property": "agency_code"
+                        },
+                        "Name": "field"
+                      }
+                    ],
+                    "OrderBy": [
+                      {
+                        "Direction": 2,
+                        "Expression": {
+                          "Measure": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "w"
+                              }
+                            },
+                            "Property": "K02 Growth"
+                          }
+                        }
+                      }
+                    ],
+                    "Top": 10
+                  }
+                }
+              },
+              "Type": 2
+            },
+            {
               "Name": "d",
-              "Entity": "dim_month",
+              "Entity": "dim_agency",
               "Type": 0
             }
           ],
@@ -419,40 +452,67 @@
                             "Source": "d"
                           }
                         },
-                        "Property": "month_key"
+                        "Property": "agency_code"
                       }
                     }
                   ],
-                  "Values": [
-                    [
-                      {
+                  "Table": {
+                    "SourceRef": {
+                      "Source": "subquery"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "52d990cc8e3dbe463d3e",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_action_category"
+              }
+            },
+            "Property": "K02 Growth"
+          }
+        },
+        "type": "Advanced",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "d",
+              "Entity": "dim_action_category",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Not": {
+                  "Expression": {
+                    "Comparison": {
+                      "ComparisonKind": 0,
+                      "Left": {
+                        "Measure": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "d"
+                            }
+                          },
+                          "Property": "K02 Growth"
+                        }
+                      },
+                      "Right": {
                         "Literal": {
-                          "Value": "202503L"
+                          "Value": "null"
                         }
                       }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "202504L"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "202505L"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "202506L"
-                        }
-                      }
-                    ]
-                  ]
+                    }
+                  }
                 }
               }
             }

@@ -3,7 +3,7 @@
   "name": "0ce1c7cc0669085ce849",
   "displayName": "D1 Tổng quan",
   "displayOption": "FitToWidth",
-  "height": 980,
+  "height": 954,
   "width": 1280,
   "objects": {
     "background": [
@@ -61,7 +61,7 @@
     },
     {
       "source": "02e27b588f73cede339c",
-      "target": "0b85fb889c1cc2242ff9",
+      "target": "93cb729f1931c09ce220",
       "type": "NoFilter"
     }
   ]

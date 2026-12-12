@@ -5,7 +5,7 @@
     "x": 14,
     "y": 318,
     "z": 8000,
-    "height": 170,
+    "height": 104,
     "width": 182,
     "tabOrder": 8000
   },
@@ -19,11 +19,12 @@
               {
                 "textRuns": [
                   {
-                    "value": "Mỗi lượt là một bản ghi hành động, không phải một người; K08 = tiếp nhận − rời theo lượt, khác thay đổi headcount.",
+                    "value": "Lượt rời cơ quan lớn hơn lượt tiếp nhận ở cả 4 kỳ báo cáo (04/2025: 24,088 so với 7,153 lượt)",
                     "textStyle": {
-                      "fontSize": "9pt",
-                      "color": "#E8EEF5",
-                      "fontFamily": "Segoe UI"
+                      "fontSize": "11pt",
+                      "color": "#FFFFFF",
+                      "fontFamily": "Segoe UI",
+                      "fontWeight": "bold"
                     }
                   }
                 ]

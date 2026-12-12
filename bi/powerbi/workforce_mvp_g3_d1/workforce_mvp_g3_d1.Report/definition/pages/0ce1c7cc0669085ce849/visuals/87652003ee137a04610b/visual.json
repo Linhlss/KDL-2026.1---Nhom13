@@ -2,8 +2,8 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "87652003ee137a04610b",
   "position": {
-    "x": 926.7,
-    "y": 716,
+    "x": 573.3,
+    "y": 690,
     "z": 44000,
     "height": 250,
     "width": 341.3,
@@ -39,15 +39,15 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dim_action_category"
+                      "Entity": "workforce_monthly"
                     }
                   },
-                  "Property": "K02 Growth"
+                  "Property": "K01 Headcount"
                 }
               },
-              "queryRef": "dim_action_category.K02 Growth",
-              "nativeQueryRef": "K02 Growth",
-              "displayName": "Thay đổi"
+              "queryRef": "workforce_monthly.K01 Headcount",
+              "nativeQueryRef": "K01 Headcount",
+              "displayName": "Headcount"
             }
           ]
         }
@@ -59,13 +59,13 @@
               "Measure": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "dim_action_category"
+                    "Entity": "workforce_monthly"
                   }
                 },
-                "Property": "K02 Growth"
+                "Property": "K01 Headcount"
               }
             },
-            "direction": "Descending"
+            "direction": "Ascending"
           }
         ],
         "isDefaultSort": true
@@ -107,7 +107,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2E7D32'"
+                      "Value": "'#1F3A5F'"
                     }
                   }
                 }
@@ -170,7 +170,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Top 10 tăng nhiều nhất'"
+                  "Value": "'10 cơ quan nhỏ nhất'"
                 }
               }
             },
@@ -233,7 +233,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Người · trống nếu không có cơ quan tăng'"
+                  "Value": "'Người · tháng đang chọn'"
                 }
               }
             },
@@ -249,7 +249,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#5B6877'"
+                      "Value": "'#DCE4EE'"
                     }
                   }
                 }
@@ -396,7 +396,7 @@
                       },
                       {
                         "Name": "w",
-                        "Entity": "dim_action_category",
+                        "Entity": "workforce_monthly",
                         "Type": 0
                       }
                     ],
@@ -415,7 +415,7 @@
                     ],
                     "OrderBy": [
                       {
-                        "Direction": 2,
+                        "Direction": 1,
                         "Expression": {
                           "Measure": {
                             "Expression": {
@@ -423,7 +423,7 @@
                                 "Source": "w"
                               }
                             },
-                            "Property": "K02 Growth"
+                            "Property": "K01 Headcount"
                           }
                         }
                       }
@@ -473,10 +473,10 @@
           "Measure": {
             "Expression": {
               "SourceRef": {
-                "Entity": "dim_action_category"
+                "Entity": "workforce_monthly"
               }
             },
-            "Property": "K02 Growth"
+            "Property": "K01 Headcount"
           }
         },
         "type": "Advanced",
@@ -485,7 +485,7 @@
           "From": [
             {
               "Name": "d",
-              "Entity": "dim_action_category",
+              "Entity": "workforce_monthly",
               "Type": 0
             }
           ],
@@ -503,7 +503,7 @@
                               "Source": "d"
                             }
                           },
-                          "Property": "K02 Growth"
+                          "Property": "K01 Headcount"
                         }
                       },
                       "Right": {

@@ -3,11 +3,11 @@
   "name": "fa155818873072ebcf8c",
   "position": {
     "x": 220,
-    "y": 172,
-    "z": 39000,
+    "y": 146,
+    "z": 40000,
     "height": 270,
     "width": 1048,
-    "tabOrder": 39000
+    "tabOrder": 40000
   },
   "visual": {
     "visualType": "clusteredColumnChart",
@@ -304,7 +304,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#5B6877'"
+                      "Value": "'#DCE4EE'"
                     }
                   }
                 }
@@ -422,7 +422,7 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "ef3a30aa0d562e8fe3c0",
+        "name": "0be3f98b6d84ba2e6b5b",
         "field": {
           "Column": {
             "Expression": {

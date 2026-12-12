@@ -3,7 +3,7 @@
   "name": "bf8fa307f29ef5a0defc",
   "displayName": "D2 Luồng nhân sự",
   "displayOption": "FitToWidth",
-  "height": 980,
+  "height": 954,
   "width": 1280,
   "objects": {
     "background": [
@@ -96,12 +96,12 @@
     },
     {
       "source": "db5d08f30727a99c33ef",
-      "target": "79668e0c090bf189d513",
+      "target": "ac60cfa551ca038aeec0",
       "type": "NoFilter"
     },
     {
       "source": "db5d08f30727a99c33ef",
-      "target": "ac60cfa551ca038aeec0",
+      "target": "dc99125118115cff696f",
       "type": "NoFilter"
     }
   ]

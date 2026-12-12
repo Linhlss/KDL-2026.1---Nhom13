@@ -3,11 +3,11 @@
   "name": "bb3e49bb9641f5b615cf",
   "position": {
     "x": 220,
-    "y": 716,
-    "z": 42000,
+    "y": 690,
+    "z": 43000,
     "height": 250,
     "width": 341.3,
-    "tabOrder": 42000
+    "tabOrder": 43000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -249,7 +249,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#5B6877'"
+                      "Value": "'#DCE4EE'"
                     }
                   }
                 }

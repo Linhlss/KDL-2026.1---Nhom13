@@ -3,11 +3,11 @@
   "name": "a4f78d368728068dbe66",
   "position": {
     "x": 750,
-    "y": 454,
-    "z": 41000,
+    "y": 428,
+    "z": 42000,
     "height": 250,
     "width": 518,
-    "tabOrder": 41000
+    "tabOrder": 42000
   },
   "visual": {
     "visualType": "pivotTable",
@@ -279,7 +279,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#5B6877'"
+                      "Value": "'#DCE4EE'"
                     }
                   }
                 }

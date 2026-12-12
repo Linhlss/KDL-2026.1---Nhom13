@@ -5,7 +5,7 @@
     "x": 14,
     "y": 318,
     "z": 8000,
-    "height": 170,
+    "height": 104,
     "width": 182,
     "tabOrder": 8000
   },
@@ -19,11 +19,12 @@
               {
                 "textRuns": [
                   {
-                    "value": "Headcount là số bản ghi Employment cuối mỗi tháng, không cộng các tháng; chỉ có 4 kỳ nên xu thế chỉ nói về ngắn hạn.",
+                    "value": "Headcount giảm liên tiếp 3 kỳ: 2,289,192 → 2,241,780 người (03–06/2025)",
                     "textStyle": {
-                      "fontSize": "9pt",
-                      "color": "#E8EEF5",
-                      "fontFamily": "Segoe UI"
+                      "fontSize": "11pt",
+                      "color": "#FFFFFF",
+                      "fontFamily": "Segoe UI",
+                      "fontWeight": "bold"
                     }
                   }
                 ]

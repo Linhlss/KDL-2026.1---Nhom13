@@ -5,7 +5,7 @@
     "x": 14,
     "y": 318,
     "z": 8000,
-    "height": 170,
+    "height": 104,
     "width": 182,
     "tabOrder": 8000
   },
@@ -19,11 +19,12 @@
               {
                 "textRuns": [
                   {
-                    "value": "Thay đổi là hiệu hai snapshot cùng phạm vi lọc, không nêu nguyên nhân; ô trống nghĩa là thiếu một kỳ, không phải 0.",
+                    "value": "Mức giảm thu hẹp dần: −17,223 (04) → −16,913 (05) → −13,276 người (06/2025)",
                     "textStyle": {
-                      "fontSize": "9pt",
-                      "color": "#E8EEF5",
-                      "fontFamily": "Segoe UI"
+                      "fontSize": "11pt",
+                      "color": "#FFFFFF",
+                      "fontFamily": "Segoe UI",
+                      "fontWeight": "bold"
                     }
                   }
                 ]

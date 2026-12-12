@@ -1,16 +1,16 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
-  "name": "e823f0a7a138b58c833b",
+  "name": "b4d43be19f28f7f99b17",
   "position": {
-    "x": 573.3,
-    "y": 716,
-    "z": 43000,
+    "x": 220,
+    "y": 428,
+    "z": 41000,
     "height": 250,
-    "width": 341.3,
-    "tabOrder": 43000
+    "width": 518,
+    "tabOrder": 41000
   },
   "visual": {
-    "visualType": "clusteredBarChart",
+    "visualType": "clusteredColumnChart",
     "query": {
       "queryState": {
         "Category": {
@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dim_agency"
+                      "Entity": "dim_month"
                     }
                   },
-                  "Property": "agency_code"
+                  "Property": "month_label"
                 }
               },
-              "queryRef": "dim_agency.agency_code",
-              "nativeQueryRef": "agency_code",
+              "queryRef": "dim_month.month_label",
+              "nativeQueryRef": "month_label",
               "active": true
             }
           ]
@@ -39,15 +39,15 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "workforce_monthly"
+                      "Entity": "dim_action_category"
                     }
                   },
-                  "Property": "K01 Headcount"
+                  "Property": "K02 Change"
                 }
               },
-              "queryRef": "workforce_monthly.K01 Headcount",
-              "nativeQueryRef": "K01 Headcount",
-              "displayName": "Headcount"
+              "queryRef": "dim_action_category.K02 Change",
+              "nativeQueryRef": "K02 Change",
+              "displayName": "Thay đổi"
             }
           ]
         }
@@ -56,19 +56,18 @@
         "sort": [
           {
             "field": {
-              "Measure": {
+              "Column": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "workforce_monthly"
+                    "Entity": "dim_month"
                   }
                 },
-                "Property": "K01 Headcount"
+                "Property": "month_label"
               }
             },
             "direction": "Ascending"
           }
-        ],
-        "isDefaultSort": true
+        ]
       }
     },
     "objects": {
@@ -99,24 +98,20 @@
           }
         }
       ],
-      "dataPoint": [
+      "valueAxis": [
         {
           "properties": {
-            "fill": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#1F3A5F'"
-                    }
-                  }
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
           }
         }
       ],
-      "valueAxis": [
+      "gridlines": [
         {
           "properties": {
             "show": {
@@ -135,20 +130,44 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "11D"
+                  "Value": "10D"
                 }
               }
             }
           }
         }
       ],
-      "gridlines": [
+      "dataPoint": [
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#B3261E'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "legend": [
         {
           "properties": {
             "show": {
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Top'"
                 }
               }
             }
@@ -170,7 +189,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'10 cơ quan nhỏ nhất'"
+                  "Value": "'Thay đổi theo tháng'"
                 }
               }
             },
@@ -204,7 +223,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1F3A5F'"
+                      "Value": "'#B45309'"
                     }
                   }
                 }
@@ -233,7 +252,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Người · tháng đang chọn'"
+                  "Value": "'Người · mọi tháng'"
                 }
               }
             },
@@ -249,7 +268,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#5B6877'"
+                      "Value": "'#DCE4EE'"
                     }
                   }
                 }
@@ -367,76 +386,24 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "2fafe950c2227e972bb4",
+        "name": "39eb92107eff2afd3f89",
         "field": {
           "Column": {
             "Expression": {
               "SourceRef": {
-                "Entity": "dim_agency"
+                "Entity": "dim_month"
               }
             },
-            "Property": "agency_code"
+            "Property": "month_key"
           }
         },
-        "type": "TopN",
+        "type": "Categorical",
         "filter": {
           "Version": 2,
           "From": [
             {
-              "Name": "subquery",
-              "Expression": {
-                "Subquery": {
-                  "Query": {
-                    "Version": 2,
-                    "From": [
-                      {
-                        "Name": "d",
-                        "Entity": "dim_agency",
-                        "Type": 0
-                      },
-                      {
-                        "Name": "w",
-                        "Entity": "workforce_monthly",
-                        "Type": 0
-                      }
-                    ],
-                    "Select": [
-                      {
-                        "Column": {
-                          "Expression": {
-                            "SourceRef": {
-                              "Source": "d"
-                            }
-                          },
-                          "Property": "agency_code"
-                        },
-                        "Name": "field"
-                      }
-                    ],
-                    "OrderBy": [
-                      {
-                        "Direction": 1,
-                        "Expression": {
-                          "Measure": {
-                            "Expression": {
-                              "SourceRef": {
-                                "Source": "w"
-                              }
-                            },
-                            "Property": "K01 Headcount"
-                          }
-                        }
-                      }
-                    ],
-                    "Top": 10
-                  }
-                }
-              },
-              "Type": 2
-            },
-            {
               "Name": "d",
-              "Entity": "dim_agency",
+              "Entity": "dim_month",
               "Type": 0
             }
           ],
@@ -452,67 +419,40 @@
                             "Source": "d"
                           }
                         },
-                        "Property": "agency_code"
+                        "Property": "month_key"
                       }
                     }
                   ],
-                  "Table": {
-                    "SourceRef": {
-                      "Source": "subquery"
-                    }
-                  }
-                }
-              }
-            }
-          ]
-        }
-      },
-      {
-        "name": "52d990cc8e3dbe463d3e",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "workforce_monthly"
-              }
-            },
-            "Property": "K01 Headcount"
-          }
-        },
-        "type": "Advanced",
-        "filter": {
-          "Version": 2,
-          "From": [
-            {
-              "Name": "d",
-              "Entity": "workforce_monthly",
-              "Type": 0
-            }
-          ],
-          "Where": [
-            {
-              "Condition": {
-                "Not": {
-                  "Expression": {
-                    "Comparison": {
-                      "ComparisonKind": 0,
-                      "Left": {
-                        "Measure": {
-                          "Expression": {
-                            "SourceRef": {
-                              "Source": "d"
-                            }
-                          },
-                          "Property": "K01 Headcount"
-                        }
-                      },
-                      "Right": {
+                  "Values": [
+                    [
+                      {
                         "Literal": {
-                          "Value": "null"
+                          "Value": "202503L"
                         }
                       }
-                    }
-                  }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "202504L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "202505L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "202506L"
+                        }
+                      }
+                    ]
+                  ]
                 }
               }
             }

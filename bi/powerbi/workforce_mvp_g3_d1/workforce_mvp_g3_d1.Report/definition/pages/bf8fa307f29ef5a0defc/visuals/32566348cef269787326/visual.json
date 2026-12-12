@@ -3,9 +3,9 @@
   "name": "32566348cef269787326",
   "position": {
     "x": 14,
-    "y": 620,
+    "y": 430,
     "z": 9000,
-    "height": 60,
+    "height": 24,
     "width": 182,
     "tabOrder": 9000
   },
@@ -19,11 +19,12 @@
               {
                 "textRuns": [
                   {
-                    "value": "Nguồn: OPM EHRI, Accessions và Separations 03–06/2025 · Mart personnel_flows_monthly, personnel_flows_category_monthly · Kỳ dữ liệu mới nhất: 06/2025",
+                    "value": "Cách đọc",
                     "textStyle": {
-                      "fontSize": "8pt",
-                      "color": "#C9D6E6",
-                      "fontFamily": "Segoe UI"
+                      "fontSize": "11pt",
+                      "color": "#FFFFFF",
+                      "fontFamily": "Segoe UI",
+                      "fontWeight": "bold"
                     }
                   }
                 ]
