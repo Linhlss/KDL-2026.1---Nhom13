@@ -34,7 +34,8 @@
   "type": "Tooltip",
   "visibility": "HiddenInViewMode",
   "pageBinding": {
-    "name": "tt_agency",
-    "type": "Tooltip"
+    "name": "5f3b1c52-8a0e-4c7d-9b61-2d4e7a1f9c30",
+    "type": "Tooltip",
+    "parameters": []
   }
 }

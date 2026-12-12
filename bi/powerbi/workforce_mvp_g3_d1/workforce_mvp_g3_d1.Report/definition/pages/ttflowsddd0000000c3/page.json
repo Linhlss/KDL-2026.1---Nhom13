@@ -34,7 +34,8 @@
   "type": "Tooltip",
   "visibility": "HiddenInViewMode",
   "pageBinding": {
-    "name": "tt_flows",
-    "type": "Tooltip"
+    "name": "a7c91e04-3d2b-4f58-8e16-0b9d5c6a2e71",
+    "type": "Tooltip",
+    "parameters": []
   }
 }
