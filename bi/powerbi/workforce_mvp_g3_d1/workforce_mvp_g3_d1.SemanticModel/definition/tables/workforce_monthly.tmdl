@@ -1,0 +1,93 @@
+table workforce_monthly
+	lineageTag: 4fefcf98-76f6-4dfa-acab-f3424bf3d308
+
+	measure 'K01 Headcount' = IF ( HASONEVALUE ( dim_month[month_key] ), SUM ( workforce_monthly[headcount] ), BLANK () )
+		formatString: #,0
+		lineageTag: 494ed10b-dd58-4e2e-a128-58383c336c9f
+
+	measure 'MoM Status' =
+			
+			VAR x = [K03 MoM %]
+			RETURN
+			    SWITCH ( TRUE (),
+			        ISBLANK ( x ), "Chưa có kỳ trước",
+			        x <= -0.01,    "Giảm mạnh",
+			        x < 0,         "Giảm nhẹ",
+			        "Không giảm" )
+		lineageTag: 8a93c739-e1e6-481e-91b3-dc0a13aa0a34
+
+	measure 'MoM Color' =
+			
+			SWITCH ( [MoM Status],
+			    "Chưa có kỳ trước", "#5B6877",
+			    "Giảm mạnh",        "#C62828",
+			    "Giảm nhẹ",         "#8A4B00",
+			    "#2E7D32" )
+		lineageTag: 6190b9fd-2e9e-4bd7-85f4-c87cf210b94d
+
+	measure 'Period Status' = IF ( ISBLANK ( [K01 Prev] ) || ISBLANK ( [K01 Headcount] ), "⚠ Thiếu một kỳ", "✓ Đủ hai kỳ" )
+		lineageTag: afeeac01-c80c-4a84-984b-c767fa26abf6
+
+	column month_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 51cfc1ad-4bfe-4d32-8232-0978e31de1d9
+		summarizeBy: none
+		sourceColumn: month_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column agency_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 9567ced0-baa9-46db-a770-2103a10c3ad1
+		summarizeBy: none
+		sourceColumn: agency_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column agency_code
+		dataType: string
+		lineageTag: 3cc4591f-ccce-4c80-be19-6297b2a9389d
+		summarizeBy: none
+		sourceColumn: agency_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column agency_label
+		dataType: string
+		lineageTag: 7c29c13e-4cdc-477b-85be-4762932d012c
+		summarizeBy: none
+		sourceColumn: agency_label
+
+		annotation SummarizationSetBy = Automatic
+
+	column headcount
+		dataType: int64
+		formatString: 0
+		lineageTag: 14b4f71c-09a2-4032-a96c-4a2557364659
+		summarizeBy: sum
+		sourceColumn: headcount
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_rows
+		dataType: int64
+		formatString: 0
+		lineageTag: d74825ec-677c-46e3-9584-311d206b2bf2
+		summarizeBy: sum
+		sourceColumn: source_rows
+
+		annotation SummarizationSetBy = Automatic
+
+	partition workforce_monthly = m
+		mode: import
+		source =
+				let
+				  Source = PostgreSQL.Database("localhost:5432", "workforce_g3b_tv4"),
+				  #"Navigation 1" = Source{[Schema = "mart", Item = "workforce_monthly"]}[Data]
+				in
+				  #"Navigation 1"
+
+	annotation PBI_ResultType = Table
+

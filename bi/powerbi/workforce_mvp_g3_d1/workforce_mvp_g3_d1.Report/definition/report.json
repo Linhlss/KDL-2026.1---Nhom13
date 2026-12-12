@@ -1,0 +1,219 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.4.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "Fluent2-CY26SU11",
+      "reportVersionAtImport": {
+        "visual": "2.15.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "Metricalist_-_Simply_Modern_Li8825394904487206.json",
+      "reportVersionAtImport": {
+        "visual": "2.15.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "RegisteredResources"
+    }
+  },
+  "objects": {
+    "section": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspacePane": [
+      {
+        "properties": {
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "Fluent2-CY26SU11",
+          "path": "BaseThemes/Fluent2-CY26SU11.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "Metricalist_-_Simply_Modern_Li8825394904487206.json",
+          "path": "Metricalist_-_Simply_Modern_Li8825394904487206.json",
+          "type": "CustomTheme"
+        },
+        {
+          "name": "ic_d1_balance.png",
+          "path": "ic_d1_balance.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d1_calendar.png",
+          "path": "ic_d1_calendar.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d1_percent.png",
+          "path": "ic_d1_percent.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d1_pie.png",
+          "path": "ic_d1_pie.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d1_trenddown.png",
+          "path": "ic_d1_trenddown.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d1_updown.png",
+          "path": "ic_d1_updown.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d1_userminus.png",
+          "path": "ic_d1_userminus.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d1_userplus.png",
+          "path": "ic_d1_userplus.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d1_users.png",
+          "path": "ic_d1_users.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d2_balance.png",
+          "path": "ic_d2_balance.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d2_calendar.png",
+          "path": "ic_d2_calendar.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d2_percent.png",
+          "path": "ic_d2_percent.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d2_pie.png",
+          "path": "ic_d2_pie.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d2_trenddown.png",
+          "path": "ic_d2_trenddown.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d2_updown.png",
+          "path": "ic_d2_updown.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d2_userminus.png",
+          "path": "ic_d2_userminus.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d2_userplus.png",
+          "path": "ic_d2_userplus.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d2_users.png",
+          "path": "ic_d2_users.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d3_balance.png",
+          "path": "ic_d3_balance.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d3_calendar.png",
+          "path": "ic_d3_calendar.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d3_percent.png",
+          "path": "ic_d3_percent.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d3_pie.png",
+          "path": "ic_d3_pie.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d3_trenddown.png",
+          "path": "ic_d3_trenddown.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d3_updown.png",
+          "path": "ic_d3_updown.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d3_userminus.png",
+          "path": "ic_d3_userminus.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d3_userplus.png",
+          "path": "ic_d3_userplus.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_d3_users.png",
+          "path": "ic_d3_users.png",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": true
+  },
+  "linguisticSchemaSyncVersion": 2
+}

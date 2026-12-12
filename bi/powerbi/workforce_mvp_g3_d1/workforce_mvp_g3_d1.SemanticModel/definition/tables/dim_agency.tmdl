@@ -1,0 +1,64 @@
+table dim_agency
+	lineageTag: bb47a602-91b4-429d-9e1a-788a288367eb
+
+	column agency_key
+		dataType: int64
+		formatString: 0
+		lineageTag: f8615e30-7eac-464f-aa05-94ab30b6148a
+		summarizeBy: none
+		sourceColumn: agency_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column month_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 8bf9ebc3-b449-46ae-a85a-d2379420be0b
+		summarizeBy: sum
+		sourceColumn: month_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column agency_code
+		dataType: string
+		lineageTag: fd76c50d-1c1e-473e-b133-31eb29bb4d17
+		summarizeBy: none
+		sourceColumn: agency_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column agency_label
+		dataType: string
+		lineageTag: 908cecdb-d7fd-41d9-bcba-5a80b68b3f4e
+		summarizeBy: none
+		sourceColumn: agency_label
+
+		annotation SummarizationSetBy = Automatic
+
+	column provenance
+		dataType: string
+		lineageTag: e255e24e-ea8c-43e5-9585-97f008078eb6
+		summarizeBy: none
+		sourceColumn: provenance
+
+		annotation SummarizationSetBy = Automatic
+
+	column verification_status
+		dataType: string
+		lineageTag: 89af9a62-7ba8-4f73-960a-c33f54299377
+		summarizeBy: none
+		sourceColumn: verification_status
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_agency = m
+		mode: import
+		source =
+				let
+				  Source = PostgreSQL.Database("localhost:5432", "workforce_g3b_tv4"),
+				  #"Navigation 1" = Source{[Schema = "dw", Item = "dim_agency"]}[Data]
+				in
+				  #"Navigation 1"
+
+	annotation PBI_ResultType = Table
+

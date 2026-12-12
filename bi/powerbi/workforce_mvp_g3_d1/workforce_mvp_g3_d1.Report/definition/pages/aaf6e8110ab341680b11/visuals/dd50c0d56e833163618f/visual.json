@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "dd50c0d56e833163618f",
+  "position": {
+    "x": 14,
+    "y": 454,
+    "z": 10000,
+    "height": 140,
+    "width": 182,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Thay đổi là hiệu hai snapshot cùng phạm vi lọc, không nêu nguyên nhân; ô trống nghĩa là thiếu một kỳ, không phải 0.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#E8EEF5",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

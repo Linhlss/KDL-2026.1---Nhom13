@@ -1,0 +1,137 @@
+table dim_action_category
+	lineageTag: c08990f4-4716-4c2b-913d-0a236db71500
+
+	measure 'Prev Month Key' =
+			
+			VAR m = SELECTEDVALUE ( dim_month[month_key] )
+			VAR mm = MOD ( m, 100 )
+			VAR d = IF ( m > 0 && mm >= 1 && mm <= 12, EDATE ( DATE ( INT ( m / 100 ), mm, 1 ), -1 ) )
+			RETURN IF ( NOT ISBLANK ( d ), YEAR ( d ) * 100 + MONTH ( d ) )
+		formatString: 0
+		lineageTag: 78e588dd-9aa6-48ff-ba90-63d46d26701f
+
+	measure 'K01 Prev' =
+			
+			VAR pm = [Prev Month Key]
+			RETURN
+			IF ( NOT ISBLANK ( pm ),
+			     CALCULATE ( SUM ( workforce_monthly[headcount] ), REMOVEFILTERS ( dim_month ), workforce_monthly[month_key] = pm ) )
+		formatString: #,0
+		lineageTag: 4f7dd034-7d43-4e55-8d7f-f2898520a340
+
+	measure 'K02 Change' = IF ( ISBLANK ( [K01 Headcount] ) || ISBLANK ( [K01 Prev] ), BLANK (), [K01 Headcount] - [K01 Prev] )
+		formatString: #,0
+		lineageTag: 844a5b11-395a-4bbb-ab8c-a90547b3b9cf
+
+	measure 'K03 MoM %' = DIVIDE ( [K02 Change], [K01 Prev] )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 94a370e0-7a2c-4834-a864-3eb16df5ad4e
+
+	measure 'K02 Decline' = VAR k = [K02 Change] RETURN IF ( NOT ISBLANK ( k ) && k < 0, k )
+		formatString: #,0
+		lineageTag: 1aacb441-6e5f-5f94-bc7a-563ca44801a9
+
+	measure 'K03 Decline' = VAR k = [K03 MoM %] RETURN IF ( NOT ISBLANK ( k ) && k < 0, k )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 60381a9e-5c00-5a7b-933b-d3a23d3d1336
+
+	measure 'K02 Growth' = VAR k = [K02 Change] RETURN IF ( NOT ISBLANK ( k ) && k > 0, k )
+		formatString: #,0
+		lineageTag: 25a4dc0a-33aa-521f-9a4f-b50d8b92525d
+
+	measure 'K03 Growth' = VAR k = [K03 MoM %] RETURN IF ( NOT ISBLANK ( k ) && k > 0, k )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: c45d636e-6e91-5143-ab02-e08ab1898539
+
+	measure 'K04 Agency Share' = DIVIDE ( [K01 Headcount], CALCULATE ( [K01 Headcount], REMOVEFILTERS ( dim_agency ) ) )
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 4690f155-5959-484d-ae8b-e95a954bd25c
+
+	column category_key
+		dataType: int64
+		formatString: 0
+		lineageTag: beef75b6-810f-4c45-bf21-e4d3e884d6de
+		summarizeBy: none
+		sourceColumn: category_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column month_key
+		dataType: int64
+		formatString: 0
+		lineageTag: ae0507df-82c3-428e-aff5-fa0bcc6bfa8e
+		summarizeBy: none
+		sourceColumn: month_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column family
+		dataType: string
+		lineageTag: 5a8f8c51-e06a-4b9e-a87c-e06e2e3010e3
+		summarizeBy: none
+		sourceColumn: family
+
+		annotation SummarizationSetBy = Automatic
+
+	column category_code
+		dataType: string
+		lineageTag: 756a59cb-a691-4c1d-a9ff-fb39a49e29ca
+		summarizeBy: none
+		sourceColumn: category_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column category_label
+		dataType: string
+		lineageTag: 72223e6b-63fd-430e-98ab-27ed8be55720
+		summarizeBy: none
+		sourceColumn: category_label
+
+		annotation SummarizationSetBy = Automatic
+
+	column provenance
+		dataType: string
+		lineageTag: e3815629-c17a-4c8a-a2dc-de1c749da3d6
+		summarizeBy: none
+		sourceColumn: provenance
+
+		annotation SummarizationSetBy = Automatic
+
+	column verification_status
+		dataType: string
+		lineageTag: 41f2b9f3-ef53-49f0-b8fe-5c6c5ea7e3df
+		summarizeBy: none
+		sourceColumn: verification_status
+
+		annotation SummarizationSetBy = Automatic
+
+	column family_label = SWITCH ( LOWER ( dim_action_category[family] ), "accessions", "Tiếp nhận", "separations", "Rời cơ quan", dim_action_category[family] )
+		dataType: string
+		lineageTag: 6c1d2b73-8e1f-4a7c-8b52-6f3a9e7d8b21
+		summarizeBy: none
+		sortByColumn: family
+
+		annotation SummarizationSetBy = Automatic
+
+	hierarchy 'Loại hành động'
+		lineageTag: dab0a441-c889-4c4a-8e24-83cfa8845e6a
+
+		level family_label
+			lineageTag: 2429d804-ebc7-438d-b619-8cec8a4a6d15
+			column: family_label
+
+		level category_label
+			lineageTag: 59f52967-3a0e-4107-8d79-e6027b308390
+			column: category_label
+
+	partition dim_action_category = m
+		mode: import
+		source =
+				let
+				  Source = PostgreSQL.Database("localhost:5432", "workforce_g3b_tv4"),
+				  #"Navigation 1" = Source{[Schema = "dw", Item = "dim_action_category"]}[Data]
+				in
+				  #"Navigation 1"
+
+	annotation PBI_ResultType = Table
+

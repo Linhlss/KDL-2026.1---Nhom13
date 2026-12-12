@@ -1,0 +1,40 @@
+relationship 540efda8-1769-4b7f-bf0a-8da767d8967b
+	fromColumn: personnel_flows_monthly.agency_key
+	toColumn: dim_agency.agency_key
+
+	annotation PBI_IsFromSource = FS
+
+relationship ca0dc355-d505-4ce9-9bdc-4150eb73fab7
+	fromColumn: personnel_flows_monthly.month_key
+	toColumn: dim_month.month_key
+
+	annotation PBI_IsFromSource = FS
+
+relationship 936a5b4c-0315-4515-b643-0d87a2b4d669
+	fromColumn: workforce_monthly.agency_key
+	toColumn: dim_agency.agency_key
+
+	annotation PBI_IsFromSource = FS
+
+relationship 2b4a0cd3-c869-4dd5-a0e4-23b61346815d
+	fromColumn: workforce_monthly.month_key
+	toColumn: dim_month.month_key
+
+	annotation PBI_IsFromSource = FS
+
+relationship 900e65b0-f34a-18e4-728f-7b7db6139482
+	fromColumn: personnel_flows_category_monthly.month_key
+	toColumn: dim_month.month_key
+
+relationship 5f06f4eb-69f6-044c-f959-9ef7cee89d69
+	fromColumn: personnel_flows_category_monthly.agency_key
+	toColumn: dim_agency.agency_key
+
+relationship 7a63dc47-ecd5-6812-9719-6d547e9c368d
+	fromColumn: personnel_flows_category_monthly.category_key
+	toColumn: dim_action_category.category_key
+
+relationship 3f54f4a1-9655-007e-f037-0f9df9105c16
+	fromColumn: dq_coverage_monthly.month_key
+	toColumn: dim_month.month_key
+

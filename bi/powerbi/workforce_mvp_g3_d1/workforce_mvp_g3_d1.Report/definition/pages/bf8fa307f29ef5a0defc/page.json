@@ -1,0 +1,108 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "bf8fa307f29ef5a0defc",
+  "displayName": "D2 Luồng nhân sự",
+  "displayOption": "FitToWidth",
+  "height": 954,
+  "width": 1280,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F3F5F8'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F3F5F8'"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "1f3a929e0b5cde3675b7",
+      "target": "fa155818873072ebcf8c",
+      "type": "NoFilter"
+    },
+    {
+      "source": "1f3a929e0b5cde3675b7",
+      "target": "66b6d5546606eeb80875",
+      "type": "NoFilter"
+    },
+    {
+      "source": "db5d08f30727a99c33ef",
+      "target": "500a495b7dd70fc57ef3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "db5d08f30727a99c33ef",
+      "target": "5db3763fe9357c7c44a3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "db5d08f30727a99c33ef",
+      "target": "4cf46d56e4bc3b0e97cc",
+      "type": "NoFilter"
+    },
+    {
+      "source": "db5d08f30727a99c33ef",
+      "target": "242da697180d4d769d2b",
+      "type": "NoFilter"
+    },
+    {
+      "source": "db5d08f30727a99c33ef",
+      "target": "fa155818873072ebcf8c",
+      "type": "NoFilter"
+    },
+    {
+      "source": "db5d08f30727a99c33ef",
+      "target": "d9249e09f7a99debdb5b",
+      "type": "NoFilter"
+    },
+    {
+      "source": "db5d08f30727a99c33ef",
+      "target": "66b6d5546606eeb80875",
+      "type": "NoFilter"
+    },
+    {
+      "source": "db5d08f30727a99c33ef",
+      "target": "ac60cfa551ca038aeec0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "db5d08f30727a99c33ef",
+      "target": "dc99125118115cff696f",
+      "type": "NoFilter"
+    }
+  ]
+}
