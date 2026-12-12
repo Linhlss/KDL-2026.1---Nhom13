@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "91dd9f909814aef5cfdd",
+  "position": {
+    "x": 14,
+    "y": 318,
+    "z": 8000,
+    "height": 170,
+    "width": 182,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Quy mô tính theo số người ghi nhận cuối tháng. Xem xu thế qua các kỳ đã nạp; các thẻ và bảng theo cơ quan phản ánh tháng đang chọn.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#E8EEF5",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

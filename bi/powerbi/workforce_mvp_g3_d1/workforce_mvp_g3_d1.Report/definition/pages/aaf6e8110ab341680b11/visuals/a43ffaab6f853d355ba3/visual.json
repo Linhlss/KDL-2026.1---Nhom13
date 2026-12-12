@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "a43ffaab6f853d355ba3",
   "position": {
-    "x": 88.0,
-    "y": 636,
-    "z": 3000,
-    "height": 292,
-    "width": 574.5,
-    "tabOrder": 3000
+    "x": 220,
+    "y": 978,
+    "z": 97000,
+    "height": 284,
+    "width": 518,
+    "tabOrder": 97000
   },
   "visual": {
     "visualType": "pivotTable",
@@ -239,7 +239,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1B2430'"
+                      "Value": "'#FFFFFF'"
                     }
                   }
                 }
@@ -249,6 +249,17 @@
               "expr": {
                 "Literal": {
                   "Value": "'left'"
+                }
+              }
+            },
+            "background": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#B45309'"
+                    }
+                  }
                 }
               }
             }
@@ -284,7 +295,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#5B6877'"
+                      "Value": "'#FFFFFF'"
                     }
                   }
                 }

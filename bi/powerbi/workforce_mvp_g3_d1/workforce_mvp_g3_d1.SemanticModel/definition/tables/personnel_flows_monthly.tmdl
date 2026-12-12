@@ -33,6 +33,9 @@ table personnel_flows_monthly
 	measure 'K08 Color' = VAR k = [K08 Event Difference] RETURN IF ( ISBLANK ( k ) || k = 0, "#5B6877", IF ( k < 0, "#B3261E", "#1E6B34" ) )
 		lineageTag: df595623-3df5-42ca-b39f-8cc43287f212
 
+	measure 'Selected Month' = SELECTEDVALUE ( dim_month[month_label], "Nhiều kỳ" )
+		lineageTag: 70a33c06-16ba-4f42-8590-f60b4020372e
+
 	column month_key
 		dataType: int64
 		formatString: 0

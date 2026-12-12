@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "bbbf3f1f2ad7a17ba719",
   "position": {
-    "x": 321.45,
-    "y": 160,
-    "z": 26000,
-    "height": 38,
-    "width": 36.1,
-    "tabOrder": 26000
+    "x": 427.0,
+    "y": 108,
+    "z": 19000,
+    "height": 32,
+    "width": 32,
+    "tabOrder": 19000
   },
   "visual": {
     "visualType": "image",
@@ -74,7 +74,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Biểu tượng: Quy mô kỳ đang chọn (người)'"
+                  "Value": "'Biểu tượng: Headcount tháng đang chọn (người)'"
                 }
               }
             }

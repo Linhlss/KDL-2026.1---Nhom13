@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "460ad2b0bab56d39f013",
   "position": {
-    "x": 86.8,
-    "y": 232,
-    "z": 10000,
-    "height": 388,
-    "width": 473.1,
-    "tabOrder": 10000
+    "x": 220,
+    "y": 172,
+    "z": 39000,
+    "height": 270,
+    "width": 1048,
+    "tabOrder": 39000
   },
   "visual": {
     "visualType": "lineChart",
@@ -201,14 +201,14 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Quy mô nhân lực theo tháng'"
+                  "Value": "'Headcount theo tháng'"
                 }
               }
             },
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "13D"
+                  "Value": "12D"
                 }
               }
             },
@@ -224,7 +224,18 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1B2430'"
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "background": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1F3A5F'"
                     }
                   }
                 }
@@ -253,7 +264,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Người · ghi nhận cuối tháng'"
+                  "Value": "'Người · snapshot cuối tháng'"
                 }
               }
             },
@@ -269,7 +280,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#5B6877'"
+                      "Value": "'#FFFFFF'"
                     }
                   }
                 }
@@ -309,19 +320,6 @@
               "expr": {
                 "Literal": {
                   "Value": "true"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "general": [
-        {
-          "properties": {
-            "altText": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Đường headcount theo tháng snapshot'"
                 }
               }
             }
@@ -396,5 +394,62 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "34175ca490ae214843f3",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_month"
+              }
+            },
+            "Property": "has_report_data"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "d",
+              "Entity": "dim_month",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "d"
+                          }
+                        },
+                        "Property": "has_report_data"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "true"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }

@@ -1,0 +1,301 @@
+{
+  "status": "PASS",
+  "source_sha256": "d1598d02a41725c832bc7ce7dc50d413b4f03b4bc8a292243b70d00986d3855a",
+  "verified_utc": "2026-12-12T08:39:18.2809923Z",
+  "passed": 34,
+  "total": 34,
+  "model": "Power BI Desktop local Analysis Services, G5 embedded aggregate snapshot",
+  "postgresql_reference": "Restored and queried G5 aggregate dump in PostgreSQL for this verification",
+  "checks": {
+    "workforce_rows": {
+      "expected": 640.0,
+      "actual": 640
+    },
+    "timing_rows": {
+      "expected": 20.0,
+      "actual": 20
+    },
+    "D1_month_count": {
+      "expected": 5.0,
+      "actual": 5
+    },
+    "D1_AF_april": {
+      "expected": 170447.0,
+      "actual": 170447
+    },
+    "D1_BO_may_previous": {
+      "expected": null,
+      "actual": null
+    },
+    "D1_history_july_with_april_selected": {
+      "expected": 2224444.0,
+      "actual": 2224444
+    },
+    "D1_july": {
+      "expected": 2224444.0,
+      "actual": 2224444
+    },
+    "D2_AA_april_zero": {
+      "expected": 0.0,
+      "actual": 0
+    },
+    "D2_category_july_accessions": {
+      "expected": 7760.0,
+      "actual": 7760
+    },
+    "D2_category_july_separations": {
+      "expected": 22640.0,
+      "actual": 22640
+    },
+    "D2_july_flow_net": {
+      "expected": -14880.0,
+      "actual": -14880
+    },
+    "D3_AG_april_growth": {
+      "expected": 738.0,
+      "actual": 738
+    },
+    "D3_AG_april_growth_ratio": {
+      "expected": 0.008124174372523118,
+      "actual": 0.008124174372523118
+    },
+    "D3_BO_may_growth_blank": {
+      "expected": null,
+      "actual": null
+    },
+    "D3_july_aggregate_growth_blank": {
+      "expected": null,
+      "actual": null
+    },
+    "D3_july_history_change": {
+      "expected": -17336.0,
+      "actual": -17336
+    },
+    "D3_july_history_accessions": {
+      "expected": 7760.0,
+      "actual": 7760
+    },
+    "D3_july_history_separations": {
+      "expected": 22640.0,
+      "actual": 22640
+    },
+    "D4_july_2023_mismatches": {
+      "expected": 132.0,
+      "actual": 132
+    }
+  },
+  "d4": {
+    "202503-accessions": {
+      "expected": [
+        4862.0,
+        4809.0,
+        53.0,
+        0.0,
+        0.010900863842040313
+      ],
+      "actual": [
+        4862,
+        4809,
+        53,
+        0,
+        0.010900863842040313
+      ]
+    },
+    "202503-separations": {
+      "expected": [
+        22061.0,
+        21998.0,
+        63.0,
+        0.0,
+        0.002855718235800734
+      ],
+      "actual": [
+        22061,
+        21998,
+        63,
+        0,
+        0.002855718235800734
+      ]
+    },
+    "202504-accessions": {
+      "expected": [
+        7153.0,
+        7110.0,
+        43.0,
+        0.0,
+        0.006011463721515448
+      ],
+      "actual": [
+        7153,
+        7110,
+        43,
+        0,
+        0.006011463721515448
+      ]
+    },
+    "202504-separations": {
+      "expected": [
+        24088.0,
+        24027.0,
+        61.0,
+        0.0,
+        0.0025323812686815013
+      ],
+      "actual": [
+        24088,
+        24027,
+        61,
+        0,
+        0.0025323812686815013
+      ]
+    },
+    "202505-accessions": {
+      "expected": [
+        8813.0,
+        8760.0,
+        53.0,
+        0.0,
+        0.006013843186202202
+      ],
+      "actual": [
+        8813,
+        8760,
+        53,
+        0,
+        0.006013843186202202
+      ]
+    },
+    "202505-separations": {
+      "expected": [
+        26415.0,
+        26361.0,
+        54.0,
+        0.0,
+        0.0020442930153321977
+      ],
+      "actual": [
+        26415,
+        26361,
+        54,
+        0,
+        0.0020442930153321977
+      ]
+    },
+    "202506-accessions": {
+      "expected": [
+        9954.0,
+        9834.0,
+        120.0,
+        0.0,
+        0.012055455093429777
+      ],
+      "actual": [
+        9954,
+        9834,
+        120,
+        0,
+        0.012055455093429777
+      ]
+    },
+    "202506-separations": {
+      "expected": [
+        19947.0,
+        19801.0,
+        146.0,
+        0.0,
+        0.007319396400461222
+      ],
+      "actual": [
+        19947,
+        19801,
+        146,
+        0,
+        0.007319396400461222
+      ]
+    },
+    "202507-accessions": {
+      "expected": [
+        7760.0,
+        7694.0,
+        66.0,
+        0.0,
+        0.008505154639175257
+      ],
+      "actual": [
+        7760,
+        7694,
+        66,
+        0,
+        0.008505154639175257
+      ]
+    },
+    "202507-separations": {
+      "expected": [
+        22640.0,
+        22574.0,
+        66.0,
+        0.0,
+        0.002915194346289753
+      ],
+      "actual": [
+        22640,
+        22574,
+        66,
+        0,
+        0.002915194346289753
+      ]
+    },
+    "all": {
+      "expected": [
+        153693.0,
+        152968.0,
+        725.0,
+        0.0,
+        0.004717195968586728
+      ],
+      "actual": [
+        153693,
+        152968,
+        725,
+        0,
+        0.004717195968586728
+      ]
+    },
+    "april_all": {
+      "expected": [
+        31241.0,
+        31137.0,
+        104.0,
+        0.0,
+        0.0033289587401171537
+      ],
+      "actual": [
+        31241,
+        31137,
+        104,
+        0,
+        0.0033289587401171537
+      ]
+    },
+    "baseline_all": {
+      "expected": [
+        123293.0,
+        122700.0,
+        593.0,
+        0.0,
+        0.004809681003787725
+      ],
+      "actual": [
+        123293,
+        122700,
+        593,
+        0,
+        0.004809681003787725
+      ]
+    }
+  },
+  "selected_month": {
+    "selected_month_july": "07/2025",
+    "selected_month_default": "04/2025"
+  }
+}

@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "c34b82e3988e096123b3",
   "position": {
-    "x": 393.65,
-    "y": 158,
-    "z": 30000,
-    "height": 36,
-    "width": 190.0,
-    "tabOrder": 30000
+    "x": 495.0,
+    "y": 106,
+    "z": 24000,
+    "height": 34,
+    "width": 183.0,
+    "tabOrder": 24000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -63,7 +63,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "26D"
+                  "Value": "24D"
                 }
               }
             },
@@ -127,7 +127,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Quy mô nhân lực (người)'"
+                  "Value": "'Thay đổi so với tháng trước (người)'"
                 }
               }
             }
@@ -166,7 +166,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Thay đổi so với tháng trước (người): Lệch so với tháng liền trước'"
+                  "Value": "'Thay đổi so với tháng trước (người)'"
                 }
               }
             }

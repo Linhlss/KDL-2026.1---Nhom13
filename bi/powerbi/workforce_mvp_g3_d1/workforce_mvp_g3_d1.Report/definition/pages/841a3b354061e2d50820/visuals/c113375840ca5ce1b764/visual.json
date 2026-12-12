@@ -122,7 +122,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Quy mô nhân lực (người)'"
+                  "Value": "'Tỷ lệ lệch kỳ'"
                 }
               }
             }
@@ -161,7 +161,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Tiếp nhận (lượt): Tiếp nhận theo tháng báo cáo'"
+                  "Value": "'Tỷ lệ lệch kỳ'"
                 }
               }
             }

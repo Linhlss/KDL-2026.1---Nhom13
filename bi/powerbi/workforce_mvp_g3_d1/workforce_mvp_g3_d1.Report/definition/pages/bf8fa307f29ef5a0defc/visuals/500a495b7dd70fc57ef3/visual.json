@@ -2,53 +2,140 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "500a495b7dd70fc57ef3",
   "position": {
-    "x": 818.3,
-    "y": 160,
-    "z": 19000,
-    "height": 38,
-    "width": 36.1,
-    "tabOrder": 19000
+    "x": 230.0,
+    "y": 106,
+    "z": 18000,
+    "height": 34,
+    "width": 183.0,
+    "tabOrder": 18000
   },
   "visual": {
-    "visualType": "image",
-    "objects": {
-      "general": [
-        {
-          "properties": {
-            "imageUrl": {
-              "expr": {
-                "ResourcePackageItem": {
-                  "PackageName": "RegisteredResources",
-                  "PackageType": 1,
-                  "ItemName": "ic_d2_userminus.png"
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "personnel_flows_monthly"
+                    }
+                  },
+                  "Property": "K06 Accessions"
                 }
-              }
+              },
+              "queryRef": "personnel_flows_monthly.K06 Accessions",
+              "nativeQueryRef": "K06 Accessions"
             }
-          }
+          ]
         }
-      ],
-      "imageScaling": [
-        {
-          "properties": {
-            "imageScalingType": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Fit'"
-                }
-              }
-            }
-          }
-        }
-      ]
+      }
     },
-    "visualContainerObjects": {
-      "background": [
+    "objects": {
+      "label": [
         {
           "properties": {
             "show": {
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "personnel_flows_monthly.K06 Accessions"
+          }
+        }
+      ],
+      "value": [
+        {
+          "properties": {
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "24D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1B2430'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "personnel_flows_monthly.K06 Accessions"
+          }
+        }
+      ],
+      "outline": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Tiếp nhận (lượt)'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Số bản ghi của một snapshot'"
                 }
               }
             }
@@ -74,7 +161,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Biểu tượng: Rời cơ quan (lượt)'"
+                  "Value": "'Tiếp nhận (lượt)'"
                 }
               }
             }

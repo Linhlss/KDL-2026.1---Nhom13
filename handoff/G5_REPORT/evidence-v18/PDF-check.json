@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "source_sha256": "d1598d02a41725c832bc7ce7dc50d413b4f03b4bc8a292243b70d00986d3855a",
+  "pages": [
+    "D1",
+    "D2",
+    "D3",
+    "D4"
+  ],
+  "pdf_sha256": "1549d64cd2e9d82ad2fa57d7777dfa453a1b54b4831759482395a61ec5b31b25",
+  "export_method": "Power BI Desktop export with D4 active and set to 80% zoom",
+  "visual_check": "Four rendered PNGs reviewed. D4 includes all five month categories and the formula and source at the bottom."
+}

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "visible": [
+    "D1",
+    "D2",
+    "D3",
+    "D4"
+  ],
+  "helper_pages": 3,
+  "visuals": 190,
+  "model_bytes": 192561,
+  "sha256": "546044e5852bee7ce4866fd4e6ea231675ab990a4c738e96e419de1c115dbb05",
+  "source_sha256": "d1598d02a41725c832bc7ce7dc50d413b4f03b4bc8a292243b70d00986d3855a"
+}

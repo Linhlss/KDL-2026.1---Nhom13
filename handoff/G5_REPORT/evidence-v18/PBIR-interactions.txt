@@ -1,0 +1,4 @@
+D1: 6 visual chính v18 đúng vị trí và truy vấn
+D2: 6 visual chính v18 đúng vị trí và truy vấn
+D3: 6 visual chính v18 đúng vị trí và truy vấn
+PASS: four visible pages, three stable tooltips/drillthrough pages, three bookmarks, date sync, D2 filters and canvas geometry

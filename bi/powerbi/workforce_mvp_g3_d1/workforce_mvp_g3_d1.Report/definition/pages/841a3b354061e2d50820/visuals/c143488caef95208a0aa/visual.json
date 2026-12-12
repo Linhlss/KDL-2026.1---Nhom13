@@ -122,7 +122,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Quy mô nhân lực (người)'"
+                  "Value": "'Lượt theo tháng hiệu lực'"
                 }
               }
             }
@@ -161,7 +161,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Tiếp nhận (lượt): Tiếp nhận theo tháng báo cáo'"
+                  "Value": "'Lượt theo tháng hiệu lực'"
                 }
               }
             }

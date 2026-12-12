@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "d6b60381910f3909aef2",
   "position": {
-    "x": 973.15,
-    "y": 68,
-    "z": 5000,
-    "height": 56,
-    "width": 284.05,
-    "tabOrder": 5000
+    "x": 14,
+    "y": 242,
+    "z": 6000,
+    "height": 36,
+    "width": 180,
+    "tabOrder": 6000
   },
   "visual": {
     "visualType": "actionButton",
@@ -185,7 +185,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "''"
+                  "Value": "'Đặt lại tháng 04/2025 và bỏ các bộ lọc trên trang'"
                 }
               }
             }

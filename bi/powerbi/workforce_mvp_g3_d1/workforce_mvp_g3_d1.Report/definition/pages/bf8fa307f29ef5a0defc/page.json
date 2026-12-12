@@ -3,7 +3,7 @@
   "name": "bf8fa307f29ef5a0defc",
   "displayName": "D2 Luồng nhân sự",
   "displayOption": "FitToWidth",
-  "height": 1050,
+  "height": 1314,
   "width": 1280,
   "objects": {
     "background": [
@@ -17,6 +17,13 @@
                     "Value": "'#F3F5F8'"
                   }
                 }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
               }
             }
           }
@@ -43,17 +50,62 @@
   },
   "visualInteractions": [
     {
-      "source": "609cada31763c3da5276",
-      "target": "acadc99b5b320fddea3b",
+      "source": "1f3a929e0b5cde3675b7",
+      "target": "fa155818873072ebcf8c",
       "type": "NoFilter"
     },
     {
-      "source": "609cada31763c3da5276",
-      "target": "d770d5790c1ab5d57ccc",
+      "source": "1f3a929e0b5cde3675b7",
+      "target": "66b6d5546606eeb80875",
       "type": "NoFilter"
     },
     {
-      "source": "92498063a14fd94a0616",
+      "source": "db5d08f30727a99c33ef",
+      "target": "500a495b7dd70fc57ef3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "db5d08f30727a99c33ef",
+      "target": "5db3763fe9357c7c44a3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "db5d08f30727a99c33ef",
+      "target": "4cf46d56e4bc3b0e97cc",
+      "type": "NoFilter"
+    },
+    {
+      "source": "db5d08f30727a99c33ef",
+      "target": "242da697180d4d769d2b",
+      "type": "NoFilter"
+    },
+    {
+      "source": "db5d08f30727a99c33ef",
+      "target": "fa155818873072ebcf8c",
+      "type": "NoFilter"
+    },
+    {
+      "source": "db5d08f30727a99c33ef",
+      "target": "d9249e09f7a99debdb5b",
+      "type": "NoFilter"
+    },
+    {
+      "source": "db5d08f30727a99c33ef",
+      "target": "66b6d5546606eeb80875",
+      "type": "NoFilter"
+    },
+    {
+      "source": "db5d08f30727a99c33ef",
+      "target": "79668e0c090bf189d513",
+      "type": "NoFilter"
+    },
+    {
+      "source": "db5d08f30727a99c33ef",
+      "target": "ac60cfa551ca038aeec0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "db5d08f30727a99c33ef",
       "target": "ee0985a73f192082ac7a",
       "type": "NoFilter"
     }

@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "schemas": {
+    "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json": 2,
+    "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.1.0/schema.json": 3,
+    "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmarksMetadata/1.0.0/schema.json": 1,
+    "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json": 7,
+    "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json": 190,
+    "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.1.0/schema.json": 1,
+    "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.3.0/schema.json": 1,
+    "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/versionMetadata/1.0.0/schema.json": 1,
+    "https://developer.microsoft.com/json-schemas/fabric/item/report/definitionProperties/2.0.0/schema.json": 1,
+    "https://developer.microsoft.com/json-schemas/fabric/item/semanticModel/definitionProperties/1.0.0/schema.json": 1
+  },
+  "pages": {
+    "ttflowsddd0000000c3": "Tooltip luồng nhân sự",
+    "dtagencyccc0000000b2": "Chi tiết cơ quan",
+    "ttagencybbb0000000a1": "Tooltip cơ quan",
+    "0ce1c7cc0669085ce849": "D1 Tổng quan",
+    "bf8fa307f29ef5a0defc": "D2 Luồng nhân sự",
+    "aaf6e8110ab341680b11": "D3 Thay đổi",
+    "841a3b354061e2d50820": "D4 Lệch kỳ"
+  },
+  "visuals": 190,
+  "model_tables": 11,
+  "active_relationships": 8,
+  "field_bindings": 208,
+  "scope": "PBIR schemas and TOM metadata; Windows runtime separate"
+}

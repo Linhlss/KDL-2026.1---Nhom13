@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ab813ddb704b646bfc38",
+  "position": {
+    "x": 14,
+    "y": 318,
+    "z": 8000,
+    "height": 170,
+    "width": 182,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Ưu tiên rà cơ quan giảm nhiều người, rồi xem tỷ lệ. Ô trống biểu thị thiếu kỳ. Nhấp chuột phải vào cơ quan để mở lịch sử.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#E8EEF5",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

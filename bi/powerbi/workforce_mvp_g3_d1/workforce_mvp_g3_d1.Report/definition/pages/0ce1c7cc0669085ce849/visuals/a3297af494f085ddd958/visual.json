@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "a3297af494f085ddd958",
   "position": {
-    "x": 8,
-    "y": 360,
-    "z": 55000,
-    "height": 46,
-    "width": 56,
-    "tabOrder": 55000
+    "x": 1015,
+    "y": 8,
+    "z": 96003,
+    "height": 34,
+    "width": 253,
+    "tabOrder": 1003
   },
   "visual": {
     "visualType": "actionButton",
@@ -42,7 +42,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'D4'"
+                  "Value": "'D4 · Lệch kỳ'"
                 }
               }
             },
@@ -65,7 +65,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#C9D3E0'"
+                      "Value": "'#26323F'"
                     }
                   }
                 }
@@ -74,7 +74,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "14D"
+                  "Value": "12D"
                 }
               }
             }
@@ -103,7 +103,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2B3F5C'"
+                      "Value": "'#C9D3E0'"
                     }
                   }
                 }
@@ -123,7 +123,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1D3150'"
+                      "Value": "'#FFFFFF'"
                     }
                   }
                 }
@@ -157,7 +157,7 @@
             "tooltipPlaceholderText": {
               "expr": {
                 "Literal": {
-                  "Value": "'D4 Lệch kỳ'"
+                  "Value": "'D4 · Lệch kỳ'"
                 }
               }
             },
@@ -177,7 +177,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'D4 · Đối chiếu tháng báo cáo và hiệu lực'"
+                  "Value": "'Chuyển đến D4 Lệch kỳ'"
                 }
               }
             }
