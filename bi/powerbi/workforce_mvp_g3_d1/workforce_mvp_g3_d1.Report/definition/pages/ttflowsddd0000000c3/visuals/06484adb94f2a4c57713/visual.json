@@ -5,7 +5,7 @@
     "x": 8,
     "y": 6,
     "z": 60000,
-    "height": 120,
+    "height": 40,
     "width": 304,
     "tabOrder": 60000
   },
@@ -30,51 +30,6 @@
               "nativeQueryRef": "agency_code",
               "active": true,
               "displayName": "Cơ quan"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "personnel_flows_monthly"
-                    }
-                  },
-                  "Property": "K06 Accessions"
-                }
-              },
-              "queryRef": "personnel_flows_monthly.K06 Accessions",
-              "nativeQueryRef": "K06 Accessions",
-              "displayName": "Tiếp nhận (lượt)"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "personnel_flows_monthly"
-                    }
-                  },
-                  "Property": "K07 Separations"
-                }
-              },
-              "queryRef": "personnel_flows_monthly.K07 Separations",
-              "nativeQueryRef": "K07 Separations",
-              "displayName": "Rời cơ quan (lượt)"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "personnel_flows_monthly"
-                    }
-                  },
-                  "Property": "K08 Event Difference"
-                }
-              },
-              "queryRef": "personnel_flows_monthly.K08 Event Difference",
-              "nativeQueryRef": "K08 Event Difference",
-              "displayName": "Chênh lệch (lượt)"
             }
           ]
         }

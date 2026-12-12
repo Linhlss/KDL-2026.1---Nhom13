@@ -5,7 +5,7 @@
     "x": 8,
     "y": 6,
     "z": 50000,
-    "height": 150,
+    "height": 40,
     "width": 304,
     "tabOrder": 50000
   },
@@ -30,96 +30,6 @@
               "nativeQueryRef": "agency_code",
               "active": true,
               "displayName": "Cơ quan"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "dim_action_category"
-                    }
-                  },
-                  "Property": "K01 Prev"
-                }
-              },
-              "queryRef": "dim_action_category.K01 Prev",
-              "nativeQueryRef": "K01 Prev",
-              "displayName": "Kỳ trước (người)"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "workforce_monthly"
-                    }
-                  },
-                  "Property": "K01 Headcount"
-                }
-              },
-              "queryRef": "workforce_monthly.K01 Headcount",
-              "nativeQueryRef": "K01 Headcount",
-              "displayName": "Kỳ này (người)"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "dim_action_category"
-                    }
-                  },
-                  "Property": "K02 Change"
-                }
-              },
-              "queryRef": "dim_action_category.K02 Change",
-              "nativeQueryRef": "K02 Change",
-              "displayName": "Thay đổi (người)"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "dim_action_category"
-                    }
-                  },
-                  "Property": "K03 MoM %"
-                }
-              },
-              "queryRef": "dim_action_category.K03 MoM %",
-              "nativeQueryRef": "K03 MoM %",
-              "displayName": "Thay đổi (%)"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "workforce_monthly"
-                    }
-                  },
-                  "Property": "Period Status"
-                }
-              },
-              "queryRef": "workforce_monthly.Period Status",
-              "nativeQueryRef": "Period Status",
-              "displayName": "Trạng thái"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "dim_action_category"
-                    }
-                  },
-                  "Property": "K04 Agency Share"
-                }
-              },
-              "queryRef": "dim_action_category.K04 Agency Share",
-              "nativeQueryRef": "K04 Agency Share",
-              "displayName": "Tỷ trọng liên bang"
             }
           ]
         }
