@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "aebae44e379cce060e43",
   "position": {
-    "x": 108,
+    "x": 110,
     "y": 56,
     "z": 62100,
     "height": 74,
-    "width": 96,
+    "width": 98,
     "tabOrder": 62100
   },
   "visual": {
@@ -28,7 +28,7 @@
               },
               "queryRef": "workforce_monthly.K01 Headcount",
               "nativeQueryRef": "K01 Headcount",
-              "displayName": "Kỳ này (người)"
+              "displayName": "Kỳ này"
             }
           ]
         }
@@ -41,7 +41,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "14D"
+                  "Value": "12D"
                 }
               }
             },

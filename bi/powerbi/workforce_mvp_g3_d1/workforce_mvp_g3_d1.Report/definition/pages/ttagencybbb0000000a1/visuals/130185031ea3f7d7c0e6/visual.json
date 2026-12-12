@@ -6,7 +6,7 @@
     "y": 56,
     "z": 62000,
     "height": 74,
-    "width": 96,
+    "width": 98,
     "tabOrder": 62000
   },
   "visual": {
@@ -28,7 +28,7 @@
               },
               "queryRef": "dim_action_category.K01 Prev",
               "nativeQueryRef": "K01 Prev",
-              "displayName": "Kỳ trước (người)"
+              "displayName": "Kỳ trước"
             }
           ]
         }
@@ -41,7 +41,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "14D"
+                  "Value": "12D"
                 }
               }
             },
