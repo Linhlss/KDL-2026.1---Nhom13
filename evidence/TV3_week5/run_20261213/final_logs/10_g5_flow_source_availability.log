@@ -1,0 +1,12 @@
+SELECT 6
+DO
+    scenario    | k06 | k07  | k08  
+----------------+-----+------+------
+ AA             |   0 |    0 |    0
+ AF             | 270 | 1269 | -999
+ loaded_empty   |   0 |    8 |   -8
+ missing_family |     |    8 |     
+ unseen_agency  |     |      |     
+ wrong_hash     |     |    8 |     
+(6 rows)
+

@@ -1,0 +1,381 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="TV3_week5_dw_physical" name="Mô hình vật lý G5 theo catalog PostgreSQL">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="3360" pageHeight="2500">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Mô hình vật lý G5 theo catalog PostgreSQL" parent="1" vertex="1" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=32;fontColor=#0E2841;fontStyle=1;">
+          <mxGeometry as="geometry" x="50" y="30" width="3260" height="60" />
+        </mxCell>
+        <mxCell id="subtitle" value="23 bảng, 22 PK, 35 FK và 1 view; hiển thị đủ 92 cột DW/Mart, các tầng raw/ODS ghi khóa và số cột raw" parent="1" vertex="1" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=21;fontColor=#0E2841;fontStyle=0;">
+          <mxGeometry as="geometry" x="50" y="105" width="3260" height="80" />
+        </mxCell>
+        <mxCell id="audit__dq_issue" value="&lt;font style=&quot;font-size:19px&quot; color=&quot;#156082&quot;&gt;&lt;b&gt;audit.dq_issue&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;PK issue_id : bigint NOT NULL&lt;br&gt;FK run_id : uuid NOT NULL&lt;br&gt;FK file_id : bigint NOT NULL&lt;br&gt;8 cột tổng cộng; đầy đủ trong schema SQL" parent="1" vertex="1" style="rounded=0;html=1;align=left;verticalAlign=top;spacingLeft=14;spacingTop=14;fontFamily=Arial;fontSize=16;fillColor=#F0F6F9;strokeColor=#CFDEE7;">
+          <mxGeometry as="geometry" x="60" y="1470" width="450" height="168" />
+        </mxCell>
+        <mxCell id="audit__fk_lookup_coverage" value="&lt;font style=&quot;font-size:19px&quot; color=&quot;#156082&quot;&gt;&lt;b&gt;audit.fk_lookup_coverage&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;family : text&lt;br&gt;report_month : text&lt;br&gt;lookup_field : text&lt;br&gt;lookup_status : text&lt;br&gt;reference_coverage : text&lt;br&gt;11 cột tổng cộng; đầy đủ trong schema SQL&lt;br&gt;VIEW tổng hợp audit, không tạo FK" parent="1" vertex="1" style="rounded=0;html=1;align=left;verticalAlign=top;spacingLeft=14;spacingTop=14;fontFamily=Arial;fontSize=16;fillColor=#F0F6F9;strokeColor=#CFDEE7;">
+          <mxGeometry as="geometry" x="60" y="2110" width="450" height="237" />
+        </mxCell>
+        <mxCell id="audit__load_run" value="&lt;font style=&quot;font-size:19px&quot; color=&quot;#156082&quot;&gt;&lt;b&gt;audit.load_run&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;PK run_id : uuid NOT NULL&lt;br&gt;FK file_id : bigint&lt;br&gt;job : text NOT NULL&lt;br&gt;family : text&lt;br&gt;report_month : text&lt;br&gt;version : text&lt;br&gt;sha256 : text&lt;br&gt;status : text NOT NULL&lt;br&gt;16 cột tổng cộng; đầy đủ trong schema SQL" parent="1" vertex="1" style="rounded=0;html=1;align=left;verticalAlign=top;spacingLeft=14;spacingTop=14;fontFamily=Arial;fontSize=16;fillColor=#F0F6F9;strokeColor=#CFDEE7;">
+          <mxGeometry as="geometry" x="60" y="1160" width="450" height="283" />
+        </mxCell>
+        <mxCell id="audit__lookup_coverage_snapshot" value="&lt;font style=&quot;font-size:19px&quot; color=&quot;#156082&quot;&gt;&lt;b&gt;audit.lookup_coverage_snapshot&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;PK family : text NOT NULL&lt;br&gt;PK report_month : text NOT NULL&lt;br&gt;PK source_sha256 : text NOT NULL&lt;br&gt;PK lookup_field : text NOT NULL&lt;br&gt;lookup_status : text NOT NULL&lt;br&gt;reference_coverage : text NOT NULL&lt;br&gt;9 cột tổng cộng; đầy đủ trong schema SQL" parent="1" vertex="1" style="rounded=0;html=1;align=left;verticalAlign=top;spacingLeft=14;spacingTop=14;fontFamily=Arial;fontSize=16;fillColor=#F0F6F9;strokeColor=#CFDEE7;">
+          <mxGeometry as="geometry" x="60" y="1780" width="450" height="237" />
+        </mxCell>
+        <mxCell id="dw__dim_action_category" value="&lt;font style=&quot;font-size:19px&quot; color=&quot;#156082&quot;&gt;&lt;b&gt;dw.dim_action_category&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;PK category_key : bigint NOT NULL&lt;br&gt;FK month_key : integer NOT NULL&lt;br&gt;family : text NOT NULL&lt;br&gt;category_code : text NOT NULL&lt;br&gt;category_label : text NOT NULL&lt;br&gt;provenance : text NOT NULL&lt;br&gt;verification_status : text NOT NULL" parent="1" vertex="1" style="rounded=0;html=1;align=left;verticalAlign=top;spacingLeft=14;spacingTop=14;fontFamily=Arial;fontSize=16;fillColor=#F0F6F9;strokeColor=#CFDEE7;">
+          <mxGeometry as="geometry" x="2220" y="1400" width="450" height="237" />
+        </mxCell>
+        <mxCell id="dw__dim_agency" value="&lt;font style=&quot;font-size:19px&quot; color=&quot;#156082&quot;&gt;&lt;b&gt;dw.dim_agency&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;PK agency_key : bigint NOT NULL&lt;br&gt;FK month_key : integer NOT NULL&lt;br&gt;agency_code : text NOT NULL&lt;br&gt;agency_label : text NOT NULL&lt;br&gt;provenance : text NOT NULL&lt;br&gt;verification_status : text NOT NULL" parent="1" vertex="1" style="rounded=0;html=1;align=left;verticalAlign=top;spacingLeft=14;spacingTop=14;fontFamily=Arial;fontSize=16;fillColor=#F0F6F9;strokeColor=#CFDEE7;">
+          <mxGeometry as="geometry" x="2220" y="820" width="450" height="214" />
+        </mxCell>
+        <mxCell id="dw__dim_month" value="&lt;font style=&quot;font-size:19px&quot; color=&quot;#156082&quot;&gt;&lt;b&gt;dw.dim_month&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;PK month_key : integer NOT NULL&lt;br&gt;yyyymm : text&lt;br&gt;calendar_year : integer&lt;br&gt;calendar_month : integer" parent="1" vertex="1" style="rounded=0;html=1;align=left;verticalAlign=top;spacingLeft=14;spacingTop=14;fontFamily=Arial;fontSize=16;fillColor=#F0F6F9;strokeColor=#CFDEE7;">
+          <mxGeometry as="geometry" x="2220" y="240" width="450" height="168" />
+        </mxCell>
+        <mxCell id="dw__fact_accessions" value="&lt;font style=&quot;font-size:19px&quot; color=&quot;#156082&quot;&gt;&lt;b&gt;dw.fact_accessions&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;PK FK file_id : bigint NOT NULL&lt;br&gt;PK FK source_row_ordinal : bigint NOT NULL&lt;br&gt;FK report_month_key : integer NOT NULL&lt;br&gt;FK effective_month_key : integer NOT NULL&lt;br&gt;FK agency_key : bigint NOT NULL&lt;br&gt;FK category_key : bigint NOT NULL&lt;br&gt;agency_code : text&lt;br&gt;agency_lookup_state : text NOT NULL&lt;br&gt;category_code : text&lt;br&gt;category_lookup_state : text NOT NULL&lt;br&gt;count_value : bigint NOT NULL&lt;br&gt;dq_flags : text[] NOT NULL" parent="1" vertex="1" style="rounded=0;html=1;align=left;verticalAlign=top;spacingLeft=14;spacingTop=14;fontFamily=Arial;fontSize=16;fillColor=#F0F6F9;strokeColor=#CFDEE7;">
+          <mxGeometry as="geometry" x="1680" y="820" width="450" height="352" />
+        </mxCell>
+        <mxCell id="dw__fact_employment_snapshot" value="&lt;font style=&quot;font-size:19px&quot; color=&quot;#156082&quot;&gt;&lt;b&gt;dw.fact_employment_snapshot&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;PK FK file_id : bigint NOT NULL&lt;br&gt;PK FK source_row_ordinal : bigint NOT NULL&lt;br&gt;FK report_month_key : integer NOT NULL&lt;br&gt;FK snapshot_month_key : integer NOT NULL&lt;br&gt;FK agency_key : bigint NOT NULL&lt;br&gt;agency_code : text&lt;br&gt;agency_lookup_state : text NOT NULL&lt;br&gt;count_value : bigint NOT NULL&lt;br&gt;dq_flags : text[] NOT NULL" parent="1" vertex="1" style="rounded=0;html=1;align=left;verticalAlign=top;spacingLeft=14;spacingTop=14;fontFamily=Arial;fontSize=16;fillColor=#F0F6F9;strokeColor=#CFDEE7;">
+          <mxGeometry as="geometry" x="1680" y="240" width="450" height="283" />
+        </mxCell>
+        <mxCell id="dw__fact_separations" value="&lt;font style=&quot;font-size:19px&quot; color=&quot;#156082&quot;&gt;&lt;b&gt;dw.fact_separations&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;PK FK file_id : bigint NOT NULL&lt;br&gt;PK FK source_row_ordinal : bigint NOT NULL&lt;br&gt;FK report_month_key : integer NOT NULL&lt;br&gt;FK effective_month_key : integer NOT NULL&lt;br&gt;FK agency_key : bigint NOT NULL&lt;br&gt;FK category_key : bigint NOT NULL&lt;br&gt;agency_code : text&lt;br&gt;agency_lookup_state : text NOT NULL&lt;br&gt;category_code : text&lt;br&gt;category_lookup_state : text NOT NULL&lt;br&gt;count_value : bigint NOT NULL&lt;br&gt;dq_flags : text[] NOT NULL" parent="1" vertex="1" style="rounded=0;html=1;align=left;verticalAlign=top;spacingLeft=14;spacingTop=14;fontFamily=Arial;fontSize=16;fillColor=#F0F6F9;strokeColor=#CFDEE7;">
+          <mxGeometry as="geometry" x="1680" y="1400" width="450" height="352" />
+        </mxCell>
+        <mxCell id="mart__dq_coverage_monthly" value="&lt;font style=&quot;font-size:19px&quot; color=&quot;#156082&quot;&gt;&lt;b&gt;mart.dq_coverage_monthly&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;PK FK month_key : integer NOT NULL&lt;br&gt;PK family : text NOT NULL&lt;br&gt;PK lookup_field : text NOT NULL&lt;br&gt;lookup_status : text NOT NULL&lt;br&gt;reference_coverage : text NOT NULL&lt;br&gt;eligible_rows : bigint NOT NULL&lt;br&gt;official_matched_rows : bigint&lt;br&gt;official_coverage_pct : numeric&lt;br&gt;dw_total_rows : bigint&lt;br&gt;dw_matched_rows : bigint&lt;br&gt;dw_unknown_rows : bigint&lt;br&gt;dw_null_rows : bigint&lt;br&gt;dw_empty_rows : bigint&lt;br&gt;dw_redacted_rows : bigint" parent="1" vertex="1" style="rounded=0;html=1;align=left;verticalAlign=top;spacingLeft=14;spacingTop=14;fontFamily=Arial;fontSize=16;fillColor=#F0F6F9;strokeColor=#CFDEE7;">
+          <mxGeometry as="geometry" x="2760" y="1140" width="520" height="398" />
+        </mxCell>
+        <mxCell id="mart__personnel_action_timing_monthly" value="&lt;font style=&quot;font-size:19px&quot; color=&quot;#156082&quot;&gt;&lt;b&gt;mart.personnel_action_timing_monthly&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;PK FK report_month_key : integer NOT NULL&lt;br&gt;PK FK effective_month_key : integer NOT NULL&lt;br&gt;PK family : text NOT NULL&lt;br&gt;actions : bigint NOT NULL" parent="1" vertex="1" style="rounded=0;html=1;align=left;verticalAlign=top;spacingLeft=14;spacingTop=14;fontFamily=Arial;fontSize=16;fillColor=#F0F6F9;strokeColor=#CFDEE7;">
+          <mxGeometry as="geometry" x="2760" y="1578" width="520" height="168" />
+        </mxCell>
+        <mxCell id="mart__personnel_flows_category_monthly" value="&lt;font style=&quot;font-size:19px&quot; color=&quot;#156082&quot;&gt;&lt;b&gt;mart.personnel_flows_category_monthly&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;PK FK month_key : integer NOT NULL&lt;br&gt;PK FK agency_key : bigint NOT NULL&lt;br&gt;agency_code : text NOT NULL&lt;br&gt;agency_label : text NOT NULL&lt;br&gt;PK family : text NOT NULL&lt;br&gt;PK FK category_key : bigint NOT NULL&lt;br&gt;category_code : text NOT NULL&lt;br&gt;category_label : text NOT NULL&lt;br&gt;events : bigint NOT NULL&lt;br&gt;source_rows : bigint NOT NULL" parent="1" vertex="1" style="rounded=0;html=1;align=left;verticalAlign=top;spacingLeft=14;spacingTop=14;fontFamily=Arial;fontSize=16;fillColor=#F0F6F9;strokeColor=#CFDEE7;">
+          <mxGeometry as="geometry" x="2760" y="794" width="520" height="306" />
+        </mxCell>
+        <mxCell id="mart__personnel_flows_monthly" value="&lt;font style=&quot;font-size:19px&quot; color=&quot;#156082&quot;&gt;&lt;b&gt;mart.personnel_flows_monthly&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;PK FK month_key : integer NOT NULL&lt;br&gt;PK FK agency_key : bigint NOT NULL&lt;br&gt;agency_code : text NOT NULL&lt;br&gt;agency_label : text NOT NULL&lt;br&gt;accessions : bigint NOT NULL&lt;br&gt;separations : bigint NOT NULL&lt;br&gt;net_actions : bigint NOT NULL&lt;br&gt;source_rows : bigint NOT NULL" parent="1" vertex="1" style="rounded=0;html=1;align=left;verticalAlign=top;spacingLeft=14;spacingTop=14;fontFamily=Arial;fontSize=16;fillColor=#F0F6F9;strokeColor=#CFDEE7;">
+          <mxGeometry as="geometry" x="2760" y="494" width="520" height="260" />
+        </mxCell>
+        <mxCell id="mart__workforce_monthly" value="&lt;font style=&quot;font-size:19px&quot; color=&quot;#156082&quot;&gt;&lt;b&gt;mart.workforce_monthly&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;PK FK month_key : integer NOT NULL&lt;br&gt;PK FK agency_key : bigint NOT NULL&lt;br&gt;agency_code : text NOT NULL&lt;br&gt;agency_label : text NOT NULL&lt;br&gt;headcount : bigint NOT NULL&lt;br&gt;source_rows : bigint NOT NULL" parent="1" vertex="1" style="rounded=0;html=1;align=left;verticalAlign=top;spacingLeft=14;spacingTop=14;fontFamily=Arial;fontSize=16;fillColor=#F0F6F9;strokeColor=#CFDEE7;">
+          <mxGeometry as="geometry" x="2760" y="240" width="520" height="214" />
+        </mxCell>
+        <mxCell id="ods__ods_accessions_record" value="&lt;font style=&quot;font-size:19px&quot; color=&quot;#156082&quot;&gt;&lt;b&gt;ods.ods_accessions_record&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;PK FK file_id : bigint NOT NULL&lt;br&gt;PK source_row_ordinal : bigint NOT NULL&lt;br&gt;report_month : text NOT NULL&lt;br&gt;count_value : bigint&lt;br&gt;effective_month : text&lt;br&gt;pay_state : text NOT NULL&lt;br&gt;dq_flags : text[] NOT NULL&lt;br&gt;76 cột tổng cộng; đầy đủ trong schema SQL" parent="1" vertex="1" style="rounded=0;html=1;align=left;verticalAlign=top;spacingLeft=14;spacingTop=14;fontFamily=Arial;fontSize=16;fillColor=#F0F6F9;strokeColor=#CFDEE7;">
+          <mxGeometry as="geometry" x="1140" y="820" width="450" height="260" />
+        </mxCell>
+        <mxCell id="ods__ods_employment_record" value="&lt;font style=&quot;font-size:19px&quot; color=&quot;#156082&quot;&gt;&lt;b&gt;ods.ods_employment_record&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;PK FK file_id : bigint NOT NULL&lt;br&gt;PK source_row_ordinal : bigint NOT NULL&lt;br&gt;report_month : text NOT NULL&lt;br&gt;count_value : bigint&lt;br&gt;effective_month : text&lt;br&gt;pay_state : text NOT NULL&lt;br&gt;dq_flags : text[] NOT NULL&lt;br&gt;72 cột tổng cộng; đầy đủ trong schema SQL" parent="1" vertex="1" style="rounded=0;html=1;align=left;verticalAlign=top;spacingLeft=14;spacingTop=14;fontFamily=Arial;fontSize=16;fillColor=#F0F6F9;strokeColor=#CFDEE7;">
+          <mxGeometry as="geometry" x="1140" y="240" width="450" height="260" />
+        </mxCell>
+        <mxCell id="ods__ods_separations_record" value="&lt;font style=&quot;font-size:19px&quot; color=&quot;#156082&quot;&gt;&lt;b&gt;ods.ods_separations_record&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;PK FK file_id : bigint NOT NULL&lt;br&gt;PK source_row_ordinal : bigint NOT NULL&lt;br&gt;report_month : text NOT NULL&lt;br&gt;count_value : bigint&lt;br&gt;effective_month : text&lt;br&gt;pay_state : text NOT NULL&lt;br&gt;dq_flags : text[] NOT NULL&lt;br&gt;77 cột tổng cộng; đầy đủ trong schema SQL" parent="1" vertex="1" style="rounded=0;html=1;align=left;verticalAlign=top;spacingLeft=14;spacingTop=14;fontFamily=Arial;fontSize=16;fillColor=#F0F6F9;strokeColor=#CFDEE7;">
+          <mxGeometry as="geometry" x="1140" y="1400" width="450" height="260" />
+        </mxCell>
+        <mxCell id="raw_meta__source_file" value="&lt;font style=&quot;font-size:19px&quot; color=&quot;#156082&quot;&gt;&lt;b&gt;raw_meta.source_file&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;PK file_id : bigint NOT NULL&lt;br&gt;family : text NOT NULL&lt;br&gt;report_month : text NOT NULL&lt;br&gt;version : text NOT NULL&lt;br&gt;sha256 : text NOT NULL&lt;br&gt;is_active : boolean NOT NULL&lt;br&gt;status : text NOT NULL&lt;br&gt;15 cột tổng cộng; đầy đủ trong schema SQL" parent="1" vertex="1" style="rounded=0;html=1;align=left;verticalAlign=top;spacingLeft=14;spacingTop=14;fontFamily=Arial;fontSize=16;fillColor=#F0F6F9;strokeColor=#CFDEE7;">
+          <mxGeometry as="geometry" x="60" y="240" width="450" height="260" />
+        </mxCell>
+        <mxCell id="ref__derived_lookup" value="&lt;font style=&quot;font-size:19px&quot; color=&quot;#156082&quot;&gt;&lt;b&gt;ref.derived_lookup&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;relation : text&lt;br&gt;report_month : text&lt;br&gt;code : text&lt;br&gt;label : text&lt;br&gt;provenance : text&lt;br&gt;load_status : text&lt;br&gt;12 cột tổng cộng; đầy đủ trong schema SQL" parent="1" vertex="1" style="rounded=0;html=1;align=left;verticalAlign=top;spacingLeft=14;spacingTop=14;fontFamily=Arial;fontSize=16;fillColor=#F0F6F9;strokeColor=#CFDEE7;">
+          <mxGeometry as="geometry" x="60" y="590" width="450" height="237" />
+        </mxCell>
+        <mxCell id="ref__label_review" value="&lt;font style=&quot;font-size:19px&quot; color=&quot;#156082&quot;&gt;&lt;b&gt;ref.label_review&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;PK relation : text NOT NULL&lt;br&gt;PK report_month : text NOT NULL&lt;br&gt;PK code : text NOT NULL&lt;br&gt;5 cột tổng cộng; đầy đủ trong schema SQL" parent="1" vertex="1" style="rounded=0;html=1;align=left;verticalAlign=top;spacingLeft=14;spacingTop=14;fontFamily=Arial;fontSize=16;fillColor=#F0F6F9;strokeColor=#CFDEE7;">
+          <mxGeometry as="geometry" x="60" y="900" width="450" height="168" />
+        </mxCell>
+        <mxCell id="staging__accessions_record" value="&lt;font style=&quot;font-size:19px&quot; color=&quot;#156082&quot;&gt;&lt;b&gt;staging.accessions_record&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;PK FK file_id : bigint NOT NULL&lt;br&gt;PK source_row_ordinal : bigint NOT NULL&lt;br&gt;70 cột tổng cộng; đầy đủ trong schema SQL" parent="1" vertex="1" style="rounded=0;html=1;align=left;verticalAlign=top;spacingLeft=14;spacingTop=14;fontFamily=Arial;fontSize=16;fillColor=#F0F6F9;strokeColor=#CFDEE7;">
+          <mxGeometry as="geometry" x="600" y="820" width="450" height="145" />
+        </mxCell>
+        <mxCell id="staging__employment_record" value="&lt;font style=&quot;font-size:19px&quot; color=&quot;#156082&quot;&gt;&lt;b&gt;staging.employment_record&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;PK FK file_id : bigint NOT NULL&lt;br&gt;PK source_row_ordinal : bigint NOT NULL&lt;br&gt;66 cột tổng cộng; đầy đủ trong schema SQL" parent="1" vertex="1" style="rounded=0;html=1;align=left;verticalAlign=top;spacingLeft=14;spacingTop=14;fontFamily=Arial;fontSize=16;fillColor=#F0F6F9;strokeColor=#CFDEE7;">
+          <mxGeometry as="geometry" x="600" y="240" width="450" height="145" />
+        </mxCell>
+        <mxCell id="staging__separations_record" value="&lt;font style=&quot;font-size:19px&quot; color=&quot;#156082&quot;&gt;&lt;b&gt;staging.separations_record&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;PK FK file_id : bigint NOT NULL&lt;br&gt;PK source_row_ordinal : bigint NOT NULL&lt;br&gt;71 cột tổng cộng; đầy đủ trong schema SQL" parent="1" vertex="1" style="rounded=0;html=1;align=left;verticalAlign=top;spacingLeft=14;spacingTop=14;fontFamily=Arial;fontSize=16;fillColor=#F0F6F9;strokeColor=#CFDEE7;">
+          <mxGeometry as="geometry" x="600" y="1400" width="450" height="145" />
+        </mxCell>
+        <mxCell id="fk_dq_issue_file_id_fkey" parent="1" edge="1" source="audit__dq_issue" target="raw_meta__source_file" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#698390;strokeWidth=1.6;dashed=0;exitX=0;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="32" y="1554.0" />
+              <mxPoint x="32" y="370.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_dq_issue_run_id_fkey" parent="1" edge="1" source="audit__dq_issue" target="audit__load_run" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#698390;strokeWidth=1.6;dashed=0;exitX=0;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="29" y="1554.0" />
+              <mxPoint x="29" y="1301.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_load_run_file_id_fkey" parent="1" edge="1" source="audit__load_run" target="raw_meta__source_file" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#698390;strokeWidth=1.6;dashed=0;exitX=0;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="26" y="1301.5" />
+              <mxPoint x="26" y="370.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_dim_action_category_month_key_fkey" parent="1" edge="1" source="dw__dim_action_category" target="dw__dim_month" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#698390;strokeWidth=1.6;dashed=0;exitX=0;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2183" y="1518.5" />
+              <mxPoint x="2183" y="324.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_dim_agency_month_key_fkey" parent="1" edge="1" source="dw__dim_agency" target="dw__dim_month" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#698390;strokeWidth=1.6;dashed=0;exitX=0;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2180" y="927.0" />
+              <mxPoint x="2180" y="324.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_fact_accessions_agency_key_fkey" parent="1" edge="1" source="dw__fact_accessions" target="dw__dim_agency" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#156082;strokeWidth=1.6;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2183" y="996.0" />
+              <mxPoint x="2183" y="927.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_fact_accessions_category_key_fkey" parent="1" edge="1" source="dw__fact_accessions" target="dw__dim_action_category" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#156082;strokeWidth=1.6;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2186" y="996.0" />
+              <mxPoint x="2186" y="1518.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_fact_accessions_effective_month_key_fkey" parent="1" edge="1" source="dw__fact_accessions" target="dw__dim_month" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#156082;strokeWidth=1.6;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2165" y="996.0" />
+              <mxPoint x="2165" y="324.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_fact_accessions_file_id_source_row_ordinal_fkey" parent="1" edge="1" source="dw__fact_accessions" target="ods__ods_accessions_record" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#156082;strokeWidth=1.6;dashed=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1642" y="996.0" />
+              <mxPoint x="1642" y="950.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_fact_accessions_report_month_key_fkey" parent="1" edge="1" source="dw__fact_accessions" target="dw__dim_month" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#156082;strokeWidth=1.6;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2171" y="996.0" />
+              <mxPoint x="2171" y="324.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_fact_employment_snapshot_agency_key_fkey" parent="1" edge="1" source="dw__fact_employment_snapshot" target="dw__dim_agency" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#156082;strokeWidth=1.6;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2174" y="381.5" />
+              <mxPoint x="2174" y="927.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_fact_employment_snapshot_file_id_source_row_ordinal_fkey" parent="1" edge="1" source="dw__fact_employment_snapshot" target="ods__ods_employment_record" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#156082;strokeWidth=1.6;dashed=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1633" y="381.5" />
+              <mxPoint x="1633" y="370.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_fact_employment_snapshot_report_month_key_fkey" parent="1" edge="1" source="dw__fact_employment_snapshot" target="dw__dim_month" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#156082;strokeWidth=1.6;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2180" y="381.5" />
+              <mxPoint x="2180" y="324.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_fact_employment_snapshot_snapshot_month_key_fkey" parent="1" edge="1" source="dw__fact_employment_snapshot" target="dw__dim_month" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#156082;strokeWidth=1.6;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2183" y="381.5" />
+              <mxPoint x="2183" y="324.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_fact_separations_agency_key_fkey" parent="1" edge="1" source="dw__fact_separations" target="dw__dim_agency" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#156082;strokeWidth=1.6;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2186" y="1576.0" />
+              <mxPoint x="2186" y="927.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_fact_separations_category_key_fkey" parent="1" edge="1" source="dw__fact_separations" target="dw__dim_action_category" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#156082;strokeWidth=1.6;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2165" y="1576.0" />
+              <mxPoint x="2165" y="1518.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_fact_separations_effective_month_key_fkey" parent="1" edge="1" source="dw__fact_separations" target="dw__dim_month" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#156082;strokeWidth=1.6;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2168" y="1576.0" />
+              <mxPoint x="2168" y="324.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_fact_separations_file_id_source_row_ordinal_fkey" parent="1" edge="1" source="dw__fact_separations" target="ods__ods_separations_record" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#156082;strokeWidth=1.6;dashed=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1639" y="1576.0" />
+              <mxPoint x="1639" y="1530.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_fact_separations_report_month_key_fkey" parent="1" edge="1" source="dw__fact_separations" target="dw__dim_month" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#156082;strokeWidth=1.6;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2174" y="1576.0" />
+              <mxPoint x="2174" y="324.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_dq_coverage_monthly_month_key_fkey" parent="1" edge="1" source="mart__dq_coverage_monthly" target="dw__dim_month" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#156082;strokeWidth=1.6;dashed=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2713" y="1339.0" />
+              <mxPoint x="2713" y="324.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_personnel_action_timing_monthly_effective_month_key_fkey" parent="1" edge="1" source="mart__personnel_action_timing_monthly" target="dw__dim_month" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#156082;strokeWidth=1.6;dashed=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2710" y="1662.0" />
+              <mxPoint x="2710" y="324.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_personnel_action_timing_monthly_report_month_key_fkey" parent="1" edge="1" source="mart__personnel_action_timing_monthly" target="dw__dim_month" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#156082;strokeWidth=1.6;dashed=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2707" y="1662.0" />
+              <mxPoint x="2707" y="324.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_personnel_flows_category_monthly_agency_key_fkey" parent="1" edge="1" source="mart__personnel_flows_category_monthly" target="dw__dim_agency" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#156082;strokeWidth=1.6;dashed=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2704" y="947.0" />
+              <mxPoint x="2704" y="927.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_personnel_flows_category_monthly_category_key_fkey" parent="1" edge="1" source="mart__personnel_flows_category_monthly" target="dw__dim_action_category" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#156082;strokeWidth=1.6;dashed=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2725" y="947.0" />
+              <mxPoint x="2725" y="1518.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_personnel_flows_category_monthly_month_key_fkey" parent="1" edge="1" source="mart__personnel_flows_category_monthly" target="dw__dim_month" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#156082;strokeWidth=1.6;dashed=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2722" y="947.0" />
+              <mxPoint x="2722" y="324.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_personnel_flows_monthly_agency_key_fkey" parent="1" edge="1" source="mart__personnel_flows_monthly" target="dw__dim_agency" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#156082;strokeWidth=1.6;dashed=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2719" y="624.0" />
+              <mxPoint x="2719" y="927.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_personnel_flows_monthly_month_key_fkey" parent="1" edge="1" source="mart__personnel_flows_monthly" target="dw__dim_month" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#156082;strokeWidth=1.6;dashed=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2716" y="624.0" />
+              <mxPoint x="2716" y="324.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_workforce_monthly_agency_key_fkey" parent="1" edge="1" source="mart__workforce_monthly" target="dw__dim_agency" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#156082;strokeWidth=1.6;dashed=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2713" y="347.0" />
+              <mxPoint x="2713" y="927.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_workforce_monthly_month_key_fkey" parent="1" edge="1" source="mart__workforce_monthly" target="dw__dim_month" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#156082;strokeWidth=1.6;dashed=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="2710" y="347.0" />
+              <mxPoint x="2710" y="324.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_ods_accessions_record_file_id_fkey" parent="1" edge="1" source="ods__ods_accessions_record" target="raw_meta__source_file" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#698390;strokeWidth=1.6;dashed=0;exitX=0;exitY=0.5;entryX=0.25;entryY=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1087" y="950.0" />
+              <mxPoint x="1087" y="167" />
+              <mxPoint x="172.5" y="167" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_ods_employment_record_file_id_fkey" parent="1" edge="1" source="ods__ods_employment_record" target="raw_meta__source_file" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#698390;strokeWidth=1.6;dashed=0;exitX=0;exitY=0.5;entryX=0.25;entryY=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1084" y="370.0" />
+              <mxPoint x="1084" y="164" />
+              <mxPoint x="172.5" y="164" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_ods_separations_record_file_id_fkey" parent="1" edge="1" source="ods__ods_separations_record" target="raw_meta__source_file" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#698390;strokeWidth=1.6;dashed=0;exitX=0;exitY=0.5;entryX=0.25;entryY=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1105" y="1530.0" />
+              <mxPoint x="1105" y="185" />
+              <mxPoint x="172.5" y="185" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_accessions_record_file_id_fkey" parent="1" edge="1" source="staging__accessions_record" target="raw_meta__source_file" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#698390;strokeWidth=1.6;dashed=0;exitX=0;exitY=0.5;entryX=0.25;entryY=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="562" y="892.5" />
+              <mxPoint x="562" y="182" />
+              <mxPoint x="172.5" y="182" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_employment_record_file_id_fkey" parent="1" edge="1" source="staging__employment_record" target="raw_meta__source_file" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#698390;strokeWidth=1.6;dashed=0;exitX=0;exitY=0.5;entryX=0.25;entryY=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="559" y="312.5" />
+              <mxPoint x="559" y="179" />
+              <mxPoint x="172.5" y="179" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_separations_record_file_id_fkey" parent="1" edge="1" source="staging__separations_record" target="raw_meta__source_file" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;strokeColor=#698390;strokeWidth=1.6;dashed=0;exitX=0;exitY=0.5;entryX=0.25;entryY=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="556" y="1472.5" />
+              <mxPoint x="556" y="176" />
+              <mxPoint x="172.5" y="176" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend" value="Mũi tên: FK từ bảng con về bảng cha. PK/FK ghi ngay cạnh cột. Mã dẫn xuất giữ PARTIAL; key 0 giữ Unknown trong tổng." parent="1" vertex="1" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=25;fontColor=#0E2841;fontStyle=0;">
+          <mxGeometry as="geometry" x="600" y="2220" width="2680" height="100" />
+        </mxCell>
+        <mxCell id="scope" value="Nguồn: catalog DB G5 đã dựng lại và schema restore khớp. Những cột raw được giữ đầy đủ trong Staging/ODS, không tạo khóa nhân viên giả." parent="1" vertex="1" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=24;fontColor=#0E2841;fontStyle=0;">
+          <mxGeometry as="geometry" x="600" y="2340" width="2680" height="100" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,346 @@
+// Run in Power BI Desktop DAX Query View. This query reads existing measures.
+// SQL expected values are deliberately not included.
+DEFINE
+    VAR Case001 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "accession_category_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-7574d5bac0345083", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case002 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-607302f7f59da19e", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case003 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_subelement_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-db4f53296703240c", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case004 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "department_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-0ee516a0da8f5364", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case005 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "duty_station_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-065eecee1172180d", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case006 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "occupational_group_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-e57a7b1f1d124177", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case007 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "occupational_series_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-11fb6b5b0027ce11", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case008 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "pay_plan_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-8ebede09c4ddbca5", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case009 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "pay_plan_code + grade" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-22ef9022f2b6e16a", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case010 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-14065d4e79f5cc7c", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case011 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_subelement_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-146a3c6198a95542", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case012 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "department_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-6e72e9d69f180bdd", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case013 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "duty_station_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-2ef2a43ba9b1deda", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case014 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "occupational_group_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-029dbb1628aa6142", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case015 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "occupational_series_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-f47a7e5973e73137", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case016 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "pay_plan_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-4b321ed68a450440", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case017 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "pay_plan_code + grade" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-7b35a95259883bb2", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case018 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-d3d471451bbfeec2", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case019 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_subelement_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-93e6444143cbf446", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case020 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "department_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-0cab3bf68c676adc", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case021 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "duty_station_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-0e9f2f1c87daf890", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case022 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "occupational_group_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-c55ae7255b52b9fd", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case023 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "occupational_series_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-b47f2b3d9545c42b", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case024 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "pay_plan_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-62189c5f368c82cb", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case025 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "pay_plan_code + grade" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-b01594fd6fbc9615", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case026 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "separation_category_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-f58349d7532bf8d3", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case027 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "accession_category_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-3fa553c509f17a0a", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case028 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-ea3ab54746968067", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case029 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_subelement_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-fbe87b1221adec95", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case030 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "department_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-49870af99da42ae5", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case031 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "duty_station_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-b38005bcb292c768", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case032 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "occupational_group_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-a1f100e6c12de654", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case033 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "occupational_series_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-c22ad61e94a195df", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case034 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "pay_plan_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-3d3518fbc836b249", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case035 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "pay_plan_code + grade" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-12ccc8bee392fc84", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case036 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-a5791a0c54547943", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case037 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_subelement_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-1afceb0104465e42", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case038 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "department_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-ceda607ca19b6a4a", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case039 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "duty_station_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-9f6267ab0879805e", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case040 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "occupational_group_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-988fc18c8a021668", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case041 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "occupational_series_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-4f7faf61938aeee1", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case042 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "pay_plan_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-533341564dc1bdcb", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case043 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "pay_plan_code + grade" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-302c6be2d0f59776", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case044 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-6571060efd8ace51", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case045 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_subelement_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-3809e3f0d555d0cc", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case046 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "department_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-c8e361bd70befd25", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case047 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "duty_station_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-99735680c87eb02f", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case048 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "occupational_group_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-d0c4c16fa89f0aab", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case049 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "occupational_series_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-a97db03b25855412", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case050 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "pay_plan_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-eacefa32a2cb471c", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case051 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "pay_plan_code + grade" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-f0f181b72d356da7", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case052 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "separation_category_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-0b686d3310ad26b6", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case053 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "accession_category_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-385cc8cc28d6255b", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case054 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-ba1a555098460c9e", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case055 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_subelement_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-a5f482a0450784a2", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case056 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "department_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-cf7713c63cd65299", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case057 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "duty_station_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-27e05351a9f4c27f", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case058 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "occupational_group_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-ebc525b9f005aa6e", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case059 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "occupational_series_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-95f758403754ff47", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case060 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "pay_plan_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-77f7d8508b389c61", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case061 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "pay_plan_code + grade" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-20641f2c1394abb9", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case062 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-15c2f1e837976b1d", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case063 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_subelement_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-a3e202e978f68d95", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case064 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "department_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-e1c48495820564d6", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case065 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "duty_station_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-b3694b6733d45ccd", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case066 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "occupational_group_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-b4eda7ab80c8ab4a", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case067 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "occupational_series_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-bab4a61eabbe77d3", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case068 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "pay_plan_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-72515618d1c0a5f3", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case069 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "pay_plan_code + grade" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-cf407782019c5ce3", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case070 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-416fbd69f70e3691", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case071 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_subelement_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-ccbabd9480ad1136", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case072 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "department_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-720a467911c7f7f6", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case073 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "duty_station_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-6c27f47c198e0058", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case074 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "occupational_group_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-0e1f92e4dfe534e0", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case075 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "occupational_series_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-1c8e8655e458026f", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case076 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "pay_plan_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-9260282a3b7c909e", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case077 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "pay_plan_code + grade" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-019a53bdce81b2d9", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case078 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "separation_category_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-ad38082a700a5b8f", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case079 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "accession_category_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-9243cd5a1080fd22", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case080 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-dec49dea74945519", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case081 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_subelement_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-5754e2a576cc2b0f", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case082 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "department_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-b0ba4482b062b16d", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case083 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "duty_station_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-f9fabc55387cb814", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case084 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "occupational_group_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-fc4229864306dd75", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case085 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "occupational_series_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-2f3995329336eafd", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case086 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "pay_plan_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-546aca973e9a96b9", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case087 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "pay_plan_code + grade" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-d5fa049b0693082f", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case088 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-0f27f14936844979", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case089 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_subelement_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-805efbc901ccf6cc", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case090 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "department_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-7cf882e2b5258e42", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case091 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "duty_station_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-2a34493593e06919", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case092 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "occupational_group_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-78fbefba2787dd49", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case093 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "occupational_series_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-112d1d4ea7dded8d", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case094 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "pay_plan_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-15b0ceaadd521be8", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case095 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "pay_plan_code + grade" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-756b3e51835fbc5d", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case096 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-26d0cd77142b8ac0", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case097 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_subelement_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-19243b7b14066c2a", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case098 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "department_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-80b405f5c565f48e", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case099 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "duty_station_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-3760dce20290941f", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case100 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "occupational_group_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-644ae96a7119b748", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case101 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "occupational_series_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-5fb8ee19d2cfc514", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case102 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "pay_plan_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-990db0e54bdf9f41", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case103 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "pay_plan_code + grade" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-3881b12fcc7bb808", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case104 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "separation_category_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-365f5a3af0335706", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case105 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "accession_category_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-6f644aa0d128880a", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case106 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-c52a1c0c03dbf9ae", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case107 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "employment" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-f69b948f851d8863", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case108 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "agency_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-1ed1e3575a438823", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case109 =
+        VAR Observed = CALCULATE ( [K10 Official Coverage], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dq_coverage_monthly'[family] ), TREATAS ( { "separation_category_code" }, 'dq_coverage_monthly'[lookup_field] ) )
+        RETURN ROW ( "case_id", "TV3-68ef0b9de77e49d2", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+EVALUATE
+    UNION ( Case001, Case002, Case003, Case004, Case005, Case006, Case007, Case008,
+        Case009, Case010, Case011, Case012, Case013, Case014, Case015, Case016,
+        Case017, Case018, Case019, Case020, Case021, Case022, Case023, Case024,
+        Case025, Case026, Case027, Case028, Case029, Case030, Case031, Case032,
+        Case033, Case034, Case035, Case036, Case037, Case038, Case039, Case040,
+        Case041, Case042, Case043, Case044, Case045, Case046, Case047, Case048,
+        Case049, Case050, Case051, Case052, Case053, Case054, Case055, Case056,
+        Case057, Case058, Case059, Case060, Case061, Case062, Case063, Case064,
+        Case065, Case066, Case067, Case068, Case069, Case070, Case071, Case072,
+        Case073, Case074, Case075, Case076, Case077, Case078, Case079, Case080,
+        Case081, Case082, Case083, Case084, Case085, Case086, Case087, Case088,
+        Case089, Case090, Case091, Case092, Case093, Case094, Case095, Case096,
+        Case097, Case098, Case099, Case100, Case101, Case102, Case103, Case104,
+        Case105, Case106, Case107, Case108, Case109 )
+ORDER BY [case_id]

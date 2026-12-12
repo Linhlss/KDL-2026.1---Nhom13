@@ -1,0 +1,29 @@
+SELECT snapshot_month_key, sum(count_value) AS headcount
+FROM dw.fact_employment_snapshot WHERE agency_code = 'TR'
+GROUP BY snapshot_month_key
+
+Finalize GroupAggregate  (cost=259794.79..259796.34 rows=5 width=36) (actual time=218.943..219.899 rows=5.00 loops=1)
+  Group Key: snapshot_month_key
+  Buffers: shared hit=3939 read=195027
+  ->  Gather Merge  (cost=259794.79..259796.18 rows=12 width=36) (actual time=218.937..219.891 rows=15.00 loops=1)
+        Workers Planned: 2
+        Workers Launched: 2
+        Buffers: shared hit=3939 read=195027
+        ->  Sort  (cost=258794.76..258794.77 rows=5 width=36) (actual time=217.216..217.217 rows=5.00 loops=3)
+              Sort Key: snapshot_month_key
+              Sort Method: quicksort  Memory: 25kB
+              Buffers: shared hit=3939 read=195027
+              Worker 0:  Sort Method: quicksort  Memory: 25kB
+              Worker 1:  Sort Method: quicksort  Memory: 25kB
+              ->  Partial HashAggregate  (cost=258794.64..258794.70 rows=5 width=36) (actual time=217.207..217.208 rows=5.00 loops=3)
+                    Group Key: snapshot_month_key
+                    Batches: 1  Memory Usage: 32kB
+                    Buffers: shared hit=3925 read=195027
+                    Worker 0:  Batches: 1  Memory Usage: 32kB
+                    Worker 1:  Batches: 1  Memory Usage: 32kB
+                    ->  Parallel Seq Scan on fact_employment_snapshot  (cost=0.00..257649.65 rows=228999 width=12) (actual time=0.169..203.932 rows=189026.33 loops=3)
+                          Filter: (agency_code = 'TR'::text)
+                          Rows Removed by Filter: 3571787
+                          Buffers: shared hit=3925 read=195027
+Planning Time: 0.048 ms
+Execution Time: 219.912 ms

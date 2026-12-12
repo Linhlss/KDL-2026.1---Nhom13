@@ -1,0 +1,125 @@
+case_id,scope,sql_value,recorded_dax,status,sql,parameters,actual_origin,data_equivalence,tv5_status,evidence_sha256
+workforce_rows,SAME_KPI_PERIOD_AND_AGENCY_CONTEXT,640,640,SQL_MATCHES_RECORDED_V18,SELECT count(*) FROM mart.workforce_monthly,[],G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+timing_rows,SAME_KPI_PERIOD_AND_AGENCY_CONTEXT,20,20,SQL_MATCHES_RECORDED_V18,SELECT count(*) FROM mart.personnel_action_timing_monthly,[],G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D1_month_count,SAME_KPI_PERIOD_AND_AGENCY_CONTEXT,5,5,SQL_MATCHES_RECORDED_V18,SELECT count(DISTINCT month_key) FROM mart.workforce_monthly,[],G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D1_AF_april,SAME_KPI_PERIOD_AND_AGENCY_CONTEXT,"""170447""",170447,SQL_MATCHES_RECORDED_V18,SELECT sum(headcount) FROM mart.workforce_monthly WHERE month_key=202504 AND agency_code='AF',[],G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D1_BO_may_previous,SAME_KPI_PERIOD_AND_AGENCY_CONTEXT,null,null,SQL_MATCHES_RECORDED_V18,SELECT sum(headcount) FROM mart.workforce_monthly WHERE month_key=202504 AND agency_code='BO',[],G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D1_history_july_with_april_selected,SAME_KPI_PERIOD_AND_AGENCY_CONTEXT,"""2224444""",2224444,SQL_MATCHES_RECORDED_V18,SELECT sum(headcount) FROM mart.workforce_monthly WHERE month_key=202507,[],G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D1_july,SAME_KPI_PERIOD_AND_AGENCY_CONTEXT,"""2224444""",2224444,SQL_MATCHES_RECORDED_V18,SELECT sum(headcount) FROM mart.workforce_monthly WHERE month_key=202507,[],G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D2_AA_april_zero,SAME_KPI_PERIOD_AND_AGENCY_CONTEXT,"""0""",0,SQL_MATCHES_RECORDED_V18,"SELECT CASE WHEN EXISTS(SELECT FROM mart.workforce_monthly WHERE month_key=202504 AND agency_code='AA')
+                          AND EXISTS(SELECT FROM mart.dq_coverage_monthly WHERE month_key=202504 AND family='accessions' AND lookup_field='agency_code')
+                          THEN coalesce((SELECT sum(accessions) FROM mart.personnel_flows_monthly WHERE month_key=202504 AND agency_code='AA'),0) END",[],G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D2_category_july_accessions,SAME_KPI_PERIOD_AND_AGENCY_CONTEXT,"""7760""",7760,SQL_MATCHES_RECORDED_V18,SELECT sum(events) FROM mart.personnel_flows_category_monthly WHERE month_key=202507 AND family='accessions',[],G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D2_category_july_separations,SAME_KPI_PERIOD_AND_AGENCY_CONTEXT,"""22640""",22640,SQL_MATCHES_RECORDED_V18,SELECT sum(events) FROM mart.personnel_flows_category_monthly WHERE month_key=202507 AND family='separations',[],G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D2_july_flow_net,SAME_KPI_PERIOD_AND_AGENCY_CONTEXT,"""-14880""",-14880,SQL_MATCHES_RECORDED_V18,SELECT sum(accessions)-sum(separations) FROM mart.personnel_flows_monthly WHERE month_key=202507,[],G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D3_july_history_accessions,SAME_KPI_PERIOD_AND_AGENCY_CONTEXT,"""7760""",7760,SQL_MATCHES_RECORDED_V18,SELECT sum(accessions) FROM mart.personnel_flows_monthly WHERE month_key=202507,[],G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D3_july_history_separations,SAME_KPI_PERIOD_AND_AGENCY_CONTEXT,"""22640""",22640,SQL_MATCHES_RECORDED_V18,SELECT sum(separations) FROM mart.personnel_flows_monthly WHERE month_key=202507,[],G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D4_july_2023_mismatches,SAME_KPI_PERIOD_AND_AGENCY_CONTEXT,"""132""",132,SQL_MATCHES_RECORDED_V18,SELECT sum(actions) FROM mart.personnel_action_timing_monthly WHERE report_month_key=202507 AND effective_month_key=202307,[],G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D3_AG_april_growth,SAME_KPI_PERIOD_AND_AGENCY_CONTEXT,"""738""",738,SQL_MATCHES_RECORDED_V18,"WITH amounts AS (SELECT sum(headcount) FILTER (WHERE month_key=%s) AS current_value,
+                            sum(headcount) FILTER (WHERE month_key=to_char(to_date(%s::text,'YYYYMM')-interval '1 month','YYYYMM')::int) AS previous_value
+                            FROM mart.workforce_monthly WHERE (%s::text IS NULL OR agency_code=%s)) SELECT CASE WHEN current_value-previous_value>0 THEN current_value-previous_value END FROM amounts","[202504, 202504, ""AG"", ""AG""]",G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D3_AG_april_growth_ratio,SAME_KPI_PERIOD_AND_AGENCY_CONTEXT,"""0.00812417437252311757""",0.008124174372523118,SQL_MATCHES_RECORDED_V18,"WITH amounts AS (SELECT sum(headcount) FILTER (WHERE month_key=%s) AS current_value,
+                            sum(headcount) FILTER (WHERE month_key=to_char(to_date(%s::text,'YYYYMM')-interval '1 month','YYYYMM')::int) AS previous_value
+                            FROM mart.workforce_monthly WHERE (%s::text IS NULL OR agency_code=%s)) SELECT CASE WHEN current_value-previous_value>0 THEN (current_value-previous_value)::numeric/nullif(previous_value,0) END FROM amounts","[202504, 202504, ""AG"", ""AG""]",G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D3_BO_may_growth_blank,SAME_KPI_PERIOD_AND_AGENCY_CONTEXT,null,null,SQL_MATCHES_RECORDED_V18,"WITH amounts AS (SELECT sum(headcount) FILTER (WHERE month_key=%s) AS current_value,
+                            sum(headcount) FILTER (WHERE month_key=to_char(to_date(%s::text,'YYYYMM')-interval '1 month','YYYYMM')::int) AS previous_value
+                            FROM mart.workforce_monthly WHERE (%s::text IS NULL OR agency_code=%s)) SELECT CASE WHEN current_value-previous_value>0 THEN current_value-previous_value END FROM amounts","[202505, 202505, ""BO"", ""BO""]",G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D3_july_aggregate_growth_blank,SAME_KPI_PERIOD_AND_AGENCY_CONTEXT,null,null,SQL_MATCHES_RECORDED_V18,"WITH amounts AS (SELECT sum(headcount) FILTER (WHERE month_key=%s) AS current_value,
+                            sum(headcount) FILTER (WHERE month_key=to_char(to_date(%s::text,'YYYYMM')-interval '1 month','YYYYMM')::int) AS previous_value
+                            FROM mart.workforce_monthly WHERE (%s::text IS NULL OR agency_code=%s)) SELECT CASE WHEN current_value-previous_value>0 THEN current_value-previous_value END FROM amounts","[202507, 202507, null, null]",G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D3_july_history_change,SAME_KPI_PERIOD_AND_AGENCY_CONTEXT,"""-17336""",-17336,SQL_MATCHES_RECORDED_V18,"WITH amounts AS (SELECT sum(headcount) FILTER (WHERE month_key=%s) AS current_value,
+                            sum(headcount) FILTER (WHERE month_key=to_char(to_date(%s::text,'YYYYMM')-interval '1 month','YYYYMM')::int) AS previous_value
+                            FROM mart.workforce_monthly WHERE (%s::text IS NULL OR agency_code=%s)) SELECT current_value-previous_value FROM amounts","[202507, 202507, null, null]",G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D4_202503-accessions,TIMING_PERIOD_FILTER_AND_FAMILY,"[""4862"", ""4809"", ""53"", ""0"", ""0.01090086384204031263""]","[4862, 4809, 53, 0, 0.010900863842040313]",SQL_MATCHES_RECORDED_V18,"WITH s AS (SELECT
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s)),0) AS reported,
+                            coalesce(sum(actions) FILTER (WHERE effective_month_key=ANY(%s)),0) AS effective,
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s) AND effective_month_key>0 AND effective_month_key<>report_month_key),0) AS mismatched,
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s) AND effective_month_key=0),0) AS missing
+                            FROM mart.personnel_action_timing_monthly WHERE (%s::text IS NULL OR family=%s))
+                            SELECT reported,effective,mismatched,missing,mismatched::numeric/nullif(reported-missing,0) FROM s","[[202503], [202503], [202503], [202503], ""accessions"", ""accessions""]",G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D4_202503-separations,TIMING_PERIOD_FILTER_AND_FAMILY,"[""22061"", ""21998"", ""63"", ""0"", ""0.00285571823580073433""]","[22061, 21998, 63, 0, 0.002855718235800734]",SQL_MATCHES_RECORDED_V18,"WITH s AS (SELECT
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s)),0) AS reported,
+                            coalesce(sum(actions) FILTER (WHERE effective_month_key=ANY(%s)),0) AS effective,
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s) AND effective_month_key>0 AND effective_month_key<>report_month_key),0) AS mismatched,
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s) AND effective_month_key=0),0) AS missing
+                            FROM mart.personnel_action_timing_monthly WHERE (%s::text IS NULL OR family=%s))
+                            SELECT reported,effective,mismatched,missing,mismatched::numeric/nullif(reported-missing,0) FROM s","[[202503], [202503], [202503], [202503], ""separations"", ""separations""]",G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D4_202504-accessions,TIMING_PERIOD_FILTER_AND_FAMILY,"[""7153"", ""7110"", ""43"", ""0"", ""0.00601146372151544806""]","[7153, 7110, 43, 0, 0.006011463721515448]",SQL_MATCHES_RECORDED_V18,"WITH s AS (SELECT
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s)),0) AS reported,
+                            coalesce(sum(actions) FILTER (WHERE effective_month_key=ANY(%s)),0) AS effective,
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s) AND effective_month_key>0 AND effective_month_key<>report_month_key),0) AS mismatched,
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s) AND effective_month_key=0),0) AS missing
+                            FROM mart.personnel_action_timing_monthly WHERE (%s::text IS NULL OR family=%s))
+                            SELECT reported,effective,mismatched,missing,mismatched::numeric/nullif(reported-missing,0) FROM s","[[202504], [202504], [202504], [202504], ""accessions"", ""accessions""]",G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D4_202504-separations,TIMING_PERIOD_FILTER_AND_FAMILY,"[""24088"", ""24027"", ""61"", ""0"", ""0.00253238126868150116""]","[24088, 24027, 61, 0, 0.0025323812686815013]",SQL_MATCHES_RECORDED_V18,"WITH s AS (SELECT
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s)),0) AS reported,
+                            coalesce(sum(actions) FILTER (WHERE effective_month_key=ANY(%s)),0) AS effective,
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s) AND effective_month_key>0 AND effective_month_key<>report_month_key),0) AS mismatched,
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s) AND effective_month_key=0),0) AS missing
+                            FROM mart.personnel_action_timing_monthly WHERE (%s::text IS NULL OR family=%s))
+                            SELECT reported,effective,mismatched,missing,mismatched::numeric/nullif(reported-missing,0) FROM s","[[202504], [202504], [202504], [202504], ""separations"", ""separations""]",G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D4_202505-accessions,TIMING_PERIOD_FILTER_AND_FAMILY,"[""8813"", ""8760"", ""53"", ""0"", ""0.00601384318620220129""]","[8813, 8760, 53, 0, 0.006013843186202202]",SQL_MATCHES_RECORDED_V18,"WITH s AS (SELECT
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s)),0) AS reported,
+                            coalesce(sum(actions) FILTER (WHERE effective_month_key=ANY(%s)),0) AS effective,
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s) AND effective_month_key>0 AND effective_month_key<>report_month_key),0) AS mismatched,
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s) AND effective_month_key=0),0) AS missing
+                            FROM mart.personnel_action_timing_monthly WHERE (%s::text IS NULL OR family=%s))
+                            SELECT reported,effective,mismatched,missing,mismatched::numeric/nullif(reported-missing,0) FROM s","[[202505], [202505], [202505], [202505], ""accessions"", ""accessions""]",G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D4_202505-separations,TIMING_PERIOD_FILTER_AND_FAMILY,"[""26415"", ""26361"", ""54"", ""0"", ""0.00204429301533219761""]","[26415, 26361, 54, 0, 0.0020442930153321977]",SQL_MATCHES_RECORDED_V18,"WITH s AS (SELECT
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s)),0) AS reported,
+                            coalesce(sum(actions) FILTER (WHERE effective_month_key=ANY(%s)),0) AS effective,
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s) AND effective_month_key>0 AND effective_month_key<>report_month_key),0) AS mismatched,
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s) AND effective_month_key=0),0) AS missing
+                            FROM mart.personnel_action_timing_monthly WHERE (%s::text IS NULL OR family=%s))
+                            SELECT reported,effective,mismatched,missing,mismatched::numeric/nullif(reported-missing,0) FROM s","[[202505], [202505], [202505], [202505], ""separations"", ""separations""]",G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D4_202506-accessions,TIMING_PERIOD_FILTER_AND_FAMILY,"[""9954"", ""9834"", ""120"", ""0"", ""0.01205545509342977697""]","[9954, 9834, 120, 0, 0.012055455093429777]",SQL_MATCHES_RECORDED_V18,"WITH s AS (SELECT
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s)),0) AS reported,
+                            coalesce(sum(actions) FILTER (WHERE effective_month_key=ANY(%s)),0) AS effective,
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s) AND effective_month_key>0 AND effective_month_key<>report_month_key),0) AS mismatched,
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s) AND effective_month_key=0),0) AS missing
+                            FROM mart.personnel_action_timing_monthly WHERE (%s::text IS NULL OR family=%s))
+                            SELECT reported,effective,mismatched,missing,mismatched::numeric/nullif(reported-missing,0) FROM s","[[202506], [202506], [202506], [202506], ""accessions"", ""accessions""]",G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D4_202506-separations,TIMING_PERIOD_FILTER_AND_FAMILY,"[""19947"", ""19801"", ""146"", ""0"", ""0.00731939640046122224""]","[19947, 19801, 146, 0, 0.007319396400461222]",SQL_MATCHES_RECORDED_V18,"WITH s AS (SELECT
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s)),0) AS reported,
+                            coalesce(sum(actions) FILTER (WHERE effective_month_key=ANY(%s)),0) AS effective,
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s) AND effective_month_key>0 AND effective_month_key<>report_month_key),0) AS mismatched,
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s) AND effective_month_key=0),0) AS missing
+                            FROM mart.personnel_action_timing_monthly WHERE (%s::text IS NULL OR family=%s))
+                            SELECT reported,effective,mismatched,missing,mismatched::numeric/nullif(reported-missing,0) FROM s","[[202506], [202506], [202506], [202506], ""separations"", ""separations""]",G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D4_202507-accessions,TIMING_PERIOD_FILTER_AND_FAMILY,"[""7760"", ""7694"", ""66"", ""0"", ""0.00850515463917525773""]","[7760, 7694, 66, 0, 0.008505154639175257]",SQL_MATCHES_RECORDED_V18,"WITH s AS (SELECT
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s)),0) AS reported,
+                            coalesce(sum(actions) FILTER (WHERE effective_month_key=ANY(%s)),0) AS effective,
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s) AND effective_month_key>0 AND effective_month_key<>report_month_key),0) AS mismatched,
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s) AND effective_month_key=0),0) AS missing
+                            FROM mart.personnel_action_timing_monthly WHERE (%s::text IS NULL OR family=%s))
+                            SELECT reported,effective,mismatched,missing,mismatched::numeric/nullif(reported-missing,0) FROM s","[[202507], [202507], [202507], [202507], ""accessions"", ""accessions""]",G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D4_202507-separations,TIMING_PERIOD_FILTER_AND_FAMILY,"[""22640"", ""22574"", ""66"", ""0"", ""0.00291519434628975265""]","[22640, 22574, 66, 0, 0.002915194346289753]",SQL_MATCHES_RECORDED_V18,"WITH s AS (SELECT
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s)),0) AS reported,
+                            coalesce(sum(actions) FILTER (WHERE effective_month_key=ANY(%s)),0) AS effective,
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s) AND effective_month_key>0 AND effective_month_key<>report_month_key),0) AS mismatched,
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s) AND effective_month_key=0),0) AS missing
+                            FROM mart.personnel_action_timing_monthly WHERE (%s::text IS NULL OR family=%s))
+                            SELECT reported,effective,mismatched,missing,mismatched::numeric/nullif(reported-missing,0) FROM s","[[202507], [202507], [202507], [202507], ""separations"", ""separations""]",G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D4_all,TIMING_PERIOD_FILTER_AND_FAMILY,"[""153693"", ""152968"", ""725"", ""0"", ""0.00471719596858672809""]","[153693, 152968, 725, 0, 0.004717195968586728]",SQL_MATCHES_RECORDED_V18,"WITH s AS (SELECT
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s)),0) AS reported,
+                            coalesce(sum(actions) FILTER (WHERE effective_month_key=ANY(%s)),0) AS effective,
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s) AND effective_month_key>0 AND effective_month_key<>report_month_key),0) AS mismatched,
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s) AND effective_month_key=0),0) AS missing
+                            FROM mart.personnel_action_timing_monthly WHERE (%s::text IS NULL OR family=%s))
+                            SELECT reported,effective,mismatched,missing,mismatched::numeric/nullif(reported-missing,0) FROM s","[[202503, 202504, 202505, 202506, 202507], [202503, 202504, 202505, 202506, 202507], [202503, 202504, 202505, 202506, 202507], [202503, 202504, 202505, 202506, 202507], null, null]",G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D4_april_all,TIMING_PERIOD_FILTER_AND_FAMILY,"[""31241"", ""31137"", ""104"", ""0"", ""0.00332895874011715374""]","[31241, 31137, 104, 0, 0.0033289587401171537]",SQL_MATCHES_RECORDED_V18,"WITH s AS (SELECT
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s)),0) AS reported,
+                            coalesce(sum(actions) FILTER (WHERE effective_month_key=ANY(%s)),0) AS effective,
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s) AND effective_month_key>0 AND effective_month_key<>report_month_key),0) AS mismatched,
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s) AND effective_month_key=0),0) AS missing
+                            FROM mart.personnel_action_timing_monthly WHERE (%s::text IS NULL OR family=%s))
+                            SELECT reported,effective,mismatched,missing,mismatched::numeric/nullif(reported-missing,0) FROM s","[[202504], [202504], [202504], [202504], null, null]",G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+D4_baseline_all,TIMING_PERIOD_FILTER_AND_FAMILY,"[""123293"", ""122700"", ""593"", ""0"", ""0.00480968100378772517""]","[123293, 122700, 593, 0, 0.004809681003787725]",SQL_MATCHES_RECORDED_V18,"WITH s AS (SELECT
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s)),0) AS reported,
+                            coalesce(sum(actions) FILTER (WHERE effective_month_key=ANY(%s)),0) AS effective,
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s) AND effective_month_key>0 AND effective_month_key<>report_month_key),0) AS mismatched,
+                            coalesce(sum(actions) FILTER (WHERE report_month_key=ANY(%s) AND effective_month_key=0),0) AS missing
+                            FROM mart.personnel_action_timing_monthly WHERE (%s::text IS NULL OR family=%s))
+                            SELECT reported,effective,mismatched,missing,mismatched::numeric/nullif(reported-missing,0) FROM s","[[202503, 202504, 202505, 202506], [202503, 202504, 202505, 202506], [202503, 202504, 202505, 202506], [202503, 202504, 202505, 202506], null, null]",G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+selected_month_july,LABEL_VALUE_ONLY_UI_RESET_REQUIRES_DESKTOP,"""07/2025""","""07/2025""",SQL_MATCHES_RECORDED_V18,"SELECT to_char(to_date(%s::text,'YYYYMM'),'MM/YYYY')",[202507],G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17
+selected_month_default,LABEL_VALUE_ONLY_UI_RESET_REQUIRES_DESKTOP,"""04/2025""","""04/2025""",SQL_MATCHES_RECORDED_V18,"SELECT to_char(to_date(%s::text,'YYYYMM'),'MM/YYYY')",[202504],G5_V18_RECORDED_DESKTOP,ALL_EIGHT_AGGREGATES_MATCH_BY_NATURAL_KEY,PENDING_TV5,a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17

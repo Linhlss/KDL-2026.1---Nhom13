@@ -1,0 +1,13 @@
+{
+  "source_sha256": "c668db59cb6e575bd9ccbd5c647002dad4602d394e302ffb21ef4e1d63731a4d",
+  "data_file": "reports/week5/final_data.json",
+  "slides": 8,
+  "editable_tables": 6,
+  "font": "Arial",
+  "validation": {
+    "package": "PASS",
+    "layout": "PASS",
+    "artifact_tool_reimport": "PASS"
+  },
+  "private_receipt_sha256": "6433af28e426c003c724ae538ddba02a3e9e6406bfe4b96d9baad0e08eeeb320"
+}

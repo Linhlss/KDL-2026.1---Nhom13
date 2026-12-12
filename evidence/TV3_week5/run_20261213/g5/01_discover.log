@@ -1,0 +1,6 @@
+202503 LOADED employment=v4, accessions=v5, separations=v5
+202504 LOADED employment=v4, accessions=v5, separations=v5
+202505 LOADED employment=v4, accessions=v5, separations=v5
+202506 LOADED employment=v4, accessions=v5, separations=v5
+202507 READY employment=v4, accessions=v5, separations=v5
+DISCOVERED receipt=${REPO}/.qa/TV3_week5_release_20261213/g5/opm_receipts/opm-20261212T174256-136841f7.json

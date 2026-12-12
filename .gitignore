@@ -43,6 +43,8 @@ reports/TV3_week1_load_log.local.csv
 !/handoff/TV3_G2/workforce_g2.dump
 # Reviewed aggregate-only full-period archive requested for TV4
 !/handoff/TV3_G3/workforce_g3.dump
+# Reviewed G5 aggregate-only export: three Dimension and five Mart tables
+!/handoff/TV3_WEEK5/workforce_g5_aggregate.dump
 
 # Power BI Desktop machine-local project files
 **/.pbi/cache.abf

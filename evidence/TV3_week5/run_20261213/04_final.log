@@ -1,0 +1,21 @@
+RUN 01_g5_verification
+RESULT 01_g5_verification 0
+RUN 02_p1_regression
+RESULT 02_p1_regression 0
+RUN 10_g5_flow_source_availability
+RESULT 10_g5_flow_source_availability 0
+RUN 11_g5_drillthrough_history
+RESULT 11_g5_drillthrough_history 0
+RUN 12_g5_action_timing
+RESULT 12_g5_action_timing 0
+RUN 13_tv3_week5_g5
+RESULT 13_tv3_week5_g5 0
+RUN 03_handoff
+RESULT 03_handoff 0
+RUN 04_benchmark
+RESULT 04_benchmark 0
+RUN 05_sql_reference
+RESULT 05_sql_reference 0
+RUN 06_v18_sql_comparison
+RESULT 06_v18_sql_comparison 0
+PASS technical delivery; external demo/recipient/TV5/common-slide/freeze confirmations remain separately recorded

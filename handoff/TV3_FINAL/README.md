@@ -1,5 +1,7 @@
 # Bàn giao kỹ thuật TV3 — tuần 4
 
+**Bản mới cho G5/tuần 5:** xem [TV3_WEEK5](../TV3_WEEK5/README.md) với 15 file, P1 July, 5 Mart, report C06–C07 và 8 slide cập nhật. Nội dung dưới đây giữ phạm vi lịch sử tuần 4.
+
 **Cập nhật 06/12/2026.** Phạm vi L3-14/#54, L3-15/#55, L3-16/#56 và chuẩn bị slide #58. Sản phẩm TV3 đã được kiểm kỹ thuật; nghiệm thu SQL–DAX bản D1–D3 mới, benchmark TV5 và lượt người nhận tự dựng vẫn cần kết quả của đúng người chạy.
 
 ## Bắt đầu ở đâu

@@ -1,5 +1,7 @@
 # Sơ đồ nghiệp vụ
 
+**G5/tuần 5:** xem [ba sơ đồ TV3 cập nhật](TV3_week5_README.md), gồm kiến trúc, ETL và mô hình vật lý theo catalog đã dựng lại. Các hình cũ bên dưới giữ phạm vi phiên bản được ghi trong từng hình.
+
 Các sơ đồ mô tả thiết kế nhóm sẽ triển khai, chưa khẳng định hệ thống đã chạy. SVG xem trực tiếp trên GitHub; mở draw.io bằng diagrams.net để chỉnh sửa.
 
 | Nội dung | Bản xem | Bản chỉnh sửa |

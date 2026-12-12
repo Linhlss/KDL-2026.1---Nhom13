@@ -1,0 +1,36 @@
+SELECT snapshot_month_key, sum(count_value) AS headcount
+FROM dw.fact_employment_snapshot WHERE agency_code = 'TR'
+GROUP BY snapshot_month_key
+
+Finalize GroupAggregate  (cost=256659.44..256660.99 rows=5 width=36) (actual time=216.534..218.634 rows=5.00 loops=1)
+  Group Key: snapshot_month_key
+  Buffers: shared hit=51 read=136771
+  ->  Gather Merge  (cost=256659.44..256660.84 rows=12 width=36) (actual time=216.530..218.627 rows=15.00 loops=1)
+        Workers Planned: 2
+        Workers Launched: 2
+        Buffers: shared hit=51 read=136771
+        ->  Sort  (cost=255659.42..255659.43 rows=5 width=36) (actual time=214.171..214.171 rows=5.00 loops=3)
+              Sort Key: snapshot_month_key
+              Sort Method: quicksort  Memory: 25kB
+              Buffers: shared hit=51 read=136771
+              Worker 0:  Sort Method: quicksort  Memory: 25kB
+              Worker 1:  Sort Method: quicksort  Memory: 25kB
+              ->  Partial HashAggregate  (cost=255659.29..255659.36 rows=5 width=36) (actual time=214.161..214.162 rows=5.00 loops=3)
+                    Group Key: snapshot_month_key
+                    Batches: 1  Memory Usage: 32kB
+                    Buffers: shared hit=37 read=136771
+                    Worker 0:  Batches: 1  Memory Usage: 32kB
+                    Worker 1:  Batches: 1  Memory Usage: 32kB
+                    ->  Parallel Bitmap Heap Scan on fact_employment_snapshot  (cost=6028.03..254532.52 rows=225355 width=12) (actual time=17.213..199.779 rows=189026.33 loops=3)
+                          Recheck Cond: (agency_code = 'TR'::text)
+                          Rows Removed by Index Recheck: 2100895
+                          Heap Blocks: exact=12817 lossy=34010
+                          Buffers: shared hit=37 read=136771
+                          Worker 0:  Heap Blocks: exact=12271 lossy=32462
+                          Worker 1:  Heap Blocks: exact=12263 lossy=32465
+                          ->  Bitmap Index Scan on bench_emp_agency  (cost=0.00..5892.82 rows=540851 width=0) (actual time=15.923..15.923 rows=567079.00 loops=1)
+                                Index Cond: (agency_code = 'TR'::text)
+                                Index Searches: 1
+                                Buffers: shared read=480
+Planning Time: 0.048 ms
+Execution Time: 218.649 ms
