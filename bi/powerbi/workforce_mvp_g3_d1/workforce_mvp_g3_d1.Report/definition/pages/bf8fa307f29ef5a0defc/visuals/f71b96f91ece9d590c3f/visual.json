@@ -4,10 +4,10 @@
   "position": {
     "x": 220,
     "y": 46,
-    "z": 15000,
+    "z": 14000,
     "height": 26,
     "width": 1048,
-    "tabOrder": 15000
+    "tabOrder": 14000
   },
   "visual": {
     "visualType": "textbox",
@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Lượt rời cơ quan lớn hơn lượt tiếp nhận ở cả 4 kỳ báo cáo (04/2025: 24,088 so với 7,153 lượt)",
+                    "value": "Toàn liên bang · Lượt rời cơ quan lớn hơn lượt tiếp nhận ở cả 4 kỳ báo cáo (04/2025: 24,088 so với 7,153 lượt)",
                     "textStyle": {
                       "fontSize": "12pt",
                       "color": "#1F7A70",

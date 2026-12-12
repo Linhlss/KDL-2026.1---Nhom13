@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "fe6aaaddcd701d08431f",
   "position": {
-    "x": 220,
-    "y": 716,
+    "x": 573.3,
+    "y": 776,
     "z": 44000,
-    "height": 260,
-    "width": 518,
+    "height": 190,
+    "width": 341.3,
     "tabOrder": 44000
   },
   "visual": {
@@ -196,7 +196,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Theo loại hành động'"
+                  "Value": "'Cơ cấu theo loại hành động'"
                 }
               }
             },
@@ -259,7 +259,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Lượt · bấm mũi tên để xem chi tiết'"
+                  "Value": "'Lượt · slicer Loại hành động chỉ lọc biểu đồ này'"
                 }
               }
             },
