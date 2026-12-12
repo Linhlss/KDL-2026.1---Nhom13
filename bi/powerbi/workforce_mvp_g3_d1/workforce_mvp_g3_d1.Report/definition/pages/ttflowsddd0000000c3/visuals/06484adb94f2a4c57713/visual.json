@@ -5,7 +5,7 @@
     "x": 8,
     "y": 6,
     "z": 60000,
-    "height": 40,
+    "height": 46,
     "width": 304,
     "tabOrder": 60000
   },
@@ -42,7 +42,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "12D"
+                  "Value": "14D"
                 }
               }
             },
@@ -66,7 +66,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
+                  "Value": "14D"
                 }
               }
             },
@@ -78,6 +78,13 @@
                       "Value": "'#5B6877'"
                     }
                   }
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
                 }
               }
             }
