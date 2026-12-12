@@ -8,6 +8,7 @@
 |---|---|
 | C06–C07 chỉnh sửa được | [TV3_C06_C07_week5.docx](TV3_C06_C07_week5.docx) |
 | Tám slide kỹ thuật, bảng chỉnh sửa được, có notes/nguồn | [TV3_ETL_DW_week5.pptx](TV3_ETL_DW_week5.pptx) |
+| Kịch bản và phân bổ thời gian để tập 3–5 phút | [Kịch bản mục tiêu 4 phút](TV3_week5_speaker_script.md) |
 | Runbook Mac/Windows, dựng sạch/restore/recovery/DAX | [TV3_week5_runbook.md](../../docs/TV3_week5_runbook.md) |
 | Kiến trúc, ETL và mô hình vật lý G5 | [Danh mục sơ đồ](../../diagrams/TV3_week5_README.md) |
 | Aggregate dump mới, 3 Dim + 5 Mart | [workforce_g5_aggregate.dump](workforce_g5_aggregate.dump), [SHA-256](workforce_g5_aggregate.dump.sha256) |
@@ -33,7 +34,21 @@ Không chứa raw Parquet, Fact/ODS dòng chi tiết hoặc cấu hình đăng n
 
 Mọi số liệu DAX v18 là **tái sử dụng hồ sơ đã ghi sẵn**, không phải DAX live trên Mac. JSON v18 không ghi người thao tác, vì vậy không gán cho TV5. Hai trong 34 ca là nhãn tháng; phép so dữ liệu tám bảng bỏ surrogate agency/category và giữ mọi cột nghiệp vụ/khóa tự nhiên. [Comparison receipt](../../reports/week5/v18_comparison.json) ghi rõ checksum source và giới hạn.
 
-## Một lệnh để người nhận tự chạy
+## Câu hỏi giải trình → bằng chứng
+
+| Câu hỏi | Bằng chứng có thể mở khi review |
+|---|---|
+| Đã nạp đủ và giữ nguyên baseline chưa? | [Số dòng 12 file baseline](../../evidence/TV3_week5/run_20261213/baseline/reports/07_file_counts.csv), [15 file G5 và SHA](../../evidence/TV3_week5/run_20261213/g5_verification/g5_verification.json) |
+| JOIN có mất hoặc nhân dòng không? | [55 kiểm cardinality](../../evidence/TV3_week5/run_20261213/g5_verification/fact_join_cardinality.csv); kiểm theo file, vai trò tháng, agency/category |
+| Unknown có bị loại khỏi tổng không? | [Kiểm quality](../../evidence/TV3_week5/run_20261213/g5/reports/09_quality_checks.csv), [DDL Fact/Dimension](../../sql/03_dw_ddl.sql), [chính sách key 0](../../docs/08_dimension_policy.md) |
+| Vì sao giữ sự kiện khác kỳ? | [SQL report/effective](../../sql/tests/12_g5_action_timing.sql), [34 ca gồm D4](../../reports/week5/sql_dax_final.csv) |
+| Rerun May và P1 có giữ dữ liệu không? | [Trước May](../../evidence/TV3_week5/run_20261213/g5/g5_before_may.json), [sau May](../../evidence/TV3_week5/run_20261213/g5/g5_after_may.json), [sau lặp P1](../../evidence/TV3_week5/run_20261213/g5/g5_after_repeat.json); phạm vi fingerprint ghi trong runbook |
+| File thứ hai lỗi thì kỳ có bị nạp dở không? | [Ca P1_SECOND_FAMILY_FAILURE_ROLLS_BACK_WHOLE_RELEASE](../../evidence/TV3_week5/run_20261213/p1_regression.json), [mã fixture](../../tests/tv3_week5_checks.py) |
+| Tại sao dùng Mart, index có luôn nhanh hơn không? | [Benchmark đo mới](../../reports/TV3_week5_benchmark.md), plan và kiểm kết quả bằng nhau; không suy rộng số đo sang máy khác |
+| Người nhận có thể phục hồi đúng phạm vi nào? | [Restore check](../../evidence/TV3_week5/run_20261213/handoff_check.json), [runbook](../../docs/TV3_week5_runbook.md); aggregate 8 bảng khác với kho đầy đủ |
+| SQL khớp DAX có phải TV5 đã nghiệm thu không? | [Provenance v18](../../reports/week5/v18_comparison.json), [332 ca còn chờ actual](../../reports/week5/sql_dax_manifest.json); chưa có kết luận TV5 |
+
+## Người nhận tự chạy
 
 Sau khi cài dependency, cấu hình PG local và nhận đủ baseline 12 file theo [runbook](../../docs/TV3_week5_runbook.md):
 
