@@ -1,0 +1,259 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "f21b35c806b0fea7f98e",
+  "position": {
+    "x": 567,
+    "y": 694,
+    "width": 283,
+    "height": 159,
+    "z": 104,
+    "tabOrder": 104
+  },
+  "visual": {
+    "visualType": "STANDALONEdeneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_action_category"
+                    }
+                  },
+                  "Property": "dash_flow_group"
+                }
+              },
+              "queryRef": "dim_action_category.dash_flow_group",
+              "nativeQueryRef": "dash_flow_group",
+              "displayName": "Action"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "personnel_flows_category_monthly"
+                    }
+                  },
+                  "Property": "Dash Flow Out"
+                }
+              },
+              "queryRef": "personnel_flows_category_monthly.Dash Flow Out",
+              "nativeQueryRef": "Dash Flow Out",
+              "displayName": "Out"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"width\":274,\"height\":150,\"padding\":0,\"autosize\":\"none\",\"data\":[{\"name\":\"dataset\"},{\"name\":\"mix\",\"source\":\"dataset\",\"transform\":[{\"type\":\"filter\",\"expr\":\"isValid(datum.Out) && datum.Out>0\"},{\"type\":\"collect\",\"sort\":{\"field\":\"Out\",\"order\":\"descending\"}},{\"type\":\"joinaggregate\",\"groupby\":[],\"fields\":[\"Out\"],\"ops\":[\"sum\"],\"as\":[\"Total\"]},{\"type\":\"window\",\"groupby\":[],\"fields\":[\"Out\"],\"ops\":[\"sum\"],\"as\":[\"Run\"],\"frame\":[null,0],\"ignorePeers\":true,\"sort\":{\"field\":[\"Out\"],\"order\":[\"descending\"]}},{\"type\":\"formula\",\"as\":\"Share\",\"expr\":\"datum.Out/datum.Total\"},{\"type\":\"formula\",\"as\":\"Cum\",\"expr\":\"datum.Run/datum.Total\"},{\"type\":\"formula\",\"as\":\"Label\",\"expr\":\"datum.Action===''Khác · Rời'' ? ''Khác'' : datum.Action\"},{\"type\":\"window\",\"groupby\":[],\"fields\":[],\"ops\":[\"row_number\"],\"as\":[\"Slot\"]}]},{\"name\":\"coverage\",\"source\":\"mix\",\"transform\":[{\"type\":\"filter\",\"expr\":\"datum.Cum>=0.8\"},{\"type\":\"window\",\"groupby\":[],\"fields\":[],\"ops\":[\"row_number\"],\"as\":[\"R\"]},{\"type\":\"filter\",\"expr\":\"datum.R===1\"}]},{\"name\":\"no_data\",\"values\":[{}],\"transform\":[{\"type\":\"filter\",\"expr\":\"length(data(''mix''))===0\"}]}],\"scales\":[{\"name\":\"share\",\"type\":\"linear\",\"domain\":[0,1],\"range\":[133,242]}],\"signals\":[{\"name\":\"pbiCrossFilterSelection\",\"value\":[],\"on\":[{\"events\":\"@pareto_point:click\",\"update\":\"pbiCrossFilterApply(event,\\\"datum[''Action''] == _{Action}_\\\")\"},{\"events\":{\"source\":\"view\",\"type\":\"click\",\"filter\":[\"!event.item || !event.item.mark || indexof([\\\"pareto_point\\\"], event.item.mark.name)<0\"]},\"update\":\"pbiCrossFilterClear()\"}]}],\"marks\":[{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":0},\"y\":{\"value\":8},\"text\":{\"value\":\"Loại hành động\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":10},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":272},\"y\":{\"value\":8},\"text\":{\"value\":\"Tỷ trọng tích lũy\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":10},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"},\"align\":{\"value\":\"right\"}}}},{\"type\":\"rule\",\"encode\":{\"update\":{\"x\":{\"scale\":\"share\",\"value\":0.8},\"y\":{\"value\":21},\"x2\":{\"scale\":\"share\",\"value\":0.8},\"y2\":{\"value\":123},\"stroke\":{\"value\":\"#94AABA\"},\"strokeDash\":{\"value\":[3,3]}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":0},\"y\":{\"signal\":\"32+21*(datum.Slot-1)\"},\"text\":{\"field\":\"Label\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":10},\"fill\":{\"value\":\"#112B42\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"},\"limit\":{\"value\":126}}},\"from\":{\"data\":\"mix\"}},{\"type\":\"rule\",\"encode\":{\"update\":{\"x\":{\"scale\":\"share\",\"value\":0},\"y\":{\"signal\":\"32+21*(datum.Slot-1)\"},\"x2\":{\"scale\":\"share\",\"field\":\"Cum\"},\"y2\":{\"signal\":\"32+21*(datum.Slot-1)\"},\"stroke\":{\"value\":\"#CFDADF\"}}},\"from\":{\"data\":\"mix\"}},{\"type\":\"symbol\",\"encode\":{\"update\":{\"x\":{\"scale\":\"share\",\"field\":\"Cum\"},\"y\":{\"signal\":\"32+21*(datum.Slot-1)\"},\"shape\":{\"value\":\"diamond\"},\"size\":{\"value\":78},\"fill\":{\"value\":\"#B94A34\"},\"cursor\":{\"value\":\"pointer\"},\"opacity\":{\"signal\":\"datum.__selected__ === ''off'' ? 0.30 : 1\"},\"tooltip\":{\"signal\":\"{\\\"Loại\\\": datum.Action, \\\"Số lượt\\\": replace(replace(replace(format(datum.Out,'',.0f''),regexp('','',''g''),''|''),regexp(''[.]'',''g''),'',''),regexp(''[|]'',''g''),''.''), \\\"Tỷ trọng riêng\\\": replace(replace(replace(format(datum.Share,''.1%''),regexp('','',''g''),''|''),regexp(''[.]'',''g''),'',''),regexp(''[|]'',''g''),''.''), \\\"Cộng dồn\\\": replace(replace(replace(format(datum.Cum,''.1%''),regexp('','',''g''),''|''),regexp(''[.]'',''g''),'',''),regexp(''[|]'',''g''),''.'')}\"}}},\"from\":{\"data\":\"mix\"},\"name\":\"pareto_point\"},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":272},\"y\":{\"signal\":\"32+21*(datum.Slot-1)\"},\"text\":{\"signal\":\"replace(replace(replace(format(datum.Cum,''.0%''),regexp('','',''g''),''|''),regexp(''[.]'',''g''),'',''),regexp(''[|]'',''g''),''.'')\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":10},\"fill\":{\"value\":\"#112B42\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"},\"align\":{\"value\":\"right\"}}},\"from\":{\"data\":\"mix\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":0},\"y\":{\"value\":143},\"text\":{\"signal\":\"''Cần ''+datum.Slot+'' nhóm để đạt ít nhất 80%.''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":10},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}},\"from\":{\"data\":\"coverage\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":137.0},\"y\":{\"value\":75.0},\"text\":{\"value\":\"Không có dữ liệu theo bộ lọc\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":12},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"},\"align\":{\"value\":\"center\"}}},\"from\":{\"data\":\"no_data\"}}],\"axes\":[]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"background\": null, \"font\": \"Segoe UI\"}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vega'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenuSelector": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "selectionMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'advanced'"
+                }
+              }
+            },
+            "selectionMaxDataPoints": {
+              "expr": {
+                "Literal": {
+                  "Value": "240D"
+                }
+              }
+            },
+            "logLevel": {
+              "expr": {
+                "Literal": {
+                  "Value": "2D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "display": [
+        {
+          "properties": {
+            "scrollbarOpacity": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualTooltip": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

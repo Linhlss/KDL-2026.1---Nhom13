@@ -1,0 +1,384 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "92b83ed6130bf7467d70",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "z": 1,
+    "height": 933,
+    "width": 1521,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "STANDALONEdeneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dash_period"
+                    }
+                  },
+                  "Property": "Dash Month Label"
+                }
+              },
+              "queryRef": "dash_period.Dash Month Label",
+              "nativeQueryRef": "Dash Month Label",
+              "displayName": "Focus"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dash_period"
+                    }
+                  },
+                  "Property": "Dash Previous Label"
+                }
+              },
+              "queryRef": "dash_period.Dash Previous Label",
+              "nativeQueryRef": "Dash Previous Label",
+              "displayName": "Previous"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dash_period"
+                    }
+                  },
+                  "Property": "Dash Default Scope"
+                }
+              },
+              "queryRef": "dash_period.Dash Default Scope",
+              "nativeQueryRef": "Dash Default Scope",
+              "displayName": "DefaultScope"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dash_period"
+                    }
+                  },
+                  "Property": "Dash Agency Label"
+                }
+              },
+              "queryRef": "dash_period.Dash Agency Label",
+              "nativeQueryRef": "Dash Agency Label",
+              "displayName": "Org"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "workforce_geo"
+                    }
+                  },
+                  "Property": "Geo Snapshot"
+                }
+              },
+              "queryRef": "workforce_geo.Geo Snapshot",
+              "nativeQueryRef": "Geo Snapshot",
+              "displayName": "HC"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "workforce_geo"
+                    }
+                  },
+                  "Property": "Geo Change"
+                }
+              },
+              "queryRef": "workforce_geo.Geo Change",
+              "nativeQueryRef": "Geo Change",
+              "displayName": "Delta"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "workforce_geo"
+                    }
+                  },
+                  "Property": "Geo Rate"
+                }
+              },
+              "queryRef": "workforce_geo.Geo Rate",
+              "nativeQueryRef": "Geo Rate",
+              "displayName": "Rate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "workforce_geo"
+                    }
+                  },
+                  "Property": "Geo Top Five"
+                }
+              },
+              "queryRef": "workforce_geo.Geo Top Five",
+              "nativeQueryRef": "Geo Top Five",
+              "displayName": "Top"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "workforce_geo"
+                    }
+                  },
+                  "Property": "Geo Agencies"
+                }
+              },
+              "queryRef": "workforce_geo.Geo Agencies",
+              "nativeQueryRef": "Geo Agencies",
+              "displayName": "N"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"width\":1512,\"height\":924,\"padding\":0,\"autosize\":\"none\",\"data\":[{\"name\":\"dataset\"}],\"marks\":[{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":0},\"y\":{\"value\":0},\"width\":{\"value\":1512},\"height\":{\"value\":924},\"fill\":{\"value\":\"#f4f6f7\"},\"cornerRadius\":{\"value\":0}}},\"interactive\":false},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":0},\"y\":{\"value\":0},\"width\":{\"value\":216},\"height\":{\"value\":924},\"fill\":{\"value\":\"#153451\"},\"cornerRadius\":{\"value\":0}}},\"interactive\":false},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":0},\"y\":{\"value\":0},\"width\":{\"value\":1512},\"height\":{\"value\":5},\"fill\":{\"value\":\"#225d89\"},\"cornerRadius\":{\"value\":0}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":43},\"text\":{\"value\":\"NHÓM 13 · DW & BI\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":13},\"fill\":{\"value\":\"#ffffff\"},\"fontWeight\":{\"value\":740},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":81},\"text\":{\"value\":\"Quy mô nhân\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":24},\"fill\":{\"value\":\"#ffffff\"},\"fontWeight\":{\"value\":750},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":111},\"text\":{\"value\":\"lực\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":24},\"fill\":{\"value\":\"#ffffff\"},\"fontWeight\":{\"value\":750},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false},{\"type\":\"rule\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":150},\"x2\":{\"value\":197},\"y2\":{\"value\":150},\"stroke\":{\"value\":\"#e6f3f8\"},\"strokeWidth\":{\"value\":1},\"opacity\":{\"value\":0.25}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":349},\"text\":{\"value\":\"CÂU HỎI PHÂN TÍCH\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":13},\"fill\":{\"value\":\"#ffffff\"},\"fontWeight\":{\"value\":700},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":377},\"text\":{\"value\":\"Quy mô thay đổi thế nào\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":14},\"fill\":{\"value\":\"#ffffff\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":400},\"text\":{\"value\":\"và tập trung ở đâu?\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":14},\"fill\":{\"value\":\"#ffffff\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":435},\"text\":{\"value\":\"Xem lượt tiếp nhận và rời cơ\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":12},\"fill\":{\"value\":\"#ffffff\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":455},\"text\":{\"value\":\"quan ở D2.\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":12},\"fill\":{\"value\":\"#ffffff\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":876},\"text\":{\"value\":\"Dữ liệu OPM EHRI\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#ffffff\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":893},\"text\":{\"value\":\"03–06/2025\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#ffffff\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":239},\"y\":{\"value\":102},\"text\":{\"signal\":\"datum.DefaultScope ? ''Quy mô giảm qua ba kỳ liên tiếp'' : ''Quy mô và phân bổ nhân lực''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":31},\"fill\":{\"value\":\"#102b43\"},\"fontWeight\":{\"value\":750},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"dataset\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":239},\"y\":{\"value\":134},\"text\":{\"signal\":\"datum.DefaultScope ? ''Từ tháng 03 đến tháng 06/2025, headcount giảm 47.412 người.'' : ''Tháng ''+datum.Focus+(datum.Org===''Tất cả'' ? '' · Theo lựa chọn hiện tại'' : '' · Cơ quan: ''+datum.Org)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":13},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"dataset\"}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":239},\"y\":{\"value\":159},\"width\":{\"value\":303},\"height\":{\"value\":94},\"fill\":{\"value\":\"#ffffff\"},\"cornerRadius\":{\"value\":11},\"stroke\":{\"value\":\"#d5e0e7\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":253},\"y\":{\"value\":179},\"text\":{\"signal\":\"''Headcount tháng '' + (substring(datum.Focus,0,2)) + ''''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":13},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":700},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"dataset\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":253},\"y\":{\"value\":209},\"text\":{\"signal\":\"isValid(datum.HC) ? (replace(replace(replace(format(datum.HC,'',.0f''), regexp('','', ''g''), ''|''), regexp(''[.]'',''g''), '',''), regexp(''[|]'', ''g''), ''.'')) : ''—''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":30},\"fill\":{\"value\":\"#102b43\"},\"fontWeight\":{\"value\":760},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"dataset\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":253},\"y\":{\"value\":237},\"text\":{\"signal\":\"''người cuối tháng''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"dataset\"}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":555},\"y\":{\"value\":159},\"width\":{\"value\":303},\"height\":{\"value\":94},\"fill\":{\"value\":\"#ffffff\"},\"cornerRadius\":{\"value\":11},\"stroke\":{\"value\":\"#d5e0e7\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":569},\"y\":{\"value\":179},\"text\":{\"signal\":\"''Thay đổi so với tháng '' + (substring(datum.Previous,0,2)) + ''''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":13},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":700},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"dataset\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":569},\"y\":{\"value\":209},\"text\":{\"signal\":\"isValid(datum.Delta) ? (replace(replace(replace(format(datum.Delta,'',.0f''), regexp('','', ''g''), ''|''), regexp(''[.]'',''g''), '',''), regexp(''[|]'', ''g''), ''.'')) : ''—''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":30},\"fill\":{\"signal\":\"datum.Delta < 0 ? ''#a63e2c'' : ''#102b43''\"},\"fontWeight\":{\"value\":760},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"dataset\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":569},\"y\":{\"value\":237},\"text\":{\"signal\":\"''người''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"dataset\"}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":870},\"y\":{\"value\":159},\"width\":{\"value\":303},\"height\":{\"value\":94},\"fill\":{\"value\":\"#ffffff\"},\"cornerRadius\":{\"value\":11},\"stroke\":{\"value\":\"#d5e0e7\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":884},\"y\":{\"value\":179},\"text\":{\"signal\":\"''Tỷ lệ thay đổi''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":13},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":700},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"dataset\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":884},\"y\":{\"value\":209},\"text\":{\"signal\":\"isValid(datum.Rate) ? (replace(format(datum.Rate,''.2%''), ''.'', '','')) : ''—''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":30},\"fill\":{\"signal\":\"datum.Rate < 0 ? ''#a63e2c'' : ''#102b43''\"},\"fontWeight\":{\"value\":760},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"dataset\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":884},\"y\":{\"value\":237},\"text\":{\"signal\":\"''so với tháng trước''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"dataset\"}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":1186},\"y\":{\"value\":159},\"width\":{\"value\":303},\"height\":{\"value\":94},\"fill\":{\"value\":\"#ffffff\"},\"cornerRadius\":{\"value\":11},\"stroke\":{\"value\":\"#d5e0e7\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":1200},\"y\":{\"value\":179},\"text\":{\"signal\":\"''Tỷ trọng 5 cơ quan lớn nhất''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":13},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":700},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"dataset\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":1200},\"y\":{\"value\":209},\"text\":{\"signal\":\"isValid(datum.Top) ? (replace(format(datum.Top,''.1%''), ''.'', '','')) : ''—''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":30},\"fill\":{\"value\":\"#102b43\"},\"fontWeight\":{\"value\":760},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"dataset\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":1200},\"y\":{\"value\":237},\"text\":{\"signal\":\"''trong tổng headcount''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"dataset\"}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":239},\"y\":{\"value\":269},\"width\":{\"value\":547},\"height\":{\"value\":358},\"fill\":{\"value\":\"#ffffff\"},\"cornerRadius\":{\"value\":12},\"stroke\":{\"value\":\"#d5e0e7\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":253},\"y\":{\"value\":294},\"text\":{\"value\":\"Headcount cuối tháng\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":17},\"fill\":{\"value\":\"#102b43\"},\"fontWeight\":{\"value\":750},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":253},\"y\":{\"value\":317},\"text\":{\"signal\":\"datum.DefaultScope ? ''Toàn bộ cơ quan qua bốn kỳ từ 03 đến 06/2025.'' : ''Headcount theo tháng trong phạm vi đang lọc.''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":12},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"dataset\"}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":800},\"y\":{\"value\":269},\"width\":{\"value\":689},\"height\":{\"value\":358},\"fill\":{\"value\":\"#ffffff\"},\"cornerRadius\":{\"value\":12},\"stroke\":{\"value\":\"#d5e0e7\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":814},\"y\":{\"value\":294},\"text\":{\"value\":\"Phân bố theo bang của hồ sơ có địa điểm công bố\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":17},\"fill\":{\"value\":\"#102b43\"},\"fontWeight\":{\"value\":750},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":814},\"y\":{\"value\":317},\"text\":{\"signal\":\"''50 bang và Washington, DC · Snapshot '' + (datum.Focus) + ''.''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":12},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"dataset\"}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":239},\"y\":{\"value\":640},\"width\":{\"value\":304},\"height\":{\"value\":225},\"fill\":{\"value\":\"#ffffff\"},\"cornerRadius\":{\"value\":12},\"stroke\":{\"value\":\"#d5e0e7\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":253},\"y\":{\"value\":662},\"text\":{\"value\":\"P1 · Kỳ snapshot mới đã nạp\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":15},\"fill\":{\"value\":\"#102b43\"},\"fontWeight\":{\"value\":750},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"dataset\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":253},\"y\":{\"value\":682},\"text\":{\"value\":\"Toàn liên bang · kỳ mới nhất có headcount.\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"dataset\"}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":555},\"y\":{\"value\":640},\"width\":{\"value\":303},\"height\":{\"value\":225},\"fill\":{\"value\":\"#ffffff\"},\"cornerRadius\":{\"value\":12},\"stroke\":{\"value\":\"#d5e0e7\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":569},\"y\":{\"value\":662},\"text\":{\"value\":\"Bao nhiêu cơ quan biến động?\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":15},\"fill\":{\"value\":\"#102b43\"},\"fontWeight\":{\"value\":750},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":569},\"y\":{\"value\":682},\"text\":{\"signal\":\"'''' + (replace(replace(replace(format(datum.N,'',.0f''), regexp('','', ''g''), ''|''), regexp(''[.]'',''g''), '',''), regexp(''[|]'', ''g''), ''.'')) + '' cơ quan có snapshot tháng '' + (substring(datum.Focus,0,2)) + ''.''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"dataset\"}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":870},\"y\":{\"value\":640},\"width\":{\"value\":304},\"height\":{\"value\":225},\"fill\":{\"value\":\"#ffffff\"},\"cornerRadius\":{\"value\":12},\"stroke\":{\"value\":\"#d5e0e7\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":884},\"y\":{\"value\":662},\"text\":{\"value\":\"Headcount tập trung ở đâu?\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":15},\"fill\":{\"value\":\"#102b43\"},\"fontWeight\":{\"value\":750},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":884},\"y\":{\"value\":682},\"text\":{\"signal\":\"''Bản đồ cây theo cơ quan · tháng '' + (datum.Focus) + ''.''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"dataset\"}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":1186},\"y\":{\"value\":640},\"width\":{\"value\":303},\"height\":{\"value\":225},\"fill\":{\"value\":\"#ffffff\"},\"cornerRadius\":{\"value\":12},\"stroke\":{\"value\":\"#d5e0e7\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":1200},\"y\":{\"value\":662},\"text\":{\"value\":\"Quy mô tổ chức phân bố ra sao?\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":15},\"fill\":{\"value\":\"#102b43\"},\"fontWeight\":{\"value\":750},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":1200},\"y\":{\"value\":682},\"text\":{\"value\":\"Nhóm quy mô và tỷ trọng headcount.\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"dataset\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":239},\"y\":{\"value\":885},\"text\":{\"value\":\"D1 · Bản đồ và treemap\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":1489},\"y\":{\"value\":885},\"text\":{\"value\":\"Dữ liệu v22 của Nhóm 13\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":239},\"y\":{\"value\":25},\"x2\":{\"value\":546},\"y2\":{\"value\":66},\"fill\":{\"value\":\"#EAF2F7\"},\"cornerRadius\":{\"value\":8},\"stroke\":{\"value\":\"#225D89\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":392.5},\"y\":{\"value\":46},\"text\":{\"value\":\"D1 · Tổng quan\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":14},\"fill\":{\"value\":\"#225D89\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"},\"align\":{\"value\":\"center\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":555},\"y\":{\"value\":25},\"x2\":{\"value\":861},\"y2\":{\"value\":66},\"fill\":{\"value\":\"#FFFFFF\"},\"cornerRadius\":{\"value\":8},\"stroke\":{\"value\":\"#D5E0E7\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":708.0},\"y\":{\"value\":46},\"text\":{\"value\":\"D2 · Luồng nhân sự\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":14},\"fill\":{\"value\":\"#365570\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"},\"align\":{\"value\":\"center\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":870},\"y\":{\"value\":25},\"x2\":{\"value\":1177},\"y2\":{\"value\":66},\"fill\":{\"value\":\"#FFFFFF\"},\"cornerRadius\":{\"value\":8},\"stroke\":{\"value\":\"#D5E0E7\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":1023.5},\"y\":{\"value\":46},\"text\":{\"value\":\"D3 · Thay đổi\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":14},\"fill\":{\"value\":\"#365570\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"},\"align\":{\"value\":\"center\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":1186},\"y\":{\"value\":25},\"x2\":{\"value\":1489},\"y2\":{\"value\":66},\"fill\":{\"value\":\"#FFFFFF\"},\"cornerRadius\":{\"value\":8},\"stroke\":{\"value\":\"#D5E0E7\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":1337.5},\"y\":{\"value\":46},\"text\":{\"value\":\"D4 · Lệch kỳ\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":14},\"fill\":{\"value\":\"#365570\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"},\"align\":{\"value\":\"center\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":177},\"x2\":{\"value\":197},\"y2\":{\"value\":314},\"fill\":{\"value\":\"#F8FAFC\"},\"cornerRadius\":{\"value\":10}}}},{\"type\":\"rule\",\"encode\":{\"update\":{\"x\":{\"value\":31},\"y\":{\"value\":242},\"x2\":{\"value\":185},\"y2\":{\"value\":242},\"stroke\":{\"value\":\"#CCD8E1\"}}}}],\"scales\":[],\"signals\":[]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"background\": null, \"font\": \"Segoe UI\"}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vega'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "selectionMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'advanced'"
+                }
+              }
+            },
+            "selectionMaxDataPoints": {
+              "expr": {
+                "Literal": {
+                  "Value": "240D"
+                }
+              }
+            },
+            "logLevel": {
+              "expr": {
+                "Literal": {
+                  "Value": "2D"
+                }
+              }
+            },
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'6.2.0'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stateManagement": [
+        {
+          "properties": {
+            "viewportHeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "933D"
+                }
+              }
+            },
+            "viewportWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "1521D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "developer": [
+        {
+          "properties": {
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'1.9.1.20260331#0615a47d'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualTooltip": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

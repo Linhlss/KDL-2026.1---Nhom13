@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "workforce_mvp_g3_d1"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "1048dd11-457d-4a95-a5f3-e46a0cf24edd"
+  }
+}

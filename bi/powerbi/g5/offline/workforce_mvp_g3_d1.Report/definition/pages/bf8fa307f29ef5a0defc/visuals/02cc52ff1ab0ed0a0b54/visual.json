@@ -1,0 +1,292 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "02cc52ff1ab0ed0a0b54",
+  "position": {
+    "x": 882,
+    "y": 694,
+    "z": 105,
+    "height": 159,
+    "width": 283,
+    "tabOrder": 105
+  },
+  "visual": {
+    "visualType": "STANDALONEdeneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_action_category"
+                    }
+                  },
+                  "Property": "dash_flow_group"
+                }
+              },
+              "queryRef": "dim_action_category.dash_flow_group",
+              "nativeQueryRef": "dash_flow_group",
+              "displayName": "Action"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "personnel_flows_category_monthly"
+                    }
+                  },
+                  "Property": "Dash Flow In"
+                }
+              },
+              "queryRef": "personnel_flows_category_monthly.Dash Flow In",
+              "nativeQueryRef": "Dash Flow In",
+              "displayName": "In"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"width\":274,\"height\":150,\"padding\":0,\"autosize\":\"none\",\"data\":[{\"name\":\"dataset\"},{\"name\":\"bubbles\",\"source\":\"dataset\",\"transform\":[{\"type\":\"filter\",\"expr\":\"isValid(datum.In) && datum.In>0\"},{\"type\":\"collect\",\"sort\":{\"field\":\"In\",\"order\":\"descending\"}},{\"type\":\"joinaggregate\",\"groupby\":[],\"fields\":[\"In\",\"In\"],\"ops\":[\"max\",\"sum\"],\"as\":[\"Max\",\"Total\"]},{\"type\":\"window\",\"groupby\":[],\"fields\":[],\"ops\":[\"row_number\"],\"as\":[\"Slot\"]},{\"type\":\"formula\",\"as\":\"X\",\"expr\":\"(datum.Slot%2===1 ? 34 : 160)\"},{\"type\":\"formula\",\"as\":\"Y\",\"expr\":\"datum.Slot<=2 ? 38 : 110\"},{\"type\":\"formula\",\"as\":\"Label\",\"expr\":\"replace(replace(datum.Action,''Tuyển diện '','''') ,''Điều chuyển cá nhân'',''Điều chuyển'')\"},{\"type\":\"formula\",\"as\":\"Share\",\"expr\":\"datum.In/datum.Total\"}]},{\"name\":\"no_data\",\"values\":[{}],\"transform\":[{\"type\":\"filter\",\"expr\":\"length(data(''bubbles''))===0\"}]}],\"scales\":[],\"signals\":[{\"name\":\"pbiCrossFilterSelection\",\"value\":[],\"on\":[{\"events\":\"@intake_bubble:click\",\"update\":\"pbiCrossFilterApply(event,\\\"datum[''Action''] == _{Action}_\\\")\"},{\"events\":{\"source\":\"view\",\"type\":\"click\",\"filter\":[\"!event.item || !event.item.mark || indexof([\\\"intake_bubble\\\"], event.item.mark.name)<0\"]},\"update\":\"pbiCrossFilterClear()\"}]}],\"marks\":[{\"type\":\"symbol\",\"encode\":{\"update\":{\"x\":{\"field\":\"X\"},\"y\":{\"field\":\"Y\"},\"size\":{\"signal\":\"3800*datum.In/datum.Max+30\"},\"fill\":{\"signal\":\"datum.Slot===1 ? ''#11796D'' : datum.Slot===2 ? ''#43998C'' : ''#487593''\"},\"opacity\":{\"signal\":\"datum.__selected__ === ''off'' ? 0.30 : 1\"},\"cursor\":{\"value\":\"pointer\"},\"tooltip\":{\"signal\":\"{\\\"Loại\\\": datum.Action, \\\"Lượt\\\": replace(replace(replace(format(datum.In,'',.0f''),regexp('','',''g''),''|''),regexp(''[.]'',''g''),'',''),regexp(''[|]'',''g''),''.''), \\\"Tỷ trọng\\\": replace(replace(replace(format(datum.Share,''.1%''),regexp('','',''g''),''|''),regexp(''[.]'',''g''),'',''),regexp(''[|]'',''g''),''.'')}\"}}},\"from\":{\"data\":\"bubbles\"},\"name\":\"intake_bubble\"},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"signal\":\"datum.X+38\"},\"y\":{\"signal\":\"datum.Y-8\"},\"text\":{\"signal\":\"upper(slice(datum.Label,0,1))+slice(datum.Label,1)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":10},\"fill\":{\"value\":\"#112B42\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"},\"limit\":{\"value\":79}}},\"from\":{\"data\":\"bubbles\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"signal\":\"datum.X+38\"},\"y\":{\"signal\":\"datum.Y+10\"},\"text\":{\"signal\":\"replace(replace(replace(format(datum.In,'',.0f''),regexp('','',''g''),''|''),regexp(''[.]'',''g''),'',''),regexp(''[|]'',''g''),''.'')\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":13},\"fill\":{\"value\":\"#11796D\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}},\"from\":{\"data\":\"bubbles\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":137.0},\"y\":{\"value\":75.0},\"text\":{\"value\":\"Không có dữ liệu theo bộ lọc\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":12},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"},\"align\":{\"value\":\"center\"}}},\"from\":{\"data\":\"no_data\"}}],\"axes\":[]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"background\": null, \"font\": \"Segoe UI\"}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vega'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "selectionMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'advanced'"
+                }
+              }
+            },
+            "selectionMaxDataPoints": {
+              "expr": {
+                "Literal": {
+                  "Value": "240D"
+                }
+              }
+            },
+            "logLevel": {
+              "expr": {
+                "Literal": {
+                  "Value": "2D"
+                }
+              }
+            },
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'6.2.0'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "display": [
+        {
+          "properties": {
+            "scrollbarOpacity": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stateManagement": [
+        {
+          "properties": {
+            "viewportHeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "159D"
+                }
+              }
+            },
+            "viewportWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "283D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "developer": [
+        {
+          "properties": {
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'1.9.1.20260331#0615a47d'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualTooltip": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

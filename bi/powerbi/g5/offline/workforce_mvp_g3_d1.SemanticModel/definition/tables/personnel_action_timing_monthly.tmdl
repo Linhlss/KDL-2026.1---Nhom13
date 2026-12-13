@@ -1,0 +1,124 @@
+table personnel_action_timing_monthly
+	lineageTag: 4a0a4a18-43c1-4c7a-8c65-befb91a7d2f4
+
+	measure 'Lượt theo tháng báo cáo' =
+			CALCULATE (
+			    SUM ( personnel_action_timing_monthly[actions] ),
+			    KEEPFILTERS ( TREATAS ( VALUES ( timing_period[month_key] ), personnel_action_timing_monthly[report_month_key] ) )
+			)
+		formatString: #,0
+		lineageTag: 07a4e77c-bee4-4236-9e48-25e16a06949c
+
+	measure 'Lượt theo tháng hiệu lực' =
+			CALCULATE (
+			    SUM ( personnel_action_timing_monthly[actions] ),
+			    KEEPFILTERS ( TREATAS ( VALUES ( timing_period[month_key] ), personnel_action_timing_monthly[effective_month_key] ) )
+			)
+		formatString: #,0
+		lineageTag: f483dfb2-9b7e-4c12-94d4-95a2febaec7e
+
+	measure 'Lượt lệch kỳ' =
+			CALCULATE (
+			    [Lượt theo tháng báo cáo],
+			    KEEPFILTERS ( FILTER ( personnel_action_timing_monthly,
+			        personnel_action_timing_monthly[effective_month_key] > 0 &&
+			        personnel_action_timing_monthly[effective_month_key] <> personnel_action_timing_monthly[report_month_key] ) )
+			)
+		formatString: #,0
+		lineageTag: 76d9f321-46cf-4f9f-98b3-e5960365b95a
+
+	measure 'Lượt thiếu kỳ hiệu lực' = CALCULATE ( [Lượt theo tháng báo cáo], KEEPFILTERS ( personnel_action_timing_monthly[effective_month_key] = 0 ) )
+		formatString: #,0
+		lineageTag: dd212966-1478-41c0-9801-5fadbce32a0a
+
+	measure 'Tỷ lệ lệch kỳ' = DIVIDE ( COALESCE ( [Lượt lệch kỳ], 0 ), [Lượt theo tháng báo cáo] - [Lượt thiếu kỳ hiệu lực] )
+		formatString: 0.00%
+		lineageTag: a0f1661c-555e-4780-80f9-87dee9af6733
+
+	measure 'Lượt cần đối chiếu' =
+			VAR N = [Lượt lệch kỳ] + [Lượt thiếu kỳ hiệu lực]
+			RETURN IF ( N > 0, N )
+		formatString: #,0
+		lineageTag: 7a5b26e5-4159-4084-9a05-c674c7602cfd
+
+	measure 'G5 Lookup Reconcile Count' =
+			VAR Result = [Lượt cần đối chiếu]
+			RETURN IF ( ISBLANK ( Result ), BLANK (), FORMAT ( Result, "#,0", "vi-VN" ) )
+		lineageTag: c918f93e-433e-5fde-aa1b-4161ea1743bd
+
+	column report_month_key
+		dataType: int64
+		isHidden
+		lineageTag: 5650f5aa-075f-408d-939a-7cd053c25bd0
+		summarizeBy: none
+		sourceColumn: [report_month_key]
+
+	column effective_month_key
+		dataType: int64
+		isHidden
+		lineageTag: daea91b2-c834-4a12-89a8-271eb12bd701
+		summarizeBy: none
+		sourceColumn: [effective_month_key]
+
+	column family
+		dataType: string
+		isHidden
+		lineageTag: e6f71e08-a908-4eef-aaa5-6f41ec82921a
+		summarizeBy: none
+		sourceColumn: [family]
+
+	column actions
+		dataType: int64
+		isHidden
+		lineageTag: 74c44c8a-e3df-4f2e-a3d8-aaacbbd5a02f
+		summarizeBy: sum
+		sourceColumn: [actions]
+
+	column report_month_label = FORMAT ( MOD ( [report_month_key], 100 ), "00" ) & "/" & FORMAT ( INT ( [report_month_key] / 100 ), "0000" )
+		dataType: string
+		lineageTag: e55fc87f-5b9d-4a0e-ac51-c43c6c1eaf4a
+		summarizeBy: none
+		sortByColumn: report_month_key
+
+	column effective_month_label =
+			IF ( [effective_month_key] = 0, "Không rõ",
+			    FORMAT ( MOD ( [effective_month_key], 100 ), "00" ) & "/" & FORMAT ( INT ( [effective_month_key] / 100 ), "0000" ) )
+		dataType: string
+		lineageTag: be691ced-5486-4fd5-b60c-ead452ba62d8
+		summarizeBy: none
+		sortByColumn: effective_month_key
+
+	column family_label = IF ( [family] = "accessions", "Tiếp nhận", "Rời cơ quan" )
+		dataType: string
+		lineageTag: 314215d3-fa42-467c-9077-cd1c6c6677f9
+		summarizeBy: none
+
+	partition personnel_action_timing_monthly = calculated
+		mode: import
+		source =
+				DATATABLE (
+				    "report_month_key", INTEGER, "effective_month_key", INTEGER, "family", STRING, "actions", INTEGER,
+				    {
+					        {202505, 202505, "accessions", 8760},
+					        {202507, 202507, "accessions", 7694},
+					        {202506, 202306, "accessions", 120},
+					        {202504, 202304, "accessions", 43},
+					        {202504, 202504, "accessions", 7110},
+					        {202503, 202503, "accessions", 4809},
+					        {202507, 202307, "accessions", 66},
+					        {202506, 202506, "accessions", 9834},
+					        {202505, 202305, "accessions", 53},
+					        {202503, 202303, "accessions", 53},
+					        {202505, 202505, "separations", 26361},
+					        {202507, 202507, "separations", 22574},
+					        {202506, 202306, "separations", 146},
+					        {202504, 202304, "separations", 61},
+					        {202504, 202504, "separations", 24027},
+					        {202503, 202503, "separations", 21998},
+					        {202507, 202307, "separations", 66},
+					        {202506, 202506, "separations", 19801},
+					        {202505, 202305, "separations", 54},
+					        {202503, 202303, "separations", 63}
+				    }
+				)
+

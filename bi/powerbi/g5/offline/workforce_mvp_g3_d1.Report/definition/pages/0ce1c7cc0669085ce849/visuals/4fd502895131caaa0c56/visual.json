@@ -1,0 +1,307 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "4fd502895131caaa0c56",
+  "position": {
+    "x": 1198,
+    "y": 698,
+    "z": 106,
+    "height": 159,
+    "width": 283,
+    "tabOrder": 106
+  },
+  "visual": {
+    "visualType": "STANDALONEdeneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_agency"
+                    }
+                  },
+                  "Property": "dash_size"
+                }
+              },
+              "queryRef": "dim_agency.dash_size",
+              "nativeQueryRef": "dash_size",
+              "displayName": "Band"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "workforce_geo"
+                    }
+                  },
+                  "Property": "Geo Agencies"
+                }
+              },
+              "queryRef": "workforce_geo.Geo Agencies",
+              "nativeQueryRef": "Geo Agencies",
+              "displayName": "N"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "workforce_geo"
+                    }
+                  },
+                  "Property": "Geo Snapshot"
+                }
+              },
+              "queryRef": "workforce_geo.Geo Snapshot",
+              "nativeQueryRef": "Geo Snapshot",
+              "displayName": "HC"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"width\":274,\"height\":150,\"padding\":0,\"autosize\":\"none\",\"data\":[{\"name\":\"dataset\"},{\"name\":\"bands\",\"source\":\"dataset\",\"transform\":[{\"type\":\"filter\",\"expr\":\"isValid(datum.N) && datum.N>0\"},{\"type\":\"collect\",\"sort\":{\"field\":\"HC\",\"order\":\"descending\"}},{\"type\":\"window\",\"groupby\":[],\"fields\":[],\"ops\":[\"row_number\"],\"as\":[\"I\"]},{\"type\":\"joinaggregate\",\"groupby\":[],\"fields\":[\"N\",\"HC\"],\"ops\":[\"sum\",\"sum\"],\"as\":[\"TotN\",\"TotH\"]}]},{\"name\":\"dots\",\"source\":\"bands\",\"transform\":[{\"type\":\"formula\",\"as\":\"Units\",\"expr\":\"sequence(0, 12)\"},{\"type\":\"flatten\",\"fields\":[\"Units\"]}]},{\"name\":\"no_data\",\"values\":[{}],\"transform\":[{\"type\":\"filter\",\"expr\":\"length(data(''bands''))===0\"}]}],\"scales\":[],\"signals\":[{\"name\":\"pbiCrossFilterSelection\",\"value\":[],\"on\":[{\"events\":\"@size_unit:click\",\"update\":\"pbiCrossFilterApply(event,\\\"datum[''Band''] == _{Band}_\\\")\"},{\"events\":{\"source\":\"view\",\"type\":\"click\",\"filter\":[\"!event.item || !event.item.mark || indexof([\\\"size_unit\\\"], event.item.mark.name)<0\"]},\"update\":\"pbiCrossFilterClear()\"}]}],\"marks\":[{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":1},\"y\":{\"value\":9},\"text\":{\"value\":\"Quy mô\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":10},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":104},\"y\":{\"value\":9},\"text\":{\"value\":\"Cơ quan\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":10},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":272},\"y\":{\"value\":9},\"text\":{\"value\":\"Nhân lực\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":10},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"},\"align\":{\"value\":\"right\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":1},\"y\":{\"signal\":\"28+25*(datum.I-1)\"},\"text\":{\"field\":\"Band\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":10},\"fill\":{\"value\":\"#112B42\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"},\"limit\":{\"value\":97}}},\"from\":{\"data\":\"bands\"}},{\"type\":\"symbol\",\"encode\":{\"update\":{\"x\":{\"signal\":\"104+9.5*datum.Units\"},\"y\":{\"signal\":\"28+25*(datum.I-1)\"},\"size\":{\"value\":32},\"fill\":{\"signal\":\"datum.Units < round(12*datum.N/datum.TotN) ? [''#173E54'', ''#337583'', ''#6A9DA8'', ''#9AB5C1'', ''#B3C7D0'', ''#B3C7D0''][min(datum.I-1,5)] : ''#E9EFF3''\"},\"cursor\":{\"value\":\"pointer\"},\"opacity\":{\"signal\":\"datum.__selected__ === ''off'' ? 0.30 : 1\"},\"tooltip\":{\"signal\":\"{\\\"Quy mô\\\": datum.Band, \\\"Số cơ quan\\\": datum.N, \\\"Nhân lực\\\": datum.HC}\"}}},\"from\":{\"data\":\"dots\"},\"name\":\"size_unit\"},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":272},\"y\":{\"signal\":\"28+25*(datum.I-1)\"},\"text\":{\"signal\":\"replace(replace(replace(format(datum.HC/datum.TotH,''.0%''),regexp('','',''g''),''|''),regexp(''[.]'',''g''),'',''),regexp(''[|]'',''g''),''.'')\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":10},\"fill\":{\"value\":\"#112B42\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"},\"align\":{\"value\":\"right\"}}},\"from\":{\"data\":\"bands\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":1},\"y\":{\"value\":143},\"text\":{\"value\":\"Mỗi chấm màu ≈ 1/12 số cơ quan.\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":10},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":137.0},\"y\":{\"value\":75.0},\"text\":{\"value\":\"Không có dữ liệu theo bộ lọc\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":12},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"},\"align\":{\"value\":\"center\"}}},\"from\":{\"data\":\"no_data\"}}],\"axes\":[]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"background\": null, \"font\": \"Segoe UI\"}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vega'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "selectionMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'advanced'"
+                }
+              }
+            },
+            "selectionMaxDataPoints": {
+              "expr": {
+                "Literal": {
+                  "Value": "240D"
+                }
+              }
+            },
+            "logLevel": {
+              "expr": {
+                "Literal": {
+                  "Value": "2D"
+                }
+              }
+            },
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'6.2.0'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "display": [
+        {
+          "properties": {
+            "scrollbarOpacity": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stateManagement": [
+        {
+          "properties": {
+            "viewportHeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "159D"
+                }
+              }
+            },
+            "viewportWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "283D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "developer": [
+        {
+          "properties": {
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'1.9.1.20260331#0615a47d'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualTooltip": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

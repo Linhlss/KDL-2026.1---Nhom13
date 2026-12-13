@@ -1,0 +1,13 @@
+table d3_agency
+	isHidden
+	lineageTag: 7b63104b-89f9-51d4-b03e-2f63fff3b83e
+
+	column agency_code
+		lineageTag: 1e98c4f6-b379-47ec-a8b7-2889afe34908
+		isNameInferred
+		sourceColumn: dim_agency[agency_code]
+
+	partition d3_agency = calculated
+		mode: import
+		source = FILTER ( DISTINCT ( dim_agency[agency_code] ), NOT ISBLANK ( dim_agency[agency_code] ) )
+

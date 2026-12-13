@@ -1,0 +1,84 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "b8c830cd63d7407f72fc",
+  "displayName": "Tra cứu Luồng nhân sự",
+  "displayOption": "ActualSize",
+  "height": 924,
+  "width": 1512,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#f4f6f7'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F3F5F8'"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "2568d775c65662b18da6",
+      "target": "82bc9eaff4c608e21046",
+      "type": "DataFilter"
+    },
+    {
+      "source": "2568d775c65662b18da6",
+      "target": "3c00ca87639632a2e79d",
+      "type": "DataFilter"
+    },
+    {
+      "source": "87f6a0710d38c8141710",
+      "target": "82bc9eaff4c608e21046",
+      "type": "DataFilter"
+    },
+    {
+      "source": "87f6a0710d38c8141710",
+      "target": "3c00ca87639632a2e79d",
+      "type": "DataFilter"
+    },
+    {
+      "source": "db53414a03fbc9f64026",
+      "target": "3c00ca87639632a2e79d",
+      "type": "DataFilter"
+    },
+    {
+      "source": "82bc9eaff4c608e21046",
+      "target": "3c00ca87639632a2e79d",
+      "type": "DataFilter"
+    }
+  ],
+  "visibility": "HiddenInViewMode"
+}

@@ -1,0 +1,274 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "d0814bba9b91973d8346",
+  "position": {
+    "x": 567,
+    "y": 694,
+    "width": 283,
+    "height": 159,
+    "z": 104,
+    "tabOrder": 104
+  },
+  "visual": {
+    "visualType": "STANDALONEdeneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_agency"
+                    }
+                  },
+                  "Property": "agency_code"
+                }
+              },
+              "queryRef": "dim_agency.agency_code",
+              "nativeQueryRef": "agency_code",
+              "displayName": "Agency"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "workforce_monthly"
+                    }
+                  },
+                  "Property": "Dash Headcount Prior"
+                }
+              },
+              "queryRef": "workforce_monthly.Dash Headcount Prior",
+              "nativeQueryRef": "Dash Headcount Prior",
+              "displayName": "Prev"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "workforce_monthly"
+                    }
+                  },
+                  "Property": "Dash Headcount Rate"
+                }
+              },
+              "queryRef": "workforce_monthly.Dash Headcount Rate",
+              "nativeQueryRef": "Dash Headcount Rate",
+              "displayName": "Rate"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"width\":274,\"height\":150,\"padding\":0,\"autosize\":\"none\",\"data\":[{\"name\":\"dataset\"},{\"name\":\"assigned\",\"source\":\"dataset\",\"transform\":[{\"type\":\"filter\",\"expr\":\"isValid(datum.Rate) && datum.Prev >= 1000\"},{\"type\":\"formula\",\"as\":\"Index\",\"expr\":\"datum.Rate <= -.05 ? 0 : datum.Rate <= -.01 ? 1 : datum.Rate < 0 ? 2 : datum.Rate === 0 ? 3 : 4\"},{\"type\":\"aggregate\",\"fields\":[\"Agency\"],\"ops\":[\"count\"],\"as\":[\"N\"],\"groupby\":[\"Index\"]}]},{\"name\":\"rate_bands\",\"values\":[{\"Index\":0,\"Label\":\"≤−5%\",\"Ink\":\"#964734\"},{\"Index\":1,\"Label\":\"−5 đến −1%\",\"Ink\":\"#bb6551\"},{\"Index\":2,\"Label\":\"−1 đến 0%\",\"Ink\":\"#d49b88\"},{\"Index\":3,\"Label\":\"0%\",\"Ink\":\"#99aeb9\"},{\"Index\":4,\"Label\":\">0%\",\"Ink\":\"#318778\"}],\"transform\":[{\"type\":\"lookup\",\"from\":\"assigned\",\"key\":\"Index\",\"fields\":[\"Index\"],\"values\":[\"N\"],\"as\":[\"N\"],\"default\":0},{\"type\":\"formula\",\"as\":\"Y\",\"expr\":\"22+datum.Index*25\"}]}],\"marks\":[{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":6},\"y\":{\"field\":\"Y\"},\"text\":{\"field\":\"Label\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":10},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"rate_bands\"}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":91},\"x2\":{\"scale\":\"x\",\"field\":\"N\"},\"y\":{\"signal\":\"datum.Y-6\"},\"height\":{\"value\":12},\"fill\":{\"field\":\"Ink\"},\"cornerRadius\":{\"value\":3},\"cursor\":{\"value\":\"pointer\"},\"tooltip\":{\"signal\":\"{''Mức thay đổi'':datum.Label,''Cơ quan'':datum.N}\"}}},\"interactive\":true,\"name\":\"rate_bar\",\"from\":{\"data\":\"rate_bands\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"signal\":\"scale(''x'',datum.N)+7\"},\"y\":{\"field\":\"Y\"},\"text\":{\"signal\":\"replace(replace(replace(format(datum.N,'',.0f''), regexp('','', ''g''), ''|''), regexp(''[.]'',''g''), '',''), regexp(''[|]'', ''g''), ''.'')\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":12},\"fill\":{\"value\":\"#102b43\"},\"fontWeight\":{\"value\":750},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"rate_bands\"}}],\"scales\":[{\"name\":\"x\",\"type\":\"linear\",\"domain\":{\"signal\":\"[0,max(22,extent(pluck(data(''rate_bands''),''N''))[1]||0)]\"},\"range\":[91,230]}],\"signals\":[{\"name\":\"pbiCrossFilterSelection\",\"value\":null,\"on\":[{\"events\":{\"source\":\"scope\",\"type\":\"mouseup\",\"markname\":\"rate_bar\",\"filter\":[\"event.button === 0\"]},\"update\":\"pbiCrossFilterApply(event, \\\"isValid(datum.Rate) && datum.Prev >= 1000 && (datum.Rate <= -.05 ? 0 : datum.Rate <= -.01 ? 1 : datum.Rate < 0 ? 2 : datum.Rate === 0 ? 3 : 4) === _{Index}_\\\")\"},{\"events\":{\"source\":\"view\",\"type\":\"mouseup\",\"filter\":[\"event.button === 0 && (!event.item || indexof([\\\"rate_bar\\\"],event.item.mark.name) < 0)\"]},\"update\":\"pbiCrossFilterClear()\"}]}]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"background\": null, \"font\": \"Segoe UI\"}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vega'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenuSelector": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "selectionMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'advanced'"
+                }
+              }
+            },
+            "selectionMaxDataPoints": {
+              "expr": {
+                "Literal": {
+                  "Value": "240D"
+                }
+              }
+            },
+            "logLevel": {
+              "expr": {
+                "Literal": {
+                  "Value": "2D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "display": [
+        {
+          "properties": {
+            "scrollbarOpacity": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualTooltip": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

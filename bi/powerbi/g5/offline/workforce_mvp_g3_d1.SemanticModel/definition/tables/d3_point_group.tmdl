@@ -1,0 +1,15 @@
+table d3_point_group
+	isHidden
+	lineageTag: 92619fe7-1453-5c91-9dc7-2a27b0b6adfd
+
+	column nhom
+		dataType: string
+		lineageTag: 28d85a9a-a94c-4e4a-84f5-d345f1fec807
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [nhom]
+
+	partition d3_point_group = calculated
+		mode: import
+		source = DATATABLE ( "nhom", STRING, { { "Đối chiếu" }, { "Giảm" }, { "Tăng" }, { "Không đổi" } } )
+

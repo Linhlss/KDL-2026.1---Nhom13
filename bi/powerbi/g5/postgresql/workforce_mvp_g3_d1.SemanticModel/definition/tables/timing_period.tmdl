@@ -1,0 +1,26 @@
+table timing_period
+	lineageTag: 80e144db-f8d5-48bc-ae12-646610898baa
+
+	column month_key
+		dataType: int64
+		isHidden
+		isNameInferred
+		summarizeBy: none
+		sourceColumn: [month_key]
+
+	column month_label
+		dataType: string
+		isNameInferred
+		summarizeBy: none
+		sourceColumn: [month_label]
+		sortByColumn: month_key
+
+	partition timing_period = calculated
+		mode: import
+		source =
+				SELECTCOLUMNS (
+				    SUMMARIZE ( personnel_action_timing_monthly,
+				        personnel_action_timing_monthly[report_month_key], personnel_action_timing_monthly[report_month_label] ),
+				    "month_key", personnel_action_timing_monthly[report_month_key],
+				    "month_label", personnel_action_timing_monthly[report_month_label]
+				)

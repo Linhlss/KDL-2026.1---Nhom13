@@ -1,0 +1,64 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "1a587450bd6d5e88befd",
+  "displayName": "Tra cứu Biến động cơ quan",
+  "displayOption": "ActualSize",
+  "height": 924,
+  "width": 1512,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#f4f6f7'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F3F5F8'"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "81b7bc0a6cb34e5a2c3c",
+      "target": "16184b7ac762671e47a6",
+      "type": "DataFilter"
+    },
+    {
+      "source": "b7e9c33f50a239c8cba2",
+      "target": "16184b7ac762671e47a6",
+      "type": "DataFilter"
+    }
+  ],
+  "visibility": "HiddenInViewMode"
+}

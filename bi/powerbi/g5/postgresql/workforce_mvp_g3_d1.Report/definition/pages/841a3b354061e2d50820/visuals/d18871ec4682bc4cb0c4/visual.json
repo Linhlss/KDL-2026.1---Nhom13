@@ -1,0 +1,276 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "d18871ec4682bc4cb0c4",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1521,
+    "height": 933,
+    "z": 1,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "STANDALONEdeneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "personnel_action_timing_monthly"
+                    }
+                  },
+                  "Property": "Lượt theo tháng báo cáo"
+                }
+              },
+              "queryRef": "personnel_action_timing_monthly.Lượt theo tháng báo cáo",
+              "nativeQueryRef": "Lượt theo tháng báo cáo",
+              "displayName": "Reported"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "personnel_action_timing_monthly"
+                    }
+                  },
+                  "Property": "Lượt theo tháng hiệu lực"
+                }
+              },
+              "queryRef": "personnel_action_timing_monthly.Lượt theo tháng hiệu lực",
+              "nativeQueryRef": "Lượt theo tháng hiệu lực",
+              "displayName": "EffectiveCount"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "personnel_action_timing_monthly"
+                    }
+                  },
+                  "Property": "Lượt lệch kỳ"
+                }
+              },
+              "queryRef": "personnel_action_timing_monthly.Lượt lệch kỳ",
+              "nativeQueryRef": "Lượt lệch kỳ",
+              "displayName": "Mismatch"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "personnel_action_timing_monthly"
+                    }
+                  },
+                  "Property": "Tỷ lệ lệch kỳ"
+                }
+              },
+              "queryRef": "personnel_action_timing_monthly.Tỷ lệ lệch kỳ",
+              "nativeQueryRef": "Tỷ lệ lệch kỳ",
+              "displayName": "Rate"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"width\":1512,\"height\":924,\"padding\":0,\"autosize\":\"none\",\"data\":[{\"name\":\"dataset\"}],\"scales\":[],\"signals\":[],\"marks\":[{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":0},\"y\":{\"value\":0},\"x2\":{\"value\":1512},\"y2\":{\"value\":924},\"fill\":{\"value\":\"#F2F5F6\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":0},\"y\":{\"value\":0},\"x2\":{\"value\":216},\"y2\":{\"value\":924},\"fill\":{\"value\":\"#342C47\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":0},\"y\":{\"value\":0},\"x2\":{\"value\":1512},\"y2\":{\"value\":5},\"fill\":{\"value\":\"#68568C\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":43},\"text\":{\"value\":\"NHÓM 13 · DW & BI\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":13},\"fill\":{\"value\":\"#FFFFFF\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":81},\"text\":{\"value\":\"Đối chiếu\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":24},\"fill\":{\"value\":\"#FFFFFF\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":111},\"text\":{\"value\":\"lệch kỳ\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":24},\"fill\":{\"value\":\"#FFFFFF\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rule\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":150},\"x2\":{\"value\":197},\"y2\":{\"value\":150},\"stroke\":{\"value\":\"#647287\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":350},\"text\":{\"value\":\"P2 · ĐỐI CHIẾU\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":12},\"fill\":{\"value\":\"#DDE9F2\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":377},\"text\":{\"value\":\"Điều gì thay đổi khi\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":13},\"fill\":{\"value\":\"#FFFFFF\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":399},\"text\":{\"value\":\"đổi mốc tính kỳ?\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":13},\"fill\":{\"value\":\"#FFFFFF\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":421},\"text\":{\"value\":\"Chọn một kỳ hoặc nhóm\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":13},\"fill\":{\"value\":\"#FFFFFF\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":443},\"text\":{\"value\":\"để xem đối chiếu.\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":13},\"fill\":{\"value\":\"#FFFFFF\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":876},\"text\":{\"value\":\"Dữ liệu OPM EHRI\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":12},\"fill\":{\"value\":\"#FFFFFF\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":894},\"text\":{\"value\":\"03–07/2025\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":12},\"fill\":{\"value\":\"#FFFFFF\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":239},\"y\":{\"value\":25},\"x2\":{\"value\":546},\"y2\":{\"value\":66},\"fill\":{\"value\":\"#FFFFFF\"},\"cornerRadius\":{\"value\":8},\"stroke\":{\"value\":\"#D5E0E7\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":392.5},\"y\":{\"value\":46},\"text\":{\"value\":\"D1 · Tổng quan\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":14},\"fill\":{\"value\":\"#365570\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"},\"align\":{\"value\":\"center\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":555},\"y\":{\"value\":25},\"x2\":{\"value\":861},\"y2\":{\"value\":66},\"fill\":{\"value\":\"#FFFFFF\"},\"cornerRadius\":{\"value\":8},\"stroke\":{\"value\":\"#D5E0E7\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":708.0},\"y\":{\"value\":46},\"text\":{\"value\":\"D2 · Luồng nhân sự\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":14},\"fill\":{\"value\":\"#365570\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"},\"align\":{\"value\":\"center\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":870},\"y\":{\"value\":25},\"x2\":{\"value\":1177},\"y2\":{\"value\":66},\"fill\":{\"value\":\"#FFFFFF\"},\"cornerRadius\":{\"value\":8},\"stroke\":{\"value\":\"#D5E0E7\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":1023.5},\"y\":{\"value\":46},\"text\":{\"value\":\"D3 · Thay đổi\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":14},\"fill\":{\"value\":\"#365570\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"},\"align\":{\"value\":\"center\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":1186},\"y\":{\"value\":25},\"x2\":{\"value\":1489},\"y2\":{\"value\":66},\"fill\":{\"value\":\"#F1EDF7\"},\"cornerRadius\":{\"value\":8},\"stroke\":{\"value\":\"#68568C\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":1337.5},\"y\":{\"value\":46},\"text\":{\"value\":\"D4 · Lệch kỳ\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":14},\"fill\":{\"value\":\"#68568C\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"},\"align\":{\"value\":\"center\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":239},\"y\":{\"value\":104},\"text\":{\"value\":\"Tháng báo cáo và tháng hiệu lực\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":30},\"fill\":{\"value\":\"#112B42\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":239},\"y\":{\"value\":134},\"text\":{\"value\":\"Cùng một lượt hành động có thể nằm ở hai kỳ. Dùng bộ lọc để đối chiếu theo tháng báo cáo.\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":14},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":239},\"y\":{\"value\":159},\"x2\":{\"value\":542},\"y2\":{\"value\":253},\"fill\":{\"value\":\"#FFFFFF\"},\"cornerRadius\":{\"value\":10},\"stroke\":{\"value\":\"#D5E0E7\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":253},\"y\":{\"value\":179},\"text\":{\"value\":\"Lượt lệch kỳ\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":12},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":253},\"y\":{\"value\":210},\"text\":{\"signal\":\"isValid(datum.Mismatch) ? replace(replace(replace(format(datum.Mismatch,'',.0f''),regexp('','',''g''),''|''),regexp(''[.]'',''g''),'',''),regexp(''[|]'',''g''),''.'') : ''—''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":29},\"fill\":{\"value\":\"#68568C\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}},\"from\":{\"data\":\"dataset\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":253},\"y\":{\"value\":236},\"text\":{\"value\":\"có hai kỳ khác nhau\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":555},\"y\":{\"value\":159},\"x2\":{\"value\":858},\"y2\":{\"value\":253},\"fill\":{\"value\":\"#FFFFFF\"},\"cornerRadius\":{\"value\":10},\"stroke\":{\"value\":\"#D5E0E7\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":569},\"y\":{\"value\":179},\"text\":{\"value\":\"Tỷ lệ lệch kỳ\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":12},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":569},\"y\":{\"value\":210},\"text\":{\"signal\":\"isValid(datum.Rate) ? replace(replace(replace(format(datum.Rate,''.2%''),regexp('','',''g''),''|''),regexp(''[.]'',''g''),'',''),regexp(''[|]'',''g''),''.'') : ''—''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":29},\"fill\":{\"value\":\"#68568C\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}},\"from\":{\"data\":\"dataset\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":569},\"y\":{\"value\":236},\"text\":{\"value\":\"trên lượt có kỳ hiệu lực\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":870},\"y\":{\"value\":159},\"x2\":{\"value\":1173},\"y2\":{\"value\":253},\"fill\":{\"value\":\"#FFFFFF\"},\"cornerRadius\":{\"value\":10},\"stroke\":{\"value\":\"#D5E0E7\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":884},\"y\":{\"value\":179},\"text\":{\"value\":\"Theo tháng báo cáo\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":12},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":884},\"y\":{\"value\":210},\"text\":{\"signal\":\"isValid(datum.Reported) ? replace(replace(replace(format(datum.Reported,'',.0f''),regexp('','',''g''),''|''),regexp(''[.]'',''g''),'',''),regexp(''[|]'',''g''),''.'') : ''—''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":29},\"fill\":{\"value\":\"#68568C\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}},\"from\":{\"data\":\"dataset\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":884},\"y\":{\"value\":236},\"text\":{\"value\":\"lượt trong phạm vi bộ lọc\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":1186},\"y\":{\"value\":159},\"x2\":{\"value\":1489},\"y2\":{\"value\":253},\"fill\":{\"value\":\"#FFFFFF\"},\"cornerRadius\":{\"value\":10},\"stroke\":{\"value\":\"#D5E0E7\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":1200},\"y\":{\"value\":179},\"text\":{\"value\":\"Theo tháng hiệu lực\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":12},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":1200},\"y\":{\"value\":210},\"text\":{\"signal\":\"isValid(datum.EffectiveCount) ? replace(replace(replace(format(datum.EffectiveCount,'',.0f''),regexp('','',''g''),''|''),regexp(''[.]'',''g''),'',''),regexp(''[|]'',''g''),''.'') : ''—''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":29},\"fill\":{\"value\":\"#68568C\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}},\"from\":{\"data\":\"dataset\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":1200},\"y\":{\"value\":236},\"text\":{\"value\":\"lượt trong cùng khoảng tháng\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":239},\"y\":{\"value\":269},\"x2\":{\"value\":903},\"y2\":{\"value\":617},\"fill\":{\"value\":\"#FFFFFF\"},\"cornerRadius\":{\"value\":10},\"stroke\":{\"value\":\"#D5E0E7\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":253},\"y\":{\"value\":294},\"text\":{\"value\":\"Lượt lệch thay đổi qua kỳ\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":15},\"fill\":{\"value\":\"#112B42\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":253},\"y\":{\"value\":317},\"text\":{\"value\":\"Cột là số lượt · đường là tỷ lệ lệch trong kỳ báo cáo.\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":917},\"y\":{\"value\":269},\"x2\":{\"value\":1489},\"y2\":{\"value\":617},\"fill\":{\"value\":\"#FFFFFF\"},\"cornerRadius\":{\"value\":10},\"stroke\":{\"value\":\"#D5E0E7\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":931},\"y\":{\"value\":294},\"text\":{\"value\":\"Tháng báo cáo lệch với tháng nào?\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":15},\"fill\":{\"value\":\"#112B42\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":931},\"y\":{\"value\":317},\"text\":{\"value\":\"Nối từng kỳ báo cáo với kỳ hiệu lực đã ghi nhận.\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":239},\"y\":{\"value\":630},\"x2\":{\"value\":543},\"y2\":{\"value\":855},\"fill\":{\"value\":\"#FFFFFF\"},\"cornerRadius\":{\"value\":10},\"stroke\":{\"value\":\"#D5E0E7\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":253},\"y\":{\"value\":655},\"text\":{\"value\":\"Lệch kỳ đến từ nhóm nào?\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":15},\"fill\":{\"value\":\"#112B42\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":253},\"y\":{\"value\":678},\"text\":{\"value\":\"Độ dày của nhánh theo số lượt.\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":555},\"y\":{\"value\":630},\"x2\":{\"value\":858},\"y2\":{\"value\":855},\"fill\":{\"value\":\"#FFFFFF\"},\"cornerRadius\":{\"value\":10},\"stroke\":{\"value\":\"#D5E0E7\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":569},\"y\":{\"value\":655},\"text\":{\"value\":\"Nhóm nào có tỷ lệ lệch cao hơn?\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":15},\"fill\":{\"value\":\"#112B42\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":569},\"y\":{\"value\":678},\"text\":{\"value\":\"So tỷ lệ lệch với mốc chung.\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":870},\"y\":{\"value\":630},\"x2\":{\"value\":1174},\"y2\":{\"value\":855},\"fill\":{\"value\":\"#FFFFFF\"},\"cornerRadius\":{\"value\":10},\"stroke\":{\"value\":\"#D5E0E7\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":884},\"y\":{\"value\":655},\"text\":{\"value\":\"Kiểm tra đủ kỳ hiệu lực\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":15},\"fill\":{\"value\":\"#112B42\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":884},\"y\":{\"value\":678},\"text\":{\"value\":\"Phân loại các lượt có dữ liệu.\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":1186},\"y\":{\"value\":630},\"x2\":{\"value\":1489},\"y2\":{\"value\":855},\"fill\":{\"value\":\"#FFFFFF\"},\"cornerRadius\":{\"value\":10},\"stroke\":{\"value\":\"#D5E0E7\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":1200},\"y\":{\"value\":655},\"text\":{\"value\":\"Tra cứu từng cặp kỳ\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":15},\"fill\":{\"value\":\"#112B42\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":1200},\"y\":{\"value\":678},\"text\":{\"value\":\"Theo cặp tháng và nhóm hành động.\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":1489},\"y\":{\"value\":875},\"text\":{\"value\":\"Dữ liệu v22 của Nhóm 13\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"},\"align\":{\"value\":\"right\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":177},\"x2\":{\"value\":197},\"y2\":{\"value\":314},\"fill\":{\"value\":\"#F8FAFC\"},\"cornerRadius\":{\"value\":10}}}},{\"type\":\"rule\",\"encode\":{\"update\":{\"x\":{\"value\":31},\"y\":{\"value\":242},\"x2\":{\"value\":185},\"y2\":{\"value\":242},\"stroke\":{\"value\":\"#CCD8E1\"}}}}],\"axes\":[]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"background\": null, \"font\": \"Segoe UI\"}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vega'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenuSelector": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "selectionMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'advanced'"
+                }
+              }
+            },
+            "selectionMaxDataPoints": {
+              "expr": {
+                "Literal": {
+                  "Value": "240D"
+                }
+              }
+            },
+            "logLevel": {
+              "expr": {
+                "Literal": {
+                  "Value": "2D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualTooltip": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

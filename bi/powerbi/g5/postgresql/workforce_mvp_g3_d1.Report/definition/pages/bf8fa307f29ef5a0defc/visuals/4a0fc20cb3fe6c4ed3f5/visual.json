@@ -1,0 +1,352 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "4a0fc20cb3fe6c4ed3f5",
+  "position": {
+    "x": 251,
+    "y": 694,
+    "width": 283,
+    "height": 159,
+    "z": 103,
+    "tabOrder": 103
+  },
+  "visual": {
+    "visualType": "STANDALONEdeneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_month"
+                    }
+                  },
+                  "Property": "month_label"
+                }
+              },
+              "queryRef": "dim_month.month_label",
+              "nativeQueryRef": "month_label",
+              "displayName": "Month"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "personnel_flows_category_monthly"
+                    }
+                  },
+                  "Property": "Dash Flow In"
+                }
+              },
+              "queryRef": "personnel_flows_category_monthly.Dash Flow In",
+              "nativeQueryRef": "Dash Flow In",
+              "displayName": "In"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "personnel_flows_category_monthly"
+                    }
+                  },
+                  "Property": "Dash Flow Out"
+                }
+              },
+              "queryRef": "personnel_flows_category_monthly.Dash Flow Out",
+              "nativeQueryRef": "Dash Flow Out",
+              "displayName": "Out"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"width\":274,\"height\":150,\"padding\":0,\"autosize\":\"none\",\"data\":[{\"name\":\"dataset\"},{\"name\":\"flows\",\"source\":\"dataset\",\"transform\":[{\"type\":\"filter\",\"expr\":\"isValid(datum.In) || isValid(datum.Out)\"},{\"type\":\"collect\",\"sort\":{\"field\":[\"Month\"],\"order\":[\"ascending\"]}},{\"type\":\"formula\",\"as\":\"I\",\"expr\":\"isValid(datum.In) ? datum.In : 0\"},{\"type\":\"formula\",\"as\":\"O\",\"expr\":\"isValid(datum.Out) ? datum.Out : 0\"}]},{\"name\":\"gap_ticks\",\"values\":[{\"v\":0},{\"v\":1},{\"v\":2},{\"v\":3}],\"transform\":[{\"type\":\"formula\",\"as\":\"At\",\"expr\":\"top>20000 ? datum.v*10000 : round(datum.v*top/3)\"}]},{\"name\":\"ticks_m\",\"values\":[{\"Month\":\"03/2025\"},{\"Month\":\"04/2025\"},{\"Month\":\"05/2025\"},{\"Month\":\"06/2025\"}]},{\"name\":\"empty_flows\",\"values\":[{}],\"transform\":[{\"type\":\"filter\",\"expr\":\"length(data(''flows'')) == 0\"}]}],\"marks\":[{\"type\":\"rule\",\"encode\":{\"update\":{\"x\":{\"value\":32},\"y\":{\"scale\":\"y\",\"field\":\"At\"},\"x2\":{\"value\":265},\"y2\":{\"scale\":\"y\",\"field\":\"At\"},\"stroke\":{\"value\":\"#e3ebed\"},\"strokeWidth\":{\"value\":1}}},\"interactive\":false,\"from\":{\"data\":\"gap_ticks\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":24},\"y\":{\"scale\":\"y\",\"field\":\"At\"},\"text\":{\"signal\":\"datum.At === 0 ? ''0'' : (datum.At<1000 ? format(datum.At,''.0f'') : format(datum.At/1000,''.0f'')+''k'')\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":10},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"gap_ticks\"}},{\"type\":\"area\",\"encode\":{\"update\":{\"x\":{\"scale\":\"m\",\"field\":\"Month\"},\"y\":{\"scale\":\"y\",\"field\":\"O\"},\"y2\":{\"scale\":\"y\",\"field\":\"I\"},\"fill\":{\"value\":\"#ead1c7\"},\"fillOpacity\":{\"value\":0.72}}},\"interactive\":false,\"from\":{\"data\":\"flows\"}},{\"type\":\"line\",\"encode\":{\"update\":{\"x\":{\"scale\":\"m\",\"field\":\"Month\"},\"y\":{\"scale\":\"y\",\"field\":\"O\"},\"stroke\":{\"value\":\"#b74831\"},\"strokeWidth\":{\"value\":2.1},\"strokeCap\":{\"value\":\"round\"},\"strokeJoin\":{\"value\":\"round\"}}},\"interactive\":false,\"from\":{\"data\":\"flows\"}},{\"type\":\"symbol\",\"encode\":{\"update\":{\"x\":{\"scale\":\"m\",\"field\":\"Month\"},\"y\":{\"scale\":\"y\",\"field\":\"O\"},\"shape\":{\"value\":\"circle\"},\"size\":{\"value\":46},\"fill\":{\"value\":\"#b74831\"},\"opacity\":{\"signal\":\"datum[''__selected__''] === ''off'' ? 0.36 : 1\"},\"tooltip\":{\"signal\":\"{''Tháng'':datum.Month,''Lượt'':replace(replace(replace(format(datum.O,'',.0f''), regexp('','', ''g''), ''|''), regexp(''[.]'',''g''), '',''), regexp(''[|]'', ''g''), ''.'')}\"}}},\"interactive\":true,\"name\":\"gap_O\",\"from\":{\"data\":\"flows\"}},{\"type\":\"line\",\"encode\":{\"update\":{\"x\":{\"scale\":\"m\",\"field\":\"Month\"},\"y\":{\"scale\":\"y\",\"field\":\"I\"},\"stroke\":{\"value\":\"#127567\"},\"strokeWidth\":{\"value\":2.1},\"strokeCap\":{\"value\":\"round\"},\"strokeJoin\":{\"value\":\"round\"}}},\"interactive\":false,\"from\":{\"data\":\"flows\"}},{\"type\":\"symbol\",\"encode\":{\"update\":{\"x\":{\"scale\":\"m\",\"field\":\"Month\"},\"y\":{\"scale\":\"y\",\"field\":\"I\"},\"shape\":{\"value\":\"circle\"},\"size\":{\"value\":46},\"fill\":{\"value\":\"#127567\"},\"opacity\":{\"signal\":\"datum[''__selected__''] === ''off'' ? 0.36 : 1\"},\"tooltip\":{\"signal\":\"{''Tháng'':datum.Month,''Lượt'':replace(replace(replace(format(datum.I,'',.0f''), regexp('','', ''g''), ''|''), regexp(''[.]'',''g''), '',''), regexp(''[|]'', ''g''), ''.'')}\"}}},\"interactive\":true,\"name\":\"gap_I\",\"from\":{\"data\":\"flows\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"scale\":\"m\",\"field\":\"Month\"},\"y\":{\"value\":123},\"text\":{\"signal\":\"''T''+substring(datum.Month,0,2)\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":10},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"ticks_m\"}},{\"type\":\"symbol\",\"encode\":{\"update\":{\"x\":{\"value\":4},\"y\":{\"value\":142},\"shape\":{\"value\":\"circle\"},\"size\":{\"value\":68},\"fill\":{\"value\":\"#127567\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":14},\"y\":{\"value\":142},\"text\":{\"value\":\"Tiếp nhận\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":10},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false},{\"type\":\"symbol\",\"encode\":{\"update\":{\"x\":{\"value\":76},\"y\":{\"value\":142},\"shape\":{\"value\":\"circle\"},\"size\":{\"value\":68},\"fill\":{\"value\":\"#b74831\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":86},\"y\":{\"value\":142},\"text\":{\"value\":\"Rời cơ quan\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":10},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":137.0},\"y\":{\"value\":75.0},\"text\":{\"value\":\"Không có dữ liệu trong bộ lọc hiện tại\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":12},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"empty_flows\"}}],\"scales\":[{\"name\":\"m\",\"type\":\"point\",\"domain\":[\"03/2025\",\"04/2025\",\"05/2025\",\"06/2025\"],\"range\":[33,254]},{\"name\":\"y\",\"type\":\"linear\",\"domain\":{\"signal\":\"[0, top>20000 ? max(30000,top) : top*1.12]\"},\"range\":[110,4]}],\"signals\":[{\"name\":\"top\",\"update\":\"max(extent(pluck(data(''flows''),''O''))[1]||0,extent(pluck(data(''flows''),''I''))[1]||0,1)\"},{\"name\":\"pbiCrossFilterSelection\",\"value\":null,\"on\":[{\"events\":{\"source\":\"scope\",\"type\":\"mouseup\",\"markname\":\"gap_O\",\"filter\":[\"event.button === 0\"]},\"update\":\"pbiCrossFilterApply(event, \\\"datum[''Month''] == _{Month}_\\\")\"},{\"events\":{\"source\":\"scope\",\"type\":\"mouseup\",\"markname\":\"gap_I\",\"filter\":[\"event.button === 0\"]},\"update\":\"pbiCrossFilterApply(event, \\\"datum[''Month''] == _{Month}_\\\")\"},{\"events\":{\"source\":\"view\",\"type\":\"mouseup\",\"filter\":[\"event.button === 0 && (!event.item || indexof([\\\"gap_O\\\", \\\"gap_I\\\"],event.item.mark.name) < 0)\"]},\"update\":\"pbiCrossFilterClear()\"}]}]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"background\": null, \"font\": \"Segoe UI\"}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vega'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenuSelector": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "selectionMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'advanced'"
+                }
+              }
+            },
+            "selectionMaxDataPoints": {
+              "expr": {
+                "Literal": {
+                  "Value": "240D"
+                }
+              }
+            },
+            "logLevel": {
+              "expr": {
+                "Literal": {
+                  "Value": "2D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "display": [
+        {
+          "properties": {
+            "scrollbarOpacity": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualTooltip": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "b50f0996c471e6a730a2",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_month"
+              }
+            },
+            "Property": "month_key"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "m",
+              "Entity": "dim_month",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "m"
+                          }
+                        },
+                        "Property": "month_key"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "202503L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "202504L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "202505L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "202506L"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

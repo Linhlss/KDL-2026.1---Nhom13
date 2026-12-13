@@ -1,0 +1,261 @@
+table dim_action_category
+	lineageTag: c08990f4-4716-4c2b-913d-0a236db71500
+
+	measure 'Prev Month Key' =
+			
+			VAR m = SELECTEDVALUE ( dim_month[month_key] )
+			VAR mm = MOD ( m, 100 )
+			VAR d = IF ( m > 0 && mm >= 1 && mm <= 12, EDATE ( DATE ( INT ( m / 100 ), mm, 1 ), -1 ) )
+			RETURN IF ( NOT ISBLANK ( d ), YEAR ( d ) * 100 + MONTH ( d ) )
+		formatString: 0
+		lineageTag: 78e588dd-9aa6-48ff-ba90-63d46d26701f
+
+	measure 'K01 Prev' =
+			
+			VAR pm = [Prev Month Key]
+			RETURN
+			IF ( NOT ISBLANK ( pm ),
+			     CALCULATE ( SUM ( workforce_monthly[headcount] ), REMOVEFILTERS ( dim_month ), workforce_monthly[month_key] = pm ) )
+		formatString: #,0
+		lineageTag: 4f7dd034-7d43-4e55-8d7f-f2898520a340
+
+	measure 'K02 Change' = IF ( ISBLANK ( [K01 Headcount] ) || ISBLANK ( [K01 Prev] ), BLANK (), [K01 Headcount] - [K01 Prev] )
+		formatString: #,0
+		lineageTag: 844a5b11-395a-4bbb-ab8c-a90547b3b9cf
+
+	measure 'K03 MoM %' = DIVIDE ( [K02 Change], [K01 Prev] )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 94a370e0-7a2c-4834-a864-3eb16df5ad4e
+
+	measure 'K02 Decline' = VAR k = [K02 Change] RETURN IF ( NOT ISBLANK ( k ) && k < 0, k )
+		formatString: #,0
+		lineageTag: 1aacb441-6e5f-5f94-bc7a-563ca44801a9
+
+	measure 'K03 Decline' = VAR k = [K03 MoM %] RETURN IF ( NOT ISBLANK ( k ) && k < 0, k )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 60381a9e-5c00-5a7b-933b-d3a23d3d1336
+
+	measure 'K02 Growth' = VAR k = [K02 Change] RETURN IF ( NOT ISBLANK ( k ) && k > 0, k )
+		formatString: #,0
+		lineageTag: 25a4dc0a-33aa-521f-9a4f-b50d8b92525d
+
+	measure 'K03 Growth' = VAR k = [K03 MoM %] RETURN IF ( NOT ISBLANK ( k ) && k > 0, k )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: c45d636e-6e91-5143-ab02-e08ab1898539
+
+	measure 'K04 Agency Share' = DIVIDE ( [K01 Headcount], CALCULATE ( [K01 Headcount], REMOVEFILTERS ( dim_agency ) ) )
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 4690f155-5959-484d-ae8b-e95a954bd25c
+
+	measure 'G5 Lookup HC' =
+			VAR Result = [K01 Headcount]
+			RETURN IF ( ISBLANK ( Result ), BLANK (), FORMAT ( Result, "#,0", "vi-VN" ) )
+		lineageTag: fd0c2da7-9fa0-5086-9bbe-b82bcfb12071
+
+	measure 'G5 Lookup Share' =
+			VAR Result = [K04 Agency Share]
+			RETURN IF ( ISBLANK ( Result ), BLANK (), FORMAT ( Result, "0.00%", "vi-VN" ) )
+		lineageTag: a7609869-aa33-549d-865d-e3c8736a32aa
+
+	measure 'G5 Lookup Prior' =
+			VAR Result = [K01 Prev]
+			RETURN IF ( ISBLANK ( Result ), BLANK (), FORMAT ( Result, "#,0", "vi-VN" ) )
+		lineageTag: 1e7ca644-9c07-57bf-8b21-788c734bbdac
+
+	measure 'G5 Lookup Change' =
+			VAR Result = [K02 Change]
+			RETURN IF ( ISBLANK ( Result ), BLANK (), FORMAT ( Result, "+#,0;−#,0;0", "vi-VN" ) )
+		lineageTag: 787994df-18d3-5746-b1b6-b71d883b7bf1
+
+	measure 'G5 Lookup Rate' =
+			VAR Result = [K03 MoM %]
+			RETURN IF ( ISBLANK ( Result ), BLANK (), FORMAT ( Result, "+0.00%;−0.00%;0.00%", "vi-VN" ) )
+		lineageTag: 9b8a5b2f-4c8a-5737-9ac7-c9822cc99c0c
+
+	column category_key
+		dataType: int64
+		formatString: 0
+		lineageTag: beef75b6-810f-4c45-bf21-e4d3e884d6de
+		summarizeBy: none
+		sourceColumn: [category_key]
+
+		annotation SummarizationSetBy = Automatic
+
+	column month_key
+		dataType: int64
+		formatString: 0
+		lineageTag: ae0507df-82c3-428e-aff5-fa0bcc6bfa8e
+		summarizeBy: none
+		sourceColumn: [month_key]
+
+		annotation SummarizationSetBy = Automatic
+
+	column family
+		dataType: string
+		lineageTag: 5a8f8c51-e06a-4b9e-a87c-e06e2e3010e3
+		summarizeBy: none
+		sourceColumn: [family]
+
+		annotation SummarizationSetBy = Automatic
+
+	column category_code
+		dataType: string
+		lineageTag: 756a59cb-a691-4c1d-a9ff-fb39a49e29ca
+		summarizeBy: none
+		sourceColumn: [category_code]
+
+		annotation SummarizationSetBy = Automatic
+
+	column category_label
+		dataType: string
+		lineageTag: 72223e6b-63fd-430e-98ab-27ed8be55720
+		summarizeBy: none
+		sourceColumn: [category_label]
+
+		annotation SummarizationSetBy = Automatic
+
+	column provenance
+		dataType: string
+		lineageTag: e3815629-c17a-4c8a-a2dc-de1c749da3d6
+		summarizeBy: none
+		sourceColumn: [provenance]
+
+		annotation SummarizationSetBy = Automatic
+
+	column verification_status
+		dataType: string
+		lineageTag: 41f2b9f3-ef53-49f0-b8fe-5c6c5ea7e3df
+		summarizeBy: none
+		sourceColumn: [verification_status]
+
+		annotation SummarizationSetBy = Automatic
+
+	column family_label = SWITCH ( LOWER ( dim_action_category[family] ), "accessions", "Tiếp nhận", "separations", "Rời cơ quan", dim_action_category[family] )
+		dataType: string
+		lineageTag: 6c1d2b73-8e1f-4a7c-8b52-6f3a9e7d8b21
+		summarizeBy: none
+		sortByColumn: family
+
+		annotation SummarizationSetBy = Automatic
+
+	column category_short_vi =
+			SWITCH (
+			    [category_label],
+			    "QUIT", "Tự thôi việc",
+			    "NEW HIRE - EXCEPTED SERVICE APPOINTMENT", "Tuyển diện ngoại lệ",
+			    "REDUCTION IN FORCE (RIF)", "Cắt giảm biên chế",
+			    "RETIREMENT - VOLUNTARY", "Nghỉ hưu tự nguyện",
+			    "TERMINATION (EXPIRED APPT/OTHER)", "Chấm dứt bổ nhiệm",
+			    "NEW HIRE - COMPETITIVE SERVICE APPOINTMENT", "Tuyển diện cạnh tranh",
+			    [category_label]
+			)
+		dataType: string
+		lineageTag: d173d9e9-6bfc-4b56-806d-1577691a99dc
+		summarizeBy: none
+
+	column d2_nhom_hanh_dong =
+			SWITCH (
+			    [category_label],
+			    "NEW HIRE - EXCEPTED SERVICE APPOINTMENT", "Diện ngoại lệ",
+			    "NEW HIRE - COMPETITIVE SERVICE APPOINTMENT", "Tuyển cạnh tranh",
+			    "TRANSFER IN - INDIVIDUAL TRANSFER", "Chuyển đến cá nhân",
+			    "QUIT", "Tự thôi việc",
+			    "REDUCTION IN FORCE (RIF)", "Cắt giảm biên chế",
+			    "RETIREMENT - VOLUNTARY", "Nghỉ hưu tự nguyện",
+			    "Loại khác"
+			)
+		dataType: string
+		lineageTag: 5641a82d-aab2-4a32-9a69-7fbcee70f531
+		summarizeBy: none
+
+	column dash_flow_group = SWITCH ( TRUE (), dim_action_category[family] = "accessions" && dim_action_category[category_code] = "AC", "Tuyển diện cạnh tranh", dim_action_category[family] = "accessions" && dim_action_category[category_code] = "AD", "Tuyển diện ngoại lệ", dim_action_category[family] = "accessions" && dim_action_category[category_code] = "AA", "Điều chuyển cá nhân", dim_action_category[family] = "accessions" && dim_action_category[category_code] = "AE", "Bổ nhiệm SES", dim_action_category[family] = "separations" && dim_action_category[category_code] = "SC", "Tự nghỉ việc", dim_action_category[family] = "separations" && dim_action_category[category_code] = "SD", "Nghỉ hưu tự nguyện", dim_action_category[family] = "separations" && dim_action_category[category_code] = "SJ", "Chấm dứt (hết hạn/khác)", dim_action_category[family] = "separations" && dim_action_category[category_code] = "SE", "Nghỉ hưu sớm", dim_action_category[family] = "accessions", "Khác · Tiếp nhận", dim_action_category[family] = "separations", "Khác · Rời", BLANK () )
+		dataType: string
+		lineageTag: d0b45596-15b5-4b7b-aea6-5cd46a1bb49b
+		summarizeBy: none
+
+	hierarchy 'Loại hành động'
+		lineageTag: dab0a441-c889-4c4a-8e24-83cfa8845e6a
+
+		level family_label
+			lineageTag: 2429d804-ebc7-438d-b619-8cec8a4a6d15
+			column: family_label
+
+		level category_label
+			lineageTag: 59f52967-3a0e-4107-8d79-e6027b308390
+			column: category_label
+
+	partition dim_action_category = calculated
+		mode: import
+		source =
+				DATATABLE (
+				    "category_key", INTEGER, "month_key", INTEGER, "family", STRING, "category_code", STRING, "category_label", STRING, "provenance", STRING, "verification_status", STRING,
+				    {
+					        {0, 0, "unknown", "UNKNOWN", "Unknown", "TECHNICAL_UNKNOWN", "PARTIAL"},
+					        {1, 202503, "accessions", "AA", "TRANSFER IN - INDIVIDUAL TRANSFER", "DERIVED_LOOKUP", "PARTIAL"},
+					        {2, 202503, "accessions", "AC", "NEW HIRE - COMPETITIVE SERVICE APPOINTMENT", "DERIVED_LOOKUP", "PARTIAL"},
+					        {3, 202503, "accessions", "AD", "NEW HIRE - EXCEPTED SERVICE APPOINTMENT", "DERIVED_LOOKUP", "PARTIAL"},
+					        {4, 202503, "accessions", "AE", "NEW HIRE - SENIOR EXECUTIVE SERVICE (SES) APPT", "DERIVED_LOOKUP", "PARTIAL"},
+					        {5, 202503, "separations", "SA", "TRANSFER OUT - INDIVIDUAL TRANSFER", "DERIVED_LOOKUP", "PARTIAL"},
+					        {6, 202503, "separations", "SB", "TRANSFER OUT - MASS TRANSFER", "DERIVED_LOOKUP", "PARTIAL"},
+					        {7, 202503, "separations", "SC", "QUIT", "DERIVED_LOOKUP", "PARTIAL"},
+					        {8, 202503, "separations", "SD", "RETIREMENT - VOLUNTARY", "DERIVED_LOOKUP", "PARTIAL"},
+					        {9, 202503, "separations", "SE", "RETIREMENT - EARLY OUT", "DERIVED_LOOKUP", "PARTIAL"},
+					        {10, 202503, "separations", "SG", "RETIREMENT - OTHER", "DERIVED_LOOKUP", "PARTIAL"},
+					        {11, 202503, "separations", "SH", "REDUCTION IN FORCE (RIF)", "DERIVED_LOOKUP", "PARTIAL"},
+					        {12, 202503, "separations", "SJ", "TERMINATION (EXPIRED APPT/OTHER)", "DERIVED_LOOKUP", "PARTIAL"},
+					        {13, 202503, "separations", "SL", "OTHER SEPARATION", "DERIVED_LOOKUP", "PARTIAL"},
+					        {14, 202504, "accessions", "AA", "TRANSFER IN - INDIVIDUAL TRANSFER", "DERIVED_LOOKUP", "PARTIAL"},
+					        {15, 202504, "accessions", "AE", "NEW HIRE - SENIOR EXECUTIVE SERVICE (SES) APPT", "DERIVED_LOOKUP", "PARTIAL"},
+					        {16, 202504, "separations", "SB", "TRANSFER OUT - MASS TRANSFER", "DERIVED_LOOKUP", "PARTIAL"},
+					        {17, 202504, "separations", "SL", "OTHER SEPARATION", "DERIVED_LOOKUP", "PARTIAL"},
+					        {18, 202504, "accessions", "AD", "NEW HIRE - EXCEPTED SERVICE APPOINTMENT", "DERIVED_LOOKUP", "PARTIAL"},
+					        {19, 202504, "separations", "SG", "RETIREMENT - OTHER", "DERIVED_LOOKUP", "PARTIAL"},
+					        {20, 202504, "separations", "SC", "QUIT", "DERIVED_LOOKUP", "PARTIAL"},
+					        {21, 202504, "accessions", "AC", "NEW HIRE - COMPETITIVE SERVICE APPOINTMENT", "DERIVED_LOOKUP", "PARTIAL"},
+					        {22, 202504, "separations", "SE", "RETIREMENT - EARLY OUT", "DERIVED_LOOKUP", "PARTIAL"},
+					        {23, 202504, "separations", "SD", "RETIREMENT - VOLUNTARY", "DERIVED_LOOKUP", "PARTIAL"},
+					        {24, 202504, "separations", "SA", "TRANSFER OUT - INDIVIDUAL TRANSFER", "DERIVED_LOOKUP", "PARTIAL"},
+					        {25, 202504, "separations", "SH", "REDUCTION IN FORCE (RIF)", "DERIVED_LOOKUP", "PARTIAL"},
+					        {26, 202504, "separations", "SJ", "TERMINATION (EXPIRED APPT/OTHER)", "DERIVED_LOOKUP", "PARTIAL"},
+					        {27, 202505, "accessions", "AA", "TRANSFER IN - INDIVIDUAL TRANSFER", "DERIVED_LOOKUP", "PARTIAL"},
+					        {28, 202505, "accessions", "AE", "NEW HIRE - SENIOR EXECUTIVE SERVICE (SES) APPT", "DERIVED_LOOKUP", "PARTIAL"},
+					        {29, 202505, "separations", "SB", "TRANSFER OUT - MASS TRANSFER", "DERIVED_LOOKUP", "PARTIAL"},
+					        {30, 202505, "separations", "SL", "OTHER SEPARATION", "DERIVED_LOOKUP", "PARTIAL"},
+					        {31, 202505, "accessions", "AD", "NEW HIRE - EXCEPTED SERVICE APPOINTMENT", "DERIVED_LOOKUP", "PARTIAL"},
+					        {32, 202505, "separations", "SG", "RETIREMENT - OTHER", "DERIVED_LOOKUP", "PARTIAL"},
+					        {33, 202505, "separations", "SC", "QUIT", "DERIVED_LOOKUP", "PARTIAL"},
+					        {34, 202505, "accessions", "AC", "NEW HIRE - COMPETITIVE SERVICE APPOINTMENT", "DERIVED_LOOKUP", "PARTIAL"},
+					        {35, 202505, "separations", "SE", "RETIREMENT - EARLY OUT", "DERIVED_LOOKUP", "PARTIAL"},
+					        {36, 202505, "separations", "SD", "RETIREMENT - VOLUNTARY", "DERIVED_LOOKUP", "PARTIAL"},
+					        {37, 202505, "separations", "SA", "TRANSFER OUT - INDIVIDUAL TRANSFER", "DERIVED_LOOKUP", "PARTIAL"},
+					        {38, 202505, "separations", "SH", "REDUCTION IN FORCE (RIF)", "DERIVED_LOOKUP", "PARTIAL"},
+					        {39, 202505, "separations", "SJ", "TERMINATION (EXPIRED APPT/OTHER)", "DERIVED_LOOKUP", "PARTIAL"},
+					        {40, 202506, "accessions", "AA", "TRANSFER IN - INDIVIDUAL TRANSFER", "DERIVED_LOOKUP", "PARTIAL"},
+					        {41, 202506, "accessions", "AE", "NEW HIRE - SENIOR EXECUTIVE SERVICE (SES) APPT", "DERIVED_LOOKUP", "PARTIAL"},
+					        {42, 202506, "separations", "SB", "TRANSFER OUT - MASS TRANSFER", "DERIVED_LOOKUP", "PARTIAL"},
+					        {43, 202506, "separations", "SL", "OTHER SEPARATION", "DERIVED_LOOKUP", "PARTIAL"},
+					        {44, 202506, "accessions", "AD", "NEW HIRE - EXCEPTED SERVICE APPOINTMENT", "DERIVED_LOOKUP", "PARTIAL"},
+					        {45, 202506, "separations", "SG", "RETIREMENT - OTHER", "DERIVED_LOOKUP", "PARTIAL"},
+					        {46, 202506, "separations", "SC", "QUIT", "DERIVED_LOOKUP", "PARTIAL"},
+					        {47, 202506, "accessions", "AC", "NEW HIRE - COMPETITIVE SERVICE APPOINTMENT", "DERIVED_LOOKUP", "PARTIAL"},
+					        {48, 202506, "separations", "SE", "RETIREMENT - EARLY OUT", "DERIVED_LOOKUP", "PARTIAL"},
+					        {49, 202506, "separations", "SD", "RETIREMENT - VOLUNTARY", "DERIVED_LOOKUP", "PARTIAL"},
+					        {50, 202506, "separations", "SA", "TRANSFER OUT - INDIVIDUAL TRANSFER", "DERIVED_LOOKUP", "PARTIAL"},
+					        {51, 202506, "separations", "SH", "REDUCTION IN FORCE (RIF)", "DERIVED_LOOKUP", "PARTIAL"},
+					        {52, 202506, "separations", "SJ", "TERMINATION (EXPIRED APPT/OTHER)", "DERIVED_LOOKUP", "PARTIAL"},
+					        {53, 202507, "accessions", "AA", "TRANSFER IN - INDIVIDUAL TRANSFER", "OPM_RELEASE_OBSERVED", "PARTIAL"},
+					        {54, 202507, "accessions", "AC", "NEW HIRE - COMPETITIVE SERVICE APPOINTMENT", "OPM_RELEASE_OBSERVED", "PARTIAL"},
+					        {55, 202507, "accessions", "AD", "NEW HIRE - EXCEPTED SERVICE APPOINTMENT", "OPM_RELEASE_OBSERVED", "PARTIAL"},
+					        {56, 202507, "accessions", "AE", "NEW HIRE - SENIOR EXECUTIVE SERVICE (SES) APPT", "OPM_RELEASE_OBSERVED", "PARTIAL"},
+					        {57, 202507, "separations", "SA", "TRANSFER OUT - INDIVIDUAL TRANSFER", "OPM_RELEASE_OBSERVED", "PARTIAL"},
+					        {58, 202507, "separations", "SB", "TRANSFER OUT - MASS TRANSFER", "OPM_RELEASE_OBSERVED", "PARTIAL"},
+					        {59, 202507, "separations", "SC", "QUIT", "OPM_RELEASE_OBSERVED", "PARTIAL"},
+					        {60, 202507, "separations", "SD", "RETIREMENT - VOLUNTARY", "OPM_RELEASE_OBSERVED", "PARTIAL"},
+					        {61, 202507, "separations", "SE", "RETIREMENT - EARLY OUT", "OPM_RELEASE_OBSERVED", "PARTIAL"},
+					        {62, 202507, "separations", "SG", "RETIREMENT - OTHER", "OPM_RELEASE_OBSERVED", "PARTIAL"},
+					        {63, 202507, "separations", "SH", "REDUCTION IN FORCE (RIF)", "OPM_RELEASE_OBSERVED", "PARTIAL"},
+					        {64, 202507, "separations", "SJ", "TERMINATION (EXPIRED APPT/OTHER)", "OPM_RELEASE_OBSERVED", "PARTIAL"},
+					        {65, 202507, "separations", "SL", "OTHER SEPARATION", "OPM_RELEASE_OBSERVED", "PARTIAL"}
+				    }
+				)
+

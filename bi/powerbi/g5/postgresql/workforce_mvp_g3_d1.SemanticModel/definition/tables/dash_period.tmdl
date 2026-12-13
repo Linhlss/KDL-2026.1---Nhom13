@@ -1,0 +1,57 @@
+table dash_period
+	lineageTag: 244200c8-900b-447d-b560-626674b9f84b
+
+	measure 'Dash Month' = COALESCE ( SELECTEDVALUE ( dim_month[month_key] ), SELECTEDVALUE ( dash_period[month_key] ), 202504 )
+		lineageTag: 98d1162d-e690-45f6-a33a-25f2c332b36a
+
+	measure 'Dash Month Label' =
+			VAR _m = [Dash Month]
+			RETURN FORMAT ( MOD ( _m, 100 ), "00" ) & "/" & FORMAT ( INT ( _m / 100 ), "0" )
+		lineageTag: 416ce9a9-aab6-4bb2-b320-cf8bd1aa93aa
+
+	measure 'Dash Previous Month' =
+			VAR _m = [Dash Month]
+			RETURN IF ( MOD ( _m, 100 ) = 1, _m - 89, _m - 1 )
+		lineageTag: 812c127e-8415-45b3-8f24-71a4e7daa44a
+
+	measure 'Dash Previous Label' =
+			VAR _m = [Dash Previous Month]
+			RETURN FORMAT ( MOD ( _m, 100 ), "00" ) & "/" & FORMAT ( INT ( _m / 100 ), "0" )
+		lineageTag: a6b837bb-a7f7-42ea-a968-3d52ef19652f
+
+	measure 'Dash Agency Label' =
+			VAR _agency = SELECTEDVALUE ( dim_agency[agency_code] )
+			RETURN COALESCE ( _agency, "Tất cả" )
+		lineageTag: 60cc0bfc-7ec2-40f7-bd91-26fd7aeada80
+
+	measure 'Dash Default Scope' = IF ( NOT ISFILTERED ( dim_month ) && NOT ISFILTERED ( dim_agency ) && NOT ISFILTERED ( workforce_geo[state_fips] ) && NOT ISFILTERED ( dim_action_category ) && NOT ISFILTERED ( dash_flow_component ), 1, 0 )
+		lineageTag: 7ef9765b-d273-42a1-9591-59665aac936f
+
+	measure 'Dash Tooltip Title' =
+			VAR _agency = SELECTEDVALUE ( dim_agency[agency_code] )
+			VAR _group = SELECTEDVALUE ( dim_agency[dashboard_treemap_group] )
+			RETURN COALESCE ( _agency, _group, "Tất cả" ) & ", " & [Dash Month Label]
+		lineageTag: 63a60482-b013-4547-9d72-c343d085de90
+
+
+	measure 'G5 Detail Focus Month' =
+			VAR Period = SELECTEDVALUE ( dash_period[month_key], 202504 )
+			RETURN FORMAT ( MOD ( Period, 100 ), "00" ) & "/" & FORMAT ( INT ( Period / 100 ), "0000" )
+		lineageTag: 7ce54081-5b38-5344-a910-92d8f8f9d504
+
+	column month_key
+		dataType: int64
+		lineageTag: e6cdc74e-9a81-4d4f-822d-c3e4e70e6a21
+		summarizeBy: none
+		sourceColumn: month_key
+
+	column month_label
+		dataType: string
+		lineageTag: 747c1631-22d6-4c7d-8b57-519490b3685a
+		summarizeBy: none
+		sourceColumn: month_label
+
+	partition dash_period = m
+		mode: import
+		source = #table(type table [month_key = Int64.Type, month_label = text], {{202503, "03/2025"}, {202504, "04/2025"}, {202505, "05/2025"}, {202506, "06/2025"}})
+

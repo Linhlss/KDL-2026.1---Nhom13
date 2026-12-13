@@ -1,0 +1,41 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["dim_action_category","dim_agency","dim_month","personnel_flows_monthly","workforce_monthly","dq_coverage_monthly","personnel_flows_category_monthly","personnel_action_timing_monthly","dash_flow_component","dash_period","workforce_geo"]
+
+annotation PBI_ProTooling = ["DaxQueryView_Desktop","DevMode"]
+
+ref table dim_action_category
+ref table dim_agency
+ref table dim_month
+ref table personnel_flows_monthly
+ref table workforce_monthly
+ref table dq_coverage_monthly
+ref table personnel_flows_category_monthly
+
+ref table agency_history_month
+ref table report_refresh
+
+ref table personnel_action_timing_monthly
+ref table timing_period
+
+ref table agency_change_status
+
+ref table d3_agency
+ref table d3_compare_period
+ref table d3_point_group
+
+ref table dash_flow_component
+ref table dash_period
+ref table workforce_geo
+
+ref cultureInfo en-US
+

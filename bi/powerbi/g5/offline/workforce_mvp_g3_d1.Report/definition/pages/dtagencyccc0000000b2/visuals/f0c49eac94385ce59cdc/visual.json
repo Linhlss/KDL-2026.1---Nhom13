@@ -1,0 +1,342 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "f0c49eac94385ce59cdc",
+  "position": {
+    "x": 28,
+    "y": 214,
+    "z": 80000,
+    "height": 190,
+    "width": 169,
+    "tabOrder": 80000
+  },
+  "visual": {
+    "visualType": "STANDALONEdeneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_month"
+                    }
+                  },
+                  "Property": "month_label"
+                }
+              },
+              "queryRef": "dim_month.month_label",
+              "nativeQueryRef": "month_label",
+              "displayName": "Month"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"width\":160,\"height\":181,\"padding\":0,\"autosize\":\"none\",\"data\":[{\"name\":\"dataset\"},{\"name\":\"chips\",\"source\":\"dataset\",\"transform\":[{\"type\":\"formula\",\"as\":\"I\",\"expr\":\"indexof([\\\"03/2025\\\", \\\"04/2025\\\", \\\"05/2025\\\", \\\"06/2025\\\"],datum.Month)\"},{\"type\":\"filter\",\"expr\":\"datum.I>=0\"},{\"type\":\"filter\",\"expr\":\"monthMenuOpen\"},{\"type\":\"formula\",\"as\":\"Y\",\"expr\":\"55+datum.I*24\"}]},{\"name\":\"month_menu\",\"values\":[{}],\"transform\":[{\"type\":\"filter\",\"expr\":\"monthMenuOpen\"}]}],\"scales\":[],\"signals\":[{\"name\":\"monthMenuOpen\",\"value\":false,\"on\":[{\"events\":{\"source\":\"scope\",\"type\":\"mouseup\",\"markname\":\"month_trigger\",\"filter\":[\"event.button === 0\"]},\"update\":\"!monthMenuOpen\"},{\"events\":{\"source\":\"view\",\"type\":\"mouseup\",\"filter\":[\"event.button === 0 && (!event.item || event.item.mark.name !== \\\"month_trigger\\\")\"]},\"update\":\"false\"},{\"events\":{\"source\":\"view\",\"type\":\"keydown\",\"filter\":[\"event.key === \\\"Escape\\\"\"]},\"update\":\"false\"}]},{\"name\":\"pbiCrossFilterSelection\",\"value\":null,\"on\":[{\"events\":{\"source\":\"scope\",\"type\":\"mouseup\",\"markname\":\"month_button\",\"filter\":[\"event.button === 0\"]},\"update\":\"pbiCrossFilterApply(event, \\\"datum[''Month''] == _{Month}_\\\")\"},{\"events\":{\"source\":\"view\",\"type\":\"mouseup\",\"markname\":\"month_clear\",\"filter\":[\"event.button === 0\"]},\"update\":\"pbiCrossFilterClear()\"}]}],\"marks\":[{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":0},\"y\":{\"value\":2},\"x2\":{\"value\":159},\"y2\":{\"value\":56},\"fill\":{\"value\":\"#FFFFFF\"},\"fillOpacity\":{\"value\":0.001},\"cursor\":{\"value\":\"pointer\"},\"tooltip\":{\"signal\":\"monthMenuOpen ? ''Đóng danh sách tháng'' : ''Chọn tháng snapshot''\"}}},\"name\":\"month_trigger\"},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":1},\"y\":{\"value\":54},\"x2\":{\"value\":157},\"y2\":{\"value\":179},\"fill\":{\"value\":\"#FFFFFF\"},\"cornerRadius\":{\"value\":7},\"stroke\":{\"value\":\"#CCD8E1\"}}},\"from\":{\"data\":\"month_menu\"}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":5},\"y\":{\"signal\":\"datum.Y+2\"},\"x2\":{\"value\":153},\"y2\":{\"signal\":\"datum.Y+24\"},\"fill\":{\"signal\":\"datum.__selected__===''on'' ? ''#F6EBE0'' : ''#FFFFFF''\"},\"cornerRadius\":{\"value\":4},\"cursor\":{\"value\":\"pointer\"}}},\"from\":{\"data\":\"chips\"},\"name\":\"month_button\"},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":12},\"y\":{\"signal\":\"datum.Y+13\"},\"text\":{\"field\":\"Month\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":13},\"fill\":{\"value\":\"#102B43\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}},\"from\":{\"data\":\"chips\"},\"interactive\":false},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":5},\"y\":{\"value\":154},\"x2\":{\"value\":153},\"y2\":{\"value\":175},\"fill\":{\"value\":\"#FFFFFF\"},\"cornerRadius\":{\"value\":4},\"cursor\":{\"value\":\"pointer\"}}},\"from\":{\"data\":\"month_menu\"},\"name\":\"month_clear\"},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":12},\"y\":{\"value\":165},\"text\":{\"value\":\"Bỏ lọc tháng\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#3D566C\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}},\"from\":{\"data\":\"month_menu\"},\"interactive\":false}],\"axes\":[]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"background\": null, \"font\": \"Segoe UI\"}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vega'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "selectionMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'advanced'"
+                }
+              }
+            },
+            "selectionMaxDataPoints": {
+              "expr": {
+                "Literal": {
+                  "Value": "240D"
+                }
+              }
+            },
+            "logLevel": {
+              "expr": {
+                "Literal": {
+                  "Value": "2D"
+                }
+              }
+            },
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'6.2.0'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stateManagement": [
+        {
+          "properties": {
+            "viewportHeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "51D"
+                }
+              }
+            },
+            "viewportWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "263D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "developer": [
+        {
+          "properties": {
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'1.9.1.20260331#0615a47d'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualTooltip": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "b50f0996c471e6a730a2",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_month"
+              }
+            },
+            "Property": "month_key"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "m",
+              "Entity": "dim_month",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "m"
+                          }
+                        },
+                        "Property": "month_key"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "202503L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "202504L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "202505L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "202506L"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

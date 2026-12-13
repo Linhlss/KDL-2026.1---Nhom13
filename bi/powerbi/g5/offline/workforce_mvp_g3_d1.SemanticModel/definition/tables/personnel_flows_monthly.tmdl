@@ -1,0 +1,584 @@
+table personnel_flows_monthly
+	lineageTag: bc341320-d08b-4c60-964d-6afe280619e9
+
+	/// The agency-code audit row comes from an active, loaded source with matching SHA-256.
+	measure 'K06 Accessions' =
+			VAR loadedSource =
+			    CALCULATE ( COUNTROWS ( dq_coverage_monthly ),
+			        dq_coverage_monthly[lookup_field] = "agency_code",
+			        dq_coverage_monthly[family] = "accessions" )
+			VAR events = SUM ( personnel_flows_monthly[accessions] )
+			RETURN
+			    IF ( HASONEVALUE ( dim_month[month_key] ) && loadedSource > 0,
+			        IF ( NOT ISBLANK ( events ) || NOT ISBLANK ( [K01 Headcount] ), COALESCE ( events, 0 ) ) )
+		formatString: #,0
+		lineageTag: 78e799d7-1b43-4a8a-b484-64dae2060e5d
+
+	measure 'K07 Separations' =
+			VAR loadedSource =
+			    CALCULATE ( COUNTROWS ( dq_coverage_monthly ),
+			        dq_coverage_monthly[lookup_field] = "agency_code",
+			        dq_coverage_monthly[family] = "separations" )
+			VAR events = SUM ( personnel_flows_monthly[separations] )
+			RETURN
+			    IF ( HASONEVALUE ( dim_month[month_key] ) && loadedSource > 0,
+			        IF ( NOT ISBLANK ( events ) || NOT ISBLANK ( [K01 Headcount] ), COALESCE ( events, 0 ) ) )
+		formatString: #,0
+		lineageTag: 3f69d98d-088d-48ae-9ad4-77dc73cd9709
+
+	measure 'K08 Event Difference' = IF ( NOT ISBLANK ( [K06 Accessions] ) && NOT ISBLANK ( [K07 Separations] ), [K06 Accessions] - [K07 Separations] )
+		formatString: #,0
+		lineageTag: 2bbceef9-600e-41ca-a96d-dbc7c99e90e5
+
+	measure 'K08 Color' = VAR k = [K08 Event Difference] RETURN IF ( ISBLANK ( k ) || k = 0, "#5B6877", IF ( k < 0, "#B3261E", "#1E6B34" ) )
+		lineageTag: df595623-3df5-42ca-b39f-8cc43287f212
+
+	measure 'Selected Month' = SELECTEDVALUE ( dim_month[month_label], "Nhiều kỳ" )
+		lineageTag: 70a33c06-16ba-4f42-8590-f60b4020372e
+
+	measure 'Separations per Accession' = DIVIDE ( [K07 Separations], [K06 Accessions] )
+		formatString: 0.00"×"
+		lineageTag: f8347d94-0d0f-4299-b9a2-dcd94e5d06ec
+
+	measure 'G5 Lookup Intake' =
+			VAR Result = [K06 Accessions]
+			RETURN IF ( ISBLANK ( Result ), BLANK (), FORMAT ( Result, "#,0", "vi-VN" ) )
+		lineageTag: 7a71c776-3d5e-5374-a5dc-d825e7ef83c6
+
+	measure 'G5 Lookup Exits' =
+			VAR Result = [K07 Separations]
+			RETURN IF ( ISBLANK ( Result ), BLANK (), FORMAT ( Result, "#,0", "vi-VN" ) )
+		lineageTag: 0387ab9e-17c7-5c89-a0ac-f75d5ee0e517
+
+	measure 'G5 Lookup Flow Net' =
+			VAR Result = [K08 Event Difference]
+			RETURN IF ( ISBLANK ( Result ), BLANK (), FORMAT ( Result, "+#,0;−#,0;0", "vi-VN" ) )
+		lineageTag: 68776533-90c4-52d5-b0f8-45fb88e6d7e6
+
+	column month_key
+		dataType: int64
+		formatString: 0
+		lineageTag: ea8f949d-5457-431e-82c2-791baaf999dc
+		summarizeBy: none
+		sourceColumn: [month_key]
+
+		annotation SummarizationSetBy = Automatic
+
+	column agency_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 04d21a42-6ade-4ca8-97a7-6ed2f35f52a8
+		summarizeBy: none
+		sourceColumn: [agency_key]
+
+		annotation SummarizationSetBy = Automatic
+
+	column agency_code
+		dataType: string
+		lineageTag: eb6faadd-14fe-4eaf-98a6-5195590dbe34
+		summarizeBy: none
+		sourceColumn: [agency_code]
+
+		annotation SummarizationSetBy = Automatic
+
+	column agency_label
+		dataType: string
+		lineageTag: fa7099d7-395a-424c-bd8f-a76ee6feda18
+		summarizeBy: none
+		sourceColumn: [agency_label]
+
+		annotation SummarizationSetBy = Automatic
+
+	column accessions
+		dataType: int64
+		formatString: 0
+		lineageTag: a6dd9bb5-44ee-4b97-bf6e-8bf9db19adf6
+		summarizeBy: sum
+		sourceColumn: [accessions]
+
+		annotation SummarizationSetBy = Automatic
+
+	column separations
+		dataType: int64
+		formatString: 0
+		lineageTag: b0cad2a0-bdcc-4450-8284-23bd34982a67
+		summarizeBy: sum
+		sourceColumn: [separations]
+
+		annotation SummarizationSetBy = Automatic
+
+	column net_actions
+		dataType: int64
+		formatString: 0
+		lineageTag: 4e01966e-54d6-493b-adf9-fee9f6e3d6cb
+		summarizeBy: sum
+		sourceColumn: [net_actions]
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_rows
+		dataType: int64
+		formatString: 0
+		lineageTag: 8a63fc10-ca8c-4035-ac25-25a8a07b65cd
+		summarizeBy: sum
+		sourceColumn: [source_rows]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition personnel_flows_monthly = calculated
+		mode: import
+		source =
+				DATATABLE (
+				    "month_key", INTEGER, "agency_key", INTEGER, "agency_code", STRING, "agency_label", STRING, "accessions", INTEGER, "separations", INTEGER, "net_actions", INTEGER, "source_rows", INTEGER,
+				    {
+					        {202505, 323, "SE", "SECURITIES AND EXCHANGE COMMISSION", 2, 24, -22, 26},
+					        {202507, 571, "FQ", "COURT SERVICES AND OFFENDR SUPERVSN AGY", 0, 8, -8, 8},
+					        {202506, 456, "NF", "NATIONAL SCIENCE FOUNDATION", 0, 17, -17, 17},
+					        {202505, 282, "AH", "NATIONAL FOUNDATION ON THE ARTS AND THE HUMANITIES", 0, 9, -9, 9},
+					        {202504, 192, "DD", "DEPARTMENT OF DEFENSE", 423, 1117, -694, 1540},
+					        {202503, 122, "TS", "OFFICE OF SCIENCE AND TECHNOLOGY POLICY", 2, 0, 2, 2},
+					        {202505, 263, "FJ", "CHEMICAL SAFETY/HAZARD INVESTIGATION BD", 0, 1, -1, 1},
+					        {202503, 126, "VA", "DEPARTMENT OF VETERANS AFFAIRS", 1084, 3734, -2650, 4818},
+					        {202505, 301, "TS", "OFFICE OF SCIENCE AND TECHNOLOGY POLICY", 1, 0, 1, 1},
+					        {202506, 440, "GJ", "PRESIDIO TRUST", 1, 5, -4, 6},
+					        {202504, 137, "SZ", "SOCIAL SECURITY ADMINISTRATION", 1, 2458, -2457, 2459},
+					        {202505, 290, "ZP", "U.S. CMSN ON INTERNATL RELIGIOUS FREEDOM", 0, 1, -1, 1},
+					        {202504, 235, "NS", "NATIONAL SECURITY COUNCIL", 5, 7, -2, 12},
+					        {202503, 18, "BT", "ARCHITECTL & TRANS BARRIER COMPLIANCE BD", 0, 1, -1, 1},
+					        {202503, 120, "TN", "OFFICE OF THE U.S. TRADE REPRESENTATIVE", 3, 0, 3, 3},
+					        {202504, 157, "AB", "AMERICAN BATTLE MONUMENTS COMMISSION", 1, 0, 1, 1},
+					        {202504, 160, "ZP", "U.S. CMSN ON INTERNATL RELIGIOUS FREEDOM", 1, 1, 0, 2},
+					        {202506, 475, "GX", "INTERNAT BOUNDARY CMSN: U.S. AND CANADA", 8, 0, 8, 8},
+					        {202504, 260, "EW", "TRADE AND DEVELOPMENT AGENCY", 0, 1, -1, 1},
+					        {202503, 50, "FM", "FED MEDIATION AND CONCILIATION SERVICE", 0, 4, -4, 4},
+					        {202504, 142, "TR", "DEPARTMENT OF THE TREASURY", 17, 1060, -1043, 1077},
+					        {202505, 267, "IB", "U.S.AGENCY FOR GLOBAL MEDIA", 1, 7, -6, 8},
+					        {202505, 373, "FR", "FEDERAL RESERVE SYSTEM", 1, 53, -52, 54},
+					        {202503, 61, "GS", "GENERAL SERVICES ADMINISTRATION", 12, 416, -404, 428},
+					        {202506, 489, "CU", "NATIONAL CREDIT UNION ADMINISTRATION", 0, 1, -1, 1},
+					        {202503, 96, "NU", "NUCLEAR REGULATORY COMMISSION", 1, 19, -18, 20},
+					        {202505, 383, "IN", "DEPARTMENT OF THE INTERIOR", 2871, 1300, 1571, 4171},
+					        {202505, 289, "HS", "DEPARTMENT OF HOMELAND SECURITY", 1166, 2704, -1538, 3870},
+					        {202505, 341, "KS", "CORP FOR NATIONAL AND COMMUNITY SERVICE", 0, 8, -8, 8},
+					        {202503, 24, "CT", "COMMODITY FUTURES TRADING COMMISSION", 0, 6, -6, 6},
+					        {202503, 111, "SE", "SECURITIES AND EXCHANGE COMMISSION", 3, 316, -313, 319},
+					        {202507, 589, "HF", "FEDERAL HOUSING FINANCE AGENCY", 0, 3, -3, 3},
+					        {202503, 44, "FC", "FEDERAL COMMUNICATIONS COMMISSION", 2, 46, -44, 48},
+					        {202505, 334, "MI", "MILLENNIUM CHALLENGE CORPORATION", 1, 0, 1, 1},
+					        {202503, 107, "RO", "MEDICAID & CHIP PAYMENT & ACCESS COMM", 1, 0, 1, 1},
+					        {202506, 509, "DO", "OFC OF THE NAT CYBER DIR", 0, 3, -3, 3},
+					        {202506, 512, "VA", "DEPARTMENT OF VETERANS AFFAIRS", 2644, 5071, -2427, 7715},
+					        {202505, 367, "GU", "THE US SEMIQUINCENTENNIAL COMMISSION", 1, 0, 1, 1},
+					        {202507, 608, "NF", "NATIONAL SCIENCE FOUNDATION", 0, 12, -12, 12},
+					        {202503, 4, "AG", "DEPARTMENT OF AGRICULTURE", 532, 1112, -580, 1644},
+					        {202507, 559, "EE", "EQUAL EMPLOYMENT OPPORTUNITY COMMISSION", 0, 15, -15, 15},
+					        {202507, 600, "JL", "JUDICIAL BRANCH", 4, 3, 1, 7},
+					        {202504, 257, "GG", "OFFICE OF GOVERNMENT ETHICS", 0, 2, -2, 2},
+					        {202507, 619, "OS", "OCCUPATIONAL SAFETY & HEALTH REVIEW CMSN", 0, 2, -2, 2},
+					        {202503, 88, "NF", "NATIONAL SCIENCE FOUNDATION", 0, 17, -17, 17},
+					        {202507, 544, "CT", "COMMODITY FUTURES TRADING COMMISSION", 0, 9, -9, 9},
+					        {202506, 420, "ZP", "U.S. CMSN ON INTERNATL RELIGIOUS FREEDOM", 1, 0, 1, 1},
+					        {202505, 369, "FQ", "COURT SERVICES AND OFFENDER SUPERVISION AGENCY FOR THE DISTRICT OF COLUMBIA", 0, 11, -11, 11},
+					        {202507, 614, "NQ", "NAT ARCHIVES AND RECORDS ADMINISTRATION", 0, 19, -19, 19},
+					        {202507, 615, "NS", "NATIONAL SECURITY COUNCIL", 2, 8, -6, 10},
+					        {202503, 112, "SK", "CONSUMER PRODUCT SAFETY COMMISSION", 1, 4, -3, 5},
+					        {202503, 117, "TB", "NATIONAL TRANSPORTATION SAFETY BOARD", 0, 5, -5, 5},
+					        {202507, 597, "IG", "COUNCIL OF INSP. GEN. ON INTEG.& EFFIC.", 0, 1, -1, 1},
+					        {202506, 429, "TN", "OFFICE OF THE U.S. TRADE REPRESENTATIVE", 1, 1, 0, 2},
+					        {202506, 411, "AG", "DEPARTMENT OF AGRICULTURE", 829, 682, 147, 1511},
+					        {202504, 241, "VD", "PRIVACY AND CIVIL LIBERTIES OVERSIGHT", 0, 1, -1, 1},
+					        {202507, 570, "FM", "FED MEDIATION AND CONCILIATION SERVICE", 1, 3, -2, 4},
+					        {202503, 23, "CM", "DEPARTMENT OF COMMERCE", 21, 661, -640, 682},
+					        {202504, 218, "HD", "U.S. HOLOCAUST MEMORIAL MUSEUM", 0, 3, -3, 3},
+					        {202504, 190, "EC", "OFFICE OF ADMINISTRATION", 1, 3, -2, 4},
+					        {202505, 348, "HD", "U.S. HOLOCAUST MEMORIAL MUSEUM", 0, 1, -1, 1},
+					        {202506, 507, "OM", "OFFICE OF PERSONNEL MANAGEMENT", 6, 21, -15, 27},
+					        {202504, 134, "FJ", "CHEMICAL SAFETY/HAZARD INVESTIGATION BD", 1, 0, 1, 1},
+					        {202503, 78, "IN", "DEPARTMENT OF THE INTERIOR", 222, 775, -553, 997},
+					        {202503, 14, "BG", "PENSION BENEFIT GUARANTY CORPORATION", 0, 33, -33, 33},
+					        {202504, 205, "ED", "DEPARTMENT OF EDUCATION", 11, 44, -33, 55},
+					        {202504, 232, "NU", "NUCLEAR REGULATORY COMMISSION", 0, 24, -24, 24},
+					        {202505, 377, "OM", "OFFICE OF PERSONNEL MANAGEMENT", 9, 44, -35, 53},
+					        {202504, 197, "RS", "FED MINE SAFETY AND HEALTH REVIEW CMSN", 0, 1, -1, 1},
+					        {202507, 564, "FC", "FEDERAL COMMUNICATIONS COMMISSION", 0, 13, -13, 13},
+					        {202506, 498, "RR", "RAILROAD RETIREMENT BOARD", 0, 6, -6, 6},
+					        {202504, 246, "SB", "SMALL BUSINESS ADMINISTRATION", 8, 200, -192, 208},
+					        {202506, 519, "EE", "EQUAL EMPLOYMENT OPPORTUNITY COMMISSION", 1, 25, -24, 26},
+					        {202507, 538, "BT", "ARCHITECTL & TRANS BARRIER COMPLIANCE BD", 0, 1, -1, 1},
+					        {202503, 51, "FQ", "COURT SERVICES AND OFFENDER SUPERVISION AGENCY FOR THE DISTRICT OF COLUMBIA", 0, 18, -18, 18},
+					        {202504, 180, "GJ", "PRESIDIO TRUST", 0, 3, -3, 3},
+					        {202504, 210, "TD", "DEPARTMENT OF TRANSPORTATION", 279, 447, -168, 726},
+					        {202505, 296, "EB", "EXPORT-IMPORT BANK OF THE UNITED STATES", 0, 8, -8, 8},
+					        {202503, 33, "DN", "DEPARTMENT OF ENERGY", 25, 188, -163, 213},
+					        {202507, 616, "NU", "NUCLEAR REGULATORY COMMISSION", 2, 26, -24, 28},
+					        {202505, 279, "CM", "DEPARTMENT OF COMMERCE", 15, 946, -931, 961},
+					        {202503, 34, "DO", "OFC OF THE NAT CYBER DIR", 1, 1, 0, 2},
+					        {202504, 212, "FT", "FEDERAL TRADE COMMISSION", 1, 19, -18, 20},
+					        {202503, 101, "PU", "PEACE CORPS", 1, 8, -7, 9},
+					        {202506, 430, "WK", "FEDERAL PERMITTING IMPROVEMENT STEER", 1, 0, 1, 1},
+					        {202506, 476, "RO", "MEDICAID & CHIP PAYMENT & ACCESS COMM", 5, 0, 5, 5},
+					        {202506, 495, "NS", "NATIONAL SECURITY COUNCIL", 2, 2, 0, 4},
+					        {202504, 211, "KS", "CORP FOR NATIONAL AND COMMUNITY SERVICE", 1, 1, 0, 2},
+					        {202506, 477, "ZS", "U.S.-CHINA ECONOMIC & SECURITY REV CMSN", 1, 0, 1, 1},
+					        {202507, 567, "FJ", "CHEMICAL SAFETY/HAZARD INVESTIGATION BD", 1, 1, 0, 2},
+					        {202507, 623, "RF", "FED RETIREMENT THRIFT INVESTMENT BOARD", 0, 4, -4, 4},
+					        {202507, 523, "AF", "DEPARTMENT OF THE AIR FORCE", 213, 1089, -876, 1302},
+					        {202507, 584, "GX", "INTERNAT BOUNDARY CMSN: U.S. AND CANADA", 1, 0, 1, 1},
+					        {202503, 108, "RR", "RAILROAD RETIREMENT BOARD", 0, 4, -4, 4},
+					        {202506, 409, "CM", "DEPARTMENT OF COMMERCE", 70, 384, -314, 454},
+					        {202506, 485, "RH", "ARMED FORCES RETIREMENT HOME", 2, 5, -3, 7},
+					        {202505, 382, "VA", "DEPARTMENT OF VETERANS AFFAIRS", 1320, 4828, -3508, 6148},
+					        {202504, 154, "QQ", "OFFICE OF NATIONAL DRUG CONTROL POLICY", 0, 3, -3, 3},
+					        {202505, 346, "RO", "MEDICAID & CHIP PAYMENT & ACCESS COMM", 0, 2, -2, 2},
+					        {202507, 541, "CE", "COUNCIL OF ECONOMIC ADVISERS", 1, 3, -2, 4},
+					        {202507, 532, "BD", "MERIT SYSTEMS PROTECTION BOARD", 0, 3, -3, 3},
+					        {202505, 331, "SM", "SMITHSONIAN INSTITUTION", 16, 51, -35, 67},
+					        {202505, 368, "RR", "RAILROAD RETIREMENT BOARD", 0, 6, -6, 6},
+					        {202506, 517, "GG", "OFFICE OF GOVERNMENT ETHICS", 0, 1, -1, 1},
+					        {202506, 431, "TS", "OFFICE OF SCIENCE AND TECHNOLOGY POLICY", 1, 0, 1, 1},
+					        {202503, 52, "FR", "FEDERAL RESERVE SYSTEM", 2, 25, -23, 27},
+					        {202504, 251, "FM", "FED MEDIATION AND CONCILIATION SERVICE", 0, 9, -9, 9},
+					        {202503, 100, "OS", "OCCUPATIONAL SAFETY & HEALTH REVIEW CMSN", 0, 2, -2, 2},
+					        {202507, 537, "BO", "OFFICE OF MANAGEMENT AND BUDGET", 8, 6, 2, 14},
+					        {202504, 164, "TB", "NATIONAL TRANSPORTATION SAFETY BOARD", 0, 6, -6, 6},
+					        {202504, 165, "HF", "FEDERAL HOUSING FINANCE AGENCY", 2, 9, -7, 11},
+					        {202507, 627, "RR", "RAILROAD RETIREMENT BOARD", 0, 1, -1, 1},
+					        {202505, 339, "EO", "MORRIS K. UDALL & STEWART L. UDALL FOUND", 0, 1, -1, 1},
+					        {202505, 328, "HU", "DEPARTMENT OF HOUSING AND URBAN DEVELOPMENT", 6, 145, -139, 151},
+					        {202505, 329, "BD", "MERIT SYSTEMS PROTECTION BOARD", 0, 1, -1, 1},
+					        {202505, 304, "HE", "DEPARTMENT OF HEALTH AND HUMAN SERVICES", 132, 3435, -3303, 3567},
+					        {202504, 248, "LF", "FEDERAL ELECTION COMMISSION", 1, 6, -5, 7},
+					        {202503, 69, "HF", "FEDERAL HOUSING FINANCE AGENCY", 4, 5, -1, 9},
+					        {202507, 611, "NM", "NATIONAL MEDIATION BOARD", 0, 1, -1, 1},
+					        {202505, 309, "FD", "FEDERAL DEPOSIT INSURANCE CORPORATION", 1, 134, -133, 135},
+					        {202507, 545, "CU", "NATIONAL CREDIT UNION ADMINISTRATION", 0, 8, -8, 8},
+					        {202503, 94, "NQ", "NAT ARCHIVES AND RECORDS ADMINISTRATION", 0, 38, -38, 38},
+					        {202507, 561, "EP", "ENVIRONMENTAL PROTECTION AGENCY", 7, 71, -64, 78},
+					        {202506, 515, "TW", "SURFACE TRANSPORTATION BOARD", 0, 1, -1, 1},
+					        {202506, 502, "LP", "GOVERNMENT PRINTING OFFICE", 15, 12, 3, 27},
+					        {202504, 195, "HB", "COMMITTEE FOR PURCHASE FROM PEOPLE WHO ARE BLIND OR SEVERELY DISABLED", 0, 1, -1, 1},
+					        {202506, 425, "HF", "FEDERAL HOUSING FINANCE AGENCY", 0, 99, -99, 99},
+					        {202504, 199, "BD", "MERIT SYSTEMS PROTECTION BOARD", 1, 2, -1, 3},
+					        {202503, 70, "HP", "ADV COUNCIL ON HISTORIC PRESERVATION", 0, 2, -2, 2},
+					        {202505, 342, "FT", "FEDERAL TRADE COMMISSION", 3, 19, -16, 22},
+					        {202504, 255, "TW", "SURFACE TRANSPORTATION BOARD", 0, 2, -2, 2},
+					        {202504, 201, "SM", "SMITHSONIAN INSTITUTION", 24, 31, -7, 55},
+					        {202507, 578, "GG", "OFFICE OF GOVERNMENT ETHICS", 0, 2, -2, 2},
+					        {202505, 271, "TR", "DEPARTMENT OF THE TREASURY", 9, 1972, -1963, 1981},
+					        {202506, 473, "MC", "FEDERAL MARITIME COMMISSION", 0, 6, -6, 6},
+					        {202507, 593, "HU", "DEPARTMENT OF HOUSING AND URBAN DEVELOPM", 13, 39, -26, 52},
+					        {202506, 413, "QQ", "OFFICE OF NATIONAL DRUG CONTROL POLICY", 1, 2, -1, 3},
+					        {202506, 391, "GW", "INTER BOUND AND WATER COMM U.S. SECTION", 0, 4, -4, 4},
+					        {202504, 189, "FW", "OFFICE OF SPECIAL COUNSEL", 1, 1, 0, 2},
+					        {202503, 60, "GQ", "ELECTION ASSISTANCE COMMISSION", 0, 1, -1, 1},
+					        {202506, 484, "GB", "DFC", 1, 6, -5, 7},
+					        {202504, 220, "RF", "FED RETIREMENT THRIFT INVESTMENT BOARD", 1, 0, 1, 1},
+					        {202503, 41, "EP", "ENVIRONMENTAL PROTECTION AGENCY", 14, 213, -199, 227},
+					        {202503, 119, "TD", "DEPARTMENT OF TRANSPORTATION", 262, 541, -279, 803},
+					        {202506, 436, "DL", "DEPARTMENT OF LABOR", 21, 77, -56, 98},
+					        {202506, 470, "TD", "DEPARTMENT OF TRANSPORTATION", 366, 349, 17, 715},
+					        {202504, 233, "CE", "COUNCIL OF ECONOMIC ADVISERS", 3, 0, 3, 3},
+					        {202506, 496, "DJ", "DEPARTMENT OF JUSTICE", 709, 849, -140, 1558},
+					        {202507, 595, "IB", "U.S.AGENCY FOR GLOBAL MEDIA", 0, 6, -6, 6},
+					        {202503, 123, "TW", "SURFACE TRANSPORTATION BOARD", 1, 2, -1, 3},
+					        {202506, 401, "TR", "DEPARTMENT OF THE TREASURY", 17, 1713, -1696, 1730},
+					        {202507, 624, "RH", "ARMED FORCES RETIREMENT HOME", 2, 4, -2, 6},
+					        {202504, 198, "HU", "DEPARTMENT OF HOUSING AND URBAN DEVELOPMENT", 16, 68, -52, 84},
+					        {202505, 388, "ST", "DEPARTMENT OF STATE", 28, 103, -75, 131},
+					        {202507, 645, "VA", "DEPARTMENT OF VETERANS AFFAIRS", 2852, 4154, -1302, 7006},
+					        {202506, 472, "FT", "FEDERAL TRADE COMMISSION", 4, 48, -44, 52},
+					        {202505, 283, "QQ", "OFFICE OF NATIONAL DRUG CONTROL POLICY", 0, 3, -3, 3},
+					        {202507, 525, "AH", "NAT FOUNDATION ON ARTS AND HUMANITIES", 1, 2, -1, 3},
+					        {202503, 25, "CU", "NATIONAL CREDIT UNION ADMINISTRATION", 0, 3, -3, 3},
+					        {202507, 574, "FW", "OFFICE OF SPECIAL COUNSEL", 0, 3, -3, 3},
+					        {202504, 181, "NL", "NATIONAL LABOR RELATIONS BOARD", 0, 11, -11, 11},
+					        {202507, 630, "SE", "SECURITIES AND EXCHANGE COMMISSION", 3, 20, -17, 23},
+					        {202507, 556, "EB", "EXPORT-IMPORT BANK OF THE UNITED STATES", 1, 5, -4, 6},
+					        {202504, 256, "EP", "ENVIRONMENTAL PROTECTION AGENCY", 12, 166, -154, 178},
+					        {202507, 524, "AG", "DEPARTMENT OF AGRICULTURE", 237, 578, -341, 815},
+					        {202505, 322, "DD", "DEPARTMENT OF DEFENSE", 511, 1692, -1181, 2203},
+					        {202503, 121, "TR", "DEPARTMENT OF THE TREASURY", 19, 1495, -1476, 1514},
+					        {202506, 417, "AB", "AMERICAN BATTLE MONUMENTS COMMISSION", 0, 3, -3, 3},
+					        {202505, 313, "NQ", "NAT ARCHIVES AND RECORDS ADMINISTRATION", 1, 68, -67, 69},
+					        {202504, 216, "RO", "MEDICAID & CHIP PAYMENT & ACCESS COMM", 0, 1, -1, 1},
+					        {202503, 97, "NV", "DEPARTMENT OF THE NAVY", 234, 1322, -1088, 1556},
+					        {202503, 3, "AF", "DEPARTMENT OF THE AIR FORCE", 72, 1867, -1795, 1939},
+					        {202507, 598, "IN", "DEPARTMENT OF INTERIOR", 247, 555, -308, 802},
+					        {202505, 376, "SB", "SMALL BUSINESS ADMINISTRATION", 16, 135, -119, 151},
+					        {202505, 261, "GW", "INTER BOUND AND WATER COMM U.S. SECTION", 1, 1, 0, 2},
+					        {202504, 171, "TS", "OFFICE OF SCIENCE AND TECHNOLOGY POLICY", 1, 0, 1, 1},
+					        {202504, 162, "FC", "FEDERAL COMMUNICATIONS COMMISSION", 2, 20, -18, 22},
+					        {202506, 410, "AM", "U.S. AGENCY FOR INTERNATIONAL DEV", 1, 407, -406, 408},
+					        {202503, 47, "FJ", "CHEMICAL SAFETY/HAZARD INVESTIGATION BD", 0, 1, -1, 1},
+					        {202504, 253, "IN", "DEPARTMENT OF THE INTERIOR", 1553, 665, 888, 2218},
+					        {202504, 225, "RH", "ARMED FORCES RETIREMENT HOME", 2, 2, 0, 4},
+					        {202506, 482, "AU", "FEDERAL LABOR RELATIONS AUTHORITY", 1, 6, -5, 7},
+					        {202506, 468, "HP", "ADV COUNCIL ON HISTORIC PRESERVATION", 0, 1, -1, 1},
+					        {202504, 259, "EE", "EQUAL EMPLOYMENT OPPORTUNITY COMMISSION", 0, 24, -24, 24},
+					        {202505, 264, "GS", "GENERAL SERVICES ADMINISTRATION", 4, 85, -81, 89},
+					        {202506, 481, "IG", "COUNCIL OF INSP. GEN. ON INTEG.& EFFIC.", 0, 1, -1, 1},
+					        {202504, 135, "GS", "GENERAL SERVICES ADMINISTRATION", 10, 196, -186, 206},
+					        {202506, 505, "IF", "INTER-AMERICAN FOUNDATION", 0, 1, -1, 1},
+					        {202507, 632, "SM", "SMITHSONIAN INSTITUTION", 6, 54, -48, 60},
+					        {202506, 511, "FM", "FED MEDIATION AND CONCILIATION SERVICE", 0, 15, -15, 15},
+					        {202503, 6, "AM", "U.S. AGENCY FOR INTERNATIONAL DEV", 3, 29, -26, 32},
+					        {202505, 297, "TC", "U.S. INTERNATIONAL TRADE COMMISSION", 0, 6, -6, 6},
+					        {202504, 226, "DN", "DEPARTMENT OF ENERGY", 17, 109, -92, 126},
+					        {202505, 352, "AU", "FEDERAL LABOR RELATIONS AUTHORITY", 1, 7, -6, 8},
+					        {202506, 446, "JL", "JUDICIAL BRANCH", 2, 2, 0, 4},
+					        {202507, 543, "CM", "DEPARTMENT OF COMMERCE", 631, 353, 278, 984},
+					        {202505, 302, "SK", "CONSUMER PRODUCT SAFETY COMMISSION", 1, 4, -3, 5},
+					        {202504, 152, "AG", "DEPARTMENT OF AGRICULTURE", 1020, 847, 173, 1867},
+					        {202504, 161, "NM", "NATIONAL MEDIATION BOARD", 0, 1, -1, 1},
+					        {202506, 443, "NQ", "NAT ARCHIVES AND RECORDS ADMINISTRATION", 1, 16, -15, 17},
+					        {202505, 312, "GQ", "ELECTION ASSISTANCE COMMISSION", 0, 2, -2, 2},
+					        {202507, 635, "SZ", "SOCIAL SECURITY ADMINISTRATION", 4, 285, -281, 289},
+					        {202506, 494, "PU", "PEACE CORPS", 5, 9, -4, 14},
+					        {202503, 45, "FD", "FEDERAL DEPOSIT INSURANCE CORPORATION", 1, 57, -56, 58},
+					        {202506, 437, "FL", "FARM CREDIT ADMINISTRATION", 0, 1, -1, 1},
+					        {202505, 330, "AR", "DEPARTMENT OF THE ARMY", 122, 1831, -1709, 1953},
+					        {202506, 500, "BO", "OFFICE OF MANAGEMENT AND BUDGET", 11, 3, 8, 14},
+					        {202504, 132, "GW", "INTER BOUND AND WATER COMM U.S. SECTION", 0, 2, -2, 2},
+					        {202507, 557, "EC", "OFFICE OF ADMINISTRATION", 3, 1, 2, 4},
+					        {202505, 381, "FM", "FED MEDIATION AND CONCILIATION SERVICE", 0, 1, -1, 1},
+					        {202505, 314, "BF", "DEFENSE NUCLEAR FACILITIES SAFETY BOARD", 0, 4, -4, 4},
+					        {202504, 240, "BO", "OFFICE OF MANAGEMENT AND BUDGET", 6, 4, 2, 10},
+					        {202507, 617, "NV", "DEPARTMENT OF THE NAVY", 930, 936, -6, 1866},
+					        {202506, 424, "TB", "NATIONAL TRANSPORTATION SAFETY BOARD", 2, 6, -4, 8},
+					        {202506, 452, "DD", "DEPARTMENT OF DEFENSE", 620, 1808, -1188, 2428},
+					        {202503, 105, "RH", "ARMED FORCES RETIREMENT HOME", 0, 4, -4, 4},
+					        {202503, 36, "EB", "EXPORT-IMPORT BANK OF THE UNITED STATES", 0, 7, -7, 7},
+					        {202504, 213, "MC", "FEDERAL MARITIME COMMISSION", 0, 2, -2, 2},
+					        {202507, 558, "ED", "DEPARTMENT OF EDUCATION", 12, 70, -58, 82},
+					        {202507, 638, "TD", "DEPARTMENT OF TRANSPORTATION", 351, 311, 40, 662},
+					        {202503, 131, "ZS", "U.S.-CHINA ECONOMIC & SECURITY REV CMSN", 1, 0, 1, 1},
+					        {202505, 379, "DO", "OFC OF THE NAT CYBER DIR", 1, 2, -1, 3},
+					        {202504, 221, "IG", "COUNCIL OF INSP. GEN. ON INTEG.& EFFIC.", 0, 1, -1, 1},
+					        {202507, 539, "BW", "NUCLEAR WASTE TECHNICAL REVIEW BOARD", 0, 7, -7, 7},
+					        {202506, 396, "SZ", "SOCIAL SECURITY ADMINISTRATION", 9, 310, -301, 319},
+					        {202503, 102, "QQ", "OFFICE OF NATIONAL DRUG CONTROL POLICY", 0, 1, -1, 1},
+					        {202504, 151, "AM", "U.S. AGENCY FOR INTERNATIONAL DEV", 1, 57, -56, 58},
+					        {202503, 29, "DD", "DEPARTMENT OF DEFENSE", 150, 1430, -1280, 1580},
+					        {202504, 147, "AF", "DEPARTMENT OF THE AIR FORCE", 270, 1269, -999, 1539},
+					        {202504, 174, "HE", "DEPARTMENT OF HEALTH AND HUMAN SERVICES", 158, 2554, -2396, 2712},
+					        {202506, 419, "HS", "DEPARTMENT OF HOMELAND SECURITY", 1505, 1551, -46, 3056},
+					        {202507, 612, "NN", "NAT AERONAUTICS AND SPACE ADMINISTRATION", 0, 51, -51, 51},
+					        {202503, 49, "FL", "FARM CREDIT ADMINISTRATION", 0, 4, -4, 4},
+					        {202503, 63, "GW", "INTER BOUND AND WATER COMM U.S. SECTION", 0, 1, -1, 1},
+					        {202505, 356, "DN", "DEPARTMENT OF ENERGY", 30, 163, -133, 193},
+					        {202505, 364, "PU", "PEACE CORPS", 0, 16, -16, 16},
+					        {202503, 115, "ST", "DEPARTMENT OF STATE", 41, 311, -270, 352},
+					        {202505, 319, "FW", "OFFICE OF SPECIAL COUNSEL", 0, 1, -1, 1},
+					        {202503, 31, "DJ", "DEPARTMENT OF JUSTICE", 336, 824, -488, 1160},
+					        {202504, 243, "FR", "FEDERAL RESERVE SYSTEM", 1, 45, -44, 46},
+					        {202506, 459, "BD", "MERIT SYSTEMS PROTECTION BOARD", 0, 1, -1, 1},
+					        {202507, 604, "LP", "GOVERNMENT PRINTING OFFICE", 10, 6, 4, 16},
+					        {202503, 1, "AA", "ADMIN CONFERENCE OF THE UNITED STATES", 0, 1, -1, 1},
+					        {202507, 637, "TC", "U.S. INTERNATIONAL TRADE COMMISSION", 0, 4, -4, 4},
+					        {202505, 326, "NF", "NATIONAL SCIENCE FOUNDATION", 0, 17, -17, 17},
+					        {202504, 186, "JL", "JUDICIAL BRANCH", 0, 2, -2, 2},
+					        {202505, 311, "NL", "NATIONAL LABOR RELATIONS BOARD", 0, 21, -21, 21},
+					        {202505, 355, "RH", "ARMED FORCES RETIREMENT HOME", 1, 12, -11, 13},
+					        {202506, 516, "EP", "ENVIRONMENTAL PROTECTION AGENCY", 10, 103, -93, 113},
+					        {202503, 81, "KS", "CORP FOR NATIONAL AND COMMUNITY SERVICE", 0, 6, -6, 6},
+					        {202507, 573, "FT", "FEDERAL TRADE COMMISSION", 0, 18, -18, 18},
+					        {202507, 631, "SK", "CONSUMER PRODUCT SAFETY COMMISSION", 1, 15, -14, 16},
+					        {202504, 179, "FD", "FEDERAL DEPOSIT INSURANCE CORPORATION", 0, 73, -73, 73},
+					        {202507, 572, "FR", "FEDERAL RESERVE SYSTEM", 0, 44, -44, 44},
+					        {202507, 647, "WK", "FEDERAL PERMITTING IMPROVEMENT STEER", 2, 0, 2, 2},
+					        {202507, 591, "HS", "DEPARTMENT OF HOMELAND SECURITY", 958, 1560, -602, 2518},
+					        {202503, 21, "CE", "COUNCIL OF ECONOMIC ADVISERS", 4, 0, 4, 4},
+					        {202507, 529, "AR", "DEPARTMENT OF THE ARMY", 200, 1186, -986, 1386},
+					        {202504, 188, "CC", "COMMISSION ON CIVIL RIGHTS", 0, 1, -1, 1},
+					        {202504, 224, "GB", "DFC", 1, 10, -9, 11},
+					        {202503, 90, "NL", "NATIONAL LABOR RELATIONS BOARD", 0, 7, -7, 7},
+					        {202503, 9, "AR", "DEPARTMENT OF THE ARMY", 75, 1561, -1486, 1636},
+					        {202505, 277, "RE", "OFC OF NAVAJO AND HOPI INDIAN RELOCATION", 0, 1, -1, 1},
+					        {202505, 389, "EE", "EQUAL EMPLOYMENT OPPORTUNITY COMMISSION", 0, 23, -23, 23},
+					        {202507, 628, "RS", "FED MINE SAFETY AND HEALTH REVIEW CMSN", 0, 2, -2, 2},
+					        {202506, 503, "FR", "FEDERAL RESERVE SYSTEM", 1, 62, -61, 63},
+					        {202507, 621, "QQ", "OFFICE OF NATIONAL DRUG CONTROL POLICY", 0, 1, -1, 1},
+					        {202504, 252, "VA", "DEPARTMENT OF VETERANS AFFAIRS", 1175, 3991, -2816, 5166},
+					        {202507, 629, "SB", "SMALL BUSINESS ADMINISTRATION", 10, 48, -38, 58},
+					        {202503, 99, "OP", "OFFICE OF PANDEMIC PREPAREDNESS", 0, 1, -1, 1},
+					        {202503, 73, "HU", "DEPARTMENT OF HOUSING AND URBAN DEVELOPMENT", 20, 131, -111, 151},
+					        {202506, 394, "GS", "GENERAL SERVICES ADMINISTRATION", 3, 58, -55, 61},
+					        {202504, 236, "DJ", "DEPARTMENT OF JUSTICE", 355, 816, -461, 1171},
+					        {202505, 299, "TN", "OFFICE OF THE U.S. TRADE REPRESENTATIVE", 1, 4, -3, 5},
+					        {202507, 534, "BG", "PENSION BENEFIT GUARANTY CORPORATION", 0, 4, -4, 4},
+					        {202505, 321, "BG", "PENSION BENEFIT GUARANTY CORPORATION", 0, 7, -7, 7},
+					        {202504, 150, "CM", "DEPARTMENT OF COMMERCE", 33, 3247, -3214, 3280},
+					        {202504, 153, "AH", "NATIONAL FOUNDATION ON THE ARTS AND THE HUMANITIES", 0, 28, -28, 28},
+					        {202506, 451, "BG", "PENSION BENEFIT GUARANTY CORPORATION", 0, 4, -4, 4},
+					        {202505, 306, "DL", "DEPARTMENT OF LABOR", 19, 86, -67, 105},
+					        {202505, 358, "SS", "SELECTIVE SERVICE SYSTEM", 0, 2, -2, 2},
+					        {202506, 487, "NN", "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION", 1, 72, -71, 73},
+					        {202506, 432, "SK", "CONSUMER PRODUCT SAFETY COMMISSION", 0, 6, -6, 6},
+					        {202506, 414, "EQ", "COUNCIL ON ENVIR QUAL/OFC OF ENVIR QUAL", 1, 0, 1, 1},
+					        {202505, 307, "FL", "FARM CREDIT ADMINISTRATION", 1, 1, 0, 2},
+					        {202507, 596, "IF", "INTER-AMERICAN FOUNDATION", 0, 1, -1, 1},
+					        {202505, 293, "BW", "NUCLEAR WASTE TECHNICAL REVIEW BOARD", 0, 1, -1, 1},
+					        {202505, 347, "ZS", "U.S.-CHINA ECONOMIC & SECURITY REV CMSN", 3, 1, 2, 4},
+					        {202503, 42, "EQ", "COUNCIL ON ENVIR QUAL/OFC OF ENVIR QUAL", 1, 1, 0, 2},
+					        {202506, 458, "HU", "DEPARTMENT OF HOUSING AND URBAN DEVELOPMENT", 5, 96, -91, 101},
+					        {202505, 378, "LF", "FEDERAL ELECTION COMMISSION", 0, 1, -1, 1},
+					        {202505, 280, "AM", "U.S. AGENCY FOR INTERNATIONAL DEV", 0, 68, -68, 68},
+					        {202505, 276, "AF", "DEPARTMENT OF THE AIR FORCE", 255, 1390, -1135, 1645},
+					        {202505, 310, "GJ", "PRESIDIO TRUST", 0, 4, -4, 4},
+					        {202506, 506, "SB", "SMALL BUSINESS ADMINISTRATION", 11, 90, -79, 101},
+					        {202505, 385, "TW", "SURFACE TRANSPORTATION BOARD", 2, 4, -2, 6},
+					        {202507, 581, "GS", "GENERAL SERVICES ADMINISTRATION", 11, 72, -61, 83},
+					        {202503, 80, "JL", "JUDICIAL BRANCH", 3, 0, 3, 3},
+					        {202507, 618, "OM", "OFFICE OF PERSONNEL MANAGEMENT", 6, 43, -37, 49},
+					        {202505, 366, "DJ", "DEPARTMENT OF JUSTICE", 286, 1145, -859, 1431},
+					        {202504, 208, "HP", "ADV COUNCIL ON HISTORIC PRESERVATION", 0, 3, -3, 3},
+					        {202503, 53, "FT", "FEDERAL TRADE COMMISSION", 6, 31, -25, 37},
+					        {202507, 580, "GQ", "ELECTION ASSISTANCE COMMISSION", 0, 1, -1, 1},
+					        {202506, 434, "HE", "DEPARTMENT OF HEALTH AND HUMAN SERVICES", 165, 999, -834, 1164},
+					        {202506, 433, "NV", "DEPARTMENT OF THE NAVY", 460, 962, -502, 1422},
+					        {202504, 196, "NF", "NATIONAL SCIENCE FOUNDATION", 2, 13, -11, 15},
+					        {202505, 386, "EP", "ENVIRONMENTAL PROTECTION AGENCY", 16, 158, -142, 174},
+					        {202507, 640, "TR", "DEPARTMENT OF TREASURY", 16, 677, -661, 693},
+					        {202507, 620, "PU", "PEACE CORPS", 0, 8, -8, 8},
+					        {202507, 563, "EW", "TRADE AND DEVELOPMENT AGENCY", 0, 2, -2, 2},
+					        {202505, 370, "BO", "OFFICE OF MANAGEMENT AND BUDGET", 2, 13, -11, 15},
+					        {202506, 427, "TC", "U.S. INTERNATIONAL TRADE COMMISSION", 0, 8, -8, 8},
+					        {202506, 412, "AH", "NATIONAL FOUNDATION ON THE ARTS AND THE HUMANITIES", 0, 119, -119, 119},
+					        {202505, 266, "SZ", "SOCIAL SECURITY ADMINISTRATION", 3, 372, -369, 375},
+					        {202503, 13, "BF", "DEFENSE NUCLEAR FACILITIES SAFETY BOARD", 0, 1, -1, 1},
+					        {202503, 5, "AH", "NATIONAL FOUNDATION ON THE ARTS AND THE HUMANITIES", 0, 5, -5, 5},
+					        {202505, 281, "AG", "DEPARTMENT OF AGRICULTURE", 1303, 1385, -82, 2688},
+					        {202507, 601, "KS", "CORP FOR NATIONAL AND COMMUNITY SERVICE", 0, 3, -3, 3},
+					        {202504, 176, "DL", "DEPARTMENT OF LABOR", 24, 95, -71, 119},
+					        {202503, 92, "NN", "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION", 4, 90, -86, 94},
+					        {202507, 634, "ST", "DEPARTMENT OF STATE", 38, 73, -35, 111},
+					        {202506, 426, "EB", "EXPORT-IMPORT BANK OF THE UNITED STATES", 1, 6, -5, 7},
+					        {202505, 295, "HF", "FEDERAL HOUSING FINANCE AGENCY", 0, 11, -11, 11},
+					        {202505, 350, "RF", "FED RETIREMENT THRIFT INVESTMENT BOARD", 5, 5, 0, 10},
+					        {202504, 166, "EB", "EXPORT-IMPORT BANK OF THE UNITED STATES", 0, 3, -3, 3},
+					        {202507, 590, "HP", "ADV COUNCIL ON HISTORIC PRESERVATION", 0, 1, -1, 1},
+					        {202505, 316, "JL", "JUDICIAL BRANCH", 2, 3, -1, 5},
+					        {202503, 95, "NS", "NATIONAL SECURITY COUNCIL", 11, 5, 6, 16},
+					        {202506, 406, "AF", "DEPARTMENT OF THE AIR FORCE", 350, 1179, -829, 1529},
+					        {202503, 104, "RF", "FED RETIREMENT THRIFT INVESTMENT BOARD", 1, 2, -1, 3},
+					        {202503, 71, "HS", "DEPARTMENT OF HOMELAND SECURITY", 1476, 2029, -553, 3505},
+					        {202505, 338, "HP", "ADV COUNCIL ON HISTORIC PRESERVATION", 0, 2, -2, 2},
+					        {202505, 359, "CU", "NATIONAL CREDIT UNION ADMINISTRATION", 0, 5, -5, 5},
+					        {202504, 182, "GQ", "ELECTION ASSISTANCE COMMISSION", 0, 1, -1, 1},
+					        {202507, 642, "TW", "SURFACE TRANSPORTATION BOARD", 0, 2, -2, 2},
+					        {202503, 116, "SZ", "SOCIAL SECURITY ADMINISTRATION", 2, 718, -716, 720},
+					        {202505, 357, "NN", "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION", 10, 154, -144, 164},
+					        {202503, 55, "GB", "DFC", 0, 28, -28, 28},
+					        {202503, 86, "MC", "FEDERAL MARITIME COMMISSION", 2, 2, 0, 4},
+					        {202504, 244, "NK", "NATIONAL COUNCIL ON DISABILITY", 0, 1, -1, 1},
+					        {202504, 206, "CT", "COMMODITY FUTURES TRADING COMMISSION", 0, 12, -12, 12},
+					        {202506, 397, "IB", "U.S.AGENCY FOR GLOBAL MEDIA", 1, 4, -3, 5},
+					        {202506, 513, "IN", "DEPARTMENT OF THE INTERIOR", 1410, 482, 928, 1892},
+					        {202504, 183, "NQ", "NAT ARCHIVES AND RECORDS ADMINISTRATION", 0, 18, -18, 18},
+					        {202503, 2, "AB", "AMERICAN BATTLE MONUMENTS COMMISSION", 1, 0, 1, 1},
+					        {202504, 227, "NN", "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION", 5, 109, -104, 114},
+					        {202503, 38, "ED", "DEPARTMENT OF EDUCATION", 15, 368, -353, 383},
+					        {202507, 533, "BF", "DEFENSE NUCLEAR FACILITIES SAFETY BOARD", 0, 1, -1, 1},
+					        {202503, 32, "DL", "DEPARTMENT OF LABOR", 29, 109, -80, 138},
+					        {202506, 453, "SE", "SECURITIES AND EXCHANGE COMMISSION", 4, 24, -20, 28},
+					        {202506, 471, "KS", "CORP FOR NATIONAL AND COMMUNITY SERVICE", 0, 11, -11, 11},
+					        {202504, 207, "AN", "AFRICAN DEVELOPMENT FOUNDATION", 0, 1, -1, 1},
+					        {202504, 193, "SE", "SECURITIES AND EXCHANGE COMMISSION", 2, 137, -135, 139},
+					        {202504, 229, "CU", "NATIONAL CREDIT UNION ADMINISTRATION", 0, 8, -8, 8},
+					        {202503, 114, "SS", "SELECTIVE SERVICE SYSTEM", 0, 3, -3, 3},
+					        {202506, 460, "AR", "DEPARTMENT OF THE ARMY", 402, 1454, -1052, 1856},
+					        {202503, 59, "GJ", "PRESIDIO TRUST", 0, 2, -2, 2},
+					        {202507, 583, "GW", "INTER BOUND AND WATER COMM U.S. SECTION", 0, 2, -2, 2},
+					        {202507, 575, "GB", "DFC", 0, 6, -6, 6},
+					        {202503, 68, "HE", "DEPARTMENT OF HEALTH AND HUMAN SERVICES", 107, 1062, -955, 1169},
+					        {202503, 84, "LP", "GOVERNMENT PRINTING OFFICE", 7, 8, -1, 15},
+					        {202506, 461, "SM", "SMITHSONIAN INSTITUTION", 18, 32, -14, 50},
+					        {202503, 37, "EC", "OFFICE OF ADMINISTRATION", 2, 2, 0, 4},
+					        {202504, 155, "EQ", "COUNCIL ON ENVIR QUAL/OFC OF ENVIR QUAL", 2, 0, 2, 2},
+					        {202507, 542, "CF", "COMMISSION OF FINE ARTS", 0, 1, -1, 1},
+					        {202507, 553, "DN", "DEPARTMENT OF ENERGY", 15, 86, -71, 101},
+					        {202504, 238, "RR", "RAILROAD RETIREMENT BOARD", 0, 7, -7, 7},
+					        {202504, 169, "TN", "OFFICE OF THE U.S. TRADE REPRESENTATIVE", 2, 1, 1, 3},
+					        {202503, 110, "SB", "SMALL BUSINESS ADMINISTRATION", 16, 134, -118, 150},
+					        {202506, 444, "BF", "DEFENSE NUCLEAR FACILITIES SAFETY BOARD", 1, 1, 0, 2},
+					        {202503, 10, "AU", "FEDERAL LABOR RELATIONS AUTHORITY", 0, 1, -1, 1},
+					        {202503, 118, "TC", "U.S. INTERNATIONAL TRADE COMMISSION", 0, 12, -12, 12},
+					        {202507, 565, "FD", "FEDERAL DEPOSIT INSURANCE CORPORATION", 0, 62, -62, 62},
+					        {202503, 113, "SM", "SMITHSONIAN INSTITUTION", 19, 27, -8, 46},
+					        {202505, 294, "TB", "NATIONAL TRANSPORTATION SAFETY BOARD", 0, 6, -6, 6},
+					        {202505, 354, "GB", "DFC", 2, 9, -7, 11},
+					        {202503, 54, "FW", "OFFICE OF SPECIAL COUNSEL", 0, 3, -3, 3},
+					        {202506, 499, "FQ", "COURT SERVICES AND OFFENDER SUPERVISION AGENCY FOR THE DISTRICT OF COLUMBIA", 0, 5, -5, 5},
+					        {202504, 239, "FQ", "COURT SERVICES AND OFFENDER SUPERVISION AGENCY FOR THE DISTRICT OF COLUMBIA", 0, 5, -5, 5},
+					        {202507, 551, "DJ", "DEPARTMENT OF JUSTICE", 267, 889, -622, 1156},
+					        {202505, 372, "LP", "GOVERNMENT PRINTING OFFICE", 2, 9, -7, 11},
+					        {202506, 480, "RF", "FED RETIREMENT THRIFT INVESTMENT BOARD", 1, 0, 1, 1},
+					        {202503, 77, "IG", "COUNCIL OF INSP. GEN. ON INTEG.& EFFIC.", 0, 1, -1, 1},
+					        {202506, 422, "FC", "FEDERAL COMMUNICATIONS COMMISSION", 2, 23, -21, 25},
+					        {202506, 450, "EC", "OFFICE OF ADMINISTRATION", 5, 1, 4, 6},
+					        {202504, 177, "FL", "FARM CREDIT ADMINISTRATION", 0, 2, -2, 2},
+					        {202504, 230, "OS", "OCCUPATIONAL SAFETY & HEALTH REVIEW CMSN", 0, 2, -2, 2},
+					        {202504, 234, "PU", "PEACE CORPS", 0, 7, -7, 7},
+					        {202504, 228, "SS", "SELECTIVE SERVICE SYSTEM", 0, 1, -1, 1},
+					        {202507, 636, "TB", "NATIONAL TRANSPORTATION SAFETY BOARD", 1, 5, -4, 6},
+					        {202504, 217, "ZS", "U.S.-CHINA ECONOMIC & SECURITY REV CMSN", 1, 0, 1, 1},
+					        {202506, 518, "ST", "DEPARTMENT OF STATE", 207, 68, 139, 275},
+					        {202507, 639, "TN", "OFFICE OF THE U.S. TRADE REPRESENTATIVE", 4, 1, 3, 5},
+					        {202505, 340, "TD", "DEPARTMENT OF TRANSPORTATION", 273, 495, -222, 768},
+					        {202505, 363, "CE", "COUNCIL OF ECONOMIC ADVISERS", 2, 0, 2, 2},
+					        {202506, 493, "CE", "COUNCIL OF ECONOMIC ADVISERS", 3, 2, 1, 5},
+					        {202503, 17, "BO", "OFFICE OF MANAGEMENT AND BUDGET", 1, 7, -6, 8},
+					        {202506, 486, "DN", "DEPARTMENT OF ENERGY", 11, 136, -125, 147},
+					        {202507, 552, "DL", "DEPARTMENT OF LABOR", 12, 66, -54, 78},
+					        {202505, 336, "CT", "COMMODITY FUTURES TRADING COMMISSION", 1, 7, -6, 8},
+					        {202503, 87, "MI", "MILLENNIUM CHALLENGE CORPORATION", 0, 2, -2, 2},
+					        {202503, 58, "GG", "OFFICE OF GOVERNMENT ETHICS", 0, 3, -3, 3},
+					        {202506, 466, "CT", "COMMODITY FUTURES TRADING COMMISSION", 0, 3, -3, 3},
+					        {202506, 439, "FD", "FEDERAL DEPOSIT INSURANCE CORPORATION", 1, 326, -325, 327},
+					        {202503, 75, "IB", "U.S.AGENCY FOR GLOBAL MEDIA", 2, 79, -77, 81},
+					        {202506, 501, "VD", "PRIVACY AND CIVIL LIBERTIES OVERSIGHT", 0, 4, -4, 4},
+					        {202507, 527, "AN", "AFRICAN DEVELOPMENT FOUNDATION", 0, 2, -2, 2},
+					        {202505, 305, "DB", "PUBLIC INTEREST DECLASSIFICATION BOARD", 1, 0, 1, 1},
+					        {202504, 249, "DO", "OFC OF THE NAT CYBER DIR", 3, 0, 3, 3},
+					        {202505, 362, "NU", "NUCLEAR REGULATORY COMMISSION", 0, 67, -67, 67},
+					        {202503, 98, "OM", "OFFICE OF PERSONNEL MANAGEMENT", 6, 33, -27, 39},
+					        {202505, 344, "NP", "NATIONAL CAPITAL PLANNING COMMISSION", 0, 2, -2, 2},
+					        {202505, 335, "ED", "DEPARTMENT OF EDUCATION", 17, 70, -53, 87},
+					        {202504, 159, "HS", "DEPARTMENT OF HOMELAND SECURITY", 1221, 1439, -218, 2660},
+					        {202507, 526, "AM", "U.S. AGENCY FOR INTERNATIONAL DEV", 1, 2162, -2161, 2163},
+					        {202505, 292, "FC", "FEDERAL COMMUNICATIONS COMMISSION", 0, 26, -26, 26},
+					        {202505, 365, "NS", "NATIONAL SECURITY COUNCIL", 2, 7, -5, 9},
+					        {202507, 603, "LF", "FEDERAL ELECTION COMMISSION", 1, 2, -1, 3},
+					        {202506, 399, "UT", "UTAH RECLAMATN MITIGATN & CONSERVTN CMSN", 0, 1, -1, 1},
+					        {202505, 360, "OS", "OCCUPATIONAL SAFETY & HEALTH REVIEW CMSN", 0, 1, -1, 1},
+					        {202503, 83, "LF", "FEDERAL ELECTION COMMISSION", 0, 2, -2, 2},
+					        {202504, 191, "BG", "PENSION BENEFIT GUARANTY CORPORATION", 0, 6, -6, 6},
+					        {202503, 12, "BD", "MERIT SYSTEMS PROTECTION BOARD", 1, 1, 0, 2},
+					        {202507, 530, "AU", "FEDERAL LABOR RELATIONS AUTHORITY", 1, 3, -2, 4},
+					        {202503, 103, "RE", "OFC OF NAVAJO AND HOPI INDIAN RELOCATION", 0, 1, -1, 1},
+					        {202504, 242, "LP", "GOVERNMENT PRINTING OFFICE", 10, 4, 6, 14},
+					        {202504, 204, "MI", "MILLENNIUM CHALLENGE CORPORATION", 0, 1, -1, 1},
+					        {202504, 222, "AU", "FEDERAL LABOR RELATIONS AUTHORITY", 1, 1, 0, 2},
+					        {202507, 588, "HE", "DEPARTMENT OF HEALTH AND HUMAN SERVICES", 211, 4891, -4680, 5102},
+					        {202507, 549, "DD", "DEPARTMENT OF DEFENSE", 462, 1927, -1465, 2389},
+					        {202504, 167, "TC", "U.S. INTERNATIONAL TRADE COMMISSION", 0, 3, -3, 3},
+					        {202504, 247, "OM", "OFFICE OF PERSONNEL MANAGEMENT", 5, 100, -95, 105},
+					        {202506, 465, "ED", "DEPARTMENT OF EDUCATION", 15, 38, -23, 53},
+					        {202507, 587, "HD", "U.S. HOLOCAUST MEMORIAL MUSEUM", 0, 2, -2, 2},
+					        {202505, 303, "NV", "DEPARTMENT OF THE NAVY", 330, 980, -650, 1310},
+					        {202507, 607, "MI", "MILLENNIUM CHALLENGE CORPORATION", 0, 1, -1, 1},
+					        {202504, 200, "AR", "DEPARTMENT OF THE ARMY", 120, 1299, -1179, 1419},
+					        {202503, 76, "IF", "INTER-AMERICAN FOUNDATION", 0, 1, -1, 1},
+					        {202503, 39, "EE", "EQUAL EMPLOYMENT OPPORTUNITY COMMISSION", 0, 28, -28, 28},
+					        {202504, 172, "SK", "CONSUMER PRODUCT SAFETY COMMISSION", 1, 4, -3, 5},
+					        {202507, 610, "NL", "NATIONAL LABOR RELATIONS BOARD", 0, 14, -14, 14},
+					        {202504, 258, "ST", "DEPARTMENT OF STATE", 29, 292, -263, 321},
+					        {202505, 320, "EC", "OFFICE OF ADMINISTRATION", 2, 2, 0, 4},
+					        {202504, 173, "NV", "DEPARTMENT OF THE NAVY", 309, 839, -530, 1148},
+					        {202506, 441, "NL", "NATIONAL LABOR RELATIONS BOARD", 0, 11, -11, 11},
+					        {202505, 375, "IF", "INTER-AMERICAN FOUNDATION", 0, 1, -1, 1},
+					        {202506, 492, "NU", "NUCLEAR REGULATORY COMMISSION", 1, 26, -25, 27},
+					        {202505, 390, "EW", "TRADE AND DEVELOPMENT AGENCY", 1, 2, -1, 3}
+				    }
+				)
+

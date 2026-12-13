@@ -1,0 +1,303 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "64f590e66e058e0c3459",
+  "position": {
+    "x": 1198,
+    "y": 694,
+    "width": 283,
+    "height": 159,
+    "z": 106,
+    "tabOrder": 106
+  },
+  "visual": {
+    "visualType": "STANDALONEdeneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_agency"
+                    }
+                  },
+                  "Property": "agency_code"
+                }
+              },
+              "queryRef": "dim_agency.agency_code",
+              "nativeQueryRef": "agency_code",
+              "displayName": "Agency"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "workforce_monthly"
+                    }
+                  },
+                  "Property": "Dash Headcount"
+                }
+              },
+              "queryRef": "workforce_monthly.Dash Headcount",
+              "nativeQueryRef": "Dash Headcount",
+              "displayName": "HC"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "workforce_monthly"
+                    }
+                  },
+                  "Property": "Dash Headcount Change"
+                }
+              },
+              "queryRef": "workforce_monthly.Dash Headcount Change",
+              "nativeQueryRef": "Dash Headcount Change",
+              "displayName": "Delta"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "workforce_monthly"
+                    }
+                  },
+                  "Property": "Dash Headcount Rate"
+                }
+              },
+              "queryRef": "workforce_monthly.Dash Headcount Rate",
+              "nativeQueryRef": "Dash Headcount Rate",
+              "displayName": "Rate"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"width\":274,\"height\":150,\"padding\":0,\"autosize\":\"none\",\"data\":[{\"name\":\"dataset\"},{\"name\":\"current\",\"source\":\"dataset\",\"transform\":[{\"type\":\"filter\",\"expr\":\"isValid(datum.HC)\"},{\"type\":\"formula\",\"as\":\"Order\",\"expr\":\"indexof([''VA'',''SZ'',''HE'',''SE'',''AG''],datum.Agency)\"}]},{\"name\":\"lookup_rows\",\"source\":\"current\",\"transform\":[{\"type\":\"filter\",\"expr\":\"length(data(''current''))<60 || datum.Order>=0\"},{\"type\":\"formula\",\"as\":\"Priority\",\"expr\":\"length(data(''current''))<60 ? 0 : datum.Order\"},{\"type\":\"window\",\"ops\":[\"row_number\"],\"as\":[\"Row\"],\"sort\":{\"field\":[\"Priority\",\"Delta\",\"Agency\"],\"order\":[\"ascending\",\"ascending\",\"ascending\"]}},{\"type\":\"filter\",\"expr\":\"datum.Row<=5\"},{\"type\":\"formula\",\"as\":\"Y\",\"expr\":\"30+(datum.Row-1)*22\"}]},{\"name\":\"empty_lookup_rows\",\"values\":[{}],\"transform\":[{\"type\":\"filter\",\"expr\":\"length(data(''lookup_rows'')) == 0\"}]}],\"marks\":[{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":1},\"y\":{\"value\":6},\"text\":{\"value\":\"Mã\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":10},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":700},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":117},\"y\":{\"value\":6},\"text\":{\"value\":\"Kỳ này\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":10},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":700},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":194},\"y\":{\"value\":6},\"text\":{\"value\":\"Δ người\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":10},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":700},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":269},\"y\":{\"value\":6},\"text\":{\"value\":\"Δ %\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":10},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":700},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false},{\"type\":\"rule\",\"encode\":{\"update\":{\"x\":{\"value\":0},\"y\":{\"value\":17},\"x2\":{\"value\":272},\"y2\":{\"value\":17},\"stroke\":{\"value\":\"#d7e2e8\"},\"strokeWidth\":{\"value\":1}}},\"interactive\":false},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":0},\"width\":{\"value\":272},\"y\":{\"signal\":\"datum.Y-10\"},\"height\":{\"value\":21},\"fill\":{\"signal\":\"datum[''__selected__'']===''on'' ? ''#e3edf5'' : ''#ffffff''\"},\"fillOpacity\":{\"signal\":\"datum[''__selected__'']===''on'' ? 1 : .001\"},\"cursor\":{\"value\":\"pointer\"},\"tooltip\":{\"signal\":\"{''Cơ quan'':datum.Agency,''Headcount'':replace(replace(replace(format(datum.HC,'',.0f''), regexp('','', ''g''), ''|''), regexp(''[.]'',''g''), '',''), regexp(''[|]'', ''g''), ''.'')}\"}}},\"interactive\":true,\"name\":\"lookup_row\",\"from\":{\"data\":\"lookup_rows\"}},{\"type\":\"rule\",\"encode\":{\"update\":{\"x\":{\"value\":0},\"y\":{\"signal\":\"datum.Y+10\"},\"x2\":{\"value\":272},\"y2\":{\"signal\":\"datum.Y+10\"},\"stroke\":{\"value\":\"#e0e8ec\"},\"strokeWidth\":{\"value\":1}}},\"interactive\":false,\"from\":{\"data\":\"lookup_rows\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":1},\"y\":{\"field\":\"Y\"},\"text\":{\"field\":\"Agency\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#102b43\"},\"fontWeight\":{\"value\":750},\"align\":{\"value\":\"left\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"lookup_rows\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":117},\"y\":{\"field\":\"Y\"},\"text\":{\"signal\":\"replace(replace(replace(format(datum.HC,'',.0f''), regexp('','', ''g''), ''|''), regexp(''[.]'',''g''), '',''), regexp(''[|]'', ''g''), ''.'')\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#102b43\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"lookup_rows\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":194},\"y\":{\"field\":\"Y\"},\"text\":{\"signal\":\"isValid(datum.Delta) ? ((datum.Delta > 0 ? ''+'' : '''')+replace(replace(replace(format(datum.Delta,'',.0f''), regexp('','', ''g''), ''|''), regexp(''[.]'',''g''), '',''), regexp(''[|]'', ''g''), ''.'')) : ''—''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#102b43\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"lookup_rows\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":269},\"y\":{\"field\":\"Y\"},\"text\":{\"signal\":\"isValid(datum.Rate) ? (replace(format(datum.Rate,''+.2%''), ''.'', '','')) : ''—''\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#102b43\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"right\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"lookup_rows\"}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":137.0},\"y\":{\"value\":75.0},\"text\":{\"value\":\"Không có dữ liệu trong bộ lọc hiện tại\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":12},\"fill\":{\"value\":\"#3d566c\"},\"fontWeight\":{\"value\":400},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"}}},\"interactive\":false,\"from\":{\"data\":\"empty_lookup_rows\"}}],\"scales\":[],\"signals\":[{\"name\":\"pbiCrossFilterSelection\",\"value\":null,\"on\":[{\"events\":{\"source\":\"scope\",\"type\":\"mouseup\",\"markname\":\"lookup_row\",\"filter\":[\"event.button === 0\"]},\"update\":\"pbiCrossFilterApply(event, \\\"datum[''Agency''] == _{Agency}_\\\")\"},{\"events\":{\"source\":\"view\",\"type\":\"mouseup\",\"filter\":[\"event.button === 0 && (!event.item || indexof([\\\"lookup_row\\\"],event.item.mark.name) < 0)\"]},\"update\":\"pbiCrossFilterClear()\"}]}]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"background\": null, \"font\": \"Segoe UI\"}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vega'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenuSelector": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "selectionMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'advanced'"
+                }
+              }
+            },
+            "selectionMaxDataPoints": {
+              "expr": {
+                "Literal": {
+                  "Value": "240D"
+                }
+              }
+            },
+            "logLevel": {
+              "expr": {
+                "Literal": {
+                  "Value": "2D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "display": [
+        {
+          "properties": {
+            "scrollbarOpacity": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualTooltip": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "type": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Canvas'"
+                }
+              }
+            },
+            "section": {
+              "expr": {
+                "Literal": {
+                  "Value": "'ttagencybbb0000000a1'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

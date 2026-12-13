@@ -1,0 +1,13 @@
+table dash_flow_component
+	lineageTag: 3624ac14-80c3-4d0f-b725-dddc2dd835e0
+
+	column component
+		dataType: string
+		lineageTag: 08772bf2-1b63-456f-aeaa-2fa68eb67747
+		summarizeBy: none
+		sourceColumn: component
+
+	partition dash_flow_component = m
+		mode: import
+		source = #table(type table [component = text], {{"Tiếp nhận"}, {"Rời cơ quan"}, {"Chênh lệch"}})
+

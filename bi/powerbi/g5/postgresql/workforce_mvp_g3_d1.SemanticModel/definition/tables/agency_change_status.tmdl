@@ -1,0 +1,38 @@
+table agency_change_status
+	lineageTag: da2ee623-3e29-52ad-9c27-5a0a1c20f220
+
+	measure 'Số cơ quan theo trạng thái' =
+			VAR Target = SELECTEDVALUE ( agency_change_status[status_id] )
+			VAR Agencies = FILTER (
+			    ADDCOLUMNS (
+			        FILTER ( VALUES ( dim_agency[agency_code] ), NOT ISBLANK ( dim_agency[agency_code] ) ),
+			        "@Current", [K01 Headcount], "@Delta", [K02 Change]
+			    ), NOT ISBLANK ( [@Current] )
+			)
+			RETURN
+			    IF ( ISBLANK ( Target ), COUNTROWS ( Agencies ),
+			        COUNTROWS ( FILTER ( Agencies,
+			            VAR Change = [@Delta]
+			            RETURN SWITCH ( TRUE (), ISBLANK ( Change ), 4, Change < 0, 1, Change > 0, 2, 3 ) = Target
+			        ) )
+			    )
+		formatString: #,0
+		lineageTag: b17271fa-01f0-53ce-a75f-17db0868ea26
+
+	column status_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: [status_id]
+
+	column status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: [status]
+		sortByColumn: status_id
+
+	partition agency_change_status = calculated
+		mode: import
+		source =
+			DATATABLE ( "status_id", INTEGER, "status", STRING,
+			    { {1, "Giảm"}, {2, "Tăng"}, {3, "Không đổi"}, {4, "Thiếu kỳ trước"} } )

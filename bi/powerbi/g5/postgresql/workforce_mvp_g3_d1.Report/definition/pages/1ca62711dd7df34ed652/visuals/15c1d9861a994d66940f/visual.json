@@ -1,0 +1,153 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "15c1d9861a994d66940f",
+  "position": {
+    "x": 251,
+    "y": 225,
+    "z": 104,
+    "height": 607,
+    "width": 1225,
+    "tabOrder": 104
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "personnel_action_timing_monthly"
+                    }
+                  },
+                  "Property": "report_month_label"
+                }
+              },
+              "queryRef": "personnel_action_timing_monthly.report_month_label",
+              "nativeQueryRef": "report_month_label",
+              "displayName": "Tháng báo cáo"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "personnel_action_timing_monthly"
+                    }
+                  },
+                  "Property": "effective_month_label"
+                }
+              },
+              "queryRef": "personnel_action_timing_monthly.effective_month_label",
+              "nativeQueryRef": "effective_month_label",
+              "displayName": "Tháng hiệu lực"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "personnel_action_timing_monthly"
+                    }
+                  },
+                  "Property": "family_label"
+                }
+              },
+              "queryRef": "personnel_action_timing_monthly.family_label",
+              "nativeQueryRef": "family_label",
+              "displayName": "Nhóm hành động"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "personnel_action_timing_monthly"
+                    }
+                  },
+                  "Property": "G5 Lookup Reconcile Count"
+                }
+              },
+              "queryRef": "personnel_action_timing_monthly.G5 Lookup Reconcile Count",
+              "nativeQueryRef": "G5 Lookup Reconcile Count",
+              "displayName": "Lượt cần đối soát"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "grid": [
+        {
+          "properties": {
+            "rowPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "4D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

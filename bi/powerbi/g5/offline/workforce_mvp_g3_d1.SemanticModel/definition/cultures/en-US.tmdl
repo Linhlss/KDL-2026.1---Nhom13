@@ -1,0 +1,1619 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "dim_agency.dash_size": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_agency",
+			          "ConceptualProperty": "dash_size"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Band": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_agency.dash_status": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_agency",
+			          "ConceptualProperty": "dash_status"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Status": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_agency.dashboard_treemap_group": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_agency",
+			          "ConceptualProperty": "dashboard_treemap_group"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Agency": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_agency.agency_code": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_agency",
+			          "ConceptualProperty": "agency_code"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Agency": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Cơ quan": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "workforce_geo.geo_agencies": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "workforce_geo",
+			          "ConceptualProperty": "Geo Agencies"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "N": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "workforce_geo.geo_snapshot": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "workforce_geo",
+			          "ConceptualProperty": "Geo Snapshot"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "HC": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Kỳ này (người)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "workforce_geo.state_fips": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "workforce_geo",
+			          "ConceptualProperty": "state_fips"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Fips": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "workforce_geo.geo_trend_snapshot": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "workforce_geo",
+			          "ConceptualProperty": "Geo Trend Snapshot"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "HC": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "workforce_geo.geo_change": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "workforce_geo",
+			          "ConceptualProperty": "Geo Change"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Delta": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Thay đổi (người)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "workforce_geo.geo_rate": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "workforce_geo",
+			          "ConceptualProperty": "Geo Rate"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Rate": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Thay đổi (%)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "workforce_geo.geo_top_five": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "workforce_geo",
+			          "ConceptualProperty": "Geo Top Five"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Top": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "workforce_geo.geo_trend_change": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "workforce_geo",
+			          "ConceptualProperty": "Geo Trend Change"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Delta": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "workforce_geo.geo_national_share": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "workforce_geo",
+			          "ConceptualProperty": "Geo National Share"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Tỷ trọng liên bang": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "workforce_geo.geo_prior": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "workforce_geo",
+			          "ConceptualProperty": "Geo Prior"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Kỳ trước (người)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "workforce_geo.geo_period_status": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "workforce_geo",
+			          "ConceptualProperty": "Geo Period Status"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Trạng thái": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_month.month_label": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_month",
+			          "ConceptualProperty": "month_label"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Month": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dash_period.dash_month_label": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dash_period",
+			          "ConceptualProperty": "Dash Month Label"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Focus": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dash_period.dash_previous_label": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dash_period",
+			          "ConceptualProperty": "Dash Previous Label"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Previous": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dash_period.dash_default_scope": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dash_period",
+			          "ConceptualProperty": "Dash Default Scope"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "DefaultScope": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dash_period.dash_agency_label": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dash_period",
+			          "ConceptualProperty": "Dash Agency Label"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Org": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dash_period.dash_tooltip_title": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dash_period",
+			          "ConceptualProperty": "Dash Tooltip Title"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Cơ quan và kỳ": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_action_category.dash_flow_group": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_action_category",
+			          "ConceptualProperty": "dash_flow_group"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Action": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_action_category.k02_change": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_action_category",
+			          "ConceptualProperty": "K02 Change"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Delta": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Thay đổi": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_action_category.k03_mom_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_action_category",
+			          "ConceptualProperty": "K03 MoM %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Rate": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "%": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Thay đổi %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_action_category.k02_growth": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_action_category",
+			          "ConceptualProperty": "K02 Growth"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Thay đổi": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_action_category.k04_agency_share": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_action_category",
+			          "ConceptualProperty": "K04 Agency Share"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Tỷ trọng": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_action_category.k01_prev": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_action_category",
+			          "ConceptualProperty": "K01 Prev"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Kỳ trước": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_action_category.family_label": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_action_category",
+			          "ConceptualProperty": "family_label"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Loại": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_action_category.category_label": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_action_category",
+			          "ConceptualProperty": "category_label"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Hành động chi tiết": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_action_category.k02_decline": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_action_category",
+			          "ConceptualProperty": "K02 Decline"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Thay đổi": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_action_category.k03_decline": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_action_category",
+			          "ConceptualProperty": "K03 Decline"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Thay đổi %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_action_category.k03_growth": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_action_category",
+			          "ConceptualProperty": "K03 Growth"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Thay đổi %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "personnel_flows_category_monthly.dash_flow_in": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "personnel_flows_category_monthly",
+			          "ConceptualProperty": "Dash Flow In"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "In": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Tiếp nhận (lượt)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "personnel_flows_category_monthly.dash_flow_out": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "personnel_flows_category_monthly",
+			          "ConceptualProperty": "Dash Flow Out"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Out": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Rời cơ quan (lượt)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "personnel_flows_category_monthly.flow_in_raw": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "personnel_flows_category_monthly",
+			          "ConceptualProperty": "Flow In Raw"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "In": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "personnel_flows_category_monthly.flow_out_raw": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "personnel_flows_category_monthly",
+			          "ConceptualProperty": "Flow Out Raw"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Out": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "personnel_flows_category_monthly.dash_flow_net": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "personnel_flows_category_monthly",
+			          "ConceptualProperty": "Dash Flow Net"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Net": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Chênh lệch (lượt)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "personnel_flows_category_monthly.dash_flow_ratio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "personnel_flows_category_monthly",
+			          "ConceptualProperty": "Dash Flow Ratio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Ratio": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "personnel_flows_category_monthly.k06k07_events": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "personnel_flows_category_monthly",
+			          "ConceptualProperty": "K06+K07 Events"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Số lượt": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dash_flow_component.component": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dash_flow_component",
+			          "ConceptualProperty": "component"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Component": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "workforce_monthly.dash_headcount_rate": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "workforce_monthly",
+			          "ConceptualProperty": "Dash Headcount Rate"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Rate": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "workforce_monthly.dash_headcount": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "workforce_monthly",
+			          "ConceptualProperty": "Dash Headcount"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "HC": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "workforce_monthly.dash_headcount_change": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "workforce_monthly",
+			          "ConceptualProperty": "Dash Headcount Change"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Delta": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "workforce_monthly.dash_headcount_prior": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "workforce_monthly",
+			          "ConceptualProperty": "Dash Headcount Prior"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Prev": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "workforce_monthly.d4_in_focus": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "workforce_monthly",
+			          "ConceptualProperty": "D4 In Focus"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "In": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "workforce_monthly.d4_out_focus": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "workforce_monthly",
+			          "ConceptualProperty": "D4 Out Focus"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Out": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "workforce_monthly.d4_agency_index": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "workforce_monthly",
+			          "ConceptualProperty": "D4 Agency Index"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Local": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "workforce_monthly.d4_benchmark_index": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "workforce_monthly",
+			          "ConceptualProperty": "D4 Benchmark Index"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Benchmark": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "workforce_monthly.k01_headcount": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "workforce_monthly",
+			          "ConceptualProperty": "K01 Headcount"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "HC": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Headcount": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Kỳ này": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "workforce_monthly.period_status": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "workforce_monthly",
+			          "ConceptualProperty": "Period Status"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Trạng thái": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "report_refresh.model_refresh_note": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "report_refresh",
+			          "ConceptualProperty": "Model Refresh Note"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Làm mới mô hình": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "personnel_action_timing_monthly.effective_month_label": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "personnel_action_timing_monthly",
+			          "ConceptualProperty": "effective_month_label"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Tháng hiệu lực": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Hiệu lực": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "personnel_action_timing_monthly.family_label": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "personnel_action_timing_monthly",
+			          "ConceptualProperty": "family_label"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Nhóm hành động": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Nhóm": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "personnel_action_timing_monthly.report_month_label": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "personnel_action_timing_monthly",
+			          "ConceptualProperty": "report_month_label"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Báo cáo": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Tháng báo cáo": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "personnel_action_timing_monthly.lượt_cần_đối_chiếu": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "personnel_action_timing_monthly",
+			          "ConceptualProperty": "Lượt cần đối chiếu"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Lượt": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "personnel_action_timing_monthly.lượt_theo_tháng_báo_cáo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "personnel_action_timing_monthly",
+			          "ConceptualProperty": "Lượt theo tháng báo cáo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Tháng báo cáo": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "personnel_action_timing_monthly.lượt_theo_tháng_hiệu_lực": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "personnel_action_timing_monthly",
+			          "ConceptualProperty": "Lượt theo tháng hiệu lực"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Tháng hiệu lực": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "timing_period.month_label": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "timing_period",
+			          "ConceptualProperty": "month_label"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Tháng báo cáo": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "personnel_flows_monthly.k06_accessions": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "personnel_flows_monthly",
+			          "ConceptualProperty": "K06 Accessions"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "In": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Tiếp nhận": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "personnel_flows_monthly.k07_separations": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "personnel_flows_monthly",
+			          "ConceptualProperty": "K07 Separations"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Out": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Rời cơ quan": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "personnel_flows_monthly.k08_event_difference": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "personnel_flows_monthly",
+			          "ConceptualProperty": "K08 Event Difference"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Net": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Chênh lệch": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "agency_history_month.month_label": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "agency_history_month",
+			          "ConceptualProperty": "month_label"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Tháng": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "agency_history_month.history_headcount": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "agency_history_month",
+			          "ConceptualProperty": "History Headcount"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Quy mô (người)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "agency_history_month.history_change": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "agency_history_month",
+			          "ConceptualProperty": "History Change"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Thay đổi (người)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "agency_history_month.history_mom_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "agency_history_month",
+			          "ConceptualProperty": "History MoM %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Thay đổi (%)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "agency_history_month.history_period_status": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "agency_history_month",
+			          "ConceptualProperty": "History Period Status"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Trạng thái": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "agency_history_month.history_accessions": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "agency_history_month",
+			          "ConceptualProperty": "History Accessions"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Tiếp nhận (lượt)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "agency_history_month.history_separations": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "agency_history_month",
+			          "ConceptualProperty": "History Separations"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Rời cơ quan (lượt)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+

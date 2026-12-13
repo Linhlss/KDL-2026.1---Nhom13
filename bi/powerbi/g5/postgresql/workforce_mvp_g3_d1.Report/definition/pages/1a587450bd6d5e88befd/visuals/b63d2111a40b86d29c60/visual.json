@@ -1,0 +1,231 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "b63d2111a40b86d29c60",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "width": 1521,
+    "height": 933,
+    "z": 1,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "STANDALONEdeneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dash_period"
+                    }
+                  },
+                  "Property": "Dash Agency Label"
+                }
+              },
+              "queryRef": "dash_period.Dash Agency Label",
+              "nativeQueryRef": "Dash Agency Label",
+              "displayName": "Scope"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"width\":1512,\"height\":924,\"padding\":0,\"autosize\":\"none\",\"data\":[{\"name\":\"dataset\"}],\"scales\":[],\"signals\":[],\"marks\":[{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":0},\"y\":{\"value\":0},\"x2\":{\"value\":1512},\"y2\":{\"value\":924},\"fill\":{\"value\":\"#F2F5F6\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":0},\"y\":{\"value\":0},\"x2\":{\"value\":216},\"y2\":{\"value\":924},\"fill\":{\"value\":\"#573817\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":0},\"y\":{\"value\":0},\"x2\":{\"value\":1512},\"y2\":{\"value\":5},\"fill\":{\"value\":\"#93591F\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":43},\"text\":{\"value\":\"NHÓM 13 · DW & BI\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":13},\"fill\":{\"value\":\"#FFFFFF\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":81},\"text\":{\"value\":\"Tra cứu\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":24},\"fill\":{\"value\":\"#FFFFFF\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":111},\"text\":{\"value\":\"biến động\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":24},\"fill\":{\"value\":\"#FFFFFF\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rule\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":150},\"x2\":{\"value\":197},\"y2\":{\"value\":150},\"stroke\":{\"value\":\"#738297\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":239},\"y\":{\"value\":104},\"text\":{\"value\":\"Tra cứu biến động theo cơ quan\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":29},\"fill\":{\"value\":\"#112B42\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":239},\"y\":{\"value\":134},\"text\":{\"value\":\"Đối chiếu đầy đủ hai kỳ và trạng thái dữ liệu của từng cơ quan.\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":14},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":474},\"text\":{\"value\":\"CÁCH ĐỌC\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":12},\"fill\":{\"value\":\"#E9EFF3\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":496},\"text\":{\"value\":\"Kiểm tra kỳ trước\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":12},\"fill\":{\"value\":\"#FFFFFF\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":518},\"text\":{\"value\":\"và kỳ đang chọn.\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":12},\"fill\":{\"value\":\"#FFFFFF\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":540},\"text\":{\"value\":\"Có thể lọc theo mã cơ quan.\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":12},\"fill\":{\"value\":\"#FFFFFF\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":876},\"text\":{\"value\":\"Dữ liệu OPM EHRI\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":12},\"fill\":{\"value\":\"#FFFFFF\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":894},\"text\":{\"value\":\"03–07/2025\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":12},\"fill\":{\"value\":\"#FFFFFF\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":239},\"y\":{\"value\":25},\"x2\":{\"value\":546},\"y2\":{\"value\":66},\"fill\":{\"value\":\"#FFFFFF\"},\"cornerRadius\":{\"value\":8},\"stroke\":{\"value\":\"#D5E0E7\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":392.5},\"y\":{\"value\":46},\"text\":{\"value\":\"D1 · Tổng quan\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":14},\"fill\":{\"value\":\"#365570\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"},\"align\":{\"value\":\"center\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":555},\"y\":{\"value\":25},\"x2\":{\"value\":861},\"y2\":{\"value\":66},\"fill\":{\"value\":\"#FFFFFF\"},\"cornerRadius\":{\"value\":8},\"stroke\":{\"value\":\"#D5E0E7\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":708.0},\"y\":{\"value\":46},\"text\":{\"value\":\"D2 · Luồng nhân sự\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":14},\"fill\":{\"value\":\"#365570\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"},\"align\":{\"value\":\"center\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":870},\"y\":{\"value\":25},\"x2\":{\"value\":1177},\"y2\":{\"value\":66},\"fill\":{\"value\":\"#F7EFE5\"},\"cornerRadius\":{\"value\":8},\"stroke\":{\"value\":\"#93591F\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":1023.5},\"y\":{\"value\":46},\"text\":{\"value\":\"D3 · Thay đổi\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":14},\"fill\":{\"value\":\"#93591F\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"},\"align\":{\"value\":\"center\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":1186},\"y\":{\"value\":25},\"x2\":{\"value\":1489},\"y2\":{\"value\":66},\"fill\":{\"value\":\"#FFFFFF\"},\"cornerRadius\":{\"value\":8},\"stroke\":{\"value\":\"#D5E0E7\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":1337.5},\"y\":{\"value\":46},\"text\":{\"value\":\"D4 · Lệch kỳ\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":14},\"fill\":{\"value\":\"#365570\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"},\"align\":{\"value\":\"center\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":239},\"y\":{\"value\":159},\"x2\":{\"value\":1489},\"y2\":{\"value\":855},\"fill\":{\"value\":\"#FFFFFF\"},\"cornerRadius\":{\"value\":10},\"stroke\":{\"value\":\"#D5E0E7\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":253},\"y\":{\"value\":183},\"text\":{\"value\":\"Đối chiếu snapshot theo mã cơ quan\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":15},\"fill\":{\"value\":\"#112B42\"},\"fontWeight\":{\"value\":\"bold\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"value\":253},\"y\":{\"value\":207},\"text\":{\"value\":\"Dấu “Thiếu một kỳ” cho biết chưa đủ dữ liệu để tính chênh lệch.\"},\"font\":{\"value\":\"Segoe UI\"},\"fontSize\":{\"value\":11},\"fill\":{\"value\":\"#436179\"},\"fontWeight\":{\"value\":\"normal\"},\"baseline\":{\"value\":\"middle\"}}}},{\"type\":\"rect\",\"encode\":{\"update\":{\"x\":{\"value\":19},\"y\":{\"value\":177},\"x2\":{\"value\":197},\"y2\":{\"value\":314},\"fill\":{\"value\":\"#F8FAFC\"},\"cornerRadius\":{\"value\":10}}}},{\"type\":\"rule\",\"encode\":{\"update\":{\"x\":{\"value\":31},\"y\":{\"value\":242},\"x2\":{\"value\":185},\"y2\":{\"value\":242},\"stroke\":{\"value\":\"#CCD8E1\"}}}}],\"axes\":[]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"background\": null, \"font\": \"Segoe UI\"}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vega'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenuSelector": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "selectionMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'advanced'"
+                }
+              }
+            },
+            "selectionMaxDataPoints": {
+              "expr": {
+                "Literal": {
+                  "Value": "240D"
+                }
+              }
+            },
+            "logLevel": {
+              "expr": {
+                "Literal": {
+                  "Value": "2D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualTooltip": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,8 +1,10 @@
 # Federal Workforce Intelligence — Nhóm 13
 
-## Bản G5 để chuẩn bị báo cáo · 12/12/2026
+## Bản chính Power BI G5
 
-[Mở gói bàn giao G5](handoff/G5_REPORT/README.md) để tải PBIP v16 tích hợp, xem ảnh D1–D4 đã kiểm, sơ đồ tiến độ và phần slide từng thành viên phụ trách.
+Mở [G5 ngoại tuyến](bi/powerbi/g5/offline/Nhom13_G5_Ban_Chinh_N17.pbip) trong Power BI Desktop trên Windows. Clone hoặc tải cả repo để giữ các thư mục Report và SemanticModel đi cùng tệp PBIP. Bản này dùng dữ liệu tổng hợp từ 03–07/2025.
+
+Xem [cách mở bản kết nối PostgreSQL và gói bàn giao](handoff/G5_REPORT/README.md).
 
 ## Bản kỹ thuật dùng chung G5
 

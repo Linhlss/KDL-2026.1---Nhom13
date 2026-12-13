@@ -1,0 +1,304 @@
+table workforce_monthly
+	lineageTag: 4fefcf98-76f6-4dfa-acab-f3424bf3d308
+
+	measure 'K01 Headcount' = IF ( HASONEVALUE ( dim_month[month_key] ), SUM ( workforce_monthly[headcount] ), BLANK () )
+		formatString: #,0
+		lineageTag: 494ed10b-dd58-4e2e-a128-58383c336c9f
+
+	measure 'MoM Status' =
+			
+			VAR x = [K03 MoM %]
+			RETURN
+			    SWITCH ( TRUE (),
+			        ISBLANK ( x ), "Chưa có kỳ trước",
+			        x <= -0.01,    "Giảm mạnh",
+			        x < 0,         "Giảm nhẹ",
+			        "Không giảm" )
+		lineageTag: 8a93c739-e1e6-481e-91b3-dc0a13aa0a34
+
+	measure 'MoM Color' =
+			
+			SWITCH ( [MoM Status],
+			    "Chưa có kỳ trước", "#5B6877",
+			    "Giảm mạnh",        "#C62828",
+			    "Giảm nhẹ",         "#8A4B00",
+			    "#2E7D32" )
+		lineageTag: 6190b9fd-2e9e-4bd7-85f4-c87cf210b94d
+
+	measure 'Period Status' = IF ( ISBLANK ( [K01 Prev] ) || ISBLANK ( [K01 Headcount] ), "⚠ Thiếu một kỳ", "✓ Đủ hai kỳ" )
+		lineageTag: afeeac01-c80c-4a84-984b-c767fa26abf6
+
+	measure 'Quy mô kỳ trước · nghìn người' =
+			VAR Previous = [K01 Prev]
+			RETURN IF ( Previous >= 1000 && NOT ISBLANK ( [K01 Headcount] ), DIVIDE ( Previous, 1000 ) )
+		formatString: #,0.#
+		lineageTag: cabca2e5-656b-574d-a77b-e06531049fdd
+
+	measure 'Thay đổi tương đối · cơ quan từ 1.000 người' =
+			IF ( NOT ISBLANK ( [Quy mô kỳ trước · nghìn người] ), [K03 MoM %] )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 3d477316-59c2-5098-a159-1bc524d329bf
+
+	measure 'D1 Chỉ số quy mô' =
+			VAR BaseCount =
+			    CALCULATE ( [K01 Headcount], REMOVEFILTERS ( dim_month ), dim_month[month_key] = 202503 )
+			RETURN DIVIDE ( 100 * [K01 Headcount], BaseCount )
+		formatString: 0.0
+		lineageTag: 37ca6e4a-7fec-5e29-8444-0e818c5680d2
+
+	measure 'D3 Màu biến động' =
+			VAR Delta = [K02 Change]
+			RETURN SWITCH ( TRUE (), ISBLANK ( Delta ), "#526979", Delta < 0, "#A43D35", Delta > 0, "#146E67", "#142C3C" )
+		lineageTag: 8076075f-0960-5bdd-adf1-d54c7f4786ef
+
+	measure 'D3 Trục quy mô' =
+			VAR Agency = SELECTEDVALUE ( d3_agency[agency_code] )
+			RETURN IF (
+			    NOT ISBLANK ( Agency ),
+			    CALCULATE ( [Quy mô kỳ trước · nghìn người], REMOVEFILTERS ( dim_agency ),
+			        TREATAS ( { Agency }, dim_agency[agency_code] ) )
+			)
+		formatString: 0.0
+		lineageTag: 1ffbd73b-16a5-55a9-9d26-c0ed83349a07
+
+	measure 'D3 Tỷ lệ điểm' =
+			VAR Agency = SELECTEDVALUE ( d3_agency[agency_code] )
+			RETURN IF (
+			    NOT ISBLANK ( Agency ),
+			    CALCULATE ( [Thay đổi tương đối · cơ quan từ 1.000 người], REMOVEFILTERS ( dim_agency ),
+			        TREATAS ( { Agency }, dim_agency[agency_code] ) )
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 50dcfac1-b754-52a1-ae70-0e9c7ef1dcad
+
+	measure 'D3 Nhóm điểm' =
+			VAR Agency = SELECTEDVALUE ( d3_agency[agency_code] )
+			VAR SelectedAgency = SELECTEDVALUE ( dim_agency[agency_code] )
+			VAR Rate = [D3 Tỷ lệ điểm]
+			RETURN SWITCH ( TRUE (),
+			    ISBLANK ( Rate ), BLANK (),
+			    NOT ISBLANK ( SelectedAgency ) && Agency = SelectedAgency && Rate < 0, "Giảm",
+			    NOT ISBLANK ( SelectedAgency ) && Agency = SelectedAgency && Rate > 0, "Tăng",
+			    NOT ISBLANK ( SelectedAgency ) && Agency = SelectedAgency, "Không đổi",
+			    "Đối chiếu"
+			)
+		lineageTag: 2ab5210f-295e-50cf-80db-83f7a2d8bcc2
+
+	measure 'D3 Tỷ lệ scatter' =
+			VAR Series = SELECTEDVALUE ( d3_point_group[nhom] )
+			RETURN IF ( Series = [D3 Nhóm điểm], [D3 Tỷ lệ điểm] )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: f3e0eab2-782c-5d88-89be-0f04d2c5747c
+
+	measure 'D3 Quy mô scatter' =
+			IF ( NOT ISBLANK ( [D3 Tỷ lệ scatter] ), [D3 Trục quy mô] )
+		formatString: 0.0
+		lineageTag: 97643173-2552-5014-9cc7-608160a7f531
+
+	measure 'D3 Chênh lệch điểm' =
+			VAR Agency = SELECTEDVALUE ( d3_agency[agency_code] )
+			RETURN IF ( NOT ISBLANK ( [D3 Tỷ lệ scatter] ),
+			    CALCULATE ( [K02 Change], REMOVEFILTERS ( dim_agency ), TREATAS ( { Agency }, dim_agency[agency_code] ) )
+			)
+		formatString: #,0
+		lineageTag: 46e6666c-a341-5904-9f34-3962ec138e42
+
+	measure 'D3 Lịch sử thay đổi' =
+			VAR Agency = SELECTEDVALUE ( d3_agency[agency_code] )
+			VAR SelectedAgency = SELECTEDVALUE ( dim_agency[agency_code] )
+			VAR ShowAgency = Agency IN { "HE", "AM", "AF" }
+			    || IF ( ISBLANK ( SelectedAgency ), Agency = "VA", Agency = SelectedAgency )
+			RETURN IF (
+			    NOT ISBLANK ( Agency ) && ShowAgency,
+			    CALCULATE ( [History MoM %], REMOVEFILTERS ( dim_agency ),
+			        TREATAS ( { Agency }, dim_agency[agency_code] ) )
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 7717e4ca-fa80-5e7e-afaa-55c4f0009626
+
+	measure 'D3 Màu ô lịch sử' =
+			VAR Rate = [D3 Lịch sử thay đổi]
+			VAR SelectedAgency = SELECTEDVALUE ( dim_agency[agency_code] )
+			VAR Point = SELECTEDVALUE ( d3_agency[agency_code] )
+			RETURN SWITCH ( TRUE (),
+			    NOT ISBLANK ( SelectedAgency ) && Point <> SelectedAgency, "#F1F5F7",
+			    ISBLANK ( Rate ), "#FFFFFF",
+			    Rate <= -0.1, "#E5BDBA", Rate <= -0.02, "#F0D3D0", Rate < 0, "#F9E9E7",
+			    Rate >= 0.1, "#B8DBD4", Rate >= 0.02, "#D1EAE4", Rate > 0, "#E6F3EF",
+			    "#F1F5F7"
+			)
+		lineageTag: 4ac32d5b-7251-5212-b5bf-730082b995c2
+
+	measure 'D3 Quy mô hai kỳ' =
+			VAR BothPeriods = NOT ISBLANK ( [K01 Prev] ) && NOT ISBLANK ( [K01 Headcount] )
+			RETURN IF ( BothPeriods,
+			    SWITCH ( SELECTEDVALUE ( d3_compare_period[ky] ),
+			        "1 · Kỳ trước", [K01 Prev], "2 · Kỳ này", [K01 Headcount] )
+			)
+		formatString: #,0
+		lineageTag: 198aabbc-01c3-5914-80d4-2ae80ceaa901
+
+	measure 'D3 Tiêu đề hai kỳ' =
+			VAR Agency = SELECTEDVALUE ( dim_agency[agency_code] )
+			RETURN "Kỳ trước và kỳ này · " & COALESCE ( Agency, IF ( ISFILTERED ( dim_agency[agency_code] ), "Nhóm đã chọn", "Toàn liên bang" ) )
+		lineageTag: b886b841-595e-50d4-ac39-6b8881497a54
+
+
+	measure 'G5 Latest Snapshot Month' = CALCULATE ( MAX ( workforce_monthly[month_key] ), REMOVEFILTERS ( dim_month ), REMOVEFILTERS ( dim_agency ) )
+		isHidden
+		lineageTag: 17234e8e-7551-5b90-8e2d-dde760643f2c
+
+	measure 'G5 Latest Snapshot Label' =
+			VAR Period = [G5 Latest Snapshot Month]
+			RETURN IF ( NOT ISBLANK ( Period ), FORMAT ( MOD ( Period, 100 ), "00" ) & "/" & FORMAT ( INT ( Period / 100 ), "0000" ) )
+		lineageTag: 39ae718d-ba8d-5644-a687-7bccc2bb3091
+
+	measure 'G5 Latest Snapshot HC' =
+			VAR Period = [G5 Latest Snapshot Month]
+			RETURN CALCULATE ( [K01 Headcount], REMOVEFILTERS ( dim_month ), REMOVEFILTERS ( dim_agency ), dim_month[month_key] = Period )
+		formatString: #,0
+		lineageTag: 6561163e-acbd-5571-9d06-70a55f0b6b48
+
+	measure 'G5 National MoM' = CALCULATE ( [K03 MoM %], REMOVEFILTERS ( dim_agency ) )
+		formatString: 0.00%
+		lineageTag: c8be1fb8-3666-590a-8dd2-28646c4abd0e
+
+	measure 'G5 April Delta' = CALCULATE ( [K02 Change], REMOVEFILTERS ( dim_month ), dim_month[month_key] = 202504 )
+		formatString: #,0
+		lineageTag: db126907-df16-52ab-9045-68ae4cb7628c
+
+	measure 'G5 June Delta' = CALCULATE ( [K02 Change], REMOVEFILTERS ( dim_month ), dim_month[month_key] = 202506 )
+		formatString: #,0
+		lineageTag: 2326aad2-92b1-5e7a-b1d1-2aee7cdf5559
+
+	column month_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 51cfc1ad-4bfe-4d32-8232-0978e31de1d9
+		summarizeBy: none
+		sourceColumn: month_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column agency_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 9567ced0-baa9-46db-a770-2103a10c3ad1
+		summarizeBy: none
+		sourceColumn: agency_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column agency_code
+		dataType: string
+		lineageTag: 3cc4591f-ccce-4c80-be19-6297b2a9389d
+		summarizeBy: none
+		sourceColumn: agency_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column agency_label
+		dataType: string
+		lineageTag: 7c29c13e-4cdc-477b-85be-4762932d012c
+		summarizeBy: none
+		sourceColumn: agency_label
+
+		annotation SummarizationSetBy = Automatic
+
+	column headcount
+		dataType: int64
+		formatString: 0
+		lineageTag: 14b4f71c-09a2-4032-a96c-4a2557364659
+		summarizeBy: sum
+		sourceColumn: headcount
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_rows
+		dataType: int64
+		formatString: 0
+		lineageTag: d74825ec-677c-46e3-9584-311d206b2bf2
+		summarizeBy: sum
+		sourceColumn: source_rows
+
+		annotation SummarizationSetBy = Automatic
+
+	measure 'Top Five Share' =
+			VAR Pool = ADDCOLUMNS ( VALUES ( dim_agency[agency_code] ), "@People", [K01 Headcount] )
+			VAR Leaders = TOPN ( 5, FILTER ( Pool, [@People] > 0 ), [@People], DESC, dim_agency[agency_code], ASC )
+			RETURN DIVIDE ( SUMX ( Leaders, [@People] ), [K01 Headcount] )
+		formatString: 0.0%
+		lineageTag: 358c5413-b308-4f7a-84c0-2192e3abe8ce
+
+	measure 'Agencies in Snapshot' = DISTINCTCOUNT ( workforce_monthly[agency_key] )
+		formatString: 0
+		lineageTag: 6dd57f25-f388-4a79-a095-1bbeb1a1dca2
+
+	measure 'Dash Headcount' =
+			VAR _m = [Dash Month]
+			RETURN CALCULATE ( [K01 Headcount], KEEPFILTERS ( dim_month[month_key] = _m ) )
+		lineageTag: 808e913a-ce03-4b84-b832-33b9786a8746
+
+	measure 'Dash Headcount Prior' =
+			VAR _m = [Dash Month]
+			RETURN CALCULATE ( [K01 Prev], KEEPFILTERS ( dim_month[month_key] = _m ) )
+		lineageTag: 3a7afa75-59ad-46e2-9cd2-634232388a81
+
+	measure 'Dash Headcount Change' =
+			VAR _now = [Dash Headcount]
+			VAR _before = [Dash Headcount Prior]
+			RETURN IF ( NOT ISBLANK ( _now ) && NOT ISBLANK ( _before ), _now - _before )
+		lineageTag: 65c00d30-4858-4a10-bcc2-056b890ee26d
+
+	measure 'Dash Headcount Rate' = DIVIDE ( [Dash Headcount Change], [Dash Headcount Prior] )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: b5b1edb4-b64c-4ff3-945a-776209ecc53f
+
+	measure 'D4 Agency Index' =
+			VAR _start = CALCULATE ( [K01 Headcount], REMOVEFILTERS ( dim_month ), dim_month[month_key] = 202503 )
+			RETURN DIVIDE ( [K01 Headcount], _start ) * 100
+		lineageTag: ce62f070-df08-5f97-a96f-2aaee5094d4a
+
+	measure 'D4 Benchmark Index' =
+			VAR _current = CALCULATE ( [K01 Headcount], REMOVEFILTERS ( dim_agency ) )
+			VAR _start = CALCULATE ( [K01 Headcount], REMOVEFILTERS ( dim_agency ), REMOVEFILTERS ( dim_month ), dim_month[month_key] = 202503 )
+			RETURN DIVIDE ( _current, _start ) * 100
+		lineageTag: cc0e3515-5cf0-52e3-83fe-b6d51ff53d48
+
+	measure 'D4 In Focus' =
+			VAR _m = [Dash Month]
+			RETURN CALCULATE ( [K06 Accessions], KEEPFILTERS ( dim_month[month_key] = _m ) )
+		lineageTag: 053b602e-4223-5271-868f-5689d4dcd338
+
+	measure 'D4 Out Focus' =
+			VAR _m = [Dash Month]
+			RETURN CALCULATE ( [K07 Separations], KEEPFILTERS ( dim_month[month_key] = _m ) )
+		lineageTag: 406b50e2-467a-54c1-a06f-4ee9fee49fba
+
+	column dashboard_size_band = SWITCH ( TRUE (), workforce_monthly[headcount] < 100, "<100", workforce_monthly[headcount] < 1000, "100–999", workforce_monthly[headcount] < 10000, "1k–<10k", workforce_monthly[headcount] < 100000, "10k–<100k", "≥100k" )
+		dataType: string
+		lineageTag: 8a433f62-ec1b-466f-a091-775265ef6652
+		summarizeBy: none
+
+	column dashboard_change_status =
+			VAR CurrentCode = workforce_monthly[agency_code]
+			VAR CurrentMonth = workforce_monthly[month_key]
+			VAR PriorMonthKey = IF ( MOD ( CurrentMonth, 100 ) = 1, CurrentMonth - 89, CurrentMonth - 1 )
+			VAR PreviousHeadcount = LOOKUPVALUE ( workforce_monthly[headcount], workforce_monthly[agency_code], CurrentCode, workforce_monthly[month_key], PriorMonthKey )
+			VAR ChangeCount = workforce_monthly[headcount] - PreviousHeadcount
+			RETURN SWITCH ( TRUE (), ISBLANK ( PreviousHeadcount ), "Thiếu kỳ", ChangeCount < 0, "Giảm", ChangeCount > 0, "Tăng", "Không đổi" )
+		dataType: string
+		lineageTag: ffa74bf8-c1e8-4fc7-b23f-ceb6149103a7
+		summarizeBy: none
+
+	partition workforce_monthly = m
+		mode: import
+		source =
+				let
+				  Source = PostgreSQL.Database("127.0.0.1:55413", "workforce_g5_extensions"),
+				  #"Navigation 1" = Source{[Schema = "mart", Item = "workforce_monthly"]}[Data]
+				in
+				  #"Navigation 1"
+
+	annotation PBI_ResultType = Table
+

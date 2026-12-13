@@ -1,0 +1,13 @@
+table d3_compare_period
+	isHidden
+	lineageTag: 308cf71b-aa18-563f-b71e-76205c73eb3e
+
+	column ky
+		dataType: string
+		isNameInferred
+		summarizeBy: none
+		sourceColumn: [ky]
+
+	partition d3_compare_period = calculated
+		mode: import
+		source = DATATABLE ( "ky", STRING, { { "1 · Kỳ trước" }, { "2 · Kỳ này" } } )

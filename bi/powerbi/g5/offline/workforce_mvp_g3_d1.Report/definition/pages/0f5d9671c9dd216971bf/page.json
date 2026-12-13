@@ -1,0 +1,114 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "0f5d9671c9dd216971bf",
+  "displayName": "Tra cứu Tổng quan",
+  "displayOption": "ActualSize",
+  "height": 924,
+  "width": 1512,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#f4f6f7'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F3F5F8'"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "7e2e51f89f83ce754872",
+      "target": "882945e02fe381e520d1",
+      "type": "DataFilter"
+    },
+    {
+      "source": "7e2e51f89f83ce754872",
+      "target": "28f58f867b2aa6a5a49e",
+      "type": "NoFilter"
+    },
+    {
+      "source": "7e2e51f89f83ce754872",
+      "target": "25957ab6f91f15c17197",
+      "type": "NoFilter"
+    },
+    {
+      "source": "28f58f867b2aa6a5a49e",
+      "target": "7e2e51f89f83ce754872",
+      "type": "DataFilter"
+    },
+    {
+      "source": "28f58f867b2aa6a5a49e",
+      "target": "882945e02fe381e520d1",
+      "type": "DataFilter"
+    },
+    {
+      "source": "28f58f867b2aa6a5a49e",
+      "target": "25957ab6f91f15c17197",
+      "type": "NoFilter"
+    },
+    {
+      "source": "25957ab6f91f15c17197",
+      "target": "7e2e51f89f83ce754872",
+      "type": "DataFilter"
+    },
+    {
+      "source": "25957ab6f91f15c17197",
+      "target": "882945e02fe381e520d1",
+      "type": "DataFilter"
+    },
+    {
+      "source": "25957ab6f91f15c17197",
+      "target": "28f58f867b2aa6a5a49e",
+      "type": "NoFilter"
+    },
+    {
+      "source": "7e2e51f89f83ce754872",
+      "target": "3c275d344f51e5b4cca5",
+      "type": "DataFilter"
+    },
+    {
+      "source": "25957ab6f91f15c17197",
+      "target": "3c275d344f51e5b4cca5",
+      "type": "DataFilter"
+    },
+    {
+      "source": "28f58f867b2aa6a5a49e",
+      "target": "3c275d344f51e5b4cca5",
+      "type": "NoFilter"
+    }
+  ],
+  "visibility": "HiddenInViewMode"
+}

@@ -1,16 +1,23 @@
 # Bàn giao G5 để chuẩn bị báo cáo · Nhóm 13
 
-**Bản G5 hiện hành dùng giao diện v18 của TV4 trên D1–D3.** Bản ghép có thêm nút D4 và giữ hai bảng chi tiết phía dưới trên mỗi trang D1–D3. Các kỳ dữ liệu là 03–07/2025. [Nguồn giao diện TV4](https://github.com/Linhlss/KDL-2026.1---Nhom13/commit/f3dfe8140ae282d72e893c98432e3be1cd6a3117) · [Biên bản rà v18](evidence-v18/review-v18.md)
+**Bản chính Power BI G5** có D1–D4, Chi tiết cơ quan và các trang tra cứu. Dữ liệu bao gồm các kỳ 03–07/2025.
 
-| Cần dùng | Tài liệu |
+| Cần dùng | Tệp |
 | --- | --- |
-| Mở bản để demo trên Windows | [PBIX v18 có sẵn dữ liệu](Nhom13_G5_V18.pbix) |
-| Chỉnh dự án Power BI | [PBIP v18 ngoại tuyến](G5-v18-PowerBI-offline.zip) · [PBIP v18 kết nối PostgreSQL và dump tổng hợp](G5-v18-PostgreSQL.zip) |
-| Lấy ảnh để ghép slide | [PDF D1–D4](evidence-v18/G5-D1-D4.pdf) · [D1](evidence-v18/D1-tong-quan.png) · [D2](evidence-v18/D2-luong-nhan-su.png) · [D3](evidence-v18/D3-thay-doi.png) · [D4](evidence-v18/D4-lech-ky.png) |
-| Đối chiếu tiến độ và minh chứng trước khi ghép v18 | [HTML tiến độ G5 ngày 11/12](Tien_do_Nhom13_G5.html) · [Ảnh xuất từ `14ff2db`](evidence-14ff2db/G5-D1-D4.pdf) · [Biên bản rà v16](checks-1244a93/review-v16.md) |
-| Kiểm checksum và chạy lại | [SHA-256](SHA256SUMS.txt) · [Runbook mở rộng G5](../../docs/12_g5_mo_rong.md) · [Runbook kho dữ liệu](../../docs/07_runbook.md) |
+| Mở hoặc chỉnh G5 trên Windows | [PBIP ngoại tuyến](../../bi/powerbi/g5/offline/Nhom13_G5_Ban_Chinh_N17.pbip) |
+| Làm mới từ PostgreSQL | [PBIP kết nối PostgreSQL](../../bi/powerbi/g5/postgresql/Nhom13_G5_Ban_Chinh_N17.pbip) |
+| Xem ảnh và số đối chiếu của bản bàn giao v18 | [PDF D1–D4](evidence-v18/G5-D1-D4.pdf) · [Biên bản v18](evidence-v18/review-v18.md) · [Checksum](SHA256SUMS.txt) |
 
-Tệp PBIX có thể mở trực tiếp bằng Power BI Desktop trên Windows. Nếu cần chỉnh mã nguồn báo cáo, giải nén gói PBIP ngoại tuyến, rồi mở `PowerBI/Nhom13_G5_V18.pbip` bằng Power BI Desktop trên Windows. Gói này dùng dữ liệu của tám bảng tổng hợp và chiều, đã chốt đến tháng 07/2025. Để cập nhật từ kho dữ liệu, dùng gói PostgreSQL và làm theo runbook mở rộng.
+Clone hoặc giải nén toàn bộ repo, rồi mở tệp PBIP trong Power BI Desktop trên Windows. Bản ngoại tuyến có dữ liệu tổng hợp trong mô hình. Chọn **Refresh** nếu lần mở đầu cần nạp lại mô hình.
+
+Bản PostgreSQL dùng database `workforce_g5_extensions` tại `127.0.0.1:55413`. Lấy tệp `workforce_g5_extensions.dump` trong [gói PostgreSQL v18](G5-v18-PostgreSQL.zip). Dump này có cùng SHA-256 với dump đi kèm bản chính G5. Khôi phục vào một database mới trên PostgreSQL chạy ở cổng 55413. Chọn **Refresh** trong Power BI Desktop và nhập tài khoản PostgreSQL cục bộ.
+
+```powershell
+createdb -h 127.0.0.1 -p 55413 -U postgres workforce_g5_extensions
+pg_restore -h 127.0.0.1 -p 55413 -U postgres --no-owner --no-privileges --exit-on-error -d workforce_g5_extensions workforce_g5_extensions.dump
+```
+
+Xem [runbook mở rộng G5](../../docs/12_g5_mo_rong.md) và [runbook kho dữ liệu](../../docs/07_runbook.md). Các gói PBIP/PBIX v18 và ảnh đối soát là tư liệu bàn giao của phiên bản đó.
 
 ## Nội dung đưa vào phần mở rộng
 
@@ -26,7 +33,7 @@ Hai kết quả có thể trình bày để thầy xét mục điểm bổ sung.
 | **TV1** | Đăng link slide chung ở checklist, tự thêm phần bài toán và yêu cầu, thống nhất thuật ngữ và số liệu, rà thứ tự và chốt bản nộp. |
 | **TV2** | Tự thêm C03–C05 về nguồn, ERD/mapping và EDA. Bổ sung ví dụ quy mô một kỳ, trường đích OLAP trên ERD và histogram lương kèm phạm vi, cỡ mẫu. [PR #74](https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/74) |
 | **TV3** | Tự thêm kiến trúc, ETL, mô hình kho, benchmark kỹ thuật và phần nạp P1. Ghi máy, phiên bản và lượt đo tương ứng với số dùng trên slide. [PR #72](https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/72) |
-| **TV4** | Tự thêm câu chuyện D1–D3 và giải thích D4. Dùng bản G5 v18 ở trên khi lấy ảnh và số liệu để ghép slide. [PR #71](https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/71) |
+| **TV4** | Tự thêm câu chuyện D1–D3 và giải thích D4. Dùng bản chính G5 ở trên khi lấy ảnh và số liệu để ghép slide. [PR #71](https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/71) |
 | **TV5** | Tự thêm phần QA, benchmark độc lập và bài học dựa trên kết quả mình đã chạy. Ghi ca, phiên bản, kết quả thực tế và ảnh hoặc log tại các mục QA. [Nghiệm thu Power BI #70](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/70) |
 
 Sau khi thêm phần của mình, mỗi thành viên ghi **số slide hoặc link tới phần đã ghép** ở [checklist #73](https://github.com/Linhlss/KDL-2026.1---Nhom13/issues/73).

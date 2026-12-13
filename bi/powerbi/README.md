@@ -1,4 +1,13 @@
-# Dashboard Power BI v1 (D1, D2, D3) — TV4
+# Power BI · Nhóm 13
+
+| Bản G5 hiện hành | Cách mở |
+| --- | --- |
+| [Ngoại tuyến](g5/offline/Nhom13_G5_Ban_Chinh_N17.pbip) | Clone hoặc giải nén toàn bộ repo rồi mở PBIP trong Power BI Desktop. Nếu Desktop chưa hiện dữ liệu ở lần mở đầu, chọn **Refresh** để nạp dữ liệu tổng hợp trong mô hình. |
+| [Kết nối PostgreSQL](g5/postgresql/Nhom13_G5_Ban_Chinh_N17.pbip) | Khôi phục dump tổng hợp theo [hướng dẫn bàn giao G5](../../handoff/G5_REPORT/README.md), mở PBIP và chọn **Refresh**. |
+
+D1–D3 có sáu khung mỗi trang. D1 có bản đồ và thẻ kỳ snapshot mới. Báo cáo có D4 Lệch kỳ, trang Chi tiết cơ quan mở từ D3 và hai tooltip theo ngữ cảnh. Cụm bộ lọc dùng khung sáng bo góc.
+
+## Tài liệu kỹ thuật của PBIP v1
 
 Bản PBIP D1–D3 cho gói kỹ thuật G5. [Hướng dẫn mở và kiểm cùng bản](../../handoff/G5_TECHNICAL/DUNG_CHUNG.md). Định dạng PBIP/PBIR (thư mục văn bản, so sánh được bằng diff).
 
