@@ -1,6 +1,7 @@
 """Record TV3 receipt of TV2 mapping v1 against the actual G5 PostgreSQL DDL."""
 import argparse
 import csv
+import hashlib
 from datetime import UTC, datetime
 from pathlib import Path
 import subprocess
@@ -28,10 +29,13 @@ def main():
         report['reference_files'] = []
         for path in paths:
             original = subprocess.check_output(['git','show',REFERENCE+':'+path], cwd=ROOT)
-            if original != (ROOT/path).read_bytes():
+            current = (ROOT/path).read_bytes()
+            if original.replace(b'\r\n', b'\n') != current.replace(b'\r\n', b'\n'):
                 raise ValueError('Received mapping package differs from '+REFERENCE+':'+path)
-            report['reference_files'].append(dict(path=path, sha256=digest(ROOT/path), byte_identical=True))
-        with (ROOT/paths[0]).open() as f: rows = list(csv.DictReader(f))
+            report['reference_files'].append(dict(
+                path=path, sha256=hashlib.sha256(original).hexdigest(),
+                byte_identical=original == current, canonical_content_identical=True))
+        with (ROOT/paths[0]).open(encoding='utf-8-sig', newline='') as f: rows = list(csv.DictReader(f))
         if len(rows) != 228:
             raise ValueError('Expected the received 228-row mapping')
         report['generator_sha256'] = digest(ROOT/'evidence/TV2_week2/source_mapping.py')

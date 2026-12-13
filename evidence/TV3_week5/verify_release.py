@@ -11,9 +11,21 @@ import zipfile
 import xml.etree.ElementTree as ET
 
 ROOT=Path(__file__).resolve().parents[2]
-def read(path):return json.loads((ROOT/path).read_text())
-def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
+TEXT_SUFFIXES={'.csv','.dax','.drawio','.json','.log','.md','.mjs','.py','.sha256','.sql','.svg','.txt'}
+
+def read(path):
+    return json.loads((ROOT/path).read_text(encoding='utf-8'))
+
+def sha(path):
+    data=path.read_bytes()
+    # The published text receipts use LF, including on Git checkouts that use CRLF.
+    if path.suffix.lower() in TEXT_SUFFIXES:
+        data=data.replace(b'\r\n',b'\n')
+    return hashlib.sha256(data).hexdigest()
+
 def main():
+    if not __debug__:
+        raise SystemExit('Run the release verifier without Python optimization.')
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--write-checksums',action='store_true');p.add_argument('--output',type=Path,required=True);a=p.parse_args()
     d=read('reports/week5/final_data.json');ev=d['evidence_directory'];package=ROOT/'handoff/TV3_WEEK5'
     assert d['status']=='TV3_TECHNICAL_REVIEW' and not d['runtime_dax_rerun']
@@ -30,11 +42,11 @@ def main():
     for key in ('aggregate_restore','schema_restore'):assert read(ev+'/handoff_check.json')[key].startswith('EXACT')
     assert read(ev+'/p1_regression.json')['checks']==10 and read(ev+'/p1_regression.json')['status']=='PASS'
     ref=read('reports/week5/sql_dax_manifest.json');assert ref['status_counts']=={'PENDING_TV4':329,'SQL_ONLY':3}
-    with (ROOT/'reports/week5/sql_dax_reference.csv').open() as f:rows=list(csv.DictReader(f))
+    with (ROOT/'reports/week5/sql_dax_reference.csv').open(encoding='utf-8',newline='') as f:rows=list(csv.DictReader(f))
     assert len(rows)==332 and {r['data_version'] for r in rows}=={'G5:'+d['dump_sha256']}
     reused=read('reports/week5/v18_comparison.json');assert reused['matched']==34 and not reused['runtime_dax_rerun']
     assert reused['actual_operator']=='NOT_RECORDED_IN_SOURCE_JSON' and reused['independent_tv5_acceptance']=='PENDING_TV5'
-    with (ROOT/'reports/week5/sql_dax_final.csv').open() as f:reused_rows=list(csv.DictReader(f))
+    with (ROOT/'reports/week5/sql_dax_final.csv').open(encoding='utf-8',newline='') as f:reused_rows=list(csv.DictReader(f))
     assert Counter(r['status'] for r in reused_rows)=={'SQL_MATCHES_RECORDED_V18':34}
     query=read('reports/week5/dax_queries/manifest.json');assert query['status']=='GENERATED_NOT_EXECUTED'
     assert sorted(r['cases'] for r in query['files'])==[109,220]
@@ -64,11 +76,11 @@ def main():
         paths.extend(f for f in (ROOT/directory).rglob('*') if f.is_file() and '__pycache__' not in f.parts and f.name!='SHA256SUMS.txt')
     paths.extend((ROOT/'diagrams').glob('TV3_week5*'))
     paths.extend(ROOT/x for x in ['docs/TV3_week5_runbook.md','reports/TV3_week5_benchmark.md','tests/tv3_week5_checks.py','sql/tests/13_tv3_week5_g5.sql'])
-    paths=sorted(set(paths));assert all(f.is_file() for f in paths)
+    paths=sorted(set(paths),key=lambda f:f.relative_to(ROOT).as_posix());assert all(f.is_file() for f in paths)
     bad=[]
     for f in paths:
         if f.suffix in ('.md','.py','.mjs','.json','.csv','.log','.sql','.dax','.txt'):
-            text=f.read_text()
+            text=f.read_text(encoding='utf-8')
             assert str(Path.home())+'/' not in text,str(f.relative_to(ROOT))
             if f.suffix=='.md':
                 for target in re.findall(r'\]\(([^)]+)\)',text):
@@ -79,9 +91,9 @@ def main():
                     if not resolved.exists() and not bootstrap:bad.append((str(f.relative_to(ROOT)),target))
     assert not bad,bad
     checkfile=package/'SHA256SUMS.txt'
-    expected=''.join(sha(f)+'  '+str(f.relative_to(ROOT))+'\n' for f in paths)
-    if a.write_checksums:checkfile.write_text(expected)
-    else:assert checkfile.read_text()==expected,'Release file changed after checksums'
+    expected=''.join(sha(f)+'  '+f.relative_to(ROOT).as_posix()+'\n' for f in paths)
+    if a.write_checksums:checkfile.write_text(expected,encoding='utf-8',newline='\n')
+    else:assert checkfile.read_text(encoding='utf-8')==expected,'Release file changed after checksums'
     result=dict(status='PASS',files=len(paths),clean_replay=True,office_slides=8,native_tables=6,notes_with_sources=8,
         schema_tables=23,schema_views=1,foreign_keys=35,dump_sha256=d['dump_sha256'],external_gates=d['external_gates'],checksums_sha256=sha(checkfile))
     a.output.parent.mkdir(parents=True,exist_ok=True);a.output.write_text(json.dumps(result,indent=2)+'\n');print(result)

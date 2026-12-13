@@ -12,7 +12,7 @@ Trạng thái: **TV3 đã kiểm kỹ thuật, chờ nghiệm thu nhóm**. Ngư�
 
 ## 2. Chuẩn bị máy nhận
 
-Clone đầy đủ lịch sử Git (mapping checker cần object commit TV2), checkout `tv3/week5-delivery`. Cài PostgreSQL và đưa `psql`, `pg_dump`, `pg_restore` vào PATH. Tài khoản local cần quyền tạo DB. Chuẩn bị dung lượng cho kho đầy đủ và DB benchmark clone; TV3 quan sát còn trên 150 GiB khi chạy, chưa đo dung lượng tối thiểu.
+Clone đầy đủ lịch sử Git và mở nhánh `main` (bộ kiểm mapping cần commit TV2 trong lịch sử). Cài PostgreSQL và đưa `psql`, `pg_dump`, `pg_restore` vào PATH. Tài khoản local cần quyền tạo DB. Chuẩn bị dung lượng cho kho đầy đủ và DB benchmark clone; TV3 quan sát còn trên 150 GiB khi chạy, chưa đo dung lượng tối thiểu.
 
 Mac/Linux:
 
@@ -31,6 +31,8 @@ py -3.12 -m venv .venv
 Copy-Item configs/.env.example configs/.env
 .\.venv\Scripts\python.exe etl/fetch_baseline.py --raw-dir data/raw
 ```
+
+Kiểm bộ tệp đã phát hành bằng `python evidence/TV3_week5/verify_release.py --output .qa/TV3_week5_package_check.json`. Checksum văn bản dùng xuống dòng LF. Checksum của dump, tệp Office và ảnh dùng nguyên byte.
 
 Sửa `configs/.env` trên máy nhận: `PGHOST`, `PGPORT`, `PGUSER`, `PGPASSWORD`. Không commit hoặc gửi nội dung mật khẩu. `--database` của lệnh bên dưới ghi đè `PGDATABASE`; các script đọc config nhưng không in mật khẩu. Baseline nhận từ mirror TV2 theo inventory và phải khớp SHA đã chốt. Raw và thư mục output cần cùng filesystem hỗ trợ hard link vì P1 tạo cache riêng bằng hard link; trên Windows dùng ổ NTFS cùng volume. Windows chưa được TV3 chạy lại trong lượt này.
 
@@ -90,7 +92,7 @@ psql -X -v ON_ERROR_STOP=1 -d workforce_g5_tv3_w5 -c "SELECT month_key,sum(headc
 
 `createdb` phải thành công; nếu báo DB đã tồn tại thì dừng và chọn DB mới, không chạy restore nối tiếp vào DB cũ. Dump mới chứa schema DW/Mart nên không cần bước CREATE SCHEMA thủ công. Gói v18 cũ là table-selected và có cách restore khác, không trộn hai quy trình.
 
-Trong Power BI Desktop Windows, mở PBIX/PBIP v18, đổi tham số server/database sang DB vừa restore (model gốc dùng `workforce_g5_extensions`), nhập credential local, chạy Refresh, ghi thời gian và ảnh kết quả. Chưa có bằng chứng refresh live này từ Mac. Đối chiếu bảng KPI ở trên, D1–D3 và D4; K10 July BLANK theo chính sách reference. Nếu model đang gắn DB khác, không nhận kết quả làm actual cho dump này.
+Trong Power BI Desktop Windows, dùng bản sao của [PBIP G5 chính kết nối PostgreSQL](../bi/powerbi/g5/postgresql/Nhom13_G5_Ban_Chinh_N17.pbip). Đổi nguồn PostgreSQL của bản sao sang DB vừa restore (nguồn hiện hành là `127.0.0.1:55413/workforce_g5_extensions`), nhập tài khoản cục bộ, chạy Refresh, ghi thời gian và ảnh kết quả. Hồ sơ DAX v18 trong gói là bằng chứng đối chiếu lịch sử. Lượt TV3 trên Mac chưa kiểm refresh Power BI Desktop. Đối chiếu bảng KPI ở trên, D1–D3 và D4; K10 July BLANK theo chính sách reference. Nếu model đang gắn DB khác, không nhận kết quả làm actual cho dump này.
 
 ## 5. Chạy DAX và thu actual đúng phiên bản
 
