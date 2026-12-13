@@ -2,7 +2,7 @@
 
 ## Bản chính Power BI G5
 
-Mở [G5 ngoại tuyến](bi/powerbi/g5/offline/Nhom13_G5_Ban_Chinh_N17.pbip) trong Power BI Desktop trên Windows. Clone hoặc tải cả repo để giữ các thư mục Report và SemanticModel đi cùng tệp PBIP. Bản này dùng dữ liệu tổng hợp từ 03–07/2025.
+Mở [G5 ngoại tuyến](bi/powerbi/g5/offline/Nhom13_G5_Ban_Chinh_N17.pbip) trong Power BI Desktop trên Windows. Clone hoặc giải nén cả repo vào thư mục có đường dẫn ngắn để giữ các thư mục Report và SemanticModel đi cùng tệp PBIP. Bản này dùng dữ liệu tổng hợp từ 03–07/2025. D1 hiển thị quy mô nhân sự cuối tháng và mức tăng giảm so với tháng trước.
 
 Xem [cách mở bản kết nối PostgreSQL và gói bàn giao](handoff/G5_REPORT/README.md).
 

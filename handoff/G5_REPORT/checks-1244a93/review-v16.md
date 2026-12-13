@@ -12,4 +12,4 @@ Bản v16 gốc ở commit `90ca230`. Bản G5 chờ kiểm Power BI ở commit 
 
 Đã kiểm PBIR trên 185 thành phần và khôi phục dump để tính số SQL cho 12 ca kiểm mới. [File HTML đi kèm](../Tien_do_Nhom13_G5.html) ghi rõ các ảnh minh chứng hiện có thuộc G5 `14ff2db`.
 
-Power BI Desktop mở được bản v16 tích hợp. Lượt Refresh, đối chiếu DAX và xuất ảnh D1–D4 của bản v16 chưa có kết quả. Bản mở ngoại tuyến nằm trong [G5-v16-PowerBI-offline.zip](../G5-v16-PowerBI-offline.zip). Sau khi giải nén, mở `PowerBI/Nhom13_G5_V16.pbip` trên Windows.
+Power BI Desktop mở được bản v16 tích hợp. Lượt Refresh, đối chiếu DAX và xuất ảnh D1–D4 của bản v16 chưa có kết quả. Bản mở ngoại tuyến nằm trong [G5-v16-PowerBI-offline.zip](https://github.com/Linhlss/KDL-2026.1---Nhom13/blob/d83d97b85cf284503874d5e3cdafdef88f79d335/handoff/G5_REPORT/G5-v16-PowerBI-offline.zip). Sau khi giải nén, mở `PowerBI/Nhom13_G5_V16.pbip` trên Windows.

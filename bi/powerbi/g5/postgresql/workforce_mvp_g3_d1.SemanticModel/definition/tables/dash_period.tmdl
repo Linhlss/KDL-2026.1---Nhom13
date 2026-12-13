@@ -53,5 +53,5 @@ table dash_period
 
 	partition dash_period = m
 		mode: import
-		source = #table(type table [month_key = Int64.Type, month_label = text], {{202503, "03/2025"}, {202504, "04/2025"}, {202505, "05/2025"}, {202506, "06/2025"}})
+		source = #table(type table [month_key = Int64.Type, month_label = text], {{202503, "03/2025"}, {202504, "04/2025"}, {202505, "05/2025"}, {202506, "06/2025"}, {202507, "07/2025"}})
 

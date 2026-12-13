@@ -1,23 +1,23 @@
 # Bàn giao G5 để chuẩn bị báo cáo · Nhóm 13
 
-**Bản chính Power BI G5** có D1–D4, Chi tiết cơ quan và các trang tra cứu. Dữ liệu bao gồm các kỳ 03–07/2025.
+**Bản chính Power BI G5** có D1–D4, Chi tiết cơ quan và các trang tra cứu. Dữ liệu bao gồm các kỳ 03–07/2025. D1 có đường quy mô cuối tháng và cột chênh lệch so với tháng trước. Chọn một mốc hoặc một cột để lọc trang. Bản đồ có dữ liệu theo bang đến tháng 06/2025.
 
 | Cần dùng | Tệp |
 | --- | --- |
 | Mở hoặc chỉnh G5 trên Windows | [PBIP ngoại tuyến](../../bi/powerbi/g5/offline/Nhom13_G5_Ban_Chinh_N17.pbip) |
 | Làm mới từ PostgreSQL | [PBIP kết nối PostgreSQL](../../bi/powerbi/g5/postgresql/Nhom13_G5_Ban_Chinh_N17.pbip) |
-| Xem ảnh và số đối chiếu của bản bàn giao v18 | [PDF D1–D4](evidence-v18/G5-D1-D4.pdf) · [Biên bản v18](evidence-v18/review-v18.md) · [Checksum](SHA256SUMS.txt) |
+| Khôi phục dữ liệu cho bản kết nối PostgreSQL | [Dump G5](workforce_g5_extensions.dump) · [Checksum](SHA256SUMS.txt) |
 
-Clone hoặc giải nén toàn bộ repo, rồi mở tệp PBIP trong Power BI Desktop trên Windows. Bản ngoại tuyến có dữ liệu tổng hợp trong mô hình. Chọn **Refresh** nếu lần mở đầu cần nạp lại mô hình.
+Clone hoặc giải nén toàn bộ repo vào thư mục có đường dẫn ngắn, rồi mở tệp PBIP trong Power BI Desktop trên Windows. Bản ngoại tuyến có dữ liệu tổng hợp trong mô hình. Chọn **Refresh** nếu lần mở đầu cần nạp lại mô hình.
 
-Bản PostgreSQL dùng database `workforce_g5_extensions` tại `127.0.0.1:55413`. Lấy tệp `workforce_g5_extensions.dump` trong [gói PostgreSQL v18](G5-v18-PostgreSQL.zip). Dump này có cùng SHA-256 với dump đi kèm bản chính G5. Khôi phục vào một database mới trên PostgreSQL chạy ở cổng 55413. Chọn **Refresh** trong Power BI Desktop và nhập tài khoản PostgreSQL cục bộ.
+Bản PostgreSQL dùng database `workforce_g5_extensions` tại `127.0.0.1:55413`. Tải [dump G5](workforce_g5_extensions.dump) và khôi phục vào một database mới trên PostgreSQL chạy ở cổng 55413. Chọn **Refresh** trong Power BI Desktop và nhập tài khoản PostgreSQL cục bộ.
 
 ```powershell
 createdb -h 127.0.0.1 -p 55413 -U postgres workforce_g5_extensions
 pg_restore -h 127.0.0.1 -p 55413 -U postgres --no-owner --no-privileges --exit-on-error -d workforce_g5_extensions workforce_g5_extensions.dump
 ```
 
-Xem [runbook mở rộng G5](../../docs/12_g5_mo_rong.md) và [runbook kho dữ liệu](../../docs/07_runbook.md). Các gói PBIP/PBIX v18 và ảnh đối soát là tư liệu bàn giao của phiên bản đó.
+Xem [runbook mở rộng G5](../../docs/12_g5_mo_rong.md) và [runbook kho dữ liệu](../../docs/07_runbook.md).
 
 ## Nội dung đưa vào phần mở rộng
 

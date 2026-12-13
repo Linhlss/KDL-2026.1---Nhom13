@@ -6,19 +6,37 @@ table workforce_geo
 		lineageTag: f5b1ae35-88ac-41a0-9674-fc54c58984d9
 
 	measure 'Geo Snapshot' =
-			VAR _m = [Dash Month]
-			RETURN CALCULATE ( [Map Count], KEEPFILTERS ( dim_month[month_key] = _m ) )
+			VAR _period = [Dash Month]
+			RETURN CALCULATE ( [Geo Scoped Headcount], KEEPFILTERS ( dim_month[month_key] = _period ) )
 		formatString: #,0
 		lineageTag: 8db8dbf9-3efb-48f3-875c-1abec6454f38
 
 	measure 'Geo Prior' =
-			VAR _pm = [Dash Previous Month]
+			VAR _prior = [Dash Previous Month]
 			VAR _current = [Dash Month]
-			VAR _cohort = ISFILTERED ( dim_agency[dash_size] ) || ISFILTERED ( dim_agency[dash_status] ) || ISFILTERED ( dim_agency[dashboard_treemap_group] )
-			VAR _agencies = CALCULATETABLE ( VALUES ( dim_agency[agency_code] ), KEEPFILTERS ( dim_agency[month_key] = _current ) )
-			RETURN IF ( _cohort,
-			    CALCULATE ( [Map Count], REMOVEFILTERS ( dim_month ), REMOVEFILTERS ( dim_agency ), dim_month[month_key] = _pm, TREATAS ( _agencies, dim_agency[agency_code] ) ),
-			    CALCULATE ( [Map Count], REMOVEFILTERS ( dim_month ), dim_month[month_key] = _pm ) )
+			VAR _cohort = ISFILTERED ( dim_agency[dash_size] )
+			    || ISFILTERED ( dim_agency[dash_status] )
+			    || ISFILTERED ( dim_agency[dashboard_treemap_group] )
+			VAR _agencies =
+			    CALCULATETABLE (
+			        VALUES ( dim_agency[agency_code] ),
+			        KEEPFILTERS ( dim_agency[month_key] = _current )
+			    )
+			RETURN IF (
+			    _cohort,
+			    CALCULATE (
+			        [Geo Scoped Headcount],
+			        REMOVEFILTERS ( dim_month ),
+			        REMOVEFILTERS ( dim_agency ),
+			        dim_month[month_key] = _prior,
+			        TREATAS ( _agencies, dim_agency[agency_code] )
+			    ),
+			    CALCULATE (
+			        [Geo Scoped Headcount],
+			        REMOVEFILTERS ( dim_month ),
+			        dim_month[month_key] = _prior
+			    )
+			)
 		formatString: #,0
 		lineageTag: 8ef61cba-7117-4ae2-b2bf-8467ae561226
 
@@ -34,8 +52,19 @@ table workforce_geo
 		lineageTag: 543404a5-c5dc-4ed7-bf3e-71a507240b57
 
 	measure 'Geo Agencies' =
-			VAR _m = [Dash Month]
-			RETURN CALCULATE ( DISTINCTCOUNT ( workforce_geo[agency_key] ), KEEPFILTERS ( dim_month[month_key] = _m ) )
+			VAR _period = [Dash Month]
+			RETURN
+			    CALCULATE (
+			        IF (
+			            [Geo Period Has Map Data],
+			            DISTINCTCOUNT ( workforce_geo[agency_key] ),
+			            IF (
+			                NOT ISFILTERED ( workforce_geo[state_fips] ),
+			                DISTINCTCOUNT ( workforce_monthly[agency_key] )
+			            )
+			        ),
+			        KEEPFILTERS ( dim_month[month_key] = _period )
+			    )
 		lineageTag: 37f3944d-e70e-4713-9f32-a4e5bdcc75f1
 
 	measure 'Geo Top Five' =
@@ -55,41 +84,88 @@ table workforce_geo
 		lineageTag: 779eecb6-140f-48ed-825b-f618bc37cbe3
 
 	measure 'Geo Trend Snapshot' =
-			VAR _month = [Dash Month]
+			VAR _period = [Dash Month]
 			VAR _focus = SELECTEDVALUE ( dash_period[month_key], 202504 )
-			VAR _isAgencyGroup = ISFILTERED ( dim_agency[dash_status] )
+			VAR _cohort = ISFILTERED ( dim_agency[dash_status] )
 			    || ISFILTERED ( dim_agency[dash_size] )
 			    || ISFILTERED ( dim_agency[dashboard_treemap_group] )
-			VAR _agencies = CALCULATETABLE (
-			    VALUES ( dim_agency[agency_code] ),
-			    REMOVEFILTERS ( dim_month ),
-			    KEEPFILTERS ( dim_agency[month_key] = _focus )
-			)
-			RETURN
-			    IF (
-			        _isAgencyGroup,
-			        CALCULATE (
-			            [Map Count],
-			            REMOVEFILTERS ( dim_agency ),
-			            KEEPFILTERS ( dim_month[month_key] = _month ),
-			            TREATAS ( _agencies, dim_agency[agency_code] )
-			        ),
-			        [Geo Snapshot]
+			VAR _agencies =
+			    CALCULATETABLE (
+			        VALUES ( dim_agency[agency_code] ),
+			        REMOVEFILTERS ( dim_month ),
+			        KEEPFILTERS ( dim_agency[month_key] = _focus )
 			    )
+			RETURN IF (
+			    _cohort,
+			    CALCULATE (
+			        [Geo Scoped Headcount],
+			        REMOVEFILTERS ( dim_agency ),
+			        KEEPFILTERS ( dim_month[month_key] = _period ),
+			        TREATAS ( _agencies, dim_agency[agency_code] )
+			    ),
+			    [Geo Snapshot]
+			)
 		formatString: #,0
 		lineageTag: 7eddc201-69b6-58ab-98bb-e83c4a35008b
 
 	measure 'Geo Trend Change' =
-			VAR _prevMonth = [Dash Previous Month]
 			VAR _now = [Geo Trend Snapshot]
-			VAR _prev = CALCULATE (
-			    [Geo Trend Snapshot],
-			    REMOVEFILTERS ( dim_month ),
-			    dim_month[month_key] = _prevMonth
-			)
-			RETURN IF ( NOT ISBLANK ( _now ) && NOT ISBLANK ( _prev ), _now - _prev )
+			VAR _previous = [Geo Trend Prior]
+			RETURN IF ( NOT ISBLANK ( _now ) && NOT ISBLANK ( _previous ), _now - _previous )
 		formatString: #,0
 		lineageTag: b779853c-d7d2-5082-b10e-2e65007a8ad7
+
+	measure 'Geo Period Has Map Data' =
+			VAR _period = SELECTEDVALUE ( dim_month[month_key] )
+			RETURN
+			    CALCULATE (
+			        COUNTROWS ( workforce_geo ),
+			        REMOVEFILTERS ( dim_month ),
+			        REMOVEFILTERS ( dim_agency ),
+			        REMOVEFILTERS ( workforce_geo[state_fips] ),
+			        workforce_geo[month_key] = _period
+			    ) > 0
+		isHidden
+		lineageTag: 2aa560d8-e3bd-5aec-a0dc-d813deaf512b
+
+	measure 'Geo Scoped Headcount' =
+			IF (
+			    [Geo Period Has Map Data],
+			    [Map Count],
+			    IF ( NOT ISFILTERED ( workforce_geo[state_fips] ), [K01 Headcount] )
+			)
+		formatString: #,0
+		isHidden
+		lineageTag: a8b0a6cf-fecd-599d-88e1-7f477f5a8daf
+
+	measure 'Geo Trend Prior' =
+			VAR _period = SELECTEDVALUE ( dim_month[month_key] )
+			VAR _prior = IF ( MOD ( _period, 100 ) = 1, _period - 89, _period - 1 )
+			RETURN IF (
+			    NOT ISBLANK ( _period ),
+			    CALCULATE ( [Geo Trend Snapshot], REMOVEFILTERS ( dim_month ), dim_month[month_key] = _prior )
+			)
+		formatString: #,0
+		isHidden
+		lineageTag: 2b42d962-f5b6-55e3-beae-8c93f779cf11
+
+	measure 'Geo Trend Rate' =
+			DIVIDE ( [Geo Trend Change], [Geo Trend Prior] )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 389879e5-8b97-53bf-9eef-cf47ab4bd1ee
+
+	measure 'Geo Trend Focus' =
+			VAR _point = SELECTEDVALUE ( dim_month[month_key] )
+			VAR _focus = SELECTEDVALUE ( dash_period[month_key], 202504 )
+			RETURN IF ( NOT ISBLANK ( [Geo Trend Snapshot] ), IF ( _point = _focus, 1, 0 ) )
+		formatString: 0
+		lineageTag: c9fc281f-f0e0-5413-9688-5da568792185
+
+	measure 'Geo Default Scope' =
+			VAR _focus = SELECTEDVALUE ( dash_period[month_key], 202504 )
+			RETURN IF ( [Dash Default Scope] = 1 && _focus = 202504, 1, 0 )
+		formatString: 0
+		lineageTag: 04dcd49c-557a-5245-89c7-2410d073f51f
 
 	column month_key
 		dataType: int64
