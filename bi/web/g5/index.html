@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Báo cáo G5 tương tác của Nhóm 13 về quy mô, luồng và biến động nhân sự liên bang Hoa Kỳ.">
+  <title>G5 · Dashboard Nhóm 13</title>
+  <link rel="stylesheet" href="g5/report.css">
+  <link rel="stylesheet" href="g5/lookup.css">
+  <script src="g5/vega.min.js" defer></script>
+  <script src="g5/report.js" type="module"></script>
+</head>
+<body>
+  <main>
+    <nav class="compact-nav" aria-label="Trang báo cáo">
+      <a href="#d1" aria-label="D1 · Tổng quan">D1</a>
+      <a href="#d2" aria-label="D2 · Luồng nhân sự">D2</a>
+      <a href="#d3" aria-label="D3 · Thay đổi">D3</a>
+      <a href="#d4" aria-label="D4 · Lệch kỳ">D4</a>
+    </nav>
+    <div class="report-frame" aria-label="Báo cáo G5">
+      <p class="loading" role="status">Đang tải báo cáo G5…</p>
+      <div class="report-stage"><article class="report-canvas" aria-label="Trang báo cáo"></article></div>
+    </div>
+    <footer class="site-meta">
+      <p>Bản web G5 · Dữ liệu tổng hợp OPM EHRI</p>
+      <a href="ban-anh.html">Bản ảnh và PDF</a>
+      <span class="live-status" role="status"></span>
+      <button type="button" class="clear-selection">Bỏ lọc</button>
+    </footer>
+  </main>
+  <div class="report-tooltip" role="tooltip" hidden></div>
+  <div class="chart-menu" hidden></div>
+</body>
+</html>

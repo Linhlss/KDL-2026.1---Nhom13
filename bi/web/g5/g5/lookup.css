@@ -1,0 +1,9 @@
+
+.lookup-table-visual { overflow: auto; background: #fff; border-radius: 7px; scrollbar-width: thin; }
+.lookup-table { width: 100%; border-collapse: collapse; font-size: 13px; line-height: 1.4; color: #102b43; }
+.lookup-table th, .lookup-table td { padding: 8px 10px; border-bottom: 1px solid #d7e3e7; text-align: left; }
+.lookup-table th { background: #edf3f4; font-weight: 650; position: sticky; top: 0; z-index: 1; }
+.lookup-table tr:nth-child(even) td { background: #f6f9fa; }
+.lookup-table td.lookup-number { text-align: right; font-variant-numeric: tabular-nums; }
+.lookup-agency { font: inherit; font-weight: 650; cursor: pointer; border: 0; padding: 0; color: #0f577c; text-decoration: underline; background: transparent; }
+

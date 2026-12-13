@@ -4,3 +4,6 @@ evidence/TV3_week2/L3_09_review_20261130/*.csv whitespace=cr-at-eol
 # Preserve generated psql/fixture logs and pg_dump SQL exactly as verified.
 evidence/TV3_week5/run_20261213/**/*.log -whitespace
 handoff/TV3_WEEK5/workforce_g5_schema.sql -whitespace
+# Keep deployed G5 assets byte-identical across platforms.
+bi/web/g5/** -text whitespace=cr-at-eol,-blank-at-eof
+bi/web/g5/assets/*.pdf binary

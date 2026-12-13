@@ -9,6 +9,7 @@ import argparse
 import csv
 from datetime import UTC, datetime
 from decimal import Decimal
+from io import BytesIO
 import hashlib
 import json
 from pathlib import Path
@@ -20,6 +21,18 @@ from psycopg import sql
 
 from common import AGGREGATES, ROOT, connect, digest, pg_env, provenance, save
 from g2_test_support import temporary_database
+
+V18_HANDOFF_COMMIT = "d83d97b85cf284503874d5e3cdafdef88f79d335"
+
+
+def archived_handoff_file(name):
+    result = subprocess.run(
+        ["git", "show", f"{V18_HANDOFF_COMMIT}:handoff/G5_REPORT/{name}"],
+        cwd=ROOT, capture_output=True, check=False,
+    )
+    if result.returncode:
+        raise RuntimeError("Cannot read the v18 handoff in Git history. Use a full clone or git fetch --unshallow.")
+    return result.stdout
 
 
 def canonical(conn,table):
@@ -52,10 +65,21 @@ def main():
                   postgresql_powerbi_refresh='PENDING_TV4_DEMO',independent_tv5_acceptance='PENDING_TV5')
     checks=[]
     try:
-        sums={name.strip():sha for sha,name in (line.split(None,1) for line in (source/'SHA256SUMS.txt').read_text().splitlines())}
-        for name in ('G5-v18-PostgreSQL.zip','Nhom13_G5_V18.pbix','evidence-v18/DAX-SQL-v18.json'):
-            if digest(source/name)!=sums[name]:raise ValueError('The pinned v18 artifact hash changed: '+name)
-        with TemporaryDirectory(prefix='tv3-v18-reference-') as temporary,zipfile.ZipFile(source/'G5-v18-PostgreSQL.zip') as archive:
+        sums = {
+            name: checksum for checksum, name in
+            (line.split(None, 1) for line in archived_handoff_file("SHA256SUMS.txt").decode("utf-8").splitlines())
+        }
+        archive_name = "G5-v18-PostgreSQL.zip"
+        archive_bytes = archived_handoff_file(archive_name)
+        checksums = {
+            archive_name: hashlib.sha256(archive_bytes).hexdigest(),
+            "Nhom13_G5_V18.pbix": hashlib.sha256(archived_handoff_file("Nhom13_G5_V18.pbix")).hexdigest(),
+            "evidence-v18/DAX-SQL-v18.json": report["actual_sha256"],
+        }
+        for name, checksum in checksums.items():
+            if checksum != sums[name]:
+                raise ValueError("The pinned v18 artifact hash changed: " + name)
+        with TemporaryDirectory(prefix="tv3-v18-reference-") as temporary, zipfile.ZipFile(BytesIO(archive_bytes)) as archive:
             metadata=json.loads(archive.read('manifest.json'))
             if metadata['source_sha256']!=record['source_sha256']:
                 raise ValueError('DAX actual and aggregate source are different v18 versions')
@@ -66,7 +90,7 @@ def main():
                 reference.execute('CREATE SCHEMA dw; CREATE SCHEMA mart')
                 subprocess.run(['pg_restore','--exit-on-error','--no-owner','--no-acl','-d',reference.info.dbname,str(dump)],
                                env=pg_env(a.config),check=True)
-                report['reference_archive_sha256']=digest(source/'G5-v18-PostgreSQL.zip')
+                report['reference_archive_sha256'] = checksums[archive_name]
                 report['reference_source_sha256']=metadata['source_sha256']
                 with live.transaction():
                     live.execute('SET TRANSACTION ISOLATION LEVEL REPEATABLE READ, READ ONLY')

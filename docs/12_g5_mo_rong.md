@@ -19,13 +19,15 @@ Nhãn của kỳ mới được rút từ các mã có duy nhất một nhãn tr
 
 ## Đối chiếu tháng báo cáo và tháng hiệu lực
 
-Mở `bi/powerbi/workforce_mvp_g3_d1/workforce_mvp_g3_d1.pbip` trong Power BI Desktop. Dự án đọc PostgreSQL ở `localhost:5432`, cơ sở dữ liệu `workforce_g5_extensions`. Cấp quyền đọc ba bảng Dimension và năm Mart cho tài khoản Power BI. Sau Refresh, D1–D3 tự liệt kê kỳ đang có trong kho và D4 mở phần đối chiếu hai mốc thời gian.
+Mở [PBIP PostgreSQL của bản chính G5](../bi/powerbi/g5/postgresql/Nhom13_G5_Ban_Chinh_N17.pbip) trong Power BI Desktop. Bản bàn giao dùng database `workforce_g5_extensions` tại `127.0.0.1:55413`. Xem [hướng dẫn restore và Refresh](../handoff/G5_REPORT/README.md). D4 mở phần đối chiếu hai mốc thời gian.
 
 - **Tháng báo cáo** là kỳ công bố của file OPM. **Tháng hiệu lực** là tháng hành động có hiệu lực theo cột nguồn.
 - Biểu đồ và hai thẻ đầu áp cùng các tháng lịch đang chọn lên từng trường. Bảng bên phải liệt kê nhóm lệch tháng và nhóm không rõ tháng hiệu lực trong các file của kỳ báo cáo đã chọn.
 - Tỷ lệ lệch dùng số lượt có đủ tháng hiệu lực làm mẫu số. Bảng giữ riêng trường hợp không rõ để người xem thấy mẫu số. Chênh lệch chỉ phản ánh hai mốc thời gian trong dữ liệu.
 - Mart `personnel_action_timing_monthly` gộp riêng `fact_accessions` và `fact_separations` ở mức tháng báo cáo, tháng hiệu lực và họ hành động. D4 dùng hai bộ lọc độc lập với D1–D3.
 
-## Bố cục D1–D3 cập nhật theo v16
+## Trình bày hai phần mở rộng
 
-Các trang D1–D3 dùng menu dọc, khung 1280 × 1050 và hai bảng chi tiết từ [bản v16 của TV4](https://github.com/Linhlss/KDL-2026.1---Nhom13/commit/90ca2307ed0e3e43bb0f455e9db2bb3cc5518faf). Menu mở được D4. Bảng theo tháng dùng các kỳ đã nạp vào kho và theo bộ lọc cơ quan. D3 chỉ đưa cơ quan có mức tăng dương vào bảng tăng. Bộ lọc nhóm hành động trên D2 áp dụng cho biểu đồ và bảng chi tiết loại hành động.
+D1 có khung P1 báo kỳ mới nhất đã nạp. Biểu đồ quy mô và biến động hiển thị năm tháng, kể cả khi chọn một tháng để lọc trang. D4 có bộ lọc riêng cho kỳ báo cáo và nhóm hành động.
+
+[Mở G5 trên web](https://g5-dwbi-nhom13-cap-nhat.beamymidge12.chatgpt.site/) · [Trang D4](https://g5-dwbi-nhom13-cap-nhat.beamymidge12.chatgpt.site/#d4).
