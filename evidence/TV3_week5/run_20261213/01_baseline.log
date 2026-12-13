@@ -1,0 +1,19 @@
+RUN 00_sources
+RESULT 00_sources 0
+RUN g2_source_checks
+RESULT g2_source_checks 0
+RUN g2_model_checks
+RESULT g2_model_checks 0
+RUN g2_replay_checks
+RESULT g2_replay_checks 0
+RUN g3_full_checks
+RESULT g3_full_checks 0
+RUN g2_coverage_checks
+RESULT g2_coverage_checks 0
+RUN tv3_week4_checks
+RESULT tv3_week4_checks 0
+RUN 01_pipeline
+RESULT 01_pipeline 0
+RUN 02_baseline_audit
+RESULT 02_baseline_audit 0
+PASS baseline technical replay; independent acceptance remains separately recorded

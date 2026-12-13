@@ -1,0 +1,251 @@
+{
+  "query": "SELECT snapshot_month_key, sum(count_value) AS headcount\nFROM dw.fact_employment_snapshot WHERE agency_code = 'TR'\nGROUP BY snapshot_month_key",
+  "plan": {
+    "Plan": {
+      "Node Type": "Aggregate",
+      "Strategy": "Sorted",
+      "Partial Mode": "Finalize",
+      "Parallel Aware": false,
+      "Async Capable": false,
+      "Startup Cost": 256659.44,
+      "Total Cost": 256660.99,
+      "Plan Rows": 5,
+      "Plan Width": 36,
+      "Actual Startup Time": 212.186,
+      "Actual Total Time": 214.126,
+      "Actual Rows": 5.0,
+      "Actual Loops": 1,
+      "Disabled": false,
+      "Group Key": [
+        "snapshot_month_key"
+      ],
+      "Shared Hit Blocks": 51,
+      "Shared Read Blocks": 136771,
+      "Shared Dirtied Blocks": 0,
+      "Shared Written Blocks": 0,
+      "Local Hit Blocks": 0,
+      "Local Read Blocks": 0,
+      "Local Dirtied Blocks": 0,
+      "Local Written Blocks": 0,
+      "Temp Read Blocks": 0,
+      "Temp Written Blocks": 0,
+      "Plans": [
+        {
+          "Node Type": "Gather Merge",
+          "Parent Relationship": "Outer",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Startup Cost": 256659.44,
+          "Total Cost": 256660.84,
+          "Plan Rows": 12,
+          "Plan Width": 36,
+          "Actual Startup Time": 212.183,
+          "Actual Total Time": 214.12,
+          "Actual Rows": 15.0,
+          "Actual Loops": 1,
+          "Disabled": false,
+          "Workers Planned": 2,
+          "Workers Launched": 2,
+          "Shared Hit Blocks": 51,
+          "Shared Read Blocks": 136771,
+          "Shared Dirtied Blocks": 0,
+          "Shared Written Blocks": 0,
+          "Local Hit Blocks": 0,
+          "Local Read Blocks": 0,
+          "Local Dirtied Blocks": 0,
+          "Local Written Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0,
+          "Plans": [
+            {
+              "Node Type": "Sort",
+              "Parent Relationship": "Outer",
+              "Parallel Aware": false,
+              "Async Capable": false,
+              "Startup Cost": 255659.42,
+              "Total Cost": 255659.43,
+              "Plan Rows": 5,
+              "Plan Width": 36,
+              "Actual Startup Time": 209.843,
+              "Actual Total Time": 209.843,
+              "Actual Rows": 5.0,
+              "Actual Loops": 3,
+              "Disabled": false,
+              "Sort Key": [
+                "snapshot_month_key"
+              ],
+              "Sort Method": "quicksort",
+              "Sort Space Used": 25,
+              "Sort Space Type": "Memory",
+              "Shared Hit Blocks": 51,
+              "Shared Read Blocks": 136771,
+              "Shared Dirtied Blocks": 0,
+              "Shared Written Blocks": 0,
+              "Local Hit Blocks": 0,
+              "Local Read Blocks": 0,
+              "Local Dirtied Blocks": 0,
+              "Local Written Blocks": 0,
+              "Temp Read Blocks": 0,
+              "Temp Written Blocks": 0,
+              "Workers": [
+                {
+                  "Worker Number": 0,
+                  "Sort Method": "quicksort",
+                  "Sort Space Used": 25,
+                  "Sort Space Type": "Memory"
+                },
+                {
+                  "Worker Number": 1,
+                  "Sort Method": "quicksort",
+                  "Sort Space Used": 25,
+                  "Sort Space Type": "Memory"
+                }
+              ],
+              "Plans": [
+                {
+                  "Node Type": "Aggregate",
+                  "Strategy": "Hashed",
+                  "Partial Mode": "Partial",
+                  "Parent Relationship": "Outer",
+                  "Parallel Aware": false,
+                  "Async Capable": false,
+                  "Startup Cost": 255659.29,
+                  "Total Cost": 255659.36,
+                  "Plan Rows": 5,
+                  "Plan Width": 36,
+                  "Actual Startup Time": 209.832,
+                  "Actual Total Time": 209.833,
+                  "Actual Rows": 5.0,
+                  "Actual Loops": 3,
+                  "Disabled": false,
+                  "Group Key": [
+                    "snapshot_month_key"
+                  ],
+                  "Planned Partitions": 0,
+                  "HashAgg Batches": 1,
+                  "Peak Memory Usage": 32,
+                  "Disk Usage": 0,
+                  "Shared Hit Blocks": 37,
+                  "Shared Read Blocks": 136771,
+                  "Shared Dirtied Blocks": 0,
+                  "Shared Written Blocks": 0,
+                  "Local Hit Blocks": 0,
+                  "Local Read Blocks": 0,
+                  "Local Dirtied Blocks": 0,
+                  "Local Written Blocks": 0,
+                  "Temp Read Blocks": 0,
+                  "Temp Written Blocks": 0,
+                  "Workers": [
+                    {
+                      "Worker Number": 0,
+                      "HashAgg Batches": 1,
+                      "Peak Memory Usage": 32,
+                      "Disk Usage": 0
+                    },
+                    {
+                      "Worker Number": 1,
+                      "HashAgg Batches": 1,
+                      "Peak Memory Usage": 32,
+                      "Disk Usage": 0
+                    }
+                  ],
+                  "Plans": [
+                    {
+                      "Node Type": "Bitmap Heap Scan",
+                      "Parent Relationship": "Outer",
+                      "Parallel Aware": true,
+                      "Async Capable": false,
+                      "Relation Name": "fact_employment_snapshot",
+                      "Alias": "fact_employment_snapshot",
+                      "Startup Cost": 6028.03,
+                      "Total Cost": 254532.52,
+                      "Plan Rows": 225355,
+                      "Plan Width": 12,
+                      "Actual Startup Time": 17.083,
+                      "Actual Total Time": 195.668,
+                      "Actual Rows": 189026.33,
+                      "Actual Loops": 3,
+                      "Disabled": false,
+                      "Recheck Cond": "(agency_code = 'TR'::text)",
+                      "Rows Removed by Index Recheck": 2100895,
+                      "Exact Heap Blocks": 12555,
+                      "Lossy Heap Blocks": 34143,
+                      "Shared Hit Blocks": 37,
+                      "Shared Read Blocks": 136771,
+                      "Shared Dirtied Blocks": 0,
+                      "Shared Written Blocks": 0,
+                      "Local Hit Blocks": 0,
+                      "Local Read Blocks": 0,
+                      "Local Dirtied Blocks": 0,
+                      "Local Written Blocks": 0,
+                      "Temp Read Blocks": 0,
+                      "Temp Written Blocks": 0,
+                      "Workers": [
+                        {
+                          "Worker Number": 0,
+                          "Exact Heap Blocks": 12353,
+                          "Lossy Heap Blocks": 32355
+                        },
+                        {
+                          "Worker Number": 1,
+                          "Exact Heap Blocks": 12443,
+                          "Lossy Heap Blocks": 32439
+                        }
+                      ],
+                      "Plans": [
+                        {
+                          "Node Type": "Bitmap Index Scan",
+                          "Parent Relationship": "Outer",
+                          "Parallel Aware": false,
+                          "Async Capable": false,
+                          "Index Name": "bench_emp_agency",
+                          "Startup Cost": 0.0,
+                          "Total Cost": 5892.82,
+                          "Plan Rows": 540851,
+                          "Plan Width": 0,
+                          "Actual Startup Time": 15.734,
+                          "Actual Total Time": 15.734,
+                          "Actual Rows": 567079.0,
+                          "Actual Loops": 1,
+                          "Disabled": false,
+                          "Index Cond": "(agency_code = 'TR'::text)",
+                          "Index Searches": 1,
+                          "Shared Hit Blocks": 0,
+                          "Shared Read Blocks": 480,
+                          "Shared Dirtied Blocks": 0,
+                          "Shared Written Blocks": 0,
+                          "Local Hit Blocks": 0,
+                          "Local Read Blocks": 0,
+                          "Local Dirtied Blocks": 0,
+                          "Local Written Blocks": 0,
+                          "Temp Read Blocks": 0,
+                          "Temp Written Blocks": 0,
+                          "Workers": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "Planning": {
+      "Shared Hit Blocks": 0,
+      "Shared Read Blocks": 0,
+      "Shared Dirtied Blocks": 0,
+      "Shared Written Blocks": 0,
+      "Local Hit Blocks": 0,
+      "Local Read Blocks": 0,
+      "Local Dirtied Blocks": 0,
+      "Local Written Blocks": 0,
+      "Temp Read Blocks": 0,
+      "Temp Written Blocks": 0
+    },
+    "Planning Time": 0.059,
+    "Triggers": [],
+    "Execution Time": 214.141
+  }
+}

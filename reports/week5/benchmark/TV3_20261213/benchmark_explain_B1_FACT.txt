@@ -1,0 +1,40 @@
+SELECT a.agency_code, sum(f.count_value) AS headcount
+FROM dw.fact_employment_snapshot f JOIN dw.dim_agency a USING (agency_key)
+WHERE f.snapshot_month_key = 202504
+GROUP BY a.agency_code
+
+Finalize GroupAggregate  (cost=265914.80..265955.75 rows=132 width=35) (actual time=257.159..258.144 rows=120.00 loops=1)
+  Group Key: a.agency_code
+  Buffers: shared hit=2285 read=196719
+  ->  Gather Merge  (cost=265914.80..265951.72 rows=317 width=35) (actual time=257.151..258.067 rows=351.00 loops=1)
+        Workers Planned: 2
+        Workers Launched: 2
+        Buffers: shared hit=2285 read=196719
+        ->  Sort  (cost=264914.78..264915.11 rows=132 width=35) (actual time=255.492..255.495 rows=117.00 loops=3)
+              Sort Key: a.agency_code
+              Sort Method: quicksort  Memory: 30kB
+              Buffers: shared hit=2285 read=196719
+              Worker 0:  Sort Method: quicksort  Memory: 30kB
+              Worker 1:  Sort Method: quicksort  Memory: 30kB
+              ->  Partial HashAggregate  (cost=264908.48..264910.13 rows=132 width=35) (actual time=255.444..255.456 rows=117.00 loops=3)
+                    Group Key: a.agency_code
+                    Batches: 1  Memory Usage: 40kB
+                    Buffers: shared hit=2269 read=196719
+                    Worker 0:  Batches: 1  Memory Usage: 40kB
+                    Worker 1:  Batches: 1  Memory Usage: 40kB
+                    ->  Hash Join  (cost=26.65..260176.67 rows=946362 width=11) (actual time=23.375..204.297 rows=757323.00 loops=3)
+                          Hash Cond: (f.agency_key = a.agency_key)
+                          Buffers: shared hit=2269 read=196719
+                          ->  Parallel Seq Scan on fact_employment_snapshot f  (cost=0.00..257649.65 rows=946362 width=16) (actual time=23.257..142.824 rows=757323.00 loops=3)
+                                Filter: (snapshot_month_key = 202504)
+                                Rows Removed by Filter: 3003491
+                                Buffers: shared hit=2233 read=196719
+                          ->  Hash  (cost=18.51..18.51 rows=651 width=11) (actual time=0.109..0.109 rows=651.00 loops=3)
+                                Buckets: 1024  Batches: 1  Memory Usage: 39kB
+                                Buffers: shared hit=36
+                                ->  Seq Scan on dim_agency a  (cost=0.00..18.51 rows=651 width=11) (actual time=0.040..0.070 rows=651.00 loops=3)
+                                      Buffers: shared hit=36
+Planning:
+  Buffers: shared hit=6
+Planning Time: 0.084 ms
+Execution Time: 258.163 ms

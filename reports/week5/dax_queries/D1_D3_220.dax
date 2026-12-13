@@ -1,0 +1,693 @@
+// Run in Power BI Desktop DAX Query View. This query reads existing measures.
+// SQL expected values are deliberately not included.
+DEFINE
+    VAR Case001 =
+        VAR Observed = CALCULATE ( [K01 Headcount], TREATAS ( { 202503 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-5d5f4c4e72853f06", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case002 =
+        VAR Observed = CALCULATE ( [K02 Change], TREATAS ( { 202503 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-17b66ed2c327a711", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case003 =
+        VAR Observed = CALCULATE ( [K03 MoM %], TREATAS ( { 202503 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-e1243a0f7792d8e5", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case004 =
+        VAR Observed = CALCULATE ( [K01 Headcount], TREATAS ( { 202504 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-843461864dd4d85e", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case005 =
+        VAR Observed = CALCULATE ( [K02 Change], TREATAS ( { 202504 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-7a1ca468ea7ac85a", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case006 =
+        VAR Observed = CALCULATE ( [K03 MoM %], TREATAS ( { 202504 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-f2aca65a60f12dc2", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case007 =
+        VAR Observed = CALCULATE ( [K01 Headcount], TREATAS ( { 202505 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-dc3b86b63bc1f59f", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case008 =
+        VAR Observed = CALCULATE ( [K02 Change], TREATAS ( { 202505 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-5dca8f4c50a30b18", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case009 =
+        VAR Observed = CALCULATE ( [K03 MoM %], TREATAS ( { 202505 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-e68abe3ae121dd53", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case010 =
+        VAR Observed = CALCULATE ( [K01 Headcount], TREATAS ( { 202506 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-c5415c77c0ac7574", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case011 =
+        VAR Observed = CALCULATE ( [K02 Change], TREATAS ( { 202506 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-c6b8f5cd9273a28b", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case012 =
+        VAR Observed = CALCULATE ( [K03 MoM %], TREATAS ( { 202506 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-c24532873560a26c", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case013 =
+        VAR Observed = CALCULATE ( [K01 Headcount], TREATAS ( { 202507 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-a91de1e0f9224994", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case014 =
+        VAR Observed = CALCULATE ( [K02 Change], TREATAS ( { 202507 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-b99031513328a5ef", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case015 =
+        VAR Observed = CALCULATE ( [K03 MoM %], TREATAS ( { 202507 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-d943ff1433a764c6", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case016 =
+        VAR Observed = CALCULATE ( [K01 Headcount], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-55cfcdc507fdc51a", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case017 =
+        VAR Observed = CALCULATE ( [K02 Change], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-671b426f3ab86fe5", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case018 =
+        VAR Observed = CALCULATE ( [K03 MoM %], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-95071c9a977e6cf0", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case019 =
+        VAR Observed = CALCULATE ( [K01 Headcount], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-6dcf7a8bef0c1375", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case020 =
+        VAR Observed = CALCULATE ( [K02 Change], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-8cfca65f55ed2ba5", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case021 =
+        VAR Observed = CALCULATE ( [K03 MoM %], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-05b2fa80149fd114", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case022 =
+        VAR Observed = CALCULATE ( [K01 Headcount], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-1de85c2c013b3418", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case023 =
+        VAR Observed = CALCULATE ( [K02 Change], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-2ea331d015694cc9", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case024 =
+        VAR Observed = CALCULATE ( [K03 MoM %], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-0f847275e831a383", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case025 =
+        VAR Observed = CALCULATE ( [K01 Headcount], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-35b641c30578e58f", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case026 =
+        VAR Observed = CALCULATE ( [K02 Change], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-577b3b8f3bdd11f8", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case027 =
+        VAR Observed = CALCULATE ( [K03 MoM %], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-55b652998a59df94", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case028 =
+        VAR Observed = CALCULATE ( [K01 Headcount], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-249e50bec1fbb549", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case029 =
+        VAR Observed = CALCULATE ( [K02 Change], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-f5e34b22b6defba9", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case030 =
+        VAR Observed = CALCULATE ( [K03 MoM %], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-67c32d764b7b9336", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case031 =
+        VAR Observed = CALCULATE ( [K01 Headcount], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-b4519f8360b909bb", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case032 =
+        VAR Observed = CALCULATE ( [K02 Change], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-909efb9295ccddcb", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case033 =
+        VAR Observed = CALCULATE ( [K03 MoM %], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-496b45c7d7dea4a3", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case034 =
+        VAR Observed = CALCULATE ( [K01 Headcount], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-a66fd087a7d0d947", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case035 =
+        VAR Observed = CALCULATE ( [K02 Change], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-8e7b9ff854cf3649", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case036 =
+        VAR Observed = CALCULATE ( [K03 MoM %], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-47f30a99fe37f628", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case037 =
+        VAR Observed = CALCULATE ( [K01 Headcount], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-25d6a6864aebc3a0", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case038 =
+        VAR Observed = CALCULATE ( [K02 Change], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-52f72ce69d9027af", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case039 =
+        VAR Observed = CALCULATE ( [K03 MoM %], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-594c38571814ca45", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case040 =
+        VAR Observed = CALCULATE ( [K01 Headcount], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-4f6c2b2d43c83f7b", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case041 =
+        VAR Observed = CALCULATE ( [K02 Change], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-aa13c351e8d35e6c", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case042 =
+        VAR Observed = CALCULATE ( [K03 MoM %], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-40e1cf58224e7729", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case043 =
+        VAR Observed = CALCULATE ( [K01 Headcount], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-869411eaeda8799a", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case044 =
+        VAR Observed = CALCULATE ( [K02 Change], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-493be3f8b0218fb8", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case045 =
+        VAR Observed = CALCULATE ( [K03 MoM %], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-079107534f1e7843", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case046 =
+        VAR Observed = CALCULATE ( [K01 Headcount], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-b303075df45c5fa7", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case047 =
+        VAR Observed = CALCULATE ( [K02 Change], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-2234ccaacdd87f19", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case048 =
+        VAR Observed = CALCULATE ( [K03 MoM %], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-6c9124384ac8dd74", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case049 =
+        VAR Observed = CALCULATE ( [K01 Headcount], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-f26c663127f8abc8", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case050 =
+        VAR Observed = CALCULATE ( [K02 Change], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-90e054f52c05c974", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case051 =
+        VAR Observed = CALCULATE ( [K03 MoM %], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-5bf684f2ac53b445", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case052 =
+        VAR Observed = CALCULATE ( [K01 Headcount], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-033e6b74f7b96cb3", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case053 =
+        VAR Observed = CALCULATE ( [K02 Change], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-29027df756e7f25b", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case054 =
+        VAR Observed = CALCULATE ( [K03 MoM %], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-ccf59e8ed4de0a9e", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case055 =
+        VAR Observed = CALCULATE ( [K01 Headcount], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-3ffb6e8b9cffbe62", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case056 =
+        VAR Observed = CALCULATE ( [K02 Change], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-2ee53418351337f8", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case057 =
+        VAR Observed = CALCULATE ( [K03 MoM %], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-5e7bb53f721ccb09", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case058 =
+        VAR Observed = CALCULATE ( [K01 Headcount], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-5d9cd3126331bec0", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case059 =
+        VAR Observed = CALCULATE ( [K02 Change], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-5fb03f9ed6f96fe5", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case060 =
+        VAR Observed = CALCULATE ( [K03 MoM %], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-4d00f61cd49b858c", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case061 =
+        VAR Observed = CALCULATE ( [K01 Headcount], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-1bade70221072892", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case062 =
+        VAR Observed = CALCULATE ( [K02 Change], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-2aa0e55146535b03", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case063 =
+        VAR Observed = CALCULATE ( [K03 MoM %], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-77d52daeee6356e6", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case064 =
+        VAR Observed = CALCULATE ( [K01 Headcount], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-1c473f7dbd0a92f0", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case065 =
+        VAR Observed = CALCULATE ( [K02 Change], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-d6f5105f2cb550a7", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case066 =
+        VAR Observed = CALCULATE ( [K03 MoM %], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-80b61cd2ccbdf2b8", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case067 =
+        VAR Observed = CALCULATE ( [K01 Headcount], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-8046665469b88bc7", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case068 =
+        VAR Observed = CALCULATE ( [K02 Change], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-b7068a7bfddb0efd", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case069 =
+        VAR Observed = CALCULATE ( [K03 MoM %], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-2e0f6d026861b771", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case070 =
+        VAR Observed = CALCULATE ( [K01 Headcount], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-d11bd0b338fb52bf", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case071 =
+        VAR Observed = CALCULATE ( [K02 Change], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-b87e9bceceb7969c", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case072 =
+        VAR Observed = CALCULATE ( [K03 MoM %], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-12e7f3de90cd3b3d", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case073 =
+        VAR Observed = CALCULATE ( [K01 Headcount], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-5299266a2d0182f0", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case074 =
+        VAR Observed = CALCULATE ( [K02 Change], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-f02f3c354b9f7080", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case075 =
+        VAR Observed = CALCULATE ( [K03 MoM %], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-98c98d5f6a8786fd", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case076 =
+        VAR Observed = CALCULATE ( [K04 Agency Share], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-2127949d84784064", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case077 =
+        VAR Observed = CALCULATE ( [K04 Agency Share], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-e5eefc40c493c595", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case078 =
+        VAR Observed = CALCULATE ( [K04 Agency Share], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-3015d69592d2e0d1", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case079 =
+        VAR Observed = CALCULATE ( [K04 Agency Share], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-25dc54bd4e0ad4d4", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case080 =
+        VAR Observed = CALCULATE ( [K04 Agency Share], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-8fb08320f9ce51e1", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case081 =
+        VAR Observed = CALCULATE ( [K04 Agency Share], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-4a9ee63f2305005e", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case082 =
+        VAR Observed = CALCULATE ( [K04 Agency Share], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-e828b185f6d3f64b", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case083 =
+        VAR Observed = CALCULATE ( [K04 Agency Share], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-b212694e227e0607", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case084 =
+        VAR Observed = CALCULATE ( [K04 Agency Share], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-39603301a82ca464", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case085 =
+        VAR Observed = CALCULATE ( [K04 Agency Share], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-656fc0a31e6dcf51", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case086 =
+        VAR Observed = CALCULATE ( [K04 Agency Share], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-2a0a51b1a92d7e75", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case087 =
+        VAR Observed = CALCULATE ( [K04 Agency Share], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-f93b613460500390", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case088 =
+        VAR Observed = CALCULATE ( [K04 Agency Share], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-690baf2ecf7d4291", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case089 =
+        VAR Observed = CALCULATE ( [K04 Agency Share], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-799a12f1b6ab266a", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case090 =
+        VAR Observed = CALCULATE ( [K04 Agency Share], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-eb305699e8f7e5a8", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case091 =
+        VAR Observed = CALCULATE ( [K04 Agency Share], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-433e86995e794491", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case092 =
+        VAR Observed = CALCULATE ( [K04 Agency Share], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-cbd529c7afe872f6", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case093 =
+        VAR Observed = CALCULATE ( [K04 Agency Share], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-f7515342b7dd3121", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case094 =
+        VAR Observed = CALCULATE ( [K04 Agency Share], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-e8f1b11ea588179c", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case095 =
+        VAR Observed = CALCULATE ( [K04 Agency Share], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-7e211f4d82fef860", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case096 =
+        VAR Observed = CALCULATE ( [K06 Accessions], TREATAS ( { 202503 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-8f4c20cbb64aef17", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case097 =
+        VAR Observed = CALCULATE ( [K07 Separations], TREATAS ( { 202503 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-a4e4a25b28f07d80", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case098 =
+        VAR Observed = CALCULATE ( [K08 Event Difference], TREATAS ( { 202503 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-8edcf3b2f9cdaa1d", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case099 =
+        VAR Observed = CALCULATE ( [K06 Accessions], TREATAS ( { 202504 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-6bf9ff3e529f47ec", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case100 =
+        VAR Observed = CALCULATE ( [K07 Separations], TREATAS ( { 202504 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-e352475984c4f75f", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case101 =
+        VAR Observed = CALCULATE ( [K08 Event Difference], TREATAS ( { 202504 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-e6a8aca449984072", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case102 =
+        VAR Observed = CALCULATE ( [K06 Accessions], TREATAS ( { 202505 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-0b0d4ef920aa7cfa", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case103 =
+        VAR Observed = CALCULATE ( [K07 Separations], TREATAS ( { 202505 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-f7546301d5b17b70", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case104 =
+        VAR Observed = CALCULATE ( [K08 Event Difference], TREATAS ( { 202505 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-64f2e73a218d0b40", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case105 =
+        VAR Observed = CALCULATE ( [K06 Accessions], TREATAS ( { 202506 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-86c12a0d2e48a1d6", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case106 =
+        VAR Observed = CALCULATE ( [K07 Separations], TREATAS ( { 202506 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-e59d183474572a60", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case107 =
+        VAR Observed = CALCULATE ( [K08 Event Difference], TREATAS ( { 202506 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-f1695b2d846e19f6", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case108 =
+        VAR Observed = CALCULATE ( [K06 Accessions], TREATAS ( { 202507 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-8d9deb86cec55fc0", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case109 =
+        VAR Observed = CALCULATE ( [K07 Separations], TREATAS ( { 202507 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-ce10d1b40ebb2212", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case110 =
+        VAR Observed = CALCULATE ( [K08 Event Difference], TREATAS ( { 202507 }, 'dim_month'[month_key] ) )
+        RETURN ROW ( "case_id", "TV3-8e19c4cc1509d342", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case111 =
+        VAR Observed = CALCULATE ( [K06 Accessions], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-149cb42d39e61329", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case112 =
+        VAR Observed = CALCULATE ( [K07 Separations], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-617b57a7d733c747", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case113 =
+        VAR Observed = CALCULATE ( [K08 Event Difference], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-d5cec389753e2cc6", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case114 =
+        VAR Observed = CALCULATE ( [K06 Accessions], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-89d15289d2cd41b6", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case115 =
+        VAR Observed = CALCULATE ( [K07 Separations], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-ca261fd5c10ddfb1", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case116 =
+        VAR Observed = CALCULATE ( [K08 Event Difference], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-c452b0bd986ba149", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case117 =
+        VAR Observed = CALCULATE ( [K06 Accessions], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-23dde2e2afc3d26a", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case118 =
+        VAR Observed = CALCULATE ( [K07 Separations], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-48dc88723cd4669b", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case119 =
+        VAR Observed = CALCULATE ( [K08 Event Difference], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-a25a90d85e64d5e5", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case120 =
+        VAR Observed = CALCULATE ( [K06 Accessions], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-e256a58582ac616a", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case121 =
+        VAR Observed = CALCULATE ( [K07 Separations], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-a7d9b534dc201830", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case122 =
+        VAR Observed = CALCULATE ( [K08 Event Difference], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-4956cd38397298a8", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case123 =
+        VAR Observed = CALCULATE ( [K06 Accessions], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-c291981937b0bad5", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case124 =
+        VAR Observed = CALCULATE ( [K07 Separations], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-53ba2a12dda8e9aa", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case125 =
+        VAR Observed = CALCULATE ( [K08 Event Difference], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-54413490e79399d8", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case126 =
+        VAR Observed = CALCULATE ( [K06 Accessions], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-26906605b10ab94d", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case127 =
+        VAR Observed = CALCULATE ( [K07 Separations], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-3b0f7f523b80c050", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case128 =
+        VAR Observed = CALCULATE ( [K08 Event Difference], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-43981df7b97e2b7f", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case129 =
+        VAR Observed = CALCULATE ( [K06 Accessions], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-9026c5a2e7005611", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case130 =
+        VAR Observed = CALCULATE ( [K07 Separations], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-bbf35bc20e7dd954", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case131 =
+        VAR Observed = CALCULATE ( [K08 Event Difference], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-f2f6d3abea6e53fc", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case132 =
+        VAR Observed = CALCULATE ( [K06 Accessions], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-ccdebef97fc57941", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case133 =
+        VAR Observed = CALCULATE ( [K07 Separations], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-dac38f4ac4516047", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case134 =
+        VAR Observed = CALCULATE ( [K08 Event Difference], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-ffd61dee8f83ad76", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case135 =
+        VAR Observed = CALCULATE ( [K06 Accessions], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-32b10a4748bf70c0", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case136 =
+        VAR Observed = CALCULATE ( [K07 Separations], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-61e5edd5463eac02", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case137 =
+        VAR Observed = CALCULATE ( [K08 Event Difference], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-6320dd09de1505ae", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case138 =
+        VAR Observed = CALCULATE ( [K06 Accessions], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-8b94ed49b1498b80", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case139 =
+        VAR Observed = CALCULATE ( [K07 Separations], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-c1a622322f13ec7e", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case140 =
+        VAR Observed = CALCULATE ( [K08 Event Difference], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-f7d140171425630d", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case141 =
+        VAR Observed = CALCULATE ( [K06 Accessions], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-c3a78a80ee635d55", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case142 =
+        VAR Observed = CALCULATE ( [K07 Separations], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-db189bd7edad3e96", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case143 =
+        VAR Observed = CALCULATE ( [K08 Event Difference], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-9a384966be69b8d6", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case144 =
+        VAR Observed = CALCULATE ( [K06 Accessions], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-3669d90e1f542573", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case145 =
+        VAR Observed = CALCULATE ( [K07 Separations], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-a3d220100859670b", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case146 =
+        VAR Observed = CALCULATE ( [K08 Event Difference], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-9781d3341c0d52f3", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case147 =
+        VAR Observed = CALCULATE ( [K06 Accessions], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-a058e3ed1dddb1f7", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case148 =
+        VAR Observed = CALCULATE ( [K07 Separations], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-080305ddca0b3000", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case149 =
+        VAR Observed = CALCULATE ( [K08 Event Difference], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-d224f75ef10845e5", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case150 =
+        VAR Observed = CALCULATE ( [K06 Accessions], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-6c20564976e6938d", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case151 =
+        VAR Observed = CALCULATE ( [K07 Separations], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-317536a3fe0c197c", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case152 =
+        VAR Observed = CALCULATE ( [K08 Event Difference], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-1e035fd43700f011", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case153 =
+        VAR Observed = CALCULATE ( [K06 Accessions], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-6d63a6cde4b2d90f", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case154 =
+        VAR Observed = CALCULATE ( [K07 Separations], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-9d61694745e717c8", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case155 =
+        VAR Observed = CALCULATE ( [K08 Event Difference], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-8cec2220f3cbf9f3", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case156 =
+        VAR Observed = CALCULATE ( [K06 Accessions], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-1ddceec365950642", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case157 =
+        VAR Observed = CALCULATE ( [K07 Separations], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-4c8878696103d71a", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case158 =
+        VAR Observed = CALCULATE ( [K08 Event Difference], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-dc3239ef10e3b583", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case159 =
+        VAR Observed = CALCULATE ( [K06 Accessions], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-b93e2cbf0b7ff073", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case160 =
+        VAR Observed = CALCULATE ( [K07 Separations], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-f5a4c323758c8a3b", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case161 =
+        VAR Observed = CALCULATE ( [K08 Event Difference], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-2d1102ee12d28971", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case162 =
+        VAR Observed = CALCULATE ( [K06 Accessions], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-07d9787d59f18190", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case163 =
+        VAR Observed = CALCULATE ( [K07 Separations], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-9936a129ea484406", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case164 =
+        VAR Observed = CALCULATE ( [K08 Event Difference], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-9c25a906f1504d1a", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case165 =
+        VAR Observed = CALCULATE ( [K06 Accessions], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-ef3f2d2b4899d321", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case166 =
+        VAR Observed = CALCULATE ( [K07 Separations], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-f9b89cd2b4cc02bf", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case167 =
+        VAR Observed = CALCULATE ( [K08 Event Difference], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-3634caeb8de31152", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case168 =
+        VAR Observed = CALCULATE ( [K06 Accessions], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-cfea391074d9268b", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case169 =
+        VAR Observed = CALCULATE ( [K07 Separations], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-5ac9bf4264ad1c77", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case170 =
+        VAR Observed = CALCULATE ( [K08 Event Difference], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ) )
+        RETURN ROW ( "case_id", "TV3-d06526de0a90c33d", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case171 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dim_action_category'[family] ), TREATAS ( { "AC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-de654d26266439f6", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case172 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dim_action_category'[family] ), TREATAS ( { "SC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-9d9b69081ce3bf6f", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case173 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dim_action_category'[family] ), TREATAS ( { "AC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-72c464d126ec0dda", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case174 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dim_action_category'[family] ), TREATAS ( { "SC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-38d7e0e58ccf67f5", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case175 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dim_action_category'[family] ), TREATAS ( { "AC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-e6b6ee93d00775e4", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case176 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dim_action_category'[family] ), TREATAS ( { "SC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-24ba5f116c2407c4", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case177 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dim_action_category'[family] ), TREATAS ( { "AC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-a53326b6c4986284", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case178 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dim_action_category'[family] ), TREATAS ( { "SC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-86f74bcc96826b25", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case179 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "accessions" }, 'dim_action_category'[family] ), TREATAS ( { "AC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-c92ac8b9fdf309de", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case180 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "separations" }, 'dim_action_category'[family] ), TREATAS ( { "SC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-b00ca0ca2269be1c", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case181 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ), TREATAS ( { "accessions" }, 'dim_action_category'[family] ), TREATAS ( { "AC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-0bc9d59d5f816c96", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case182 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ), TREATAS ( { "separations" }, 'dim_action_category'[family] ), TREATAS ( { "SC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-07575adc5b7cb7df", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case183 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ), TREATAS ( { "accessions" }, 'dim_action_category'[family] ), TREATAS ( { "AC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-610c7f7df745b109", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case184 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ), TREATAS ( { "separations" }, 'dim_action_category'[family] ), TREATAS ( { "SC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-366815c656daa20d", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case185 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ), TREATAS ( { "accessions" }, 'dim_action_category'[family] ), TREATAS ( { "AC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-6332a3e2f20dd55c", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case186 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ), TREATAS ( { "separations" }, 'dim_action_category'[family] ), TREATAS ( { "SC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-fb3db29170f62d50", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case187 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ), TREATAS ( { "accessions" }, 'dim_action_category'[family] ), TREATAS ( { "AC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-3f2c2e09447472cc", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case188 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202503 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ), TREATAS ( { "separations" }, 'dim_action_category'[family] ), TREATAS ( { "SC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-1663fbb60353289e", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case189 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ), TREATAS ( { "accessions" }, 'dim_action_category'[family] ), TREATAS ( { "AC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-86520905eb0e5e7b", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case190 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ), TREATAS ( { "separations" }, 'dim_action_category'[family] ), TREATAS ( { "SC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-76fc82a098748549", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case191 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ), TREATAS ( { "accessions" }, 'dim_action_category'[family] ), TREATAS ( { "AC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-374c78d555210b3f", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case192 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ), TREATAS ( { "separations" }, 'dim_action_category'[family] ), TREATAS ( { "SC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-4dc34dd4695b094b", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case193 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ), TREATAS ( { "accessions" }, 'dim_action_category'[family] ), TREATAS ( { "AC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-c3fd44a04196dd34", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case194 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ), TREATAS ( { "separations" }, 'dim_action_category'[family] ), TREATAS ( { "SC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-16cfc0ed9e8022c8", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case195 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ), TREATAS ( { "accessions" }, 'dim_action_category'[family] ), TREATAS ( { "AC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-8f6a81f39e56e851", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case196 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202504 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ), TREATAS ( { "separations" }, 'dim_action_category'[family] ), TREATAS ( { "SC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-a08e383dc1a648e7", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case197 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ), TREATAS ( { "accessions" }, 'dim_action_category'[family] ), TREATAS ( { "AC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-70aba63285d68216", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case198 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ), TREATAS ( { "separations" }, 'dim_action_category'[family] ), TREATAS ( { "SC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-a828df7903a36471", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case199 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ), TREATAS ( { "accessions" }, 'dim_action_category'[family] ), TREATAS ( { "AC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-1458a8ca588eb1b2", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case200 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ), TREATAS ( { "separations" }, 'dim_action_category'[family] ), TREATAS ( { "SC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-7721f2768ba86bf8", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case201 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ), TREATAS ( { "accessions" }, 'dim_action_category'[family] ), TREATAS ( { "AC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-708bc2e620df92fb", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case202 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ), TREATAS ( { "separations" }, 'dim_action_category'[family] ), TREATAS ( { "SC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-08de8e29d6fa66f2", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case203 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ), TREATAS ( { "accessions" }, 'dim_action_category'[family] ), TREATAS ( { "AC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-c6066b3e5f59694c", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case204 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202505 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ), TREATAS ( { "separations" }, 'dim_action_category'[family] ), TREATAS ( { "SC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-5f4a035f3bdf4cc8", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case205 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ), TREATAS ( { "accessions" }, 'dim_action_category'[family] ), TREATAS ( { "AC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-3acace9622b9fa76", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case206 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ), TREATAS ( { "separations" }, 'dim_action_category'[family] ), TREATAS ( { "SC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-98474f2be61dc5b3", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case207 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ), TREATAS ( { "accessions" }, 'dim_action_category'[family] ), TREATAS ( { "AC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-4cd20bafb3acb658", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case208 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ), TREATAS ( { "separations" }, 'dim_action_category'[family] ), TREATAS ( { "SC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-aca5f725ec7882b5", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case209 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ), TREATAS ( { "accessions" }, 'dim_action_category'[family] ), TREATAS ( { "AC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-9d1de6ef76e206a4", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case210 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ), TREATAS ( { "separations" }, 'dim_action_category'[family] ), TREATAS ( { "SC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-b53fe81d90864621", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case211 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ), TREATAS ( { "accessions" }, 'dim_action_category'[family] ), TREATAS ( { "AC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-65d35d34fbb5964c", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case212 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202506 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ), TREATAS ( { "separations" }, 'dim_action_category'[family] ), TREATAS ( { "SC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-501c4fb72d59b80f", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case213 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ), TREATAS ( { "accessions" }, 'dim_action_category'[family] ), TREATAS ( { "AC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-5fd736a0d53f23ff", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case214 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "AF" }, 'dim_agency'[agency_code] ), TREATAS ( { "separations" }, 'dim_action_category'[family] ), TREATAS ( { "SC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-c4e24acb670de2ea", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case215 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ), TREATAS ( { "accessions" }, 'dim_action_category'[family] ), TREATAS ( { "AC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-b4d42d7443f03d47", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case216 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "IN" }, 'dim_agency'[agency_code] ), TREATAS ( { "separations" }, 'dim_action_category'[family] ), TREATAS ( { "SC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-265caa25ce4f0ecf", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case217 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ), TREATAS ( { "accessions" }, 'dim_action_category'[family] ), TREATAS ( { "AC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-079255acb6248903", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case218 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "TR" }, 'dim_agency'[agency_code] ), TREATAS ( { "separations" }, 'dim_action_category'[family] ), TREATAS ( { "SC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-34b1ffe6ced54301", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case219 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ), TREATAS ( { "accessions" }, 'dim_action_category'[family] ), TREATAS ( { "AC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-e3de36aaa08c6afd", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+    VAR Case220 =
+        VAR Observed = CALCULATE ( [K06+K07 Events], TREATAS ( { 202507 }, 'dim_month'[month_key] ), TREATAS ( { "VA" }, 'dim_agency'[agency_code] ), TREATAS ( { "separations" }, 'dim_action_category'[family] ), TREATAS ( { "SC" }, 'dim_action_category'[category_code] ) )
+        RETURN ROW ( "case_id", "TV3-b4c60bcf9bc726c1", "dax_value", IF ( ISBLANK ( Observed ), "", FORMAT ( Observed, "0.############", "en-US" ) ), "dax_is_blank", IF ( ISBLANK ( Observed ), "true", "false" ) )
+EVALUATE
+    UNION ( Case001, Case002, Case003, Case004, Case005, Case006, Case007, Case008,
+        Case009, Case010, Case011, Case012, Case013, Case014, Case015, Case016,
+        Case017, Case018, Case019, Case020, Case021, Case022, Case023, Case024,
+        Case025, Case026, Case027, Case028, Case029, Case030, Case031, Case032,
+        Case033, Case034, Case035, Case036, Case037, Case038, Case039, Case040,
+        Case041, Case042, Case043, Case044, Case045, Case046, Case047, Case048,
+        Case049, Case050, Case051, Case052, Case053, Case054, Case055, Case056,
+        Case057, Case058, Case059, Case060, Case061, Case062, Case063, Case064,
+        Case065, Case066, Case067, Case068, Case069, Case070, Case071, Case072,
+        Case073, Case074, Case075, Case076, Case077, Case078, Case079, Case080,
+        Case081, Case082, Case083, Case084, Case085, Case086, Case087, Case088,
+        Case089, Case090, Case091, Case092, Case093, Case094, Case095, Case096,
+        Case097, Case098, Case099, Case100, Case101, Case102, Case103, Case104,
+        Case105, Case106, Case107, Case108, Case109, Case110, Case111, Case112,
+        Case113, Case114, Case115, Case116, Case117, Case118, Case119, Case120,
+        Case121, Case122, Case123, Case124, Case125, Case126, Case127, Case128,
+        Case129, Case130, Case131, Case132, Case133, Case134, Case135, Case136,
+        Case137, Case138, Case139, Case140, Case141, Case142, Case143, Case144,
+        Case145, Case146, Case147, Case148, Case149, Case150, Case151, Case152,
+        Case153, Case154, Case155, Case156, Case157, Case158, Case159, Case160,
+        Case161, Case162, Case163, Case164, Case165, Case166, Case167, Case168,
+        Case169, Case170, Case171, Case172, Case173, Case174, Case175, Case176,
+        Case177, Case178, Case179, Case180, Case181, Case182, Case183, Case184,
+        Case185, Case186, Case187, Case188, Case189, Case190, Case191, Case192,
+        Case193, Case194, Case195, Case196, Case197, Case198, Case199, Case200,
+        Case201, Case202, Case203, Case204, Case205, Case206, Case207, Case208,
+        Case209, Case210, Case211, Case212, Case213, Case214, Case215, Case216,
+        Case217, Case218, Case219, Case220 )
+ORDER BY [case_id]

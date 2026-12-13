@@ -1,0 +1,264 @@
+{
+  "operator": "TV3 / TrTung208, Codex-assisted",
+  "purpose": "TV3_LOCAL_TECHNICAL_VALIDATION",
+  "independent_tv5_acceptance": "PENDING_TV5",
+  "demo_machine": "NOT_SELECTED_BY_GROUP",
+  "freeze": "PENDING_TV1",
+  "machine": "macOS-27.0-arm64-arm-64bit",
+  "python": "3.12.16 (main, Oct 26 2026, 13:59:40) [Clang 23.1.3 ]",
+  "started_at": "2026-12-12T17:54:34.496695+00:00",
+  "code_commit": "c569c4cbb9354f39b80d58043ff0ee97334bb583",
+  "script_sha256": "dcbf9aaab71277d08482b3969b665ea51cc2d28b36c26ae771c0cc3ce5dab633",
+  "code_sha256": {
+    "etl/g3_quality.py": "a1f73618cb206afe9fa04bf71b453485985babc5cdb79d264bc65c4c03844f21",
+    "etl/fetch_baseline.py": "d057ebfa144ae15a77ed951c96182d0e58a4d96799733588ffb64367bcaf50ab",
+    "etl/prototype_ingest.py": "00fdfbc7661720a6f7dc67fdd14bbfbcb2725ccdec3d6e3a4717e44db67935ab",
+    "etl/g3_pipeline.py": "0bb722d3a83efb4e21de72518907d8f27ba3837ffb5f1582a55d38b67b69d066",
+    "etl/opm_update.py": "f63599f78d5335472b672dde61626f0fdb936fd27d851a947561d8ac53975857",
+    "etl/g2_pipeline.py": "48fd39082bb4313eeb9402133132cf5fc8b731de237cb9548954bd61c5b0c0f2",
+    "etl/g2_model.py": "f38613513967d84f66d82f6c4c96f0744de98e19089d68221c384fb5400abece",
+    "etl/g2_transfer.py": "8d14de9bcd8825c8fca6175f1a7eca91dbd202a31e4392f85af53d67e1d9ff70",
+    "sql/07_g3_kpi.sql": "9ce2447946a5ec0200a5831065542fdea9cc9a36df77ee13d50fcde0b513613f",
+    "sql/12_opm_release_lookup.sql": "77c4c4fbec1fcd857bb02ec55e472fba70c2395587c5eb5403657652bc927ceb",
+    "sql/04_create_marts.sql": "aaefe81fbeb35fee6fe1e22661cb311984937c210c5fe332dd5663a0efca4300",
+    "sql/00_raw_ref_ods_ddl.sql": "f9a675470b6c68d037912e407edaddbb0d3c4a221a2ae70622858bb5afed9228",
+    "sql/06_g2_transfer.sql": "515c8f800b8c1314c08c6ccc2a49a2d4a4f41c69ba873fc5a809eb417dcd3c7e",
+    "sql/05_g2_kpi.sql": "05c7cbd4f6cb705256188a42760446961ece845104e96057edb0a06119c23833",
+    "sql/08_dashboard_reference.sql": "e6f43e344ec9f77b423f9f2eb1f02d9ee27543cae759c25dcb832886a7617810",
+    "sql/01_create_schemas.sql": "047d708404c03a7c3f6478947e5e02d759de69334b2bbdb19ef1474284cc7202",
+    "sql/03_dw_ddl.sql": "cac8ae2ec04f78555a89e977c4e6a9e141b3b5c5d04d500a9d40849a05a7d2df",
+    "sql/tests/11_g5_drillthrough_history.sql": "66b68f57a50f2bf5598b12268d57b1b42ff769a931f535f1213c72c2b28caacb",
+    "sql/tests/TV3_week1_key_profile.sql": "f1bef6329a27643eeb7bf2e7f9b13c732de9e526485a0681a4504eaae13f1441",
+    "sql/tests/13_tv3_week5_g5.sql": "717a2dbcd04996d225b35468cac6a8d51df43efab205f8f495863ac9f422ad15",
+    "sql/tests/10_g5_flow_source_availability.sql": "5d86683d5971ad3c92f301e9d220f5c0d36ff9a78fbe16868afdd9c1eedec1ce",
+    "sql/tests/06_fact_lineage.sql": "a039524f6cb7ee5d72dcb4b4e897cc5bdb06ff6d05e08a6d2ff2fba08572d60e",
+    "sql/tests/07_l212_before_after.sql": "51d2dcb156f8e8df70dd0c6e3999bd8fd46856859613829e2563aa2a63350875",
+    "sql/tests/08_g3_full_baseline.sql": "60173294e620ea0c4a494d462583344236510bc706824d53228fa73349aafd4f",
+    "sql/tests/04_fk_audit.sql": "f9576f137d8b5bf82475977e91bbd153c85f84e9ca36688f97bc0ac905eef1cc",
+    "sql/tests/05_dq_checks.sql": "672ee66098b88ef0eb75c9afb7ac0f36f47bbae2c8b98b50b8fd93fde0abbba7",
+    "sql/tests/TV3_week1_prototype_checks.sql": "18a35f4793d05dfb6a9b7b6f47a86cff323e67d5ce970586cf2d6dd8eb4e077b",
+    "sql/tests/12_g5_action_timing.sql": "049a62babf4e291a041103b002def2df60731e93de59dcd54a78597b80abaffc",
+    "sql/tests/09_benchmark.sql": "9cc17a95df015f03eec15759321e3f37e258ca4264925061c35f6a5324633c38"
+  },
+  "status": "PASS_REUSE_VALIDATED",
+  "database": "tv3_w5_release_20261213",
+  "actual_evidence": "handoff/G5_REPORT/evidence-v18/DAX-SQL-v18.json",
+  "actual_sha256": "a01a849d0c57c3d70f8928d8834205d0299d6bf70d1195b716ad1c780a6d8c17",
+  "actual_origin": "REUSED_G5_V18_DESKTOP_LOG",
+  "actual_operator": "NOT_RECORDED_IN_SOURCE_JSON",
+  "runtime_dax_rerun": false,
+  "postgresql_powerbi_refresh": "PENDING_TV4_DEMO",
+  "reference_archive_sha256": "e116c31a032cb8a2f20bd7ee5cb0d58166e9b5ae1e11312f4fa1043206f1f3af",
+  "reference_source_sha256": "d1598d02a41725c832bc7ce7dc50d413b4f03b4bc8a292243b70d00986d3855a",
+  "live_business": {
+    "dw.dim_month": {
+      "rows": 11,
+      "columns": [
+        "month_key",
+        "yyyymm",
+        "calendar_year",
+        "calendar_month"
+      ],
+      "sha256": "0ece14fd5f8b572f1d0b17702a67e320c927b7d7ddd295a1dd1ff924e75b21dd"
+    },
+    "dw.dim_agency": {
+      "rows": 651,
+      "columns": [
+        "month_key",
+        "agency_code",
+        "agency_label",
+        "provenance",
+        "verification_status"
+      ],
+      "sha256": "385ee01f65cb6c6239828c8cb35f981fcae2a0ce206865d54cc843010297a24f"
+    },
+    "dw.dim_action_category": {
+      "rows": 66,
+      "columns": [
+        "month_key",
+        "family",
+        "category_code",
+        "category_label",
+        "provenance",
+        "verification_status"
+      ],
+      "sha256": "cba3e8b4b348d9ea116244835f63c1b65f5586291932edc101f88e5b028a2384"
+    },
+    "mart.workforce_monthly": {
+      "rows": 640,
+      "columns": [
+        "month_key",
+        "agency_code",
+        "agency_label",
+        "headcount",
+        "source_rows"
+      ],
+      "sha256": "4ee6aae9c5b61b5c9a578c1ee5a3f738b0accbf09823ada5773d34fed43df0dc"
+    },
+    "mart.personnel_flows_monthly": {
+      "rows": 448,
+      "columns": [
+        "month_key",
+        "agency_code",
+        "agency_label",
+        "accessions",
+        "separations",
+        "net_actions",
+        "source_rows"
+      ],
+      "sha256": "dda867bf35ef6e277dcffbec02ff929b0d913cd5e93354f235905e6993627f02"
+    },
+    "mart.personnel_flows_category_monthly": {
+      "rows": 2106,
+      "columns": [
+        "month_key",
+        "agency_code",
+        "agency_label",
+        "family",
+        "category_code",
+        "category_label",
+        "events",
+        "source_rows"
+      ],
+      "sha256": "fa9dc36767b83a9a467b5f8c44c30c46b5adf326fa906d8155c1c9e8b2d12a1c"
+    },
+    "mart.dq_coverage_monthly": {
+      "rows": 109,
+      "columns": [
+        "month_key",
+        "family",
+        "lookup_field",
+        "lookup_status",
+        "reference_coverage",
+        "eligible_rows",
+        "official_matched_rows",
+        "official_coverage_pct",
+        "dw_total_rows",
+        "dw_matched_rows",
+        "dw_unknown_rows",
+        "dw_null_rows",
+        "dw_empty_rows",
+        "dw_redacted_rows"
+      ],
+      "sha256": "282f668ba1543de39ad49d65a242175473a495c0b0c51ce4071531a1135b3e19"
+    },
+    "mart.personnel_action_timing_monthly": {
+      "rows": 20,
+      "columns": [
+        "report_month_key",
+        "effective_month_key",
+        "family",
+        "actions"
+      ],
+      "sha256": "3b5a4455cab9cd488f604bf6f436f63b078d39167af04b0ae7c14ef8c9fe03b3"
+    }
+  },
+  "v18_business": {
+    "dw.dim_month": {
+      "rows": 11,
+      "columns": [
+        "month_key",
+        "yyyymm",
+        "calendar_year",
+        "calendar_month"
+      ],
+      "sha256": "0ece14fd5f8b572f1d0b17702a67e320c927b7d7ddd295a1dd1ff924e75b21dd"
+    },
+    "dw.dim_agency": {
+      "rows": 651,
+      "columns": [
+        "month_key",
+        "agency_code",
+        "agency_label",
+        "provenance",
+        "verification_status"
+      ],
+      "sha256": "385ee01f65cb6c6239828c8cb35f981fcae2a0ce206865d54cc843010297a24f"
+    },
+    "dw.dim_action_category": {
+      "rows": 66,
+      "columns": [
+        "month_key",
+        "family",
+        "category_code",
+        "category_label",
+        "provenance",
+        "verification_status"
+      ],
+      "sha256": "cba3e8b4b348d9ea116244835f63c1b65f5586291932edc101f88e5b028a2384"
+    },
+    "mart.workforce_monthly": {
+      "rows": 640,
+      "columns": [
+        "month_key",
+        "agency_code",
+        "agency_label",
+        "headcount",
+        "source_rows"
+      ],
+      "sha256": "4ee6aae9c5b61b5c9a578c1ee5a3f738b0accbf09823ada5773d34fed43df0dc"
+    },
+    "mart.personnel_flows_monthly": {
+      "rows": 448,
+      "columns": [
+        "month_key",
+        "agency_code",
+        "agency_label",
+        "accessions",
+        "separations",
+        "net_actions",
+        "source_rows"
+      ],
+      "sha256": "dda867bf35ef6e277dcffbec02ff929b0d913cd5e93354f235905e6993627f02"
+    },
+    "mart.personnel_flows_category_monthly": {
+      "rows": 2106,
+      "columns": [
+        "month_key",
+        "agency_code",
+        "agency_label",
+        "family",
+        "category_code",
+        "category_label",
+        "events",
+        "source_rows"
+      ],
+      "sha256": "fa9dc36767b83a9a467b5f8c44c30c46b5adf326fa906d8155c1c9e8b2d12a1c"
+    },
+    "mart.dq_coverage_monthly": {
+      "rows": 109,
+      "columns": [
+        "month_key",
+        "family",
+        "lookup_field",
+        "lookup_status",
+        "reference_coverage",
+        "eligible_rows",
+        "official_matched_rows",
+        "official_coverage_pct",
+        "dw_total_rows",
+        "dw_matched_rows",
+        "dw_unknown_rows",
+        "dw_null_rows",
+        "dw_empty_rows",
+        "dw_redacted_rows"
+      ],
+      "sha256": "282f668ba1543de39ad49d65a242175473a495c0b0c51ce4071531a1135b3e19"
+    },
+    "mart.personnel_action_timing_monthly": {
+      "rows": 20,
+      "columns": [
+        "report_month_key",
+        "effective_month_key",
+        "family",
+        "actions"
+      ],
+      "sha256": "3b5a4455cab9cd488f604bf6f436f63b078d39167af04b0ae7c14ef8c9fe03b3"
+    }
+  },
+  "cases": 34,
+  "matched": 34,
+  "data_equivalence": "EXACT_ALL_BUSINESS_COLUMNS_OF_EIGHT_TABLES",
+  "label_only_cases": 2,
+  "finished_at": "2026-12-12T17:54:35.300748+00:00"
+}

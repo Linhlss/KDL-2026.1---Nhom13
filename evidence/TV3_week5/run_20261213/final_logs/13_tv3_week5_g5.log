@@ -1,0 +1,36 @@
+BEGIN
+DO
+ month_key | headcount | accessions | separations 
+-----------+-----------+------------+-------------
+    202503 |   2289192 |       4862 |       22061
+    202504 |   2271969 |       7153 |       24088
+    202505 |   2255056 |       8813 |       26415
+    202506 |   2241780 |       9954 |       19947
+    202507 |   2224444 |       7760 |       22640
+(5 rows)
+
+ report_month_key | effective_month_key |   family    | actions 
+------------------+---------------------+-------------+---------
+           202503 |              202303 | accessions  |      53
+           202503 |              202303 | separations |      63
+           202503 |              202503 | accessions  |    4809
+           202503 |              202503 | separations |   21998
+           202504 |              202304 | accessions  |      43
+           202504 |              202304 | separations |      61
+           202504 |              202504 | accessions  |    7110
+           202504 |              202504 | separations |   24027
+           202505 |              202305 | accessions  |      53
+           202505 |              202305 | separations |      54
+           202505 |              202505 | accessions  |    8760
+           202505 |              202505 | separations |   26361
+           202506 |              202306 | accessions  |     120
+           202506 |              202306 | separations |     146
+           202506 |              202506 | accessions  |    9834
+           202506 |              202506 | separations |   19801
+           202507 |              202307 | accessions  |      66
+           202507 |              202307 | separations |      66
+           202507 |              202507 | accessions  |    7694
+           202507 |              202507 | separations |   22574
+(20 rows)
+
+ROLLBACK

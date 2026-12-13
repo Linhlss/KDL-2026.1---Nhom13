@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "source": "tv3_w5_release_20261213",
+  "target": "tv3_w5_release_20261213_bench",
+  "source_verification_sha256": "10dcd42a656cb67ce7c27c89c8f650dd0f63f6e17554d375f806a85c8d44f4ae",
+  "source_files": 15,
+  "source_rows": 11436134,
+  "marker": "TV3 isolated benchmark sandbox",
+  "scope": "G5_202503_202507",
+  "created_at": "2026-12-12T17:54:16.705602+00:00"
+}

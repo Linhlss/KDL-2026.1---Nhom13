@@ -1,0 +1,8 @@
+gate,required_evidence,actual_operator,machine,commit,artifact_sha256,evidence_link,status
+demo_machine,TV1/group select actual final demo machine,,,,,,PENDING_GROUP_SELECTION
+postgresql_powerbi_refresh,TV4 refresh live against the restored exact dump and record time/screenshots,,,,,,PENDING_TV4_DEMO
+recipient_replay,Recipient independently runs clean replay or restore and supplies manifest,,,,,,PENDING_RECIPIENT
+independent_tv5_sql_dax,TV5 independently checks at least ten cases with filters and actuals,,,,,,PENDING_TV5
+independent_tv5_benchmark,TV5 runs benchmark on their machine with plans and measurements,,,,,,PENDING_TV5
+common_slide_integration,TV1 supplies common document/slide links and TV3 pages/slides are integrated,,,,,,PENDING_TV1_LINK
+freeze,TV1 approves final pinned version after all gates,,,,,,PENDING_TV1

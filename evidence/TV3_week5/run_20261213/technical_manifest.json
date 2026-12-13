@@ -1,0 +1,228 @@
+{
+  "operator": "TV3 / TrTung208, Codex-assisted",
+  "purpose": "TV3_LOCAL_TECHNICAL_VALIDATION",
+  "independent_tv5_acceptance": "PENDING_TV5",
+  "demo_machine": "NOT_SELECTED_BY_GROUP",
+  "freeze": "PENDING_TV1",
+  "machine": "macOS-27.0-arm64-arm-64bit",
+  "python": "3.12.16 (main, Oct 26 2026, 13:59:40) [Clang 23.1.3 ]",
+  "started_at": "2026-12-12T17:53:16.135453+00:00",
+  "code_commit": "c569c4cbb9354f39b80d58043ff0ee97334bb583",
+  "script_sha256": "73f64a4363242202445e6503e2efb4b5ecd133515ae3c2ae2032ed89bb6c0ae0",
+  "code_sha256": {
+    "etl/g3_quality.py": "a1f73618cb206afe9fa04bf71b453485985babc5cdb79d264bc65c4c03844f21",
+    "etl/fetch_baseline.py": "d057ebfa144ae15a77ed951c96182d0e58a4d96799733588ffb64367bcaf50ab",
+    "etl/prototype_ingest.py": "00fdfbc7661720a6f7dc67fdd14bbfbcb2725ccdec3d6e3a4717e44db67935ab",
+    "etl/g3_pipeline.py": "0bb722d3a83efb4e21de72518907d8f27ba3837ffb5f1582a55d38b67b69d066",
+    "etl/opm_update.py": "f63599f78d5335472b672dde61626f0fdb936fd27d851a947561d8ac53975857",
+    "etl/g2_pipeline.py": "48fd39082bb4313eeb9402133132cf5fc8b731de237cb9548954bd61c5b0c0f2",
+    "etl/g2_model.py": "f38613513967d84f66d82f6c4c96f0744de98e19089d68221c384fb5400abece",
+    "etl/g2_transfer.py": "8d14de9bcd8825c8fca6175f1a7eca91dbd202a31e4392f85af53d67e1d9ff70",
+    "sql/07_g3_kpi.sql": "9ce2447946a5ec0200a5831065542fdea9cc9a36df77ee13d50fcde0b513613f",
+    "sql/12_opm_release_lookup.sql": "77c4c4fbec1fcd857bb02ec55e472fba70c2395587c5eb5403657652bc927ceb",
+    "sql/04_create_marts.sql": "aaefe81fbeb35fee6fe1e22661cb311984937c210c5fe332dd5663a0efca4300",
+    "sql/00_raw_ref_ods_ddl.sql": "f9a675470b6c68d037912e407edaddbb0d3c4a221a2ae70622858bb5afed9228",
+    "sql/06_g2_transfer.sql": "515c8f800b8c1314c08c6ccc2a49a2d4a4f41c69ba873fc5a809eb417dcd3c7e",
+    "sql/05_g2_kpi.sql": "05c7cbd4f6cb705256188a42760446961ece845104e96057edb0a06119c23833",
+    "sql/08_dashboard_reference.sql": "e6f43e344ec9f77b423f9f2eb1f02d9ee27543cae759c25dcb832886a7617810",
+    "sql/01_create_schemas.sql": "047d708404c03a7c3f6478947e5e02d759de69334b2bbdb19ef1474284cc7202",
+    "sql/03_dw_ddl.sql": "cac8ae2ec04f78555a89e977c4e6a9e141b3b5c5d04d500a9d40849a05a7d2df",
+    "sql/tests/11_g5_drillthrough_history.sql": "66b68f57a50f2bf5598b12268d57b1b42ff769a931f535f1213c72c2b28caacb",
+    "sql/tests/TV3_week1_key_profile.sql": "f1bef6329a27643eeb7bf2e7f9b13c732de9e526485a0681a4504eaae13f1441",
+    "sql/tests/13_tv3_week5_g5.sql": "717a2dbcd04996d225b35468cac6a8d51df43efab205f8f495863ac9f422ad15",
+    "sql/tests/10_g5_flow_source_availability.sql": "5d86683d5971ad3c92f301e9d220f5c0d36ff9a78fbe16868afdd9c1eedec1ce",
+    "sql/tests/06_fact_lineage.sql": "a039524f6cb7ee5d72dcb4b4e897cc5bdb06ff6d05e08a6d2ff2fba08572d60e",
+    "sql/tests/07_l212_before_after.sql": "51d2dcb156f8e8df70dd0c6e3999bd8fd46856859613829e2563aa2a63350875",
+    "sql/tests/08_g3_full_baseline.sql": "60173294e620ea0c4a494d462583344236510bc706824d53228fa73349aafd4f",
+    "sql/tests/04_fk_audit.sql": "f9576f137d8b5bf82475977e91bbd153c85f84e9ca36688f97bc0ac905eef1cc",
+    "sql/tests/05_dq_checks.sql": "672ee66098b88ef0eb75c9afb7ac0f36f47bbae2c8b98b50b8fd93fde0abbba7",
+    "sql/tests/TV3_week1_prototype_checks.sql": "18a35f4793d05dfb6a9b7b6f47a86cff323e67d5ce970586cf2d6dd8eb4e077b",
+    "sql/tests/12_g5_action_timing.sql": "049a62babf4e291a041103b002def2df60731e93de59dcd54a78597b80abaffc",
+    "sql/tests/09_benchmark.sql": "9cc17a95df015f03eec15759321e3f37e258ca4264925061c35f6a5324633c38"
+  },
+  "status": "PASS_TECHNICAL_DELIVERY",
+  "database": "tv3_w5_release_20261213",
+  "steps": [
+    {
+      "step": "01_g5_verification",
+      "args": [
+        "${PYTHON}",
+        "-u",
+        "evidence/TV3_week5/verify_g5.py",
+        "--config",
+        "${CONFIG_FILE}",
+        "--database",
+        "tv3_w5_release_20261213",
+        "--run",
+        "${REPO}/.qa/TV3_week5_release_20261213/g5",
+        "--output",
+        "${REPO}/.qa/TV3_week5_release_20261213/final/g5_verification",
+        "--operator",
+        "TV3 / TrTung208, Codex-assisted"
+      ],
+      "exit_code": 0,
+      "seconds": 16.665
+    },
+    {
+      "step": "02_p1_regression",
+      "args": [
+        "${PYTHON}",
+        "-u",
+        "tests/tv3_week5_checks.py",
+        "--config",
+        "${CONFIG_FILE}",
+        "--output",
+        "${REPO}/.qa/TV3_week5_release_20261213/final/p1_regression.json"
+      ],
+      "exit_code": 0,
+      "seconds": 0.722
+    },
+    {
+      "step": "10_g5_flow_source_availability",
+      "args": [
+        "psql",
+        "-X",
+        "-v",
+        "ON_ERROR_STOP=1",
+        "-d",
+        "tv3_w5_release_20261213",
+        "-f",
+        "sql/tests/10_g5_flow_source_availability.sql"
+      ],
+      "exit_code": 0,
+      "seconds": 0.036
+    },
+    {
+      "step": "11_g5_drillthrough_history",
+      "args": [
+        "psql",
+        "-X",
+        "-v",
+        "ON_ERROR_STOP=1",
+        "-d",
+        "tv3_w5_release_20261213",
+        "-f",
+        "sql/tests/11_g5_drillthrough_history.sql"
+      ],
+      "exit_code": 0,
+      "seconds": 0.026
+    },
+    {
+      "step": "12_g5_action_timing",
+      "args": [
+        "psql",
+        "-X",
+        "-v",
+        "ON_ERROR_STOP=1",
+        "-d",
+        "tv3_w5_release_20261213",
+        "-f",
+        "sql/tests/12_g5_action_timing.sql"
+      ],
+      "exit_code": 0,
+      "seconds": 0.037
+    },
+    {
+      "step": "13_tv3_week5_g5",
+      "args": [
+        "psql",
+        "-X",
+        "-v",
+        "ON_ERROR_STOP=1",
+        "-d",
+        "tv3_w5_release_20261213",
+        "-f",
+        "sql/tests/13_tv3_week5_g5.sql"
+      ],
+      "exit_code": 0,
+      "seconds": 0.145
+    },
+    {
+      "step": "03_handoff",
+      "args": [
+        "${PYTHON}",
+        "-u",
+        "evidence/TV3_week5/export_handoff.py",
+        "--config",
+        "${CONFIG_FILE}",
+        "--database",
+        "tv3_w5_release_20261213",
+        "--target",
+        "tv3_w5_release_20261213_agg",
+        "--output",
+        "${REPO}/.qa/TV3_week5_release_20261213/final/handoff",
+        "--operator",
+        "TV3 / TrTung208, Codex-assisted"
+      ],
+      "exit_code": 0,
+      "seconds": 0.99
+    },
+    {
+      "step": "04_benchmark",
+      "args": [
+        "${PYTHON}",
+        "-u",
+        "evidence/TV3_week4/run_benchmark.py",
+        "--config",
+        "${CONFIG_FILE}",
+        "--database",
+        "tv3_w5_release_20261213_bench",
+        "--operator",
+        "TV3 / TrTung208, Codex-assisted",
+        "--runs",
+        "3",
+        "--machine-note",
+        "TV3 local Mac; demo machine and TV5 acceptance not selected",
+        "--output",
+        "${REPO}/.qa/TV3_week5_release_20261213/final/benchmark"
+      ],
+      "exit_code": 0,
+      "seconds": 17.258
+    },
+    {
+      "step": "05_sql_reference",
+      "args": [
+        "${PYTHON}",
+        "-u",
+        "evidence/TV3_week4/build_sql_dax_reference.py",
+        "--config",
+        "${CONFIG_FILE}",
+        "--database",
+        "tv3_w5_release_20261213",
+        "--operator",
+        "TV3 / TrTung208, Codex-assisted",
+        "--output-dir",
+        "${REPO}/.qa/TV3_week5_release_20261213/final/sql_reference",
+        "--data-version",
+        "G5:839bfe85a314d32266ced3d81e6482c3944d8dafafc36ad511e7cc939e100ec8",
+        "--report-version",
+        "G5-v18@c569c4cbb9354f39b80d58043ff0ee97334bb583"
+      ],
+      "exit_code": 0,
+      "seconds": 0.417
+    },
+    {
+      "step": "06_v18_sql_comparison",
+      "args": [
+        "${PYTHON}",
+        "-u",
+        "evidence/TV3_week5/compare_v18.py",
+        "--config",
+        "${CONFIG_FILE}",
+        "--database",
+        "tv3_w5_release_20261213",
+        "--operator",
+        "TV3 / TrTung208, Codex-assisted",
+        "--output",
+        "${REPO}/.qa/TV3_week5_release_20261213/final/v18"
+      ],
+      "exit_code": 0,
+      "seconds": 0.941
+    }
+  ],
+  "final_demo_machine": "PENDING_GROUP_SELECTION",
+  "recipient_replay": "PENDING_RECIPIENT",
+  "common_slide_integration": "PENDING_TV1_LINK",
+  "independent_tv5": "PENDING_TV5",
+  "finished_at": "2026-12-12T17:54:35.371677+00:00"
+}

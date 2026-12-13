@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "checks": 10,
+  "results": [
+    {
+      "test_id": "P1_MISSING_FAMILY_PRESERVES_PUBLISHED_DATA",
+      "status": "PASS",
+      "scope": "ISOLATED_FIXTURE",
+      "tested_at": "2026-12-12T17:53:33.293132+00:00"
+    },
+    {
+      "test_id": "P1_REPUBLISH_REQUIRES_VERSION_REVIEW",
+      "status": "PASS",
+      "scope": "ISOLATED_FIXTURE",
+      "tested_at": "2026-12-12T17:53:33.307066+00:00"
+    },
+    {
+      "test_id": "P1_COUNT_NOT_ONE_REJECTED",
+      "status": "PASS",
+      "scope": "ISOLATED_FIXTURE",
+      "tested_at": "2026-12-12T17:53:33.313838+00:00"
+    },
+    {
+      "test_id": "P1_MALFORMED_MONTH_REJECTED",
+      "status": "PASS",
+      "scope": "ISOLATED_FIXTURE",
+      "tested_at": "2026-12-12T17:53:33.319842+00:00"
+    },
+    {
+      "test_id": "P1_SNAPSHOT_WRONG_PERIOD_REJECTED",
+      "status": "PASS",
+      "scope": "ISOLATED_FIXTURE",
+      "tested_at": "2026-12-12T17:53:33.326203+00:00"
+    },
+    {
+      "test_id": "P1_SCHEMA_DRIFT_REJECTED",
+      "status": "PASS",
+      "scope": "ISOLATED_FIXTURE",
+      "tested_at": "2026-12-12T17:53:33.332067+00:00"
+    },
+    {
+      "test_id": "P1_REGISTERED_CHECKSUM_CHANGE_REJECTED",
+      "status": "PASS",
+      "scope": "ISOLATED_FIXTURE",
+      "tested_at": "2026-12-12T17:53:33.376116+00:00"
+    },
+    {
+      "test_id": "P1_SECOND_FAMILY_FAILURE_ROLLS_BACK_WHOLE_RELEASE",
+      "status": "PASS",
+      "scope": "ISOLATED_FIXTURE",
+      "tested_at": "2026-12-12T17:53:33.410749+00:00"
+    },
+    {
+      "test_id": "P1_COMPLETE_RELEASE_PUBLISHES_FACT_AND_TIMING_MART",
+      "status": "PASS",
+      "scope": "ISOLATED_FIXTURE",
+      "tested_at": "2026-12-12T17:53:33.471556+00:00"
+    },
+    {
+      "test_id": "P1_REPEAT_KEEPS_ALL_EIGHT_AGGREGATES_UNCHANGED",
+      "status": "PASS",
+      "scope": "ISOLATED_FIXTURE",
+      "tested_at": "2026-12-12T17:53:33.487658+00:00"
+    }
+  ],
+  "source_sha256": "9acf1f33f594aec691b259bff8b02f435a79ff038198c66a41889ab2e35617c4",
+  "scope": "FIXTURES_ONLY_NOT_DEMO_OR_TV5_ACCEPTANCE"
+}

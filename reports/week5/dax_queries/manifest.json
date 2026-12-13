@@ -1,0 +1,16 @@
+{
+  "status": "GENERATED_NOT_EXECUTED",
+  "reference_sha256": "5997a9ce51d12f5ee95e6647fa4b78f55f5e5030e5b9b7212679b552eaac8701",
+  "files": [
+    {
+      "file": "D1_D3_220.dax",
+      "cases": 220,
+      "sha256": "ff272628ce4f2cd7cee0c9a448226ef496b3e7723dd2acd40907ddf8b40d5549"
+    },
+    {
+      "file": "K10_109_model_only.dax",
+      "cases": 109,
+      "sha256": "04e851867b038cc81ca5c63df9a65ec13aa668044705a62ed6314409192dbf6b"
+    }
+  ]
+}

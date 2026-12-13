@@ -1,0 +1,147 @@
+{
+  "status": "TV3_TECHNICAL_REVIEW",
+  "baseline_files": 12,
+  "baseline_rows": 9181290,
+  "source_files": 15,
+  "source_rows": 11436134,
+  "months": [
+    "202503",
+    "202504",
+    "202505",
+    "202506",
+    "202507"
+  ],
+  "family_rows": {
+    "employment": 11282441,
+    "accessions": 38542,
+    "separations": 115151
+  },
+  "july_rows": 2254844,
+  "july_headcount": 2224444,
+  "july_accessions": 7760,
+  "july_separations": 22640,
+  "quality_pass": 190,
+  "join_pass": 55,
+  "reconciliation_pass": 105,
+  "rerun_tables": 18,
+  "p1_repeat_delta_rows": 0,
+  "fixture_checks": 10,
+  "mapping_rows": 228,
+  "dw_mapping_columns": 50,
+  "sql_reference_rows": 332,
+  "sql_reference_status_counts": {
+    "PENDING_TV4": 329,
+    "SQL_ONLY": 3
+  },
+  "v18_values_matched": 34,
+  "v18_label_only_cases": 2,
+  "reused_dax_operator": "NOT_RECORDED_IN_SOURCE_JSON",
+  "runtime_dax_rerun": false,
+  "timing_events": 153693,
+  "timing_mismatches": 725,
+  "timing_july_2023_effective": 132,
+  "tables": 23,
+  "views": 1,
+  "primary_keys": 22,
+  "foreign_keys": 35,
+  "physical_columns": 589,
+  "dw_mart_columns": 92,
+  "aggregate_tables": 8,
+  "aggregate_counts": {
+    "dw.dim_month": 11,
+    "dw.dim_agency": 651,
+    "dw.dim_action_category": 66,
+    "mart.workforce_monthly": 640,
+    "mart.personnel_flows_monthly": 448,
+    "mart.personnel_flows_category_monthly": 2106,
+    "mart.dq_coverage_monthly": 109,
+    "mart.personnel_action_timing_monthly": 20
+  },
+  "schema_counts": {
+    "relations": 24,
+    "columns": 600,
+    "constraints": 232,
+    "indexes": 33,
+    "views": 1,
+    "functions": 1,
+    "sequences": 4
+  },
+  "dump_sha256": "839bfe85a314d32266ced3d81e6482c3944d8dafafc36ad511e7cc939e100ec8",
+  "schema_sha256": "1fd52e236a8204ff1239fae22ecfde47901c921b06efb934a3fa7551162d3a98",
+  "machine": {
+    "os": "macOS-27.0-arm64-arm-64bit",
+    "cpu": "Apple M3 Pro",
+    "logical_cpus": 11,
+    "ram_bytes": 19327352832,
+    "storage_probe_path": "${REPO}",
+    "storage_free_bytes": 108486774784
+  },
+  "postgres": "18.7 (Postgres.app)",
+  "benchmark": {
+    "B1/FACT": {
+      "median_ms": 254.22,
+      "runs_ms": [
+        270.878,
+        254.22,
+        252.399
+      ]
+    },
+    "B1/MART": {
+      "median_ms": 0.05,
+      "runs_ms": [
+        0.054,
+        0.049,
+        0.05
+      ]
+    },
+    "B2-SEP/BEFORE": {
+      "median_ms": 6.309,
+      "runs_ms": [
+        6.309,
+        6.086,
+        6.351
+      ]
+    },
+    "B2-SEP/AFTER": {
+      "median_ms": 1.085,
+      "runs_ms": [
+        1.213,
+        1.085,
+        1.041
+      ]
+    },
+    "B2-EMP/BEFORE": {
+      "median_ms": 218.453,
+      "runs_ms": [
+        234.397,
+        216.788,
+        218.453
+      ]
+    },
+    "B2-EMP/AFTER": {
+      "median_ms": 215.27,
+      "runs_ms": [
+        216.891,
+        214.141,
+        215.27
+      ]
+    }
+  },
+  "benchmark_source_files": 15,
+  "benchmark_source_rows": 11436134,
+  "code_base_commit": "c569c4cbb9354f39b80d58043ff0ee97334bb583",
+  "replay_started": "2026-12-12T17:23:39.515459+00:00",
+  "replay_finished": "2026-12-12T17:54:35.398245+00:00",
+  "report_date": "13/12/2026",
+  "evidence_directory": "evidence/TV3_week5/run_20261213",
+  "benchmark_directory": "reports/week5/benchmark/TV3_20261213",
+  "reference_deck": "evidence/TV3_week5/assets/TV3_week4_source.pptx",
+  "external_gates": {
+    "final_demo_machine": "PENDING_GROUP_SELECTION",
+    "postgresql_powerbi_refresh": "PENDING_TV4_DEMO",
+    "recipient_replay": "PENDING_RECIPIENT",
+    "independent_tv5": "PENDING_TV5",
+    "common_slide_integration": "PENDING_TV1_LINK",
+    "freeze": "PENDING_TV1"
+  }
+}

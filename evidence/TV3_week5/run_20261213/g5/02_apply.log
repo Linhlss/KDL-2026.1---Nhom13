@@ -1,0 +1,13 @@
+202503 LOADED employment=v4, accessions=v5, separations=v5
+202504 LOADED employment=v4, accessions=v5, separations=v5
+202505 LOADED employment=v4, accessions=v5, separations=v5
+202506 LOADED employment=v4, accessions=v5, separations=v5
+202507 READY employment=v4, accessions=v5, separations=v5
+PASS preflight employment_202507_v4.parquet rows=2224444 sha256=1878a97925dd9232e701f6624e9ec0718b91722c42c4dd291de2a508d8026d38
+PASS preflight accessions_202507_v5.parquet rows=7760 sha256=18955760520fab91bc9b858311f499c9fbd6c4f4322b48a17b37eb37ff45ebe8
+PASS preflight separations_202507_v5.parquet rows=22640 sha256=d08f2f2afdbab11bac6eabf1ca98a14b99c413be087f824c1064d579d09125d6
+SUCCESS employment_202507_v4.parquet 2224444 rows
+SUCCESS accessions_202507_v5.parquet 7760 rows
+SUCCESS separations_202507_v5.parquet 22640 rows
+PASS committed 202507 to Fact and Mart: {'headcount': 2224444, 'accessions': 7760, 'separations': 22640, 'workforce_groups': 130, 'flow_groups': 87, 'category_groups': 409, 'dq_coverage_rows': 5}
+APPLIED receipt=${REPO}/.qa/TV3_week5_release_20261213/g5/opm_receipts/opm-20261212T174259-c96e1aea.json

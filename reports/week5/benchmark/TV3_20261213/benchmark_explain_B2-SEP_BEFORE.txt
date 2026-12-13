@@ -1,0 +1,14 @@
+SELECT effective_month_key, sum(count_value) AS events
+FROM dw.fact_separations WHERE agency_code = 'TR'
+GROUP BY effective_month_key
+
+HashAggregate  (cost=3924.07..3924.19 rows=10 width=36) (actual time=6.118..6.119 rows=10.00 loops=1)
+  Group Key: effective_month_key
+  Batches: 1  Memory Usage: 32kB
+  Buffers: shared hit=2450
+  ->  Seq Scan on fact_separations  (cost=0.00..3889.39 rows=6936 width=12) (actual time=0.004..5.663 rows=6917.00 loops=1)
+        Filter: (agency_code = 'TR'::text)
+        Rows Removed by Filter: 108234
+        Buffers: shared hit=2450
+Planning Time: 0.034 ms
+Execution Time: 6.130 ms

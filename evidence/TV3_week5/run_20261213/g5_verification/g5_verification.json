@@ -1,0 +1,123 @@
+{
+  "operator": "TV3 / TrTung208, Codex-assisted",
+  "purpose": "TV3_LOCAL_TECHNICAL_VALIDATION",
+  "independent_tv5_acceptance": "PENDING_TV5",
+  "demo_machine": "NOT_SELECTED_BY_GROUP",
+  "freeze": "PENDING_TV1",
+  "machine": "macOS-27.0-arm64-arm-64bit",
+  "python": "3.12.16 (main, Oct 26 2026, 13:59:40) [Clang 23.1.3 ]",
+  "started_at": "2026-12-12T17:53:16.284182+00:00",
+  "code_commit": "c569c4cbb9354f39b80d58043ff0ee97334bb583",
+  "script_sha256": "abf824aab88c1fac03c0b0f7ab7027a1f829e7c823f35f35b32ad3759413d7c9",
+  "code_sha256": {
+    "etl/g3_quality.py": "a1f73618cb206afe9fa04bf71b453485985babc5cdb79d264bc65c4c03844f21",
+    "etl/fetch_baseline.py": "d057ebfa144ae15a77ed951c96182d0e58a4d96799733588ffb64367bcaf50ab",
+    "etl/prototype_ingest.py": "00fdfbc7661720a6f7dc67fdd14bbfbcb2725ccdec3d6e3a4717e44db67935ab",
+    "etl/g3_pipeline.py": "0bb722d3a83efb4e21de72518907d8f27ba3837ffb5f1582a55d38b67b69d066",
+    "etl/opm_update.py": "f63599f78d5335472b672dde61626f0fdb936fd27d851a947561d8ac53975857",
+    "etl/g2_pipeline.py": "48fd39082bb4313eeb9402133132cf5fc8b731de237cb9548954bd61c5b0c0f2",
+    "etl/g2_model.py": "f38613513967d84f66d82f6c4c96f0744de98e19089d68221c384fb5400abece",
+    "etl/g2_transfer.py": "8d14de9bcd8825c8fca6175f1a7eca91dbd202a31e4392f85af53d67e1d9ff70",
+    "sql/07_g3_kpi.sql": "9ce2447946a5ec0200a5831065542fdea9cc9a36df77ee13d50fcde0b513613f",
+    "sql/12_opm_release_lookup.sql": "77c4c4fbec1fcd857bb02ec55e472fba70c2395587c5eb5403657652bc927ceb",
+    "sql/04_create_marts.sql": "aaefe81fbeb35fee6fe1e22661cb311984937c210c5fe332dd5663a0efca4300",
+    "sql/00_raw_ref_ods_ddl.sql": "f9a675470b6c68d037912e407edaddbb0d3c4a221a2ae70622858bb5afed9228",
+    "sql/06_g2_transfer.sql": "515c8f800b8c1314c08c6ccc2a49a2d4a4f41c69ba873fc5a809eb417dcd3c7e",
+    "sql/05_g2_kpi.sql": "05c7cbd4f6cb705256188a42760446961ece845104e96057edb0a06119c23833",
+    "sql/08_dashboard_reference.sql": "e6f43e344ec9f77b423f9f2eb1f02d9ee27543cae759c25dcb832886a7617810",
+    "sql/01_create_schemas.sql": "047d708404c03a7c3f6478947e5e02d759de69334b2bbdb19ef1474284cc7202",
+    "sql/03_dw_ddl.sql": "cac8ae2ec04f78555a89e977c4e6a9e141b3b5c5d04d500a9d40849a05a7d2df",
+    "sql/tests/11_g5_drillthrough_history.sql": "66b68f57a50f2bf5598b12268d57b1b42ff769a931f535f1213c72c2b28caacb",
+    "sql/tests/TV3_week1_key_profile.sql": "f1bef6329a27643eeb7bf2e7f9b13c732de9e526485a0681a4504eaae13f1441",
+    "sql/tests/13_tv3_week5_g5.sql": "717a2dbcd04996d225b35468cac6a8d51df43efab205f8f495863ac9f422ad15",
+    "sql/tests/10_g5_flow_source_availability.sql": "5d86683d5971ad3c92f301e9d220f5c0d36ff9a78fbe16868afdd9c1eedec1ce",
+    "sql/tests/06_fact_lineage.sql": "a039524f6cb7ee5d72dcb4b4e897cc5bdb06ff6d05e08a6d2ff2fba08572d60e",
+    "sql/tests/07_l212_before_after.sql": "51d2dcb156f8e8df70dd0c6e3999bd8fd46856859613829e2563aa2a63350875",
+    "sql/tests/08_g3_full_baseline.sql": "60173294e620ea0c4a494d462583344236510bc706824d53228fa73349aafd4f",
+    "sql/tests/04_fk_audit.sql": "f9576f137d8b5bf82475977e91bbd153c85f84e9ca36688f97bc0ac905eef1cc",
+    "sql/tests/05_dq_checks.sql": "672ee66098b88ef0eb75c9afb7ac0f36f47bbae2c8b98b50b8fd93fde0abbba7",
+    "sql/tests/TV3_week1_prototype_checks.sql": "18a35f4793d05dfb6a9b7b6f47a86cff323e67d5ce970586cf2d6dd8eb4e077b",
+    "sql/tests/12_g5_action_timing.sql": "049a62babf4e291a041103b002def2df60731e93de59dcd54a78597b80abaffc",
+    "sql/tests/09_benchmark.sql": "9cc17a95df015f03eec15759321e3f37e258ca4264925061c35f6a5324633c38"
+  },
+  "status": "PASS",
+  "database": "tv3_w5_release_20261213",
+  "original_orchestration_status": "PASS",
+  "original_orchestration_error": null,
+  "verified_source_sha256": {
+    "employment_202503_v4.parquet": "75f9cb39d89600f61d8469749f60c5e84a9bf1d53d53f8c40369f6f65c0d4058",
+    "employment_202504_v4.parquet": "d0bfcf7158fbd552469ec2f8df84cb0ec12c51578e6c571aa21d7c32fe203e72",
+    "employment_202505_v4.parquet": "85b6acf57897fc3ee2b707cc680c0e28dc0237d4458b91e35e4fd2ba9e9c7933",
+    "employment_202506_v4.parquet": "7175959b3a5fdf059baf80597699a16f3e15a4038414f78399cb543852161fd4",
+    "accessions_202503_v5.parquet": "71b9eee724556594cc11c284ade80200aff9a8cccb2b722e795c8d750c9b5245",
+    "accessions_202504_v5.parquet": "933b33c65b2553867efce924cfe87696ba5152c25d0861b5f1cb085481da72fa",
+    "accessions_202505_v5.parquet": "a5fdde8b4cec21d42f7381540aa243401797809b2efad6cddbd562d03fe99c4d",
+    "accessions_202506_v5.parquet": "7e8456a8b5b8313d5e1763ca5cd685ed7521148c3086298283da900d971ccfab",
+    "separations_202503_v5.parquet": "060843bfc41a3cf8dfb36f254e25e303fb912563253ff7cf78ec956aa505701a",
+    "separations_202504_v5.parquet": "b34e3a68ddd28c912f8bcbd961b3da914d6ca7e94ed20523b364f929bf9c0c5c",
+    "separations_202505_v5.parquet": "fdff45b1db43d8f76fb49a41950c46c2386f687c85326eb70281401370f891e0",
+    "separations_202506_v5.parquet": "ae9a452de467c9e144236743b533d1dbc5fc81f3b6f345bce14f94eb76cf423e",
+    "employment_202507_v4.parquet": "1878a97925dd9232e701f6624e9ec0718b91722c42c4dd291de2a508d8026d38",
+    "accessions_202507_v5.parquet": "18955760520fab91bc9b858311f499c9fbd6c4f4322b48a17b37eb37ff45ebe8",
+    "separations_202507_v5.parquet": "d08f2f2afdbab11bac6eabf1ca98a14b99c413be087f824c1064d579d09125d6"
+  },
+  "timing": {
+    "total_events": "153693",
+    "mismatched": "725",
+    "missing_effective": "0"
+  },
+  "table_counts": {
+    "dw.dim_month": 11,
+    "dw.dim_agency": 651,
+    "dw.dim_action_category": 66,
+    "mart.workforce_monthly": 640,
+    "mart.personnel_flows_monthly": 448,
+    "mart.personnel_flows_category_monthly": 2106,
+    "mart.dq_coverage_monthly": 109,
+    "mart.personnel_action_timing_monthly": 20
+  },
+  "monthly_kpis": [
+    [
+      202503,
+      2289192,
+      4862,
+      22061
+    ],
+    [
+      202504,
+      2271969,
+      7153,
+      24088
+    ],
+    [
+      202505,
+      2255056,
+      8813,
+      26415
+    ],
+    [
+      202506,
+      2241780,
+      9954,
+      19947
+    ],
+    [
+      202507,
+      2224444,
+      7760,
+      22640
+    ]
+  ],
+  "source_files": 15,
+  "source_rows": 11436134,
+  "baseline_preserved": true,
+  "may_rerun_tables": 18,
+  "p1_repeat_tables": 18,
+  "p1_repeat_delta_rows": 0,
+  "quality_checks_passed": 190,
+  "reconciliation_passed": 105,
+  "dax_pending": 15,
+  "fact_joins_passed": 55,
+  "repeat_proof": "Current 18-table business fingerprint equals the pre-repeat post-May checkpoint",
+  "finished_at": "2026-12-12T17:53:32.774410+00:00"
+}
