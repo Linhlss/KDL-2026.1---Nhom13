@@ -4,6 +4,8 @@
 
 Dự án môn MI4214 xây dựng kho dữ liệu và báo cáo phân tích nhân sự liên bang Hoa Kỳ từ OPM EHRI. Bản G5 dùng dữ liệu tổng hợp từ tháng 03 đến 07/2025.
 
+**[Template A và kế hoạch 110 slide bảo vệ](handoff/G5_SLIDES/README.md)** · File PowerPoint chỉnh sửa được và phạm vi slide của từng thành viên.
+
 ## Dashboard G5
 
 | Trang | Câu hỏi phân tích |
