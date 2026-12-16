@@ -1,0 +1,12 @@
+﻿gate,owner,expected,status,actual,operator,executed_at,machine,code_commit,report_version,dump_sha256,evidence_url
+DEMO_MACHINE,TV1/nhóm,"Chốt máy, OS, CPU/RAM, PostgreSQL, Desktop và cổng kết nối",PENDING,,,,,,,,
+RECIPIENT_FULL_REPLAY,TV4/TV5/người nhận,"Tự dựng 12 baseline + July, giữ log, rerun không đổi và người chạy thật",PENDING,,,,,,,,
+RECIPIENT_RESTORE,Người nhận,Đúng dump SHA; DB mới; 8 bảng và KPI 5 kỳ; ghi cấu hình,PENDING,,,,,,,,
+POWERBI_REFRESH,TV4,"Refresh PostgreSQL N17 thật trên Windows, lưu log và ảnh đủ bộ lọc",PENDING,,,,,,,,
+FRESH_SQL_DAX,TV4/TV5,"Thu raw DAX và so cùng version; kiểm 0/BLANK, AF T04, T07 và D4",PENDING,,,,,,,,
+INDEPENDENT_QA,TV5,"Tự chạy ít nhất 10 ca, ghi expected/actual và bằng chứng độc lập",PENDING,,,,,,,,
+INDEPENDENT_BENCHMARK,TV5,"Warm-up + >=3 lượt; query bằng nhau; máy, cache, EXPLAIN và median",PENDING,,,,,,,,
+COMMON_SLIDES,TV3/TV1,"Ghép 25 trang vào 45–69, kiểm font và liên kết; lưu link file chung",PENDING,,,,,,,,
+REHEARSAL_1,TV3,"Tập thật lần 1 và ghi thời gian, vấn đề, cách sửa",PENDING,,,,,,,,
+REHEARSAL_2,TV3/nhóm,"Tập thật lần 2 trên cấu hình cuối, ghi thời gian và chuyển phần TV4",PENDING,,,,,,,,
+FINAL_FREEZE,TV1,"Xác nhận version cuối sau nghiệm thu; ghi commit, slide URL, report và dump SHA",PENDING,,,,,,,,

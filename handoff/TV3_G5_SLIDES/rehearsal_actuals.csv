@@ -1,0 +1,15 @@
+﻿run,slide_id,target_seconds,actual_seconds,operator,executed_at,machine,deck_version,issue_and_fix,status
+1,45,60,,,,,,,NOT_RUN
+1,48,60,,,,,,,NOT_RUN
+1,50,60,,,,,,,NOT_RUN
+1,55,60,,,,,,,NOT_RUN
+1,59,75,,,,,,,NOT_RUN
+1,63,60,,,,,,,NOT_RUN
+1,66,105,,,,,,,NOT_RUN
+2,45,60,,,,,,,NOT_RUN
+2,48,60,,,,,,,NOT_RUN
+2,50,60,,,,,,,NOT_RUN
+2,55,60,,,,,,,NOT_RUN
+2,59,75,,,,,,,NOT_RUN
+2,63,60,,,,,,,NOT_RUN
+2,66,105,,,,,,,NOT_RUN
