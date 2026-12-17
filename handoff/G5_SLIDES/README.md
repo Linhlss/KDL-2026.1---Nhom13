@@ -4,7 +4,7 @@ Nhóm dùng **mẫu A xanh navy**, khung 16:9 và font Arial. File PowerPoint c�
 
 [Tải file PowerPoint](Template_A_Nhom13.pptx) · [Xem bốn trang mẫu](Mau_A_Xanh_navy.jpg) · [Mở kế hoạch 110 slide và phân công](Ke_hoach_110_slide.md)
 
-[Phần TV3 đã soạn: 25 slide 45–69, PowerPoint/PDF, Word C06–C07 và kịch bản 8 phút](../TV3_G5_SLIDES/README.md). Bản riêng ngày 16/12/2026; đang chờ ghép file chung, máy demo, Refresh/TV5 và freeze.
+[Phần TV3: 25 slide 45–69, PowerPoint/PDF, Word C06–C07 và kịch bản 8 phút](../TV3_G5_SLIDES/README.md). Slide sửa theo review TV1 ngày 17/12/2026; đang chờ ghép file chung, máy demo, Refresh/TV5 và freeze.
 
 ## Cách dùng chung
 

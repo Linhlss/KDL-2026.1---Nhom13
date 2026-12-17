@@ -1,6 +1,6 @@
 # TV3 — C06–C07 và P1, slide 45–69
 
-Bản bàn giao riêng ngày **16/12/2026**, theo [dàn ý 110 slide](../G5_SLIDES/Ke_hoach_110_slide.md) ở `main` **00c4c6e**. Đã hoàn thiện phần nội dung TV3; bản báo cáo chung chưa freeze và các bước tiếp nhận trong bảng dưới vẫn chờ người phụ trách.
+Bản slide sửa ngày **17/12/2026** theo [review TV1 tại PR #76](https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/76#issuecomment-7800348527), giữ dải 45–69 của [dàn ý 110 slide](../G5_SLIDES/Ke_hoach_110_slide.md) ở `main` **00c4c6e**. [Bảng phản hồi từng slide](review_response_20261217.md) ghi thay đổi và mục còn chờ. Báo cáo chung chưa freeze và các bước tiếp nhận trong bảng dưới vẫn chờ người phụ trách.
 
 ## Xem sản phẩm
 
@@ -17,7 +17,7 @@ Bản bàn giao riêng ngày **16/12/2026**, theo [dàn ý 110 slide](../G5_SLID
 | [Biểu tiếp nhận](recipient_acceptance.csv) · [Hai lượt tập](rehearsal_actuals.csv) | Mẫu chưa điền actual; giữ PENDING/NOT_RUN tới khi người thực sự chạy xác nhận |
 | [Manifest](release_manifest.json) · [SHA-256](SHA256SUMS) | Phiên bản nguồn và checksum của gói |
 
-Deck dùng **mẫu A xanh navy, Arial, 16:9**: nhập template thật, giữ layout nội dung và nhân bản thành 25 trang, không thêm trang bìa ngoài dải 45–69. Số ở đầu trang là số trong bài chung; số trang nội bộ PowerPoint là 1–25. Dấu ★ nhận diện 7 trang nói chính; 18 trang còn lại để tham khảo. Thời lượng 480 giây là kế hoạch, chưa phải kết quả diễn tập.
+Deck dùng **mẫu A xanh navy, Arial, 16:9**. Lần sửa này nhập đúng bản PPTX `7de9272` mà TV1 đã review, giữ 25 trang và các master/layout, sửa nội dung theo từng góp ý. Không thêm bìa ngoài dải 45–69. Số ở đầu trang là số trong bài chung; số trang nội bộ PowerPoint là 1–25. Dấu ★ nhận diện 7 trang nói chính; 18 trang còn lại để tham khảo. Thời lượng 480 giây là kế hoạch, chưa phải kết quả diễn tập. Nếu thao tác nằm trong cùng 8 phút, TV1 có thể chọn phương án 7 phút 15 giây nói và 45 giây thao tác, sau đó đo lại khi tập.
 
 ## Căn cứ và phạm vi đã kiểm
 
@@ -55,4 +55,4 @@ python3 evidence/TV3_g5_slides/build_handoff.py
 python3 evidence/TV3_g5_slides/verify_delivery.py
 ```
 
-Hai lệnh đầu tái tạo nguồn nội dung, kịch bản và **reset biểu actual về mẫu trống**; chỉ dùng trước khi biểu đã có kết quả. Kiểm gói dùng `pypdf` và `lxml` trong runtime Python; chạy `--write-manifest` khi chủ động tạo phiên bản mới, mặc định chỉ kiểm và không ghi đè checksum. Builder PPTX cần Artifact Tool, biến `RUNTIME_NODE_MODULES`, `PRESENTATIONS_SKILL_DIR`, `RUNTIME_PYTHON`; dùng `BUILD_REVISION` mới cho mỗi lần finalization. PDF xuất từ PPTX đã kiểm bằng LibreOffice. Nguồn: [build_content.py](../../evidence/TV3_g5_slides/build_content.py), [build_slides.mjs](../../evidence/TV3_g5_slides/build_slides.mjs), [build_report.py](../../evidence/TV3_g5_slides/build_report.py). Raw, config và credential không nằm trong gói.
+Hai lệnh đầu tái tạo nguồn nội dung, kịch bản và **reset biểu actual về mẫu trống**; chỉ dùng trước khi biểu đã có kết quả. Kiểm gói dùng `pypdf` và `lxml` trong runtime Python; chạy `--write-manifest` khi chủ động tạo phiên bản mới, mặc định chỉ kiểm và không ghi đè checksum. Builder PPTX cần Artifact Tool, biến `RUNTIME_NODE_MODULES`, `PRESENTATIONS_SKILL_DIR`, `RUNTIME_PYTHON`; dùng `BUILD_REVISION` mới cho mỗi lần finalization. Builder lấy bản gốc bằng `git show 7de9272:...` khi chưa có bản lưu private. PDF xuất từ PPTX đã kiểm bằng LibreOffice. Nguồn: [build_content.py](../../evidence/TV3_g5_slides/build_content.py), [build_slides.mjs](../../evidence/TV3_g5_slides/build_slides.mjs), [build_report.py](../../evidence/TV3_g5_slides/build_report.py). Raw, config và credential không nằm trong gói.

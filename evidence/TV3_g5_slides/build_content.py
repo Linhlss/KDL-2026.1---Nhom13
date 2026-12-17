@@ -126,10 +126,78 @@ receipts=sorted((ROOT/EV/'g5/opm_receipts').glob('*.json'))
 applied=next(p for p in receipts if json.loads(p.read_text()).get('status')=='APPLIED')
 repeat=next(p for p in receipts if json.loads(p.read_text()).get('status')=='NO_NEW_MONTH')
 items[21]['sources']=[EV+'g5/g5_manifest.json',str(applied.relative_to(ROOT)),str(repeat.relative_to(ROOT))]
+
+# TV1 review of PR #76, 17/12/2026. Keep the measured inputs and acceptance gates intact.
+by_id={s['id']:s for s in items}
+def revise(id,**changes):by_id[id].update(changes)
+revise(45,kind='architecture',subtitle='K01 của AF tháng 04/2025, từ Employment đến D1',
+    claim=['Phạm vi khóa truy vết','Staging, ODS và Fact giữ (file_id, source_row_ordinal). Mart tổng hợp theo tháng và cơ quan.'],
+    cue='Em dùng K01 của AF tháng 04 để theo một đường dữ liệu. Employment đi qua Staging giữ raw text và ODS chuyển kiểu. Fact Employment giữ snapshot và khóa dòng. Mart Workforce tổng hợp theo tháng và cơ quan, rồi D1 đọc headcount 170.447. Cặp file_id và source_row_ordinal chỉ giữ từ Staging qua ODS đến Fact. Khi tới Mart, khóa là grain tổng hợp. Bộ G5 có 12 file ban đầu và ba file bổ sung tháng 07/2025.')
+by_id[46]['body'][1][2]='Đọc schema và metadata Parquet\nKiểm số dòng trước nạp'
+by_id[46]['body'][2][1]='Python điều phối nạp'
+by_id[46]['body'][3][1]='PostgreSQL lưu kho'
+by_id[47]['body'][-1][2]='Chờ TV4 Refresh trên Windows'
+revise(48,title='Một dòng Employment từ nguồn đến Fact',
+    body=[['Tệp nguồn','Employment 04/2025','File 4, dòng 26'],['Staging',"count = '1'",'file 4, dòng 26'],['ODS','count_value = 1','agency_code = AF'],['Fact','snapshot = 202504','agency_key = 147']])
+revise(49,title='Manifest định danh tệp nguồn',sources=by_id[49]['sources']+[EV+'baseline/reports/run_manifest.json'])
+revise(50,subtitle='Đơn vị K01 là người tại một kỳ, K06/K07 là lượt theo tháng báo cáo',
+    body=[['Fact','Grain dòng nguồn','Đơn vị và vai trò tháng'],['Employment','Một dòng snapshot','Người tại tháng snapshot'],['Accessions','Một dòng tiếp nhận','Lượt theo tháng báo cáo'],['Separations','Một dòng rời đi','Lượt theo tháng báo cáo']],
+    claim=['Tháng hiệu lực phục vụ D4','Hai Fact sự kiện giữ effective_month_key riêng để phân tích cùng report_month_key'])
+revise(51,subtitle='Ba Dimension nối 1:N tới các Fact bằng cột FK thực tế')
+by_id[52]['body'][1][2]='PK ghép ở Fact, FK ghép về ODS Employment'
+by_id[52]['cue']+=' FK ghép tham chiếu ods.ods_employment_record(file_id, source_row_ordinal). Mẫu dòng thật nằm ở slide 48.'
+revise(53,subtitle='Báo cáo 07/2025, hiệu lực 07/2023, một dòng minh họa',
+    claim=['Cờ của một dòng minh họa','TIME_DIFFERS_FROM_REPORT. Tổng 132 lượt với cùng hai mốc tháng nằm ở slide 69.'])
+by_id[53]['body'][-1]=['count_value','1','Giữ nguyên dòng sự kiện']
+by_id[54]['body']['rows'][2][0]='Tổng các agency của query'
+by_id[55]['body'][1]=['Workforce','Tháng × agency','K01–K04, D1/D3 (K01: người)']
+by_id[55]['body'][4][2]='K10, theo điều kiện bên dưới'
+revise(55,claim=['Điều kiện công bố K10','lookup_status = VERIFIED, reference_coverage = COMPLETE và eligible_rows > 0'],
+    cue=by_id[55]['cue']+' Hàng Workforce được tô màu để nối K01 tới D1. K10 chỉ công bố với reference VERIFIED/COMPLETE và mẫu số hợp lệ lớn hơn không. Số benchmark SQL của máy TV3 nằm riêng ở slide 57.')
+revise(56,title='Kho đầy đủ và gói dữ liệu dành cho BI',
+    body=[['Kho dựng từ Parquet','7 schema\nStaging và ODS đầy đủ\n3 Fact, 3 Dimension, 5 Mart\nDùng để truy vết và chạy lại'],['Gói N17 và TV3 cho BI','3 Dimension + 5 Mart\n8 bảng dành cho BI\nKhóa nhất quán trong từng gói\nN17 và TV3 khác SHA, khớp nghiệp vụ']])
+revise(57,kind='benchmark',subtitle='SQL trên máy TV3 ngày 13/12/2026, median 3 lượt sau warm-up',
+    body=dict(fact_mart=[['K01 theo Agency, 04/2025','Fact, ms','Mart, ms'],['Cùng kết quả truy vấn','254,220','0,050']],
+              indexes=[['Thử index','Trước, ms','Sau, ms','Nhận xét'],['Separations','6,309','1,085','Cải thiện trong lượt đo'],['Employment','218,453','215,270','Chênh nhẹ, có thể nhiễu']]),
+    claim=None)
+revise(58,kind='trace',body=[['K01 trên D1','AF, tháng 04/2025','170.447 người'],['Mart Workforce','month_key = 202504',"agency_code = 'AF'"],['Fact Employment','snapshot_month_key = 202504',"agency_code = 'AF'"],['ODS và tệp','file 4, dòng 26','Một dòng trong tập đã lọc']])
+by_id[59]['sources'].append('etl/opm_update.py')
+revise(59,cue='Baseline đi từ J00 kiểm nguồn, qua J01 Staging và J02 ODS, rồi dựng Dimension, Fact và Mart. J03–J05 được audit thành một lượt dựng mô hình. Khi lượt dựng baseline hoàn tất, J06 đối soát số dòng và KPI. P1 có ranh giới giao dịch riêng: nạp đủ ba họ, dựng Fact/Mart và so tổng Fact–Mart trước commit. Lỗi ở bất kỳ bước nào của kỳ sẽ rollback cả giao dịch. Hai mạch này dùng chung mô hình nhưng khác thời điểm kiểm và commit, như đường đi trên hình.')
+by_id[60]['body'][4][1]='count = 1 đối với đầu vào P1'
+by_id[60]['body'][5]=['Khi apply','Ba họ và so Fact–Mart trước commit','Lỗi thì rollback cả kỳ']
+by_id[61]['body'][-1]=['Trạng thái lương','REDACTED','PAY_REDACTED trong dq_flags']
+by_id[62]['body'][1][2]='Quy tắc lookup, kiểm FK'
+for row,state in zip(by_id[62]['body'][2:],('REDACTED','NULL','VALUE')):
+    row[1]=f"pay_state='{state}'"
+    row[2]=row[2].replace('Employment T04','Employment, số đo 04/2025')
+revise(63,kind='reconcile',subtitle='Tháng 04/2025, các cột Nguồn–Fact đếm dòng',
+    claim=['Số nhóm Mart trong cùng tháng','Workforce 120, Flows 94, Category flows 410. Tổng KPI đối soát riêng theo kỳ.'],
+    cue='Trước hết, em theo dòng Employment AF tháng 04, file 4 dòng 26. Staging giữ count là chuỗi một, ODS chuyển sang số nguyên một, Fact gắn snapshot_month_key 202504. Bảng bên dưới đếm dòng: Employment 2.271.969, Accessions 7.153 và Separations 24.088, mỗi tầng khớp nguồn. Mart đổi grain nên số 120, 94 và 410 là số nhóm tổng hợp. Tổng headcount tháng 04 vẫn là 2.271.969. Như vậy em kiểm cả phép biến đổi trường và số lượng theo đúng phạm vi.')
+revise(64,title='Hai ca chạy lại giữ đúng phạm vi kiểm',subtitle='Cùng count và hash của cột đã chọn trên 18 đối tượng',
+    body=[['Phạm vi kiểm','Cột đưa vào hash','Hai ca đều khớp'],['Metadata nguồn','Định danh, version và SHA','Không đổi'],['Staging / ODS','file_id, source_row_ordinal','Không đổi'],['Dimension / Fact','Toàn bộ cột nghiệp vụ','Không đổi'],['Năm Mart','Toàn bộ cột theo grain','Không đổi']],
+    claim=['Hai ca vận hành riêng','Rerun tháng 05/2025 và P1 lặp sau 07/2025. Hash raw kiểm riêng, bỏ timestamp audit.'])
+revise(65,subtitle='Chạy kế hoạch trước, thêm --apply khi sẵn sàng nạp 07/2025',
+    body=[['Kế hoạch','--through 202507\nChỉ xem kỳ đủ điều kiện'],['Kiểm nguồn','Đủ 3 họ\nSchema, count, SHA'],['Áp dụng','Thêm --apply\nNạp cả kỳ'],['Công bố','Fact và Mart\nGhi biên nhận'],['Chạy lại','Cùng giới hạn kỳ\nThêm 0 dòng']])
+revise(66,title='Tháng 07 thêm 2.254.844 bản ghi',kind='receipts',subtitle='Biên nhận nạp đầu và chạy lại từ lượt TV3 đã lưu',
+    body=[['Họ dữ liệu','Nạp 07/2025','Lượt lặp'],['Employment','2.224.444','0'],['Accessions','7.760','0'],['Separations','22.640','0'],['Tổng bản ghi','2.254.844','0']],
+    cue='Em mở hai liên kết biên nhận ngay dưới bảng. APPLIED xác nhận nạp kỳ 07/2025 với đủ ba họ, tổng 2.254.844 bản ghi. NO_NEW_MONTH xác nhận lượt lặp cùng giới hạn kỳ và thêm không dòng. Hai thời điểm đều hiển thị theo giờ Việt Nam UTC+7. Riêng D1 có headcount 2.224.444 người ở kỳ 07, D2 có 7.760 lượt tiếp nhận và 22.640 lượt rời đi. Đây là kết quả TV3 đã lưu, chưa phải lượt nạp hoặc Refresh trên máy trình chiếu. Nếu máy demo đã có tháng 07, dùng biên nhận nạp đầu này và chỉ chạy lượt lặp sau khi xác nhận đúng môi trường. Sau đó chuyển TV4 Refresh và kiểm T07, D4 theo cùng dump/model.')
+by_id[66]['receipts']=[dict(path=str(p.relative_to(ROOT)),status=json.loads(p.read_text())['status'],
+    started_at=json.loads(p.read_text())['started_at'],finished_at=json.loads(p.read_text())['finished_at']) for p in (applied,repeat)]
+revise(67,claim=['Bằng chứng rollback bằng fixture','P1_SECOND_FAMILY_FAILURE_ROLLS_BACK_WHOLE_RELEASE: PASS, dữ liệu trước/sau khớp.'])
+by_id[67]['cue']+=' Fixture chạy lại so 8 bảng dành cho BI. Ca vận hành ở slide 64 kiểm 18 đối tượng, có thêm metadata và lineage.'
+revise(68,subtitle='TV3 đã restore N17 ngày 16/12, Refresh Windows đang chờ',
+    body=dict(steps=[['1','DB mới','Đúng host, port và quyền'],['2','Tạo schema','dw và mart'],['3','pg_restore','Kiểm SHA\n--exit-on-error'],['4','Refresh','Chờ TV4 trên Windows']],
+        rows=[['Phạm vi đã kiểm / cần kiểm','Kết quả'],['TV3, DB tạm ngày 16/12','8 bảng khớp nghiệp vụ theo khóa tự nhiên'],['Model N17 hiện có','127.0.0.1:55413, workforce_g5_extensions'],['Máy demo, Refresh và người nhận','Chờ TV1/TV4/TV5 xác nhận']]))
+revise(69,title='Từ biên nhận tháng 07 đến báo cáo',kind='bi_route',subtitle='KPI kỳ vọng từ SQL, chờ TV4 xác nhận sau Refresh Windows',
+    body=[['P1 đã lưu','APPLIED 07/2025\n2.254.844 bản ghi'],['PostgreSQL','TV3 restore N17\n8 bảng khớp nghiệp vụ'],['Refresh N17','Chờ TV4 trên Windows\nChưa có ảnh actual'],['D1 và D2','D1: 2.224.444 người\nD2: 7.760 lượt vào\n22.640 lượt ra']],
+    claim=['D4, phạm vi SQL đã đối soát','Báo cáo 07/2025, hiệu lực 07/2023: 132 lượt. Nguồn: SQL timing và hồ sơ G5.'])
+for s in items:
+    s['cue']=s['cue'].replace('July 2023','07/2023').replace('July','07/2025').replace('May','05/2025')
+    s['review_addressed']='Linhlss, PR76 comment 7800348527, 17/12/2026'
 assert [x['id'] for x in items]==list(range(45,70))
 assert sum(x['seconds'] for x in items)==480
 assert [x['id'] for x in items if x['primary']]==[45,48,50,55,59,63,66]
 out=ROOT/'handoff/TV3_G5_SLIDES';out.mkdir(parents=True,exist_ok=True)
-(out/'slide_content.json').write_text(json.dumps(dict(title='TV3 C06–C07 và P1',version='20261216',
+(out/'slide_content.json').write_text(json.dumps(dict(title='TV3 C06–C07 và P1',version='20261217',
     main_commit=E['code_commit'],technical_evidence=TECH,total=25,range=[45,69],speech_seconds=480,slides=items),ensure_ascii=False,indent=2)+'\n')
 print('PASS 25 authored slide records, 45–69; seven primary slides, 480 seconds')

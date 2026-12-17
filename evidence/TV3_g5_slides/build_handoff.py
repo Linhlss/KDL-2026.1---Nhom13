@@ -29,7 +29,7 @@ csv_write('slide_coverage.csv', ['slide_id', 'outline_requirement', 'outline_evi
 
 mmss = lambda x: f'{x//60:02}:{x%60:02}'
 script = ['# TV3 — kịch bản mục tiêu 8 phút', '',
-    'Bản ngày 16/12/2026. Đây là thời lượng phân bổ, chưa phải thời gian diễn tập thực đo. '
+    'Bản sửa theo review TV1 ngày 17/12/2026. Đây là thời lượng phân bổ, chưa phải thời gian diễn tập thực đo. '
     'Trình chiếu bảy trang đánh dấu ★ theo thứ tự dưới đây; 18 trang còn lại dùng tra cứu và trả lời câu hỏi. '
     'Trong PowerPoint có thể tạo Custom Slide Show gồm các trang nội bộ 1, 4, 6, 11, 15, 19, 22. '
     'Giữ nguyên toàn bộ 25 trang khi ghép vào bài chung, vị trí 45–69.', '',
@@ -50,7 +50,9 @@ script += ['', '## Tập và bàn giao phần demo', '',
     'Tập hai lượt thật, ghi thời gian từng đoạn vào rehearsal_actuals.csv. Lượt đầu kiểm luồng giải thích; '
     'lượt hai dùng đúng máy, file slide và model dự kiến báo cáo. Nếu vượt 8 phút, rút lời dẫn ở các đoạn, '
     'giữ số liệu, grain và giới hạn bằng chứng. Phần thao tác Power BI phối hợp TV4, nằm ngoài 480 giây '
-    'của lời trình bày TV3 này. Chưa có máy được chọn nên chưa ghi nhận tổng duyệt.', '',
+    'của lời trình bày TV3 này. Nếu TV1 gộp thao tác vào cùng 8 phút, dùng phương án '
+    '7 phút 15 giây nói và 45 giây mở biên nhận/chuyển phần, rồi đo lại khi tập. '
+    'Chưa có máy được chọn nên chưa ghi nhận tổng duyệt.', '',
     'Sau slide 66: chuyển TV4 theo route trang 69; chỉ gọi là demo đã kiểm khi có Refresh và actual T07 '
     'cùng phiên bản dump/model. Ghi nhận vào recipient_acceptance.csv, không tự điền PASS thay người nhận.']
 (OUT / 'speaker_script_8min.md').write_text('\n'.join(script)+'\n')

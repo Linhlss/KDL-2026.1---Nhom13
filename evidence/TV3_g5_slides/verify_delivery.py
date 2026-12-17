@@ -7,12 +7,16 @@ import re
 import zipfile
 from pathlib import Path
 from urllib.parse import unquote
+from datetime import datetime
+from zoneinfo import ZoneInfo
 from lxml import etree as ET
 from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / 'handoff/TV3_G5_SLIDES'
-REPORT = ROOT / 'reports/TV3_G5_20261216'
+EVIDENCE_REPORT = ROOT / 'reports/TV3_G5_20261216'
+REPORT = ROOT / 'reports/TV3_review_20261217'
+REPORT.mkdir(parents=True, exist_ok=True)
 NS = {'a': 'http://schemas.openxmlformats.org/drawingml/2006/main',
       'p': 'http://schemas.openxmlformats.org/presentationml/2006/main'}
 sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
@@ -21,7 +25,7 @@ parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--write-manifest', action='store_true', help='Explicitly create/update release checksums')
 args = parser.parse_args()
 data = read(OUT / 'slide_content.json')
-evidence = read(REPORT / 'technical_evidence.json')
+evidence = read(EVIDENCE_REPORT / 'technical_evidence.json')
 old = read(ROOT / 'evidence/TV3_week5/run_20261213/technical_manifest.json')
 final_data = read(ROOT / 'reports/week5/final_data.json')
 assert [s['id'] for s in data['slides']] == list(range(45, 70))
@@ -64,10 +68,47 @@ with zipfile.ZipFile(pptx) as z:
         assert not xml.xpath('//p:pic', namespaces=NS), 'Technical deck must remain editable'
         tables = xml.xpath('//a:tbl', namespaces=NS)
         native_tables += len(tables)
-        if s['kind'] in ('table', 'physical', 'sql', 'restore'):
+        if s['kind'] in ('table', 'reconcile', 'receipts', 'benchmark', 'sql', 'restore'):
             assert tables, f'Expected native table {s["id"]}'
-        if s['kind'] in ('flow', 'lineage', 'jobs', 'restore'):
+        if s['kind'] in ('flow', 'lineage', 'trace', 'architecture', 'bi_route', 'jobs', 'restore', 'physical'):
             assert len(xml.xpath('//p:cxnSp', namespaces=NS)) >= 2
+        flat = '\n'.join(texts)
+        if s['id'] == 45:
+            for expected in ('dw.fact_employment_snapshot', 'mart.workforce_monthly', '170.447', 'Mart tổng hợp theo tháng và cơ quan'):
+                assert expected in flat, expected
+            assert 'đi xuyên các tầng' not in flat
+        if s['id'] == 51:
+            for expected in ('dw.dim_month', 'dw.dim_agency', 'dw.dim_action_category',
+                             'dw.fact_employment_snapshot', 'dw.fact_accessions', 'dw.fact_separations'):
+                assert expected in flat, expected
+            relation_names = xml.xpath('//p:cxnSp/p:nvCxnSpPr/p:cNvPr/@name', namespaces=NS)
+            assert len([n for n in relation_names if n.startswith('FK relationship ')]) == 8
+        if s['id'] == 59:
+            name_by_id = dict(zip(xml.xpath('//p:cNvPr/@id', namespaces=NS), xml.xpath('//p:cNvPr/@name', namespaces=NS)))
+            endpoints = []
+            for cx in xml.xpath('//p:cxnSp', namespaces=NS):
+                st = cx.xpath('.//a:stCxn/@id', namespaces=NS)
+                end = cx.xpath('.//a:endCxn/@id', namespaces=NS)
+                if st and end: endpoints.append((name_by_id.get(st[0]), name_by_id.get(end[0])))
+            assert ('Job J02', 'Job J03') in endpoints and ('Job J05', 'Job J06') in endpoints
+            assert 'J03–J05' in flat and 'trước commit' in flat
+        if s['id'] == 63:
+            assert "count='1'" in flat and 'count_value=1' in flat and 'snapshot_month_key=202504' in flat
+            assert all(n in flat for n in ('120', '94', '410', 'Số nhóm Mart'))
+        if s['id'] == 66:
+            rels = ET.fromstring(z.read(f'ppt/slides/_rels/slide{index}.xml.rels'))
+            targets = {r.get('Id'):r.get('Target') for r in rels}
+            clicks = xml.xpath('//a:hlinkClick/@r:id', namespaces={**NS, 'r':'http://schemas.openxmlformats.org/officeDocument/2006/relationships'})
+            active_links = [targets[rid] for rid in clicks]
+            for receipt in s['receipts']:
+                actual = read(ROOT / receipt['path'])
+                assert actual['status'] == receipt['status']
+                assert any(link.endswith(receipt['path']) for link in active_links), 'Receipt is not clickable'
+                local = datetime.fromisoformat(actual['started_at']).astimezone(ZoneInfo('Asia/Ho_Chi_Minh'))
+                assert local.strftime('%d/%m/%Y, %H:%M:%S') in flat
+            assert 'APPLIED' in flat and 'NO_NEW_MONTH' in flat and '2.224.444 người' in flat
+        if s['id'] == 69:
+            assert all(value in flat for value in ('07/2025', '07/2023', '132 lượt', 'Chờ TV4', 'SQL'))
         note = ET.fromstring(z.read(f'ppt/notesSlides/notesSlide{index}.xml'))
         note_text = '\n'.join(note.xpath('//a:t/text()', namespaces=NS))
         assert 'Notes' in note_text and 'Sources' in note_text and s['cue'] in note_text
@@ -85,6 +126,9 @@ assert len(reader.pages) == 25
 for s, page in zip(data['slides'], reader.pages):
     extracted = ''.join(page.extract_text().split())
     assert ''.join(s['title'].split()) in extracted, f'PDF title missing {s["id"]}'
+    if s['id'] == 66:
+        urls = [a.get_object().get('/A', {}).get('/URI', '') for a in page.get('/Annots', [])]
+        assert all(any(url.endswith(r['path']) for url in urls) for r in s['receipts']), 'PDF receipt links missing'
 docx = OUT / 'TV3_C06_C07_G5_20261216.docx'
 with zipfile.ZipFile(docx) as z:
     text = ''.join(ET.fromstring(z.read('word/document.xml')).itertext())
@@ -123,7 +167,7 @@ if args.write_manifest:
 else:
     assert validation_path.read_text() == content, 'Validation changed; review before --write-manifest'
 
-paths = [p for directory in (OUT, REPORT, ROOT/'evidence/TV3_g5_slides') for p in directory.rglob('*')
+paths = [p for directory in (OUT, REPORT, EVIDENCE_REPORT, ROOT/'evidence/TV3_g5_slides') for p in directory.rglob('*')
          if p.is_file() and '__pycache__' not in p.parts and p.name not in ('release_manifest.json', 'SHA256SUMS')]
 paths += [ROOT/'docs/TV3_g5_demo_runbook.md', ROOT/'handoff/G5_REPORT/README.md', ROOT/'handoff/G5_SLIDES/README.md',
           ROOT/'handoff/G5_SLIDES/Template_A_Nhom13.pptx', ROOT/'handoff/G5_SLIDES/Ke_hoach_110_slide.md',
@@ -131,9 +175,10 @@ paths += [ROOT/'docs/TV3_g5_demo_runbook.md', ROOT/'handoff/G5_REPORT/README.md'
           ROOT/'bi/powerbi/g5/postgresql/Nhom13_G5_Ban_Chinh_N17.pbip']
 paths += list((ROOT/'bi/powerbi/g5/postgresql/workforce_mvp_g3_d1.SemanticModel/definition/tables').glob('*.tmdl'))
 inventory = {str(p.relative_to(ROOT)): sha(p) for p in sorted(set(paths))}
-manifest = dict(version='20261216', base_main_commit=data['main_commit'], status='TV3_CONTENT_READY_EXTERNAL_ACCEPTANCE_PENDING',
+manifest = dict(version='20261217', base_main_commit=data['main_commit'], reviewed_commit='7de9272fae5a42e57a9635cb550954d7d696f090',
+    review_url='https://github.com/Linhlss/KDL-2026.1---Nhom13/pull/76#issuecomment-7800348527',status='TV3_CONTENT_READY_EXTERNAL_ACCEPTANCE_PENDING',
     slide_ids=[45, 69], template='handoff/G5_SLIDES/Template_A_Nhom13.pptx',
-    template_usage='Imported actual body slide/layout, duplicated and edited natively',
+    template_usage='Edited exact 25-slide reviewed PPTX, retaining Template A masters/layouts',
     model='bi/powerbi/g5/postgresql/Nhom13_G5_Ban_Chinh_N17.pbip',
     model_server='127.0.0.1:55413', model_database='workforce_g5_extensions',
     historical_full_replay_date='13/12/2026', current_g5_restore_date='16/12/2026',
