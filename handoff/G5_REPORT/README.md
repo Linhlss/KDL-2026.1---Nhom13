@@ -17,10 +17,11 @@ Bản PostgreSQL dùng database `workforce_g5_extensions` tại `127.0.0.1:55413
 
 ```powershell
 createdb -h 127.0.0.1 -p 55413 -U postgres workforce_g5_extensions
+psql -X -h 127.0.0.1 -p 55413 -U postgres -d workforce_g5_extensions -v ON_ERROR_STOP=1 -c "CREATE SCHEMA dw; CREATE SCHEMA mart;"
 pg_restore -h 127.0.0.1 -p 55413 -U postgres --no-owner --no-privileges --exit-on-error -d workforce_g5_extensions workforce_g5_extensions.dump
 ```
 
-Xem [runbook mở rộng G5](../../docs/12_g5_mo_rong.md) và [runbook kho dữ liệu](../../docs/07_runbook.md).
+Chạy từng lệnh và chỉ tiếp tục khi lệnh trước thành công. Dump chọn bảng này cần schema `dw` và `mart` có sẵn. Nếu DB đã tồn tại, dừng và chọn tên DB mới thay vì restore nối tiếp vào bản đang dùng. Xem [runbook mở rộng G5](../../docs/12_g5_mo_rong.md), [runbook kho dữ liệu](../../docs/07_runbook.md) và [hướng dẫn demo TV3/N17](../../docs/TV3_g5_demo_runbook.md).
 
 ## Nội dung đưa vào phần mở rộng
 

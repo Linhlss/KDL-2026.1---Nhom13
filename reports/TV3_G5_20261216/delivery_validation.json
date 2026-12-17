@@ -1,0 +1,22 @@
+{
+  "status": "PASS_TV3_DELIVERY_PACKAGE",
+  "slide_count": 25,
+  "native_table_count": 18,
+  "editable_diagrams": true,
+  "notes_and_sources_slides": 25,
+  "checked_source_links": 77,
+  "pdf_pages": 25,
+  "pptx_sha256": "e2fbac4bdeb548af7b7849e53e4a52afb96b6c84d508d4ba07144e43ebe97e51",
+  "pdf_sha256": "ee18d94f58a9d874e84bc4c42656ebd47e46afaa11ffacbeaba537158b0970f6",
+  "docx_sha256": "9471c36bbb812bfce334e8d6449d11c7a03d6ed2a20af6f531d01c25eb49283e",
+  "speech_target_seconds": 480,
+  "rehearsals_completed": 0,
+  "old_etl_sql_hashes_unchanged": 29,
+  "current_g5_business_tables_restored_and_equal": 8,
+  "independent_tv5": "PENDING",
+  "live_powerbi_refresh": "PENDING",
+  "demo_machine": "PENDING",
+  "common_integration": "PENDING",
+  "freeze": "PENDING",
+  "claim_boundary": "Package/data checks; not native Windows PowerPoint/Power BI execution or independent acceptance"
+}

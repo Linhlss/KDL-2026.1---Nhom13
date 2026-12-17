@@ -1,0 +1,597 @@
+{
+  "status": "PASS",
+  "operator": "TV3 / TrTung208, Codex-assisted",
+  "started_at": "2026-12-16T09:40:17.946720+00:00",
+  "code_commit": "00c4c6ecfc41aa162ad8e3a82e2b7489487d30e9",
+  "source_database": "tv3_w5_release_20261213",
+  "scope": "TV3_LOCAL_READ_ONLY_AND_DISPOSABLE_AGGREGATE_RESTORE",
+  "demo_machine": "PENDING_GROUP_SELECTION",
+  "independent_tv5": "PENDING_TV5",
+  "powerbi_live_refresh": "PENDING_TV4",
+  "current_g5_dump_sha256": "0ec477644e93edbb857ed66bbac3eddb17d509d5769aa9a8c37dcca136b245bc",
+  "tv3_dump_sha256": "839bfe85a314d32266ced3d81e6482c3944d8dafafc36ad511e7cc939e100ec8",
+  "postgres": "PostgreSQL 18.7 (Postgres.app) on aarch64-apple-darwin23.6.0, compiled by Apple clang version 15.0.0 (clang-1500.3.9.4), 64-bit",
+  "source_files": [
+    {
+      "file_id": 1,
+      "family": "employment",
+      "report_month": "202503",
+      "filename": "employment_202503_v4.parquet",
+      "version": "v4",
+      "sha256": "75f9cb39d89600f61d8469749f60c5e84a9bf1d53d53f8c40369f6f65c0d4058",
+      "row_count": 2289192,
+      "status": "LOADED"
+    },
+    {
+      "file_id": 2,
+      "family": "accessions",
+      "report_month": "202503",
+      "filename": "accessions_202503_v5.parquet",
+      "version": "v5",
+      "sha256": "71b9eee724556594cc11c284ade80200aff9a8cccb2b722e795c8d750c9b5245",
+      "row_count": 4862,
+      "status": "LOADED"
+    },
+    {
+      "file_id": 3,
+      "family": "separations",
+      "report_month": "202503",
+      "filename": "separations_202503_v5.parquet",
+      "version": "v5",
+      "sha256": "060843bfc41a3cf8dfb36f254e25e303fb912563253ff7cf78ec956aa505701a",
+      "row_count": 22061,
+      "status": "LOADED"
+    },
+    {
+      "file_id": 4,
+      "family": "employment",
+      "report_month": "202504",
+      "filename": "employment_202504_v4.parquet",
+      "version": "v4",
+      "sha256": "d0bfcf7158fbd552469ec2f8df84cb0ec12c51578e6c571aa21d7c32fe203e72",
+      "row_count": 2271969,
+      "status": "LOADED"
+    },
+    {
+      "file_id": 5,
+      "family": "accessions",
+      "report_month": "202504",
+      "filename": "accessions_202504_v5.parquet",
+      "version": "v5",
+      "sha256": "933b33c65b2553867efce924cfe87696ba5152c25d0861b5f1cb085481da72fa",
+      "row_count": 7153,
+      "status": "LOADED"
+    },
+    {
+      "file_id": 6,
+      "family": "separations",
+      "report_month": "202504",
+      "filename": "separations_202504_v5.parquet",
+      "version": "v5",
+      "sha256": "b34e3a68ddd28c912f8bcbd961b3da914d6ca7e94ed20523b364f929bf9c0c5c",
+      "row_count": 24088,
+      "status": "LOADED"
+    },
+    {
+      "file_id": 7,
+      "family": "employment",
+      "report_month": "202505",
+      "filename": "employment_202505_v4.parquet",
+      "version": "v4",
+      "sha256": "85b6acf57897fc3ee2b707cc680c0e28dc0237d4458b91e35e4fd2ba9e9c7933",
+      "row_count": 2255056,
+      "status": "LOADED"
+    },
+    {
+      "file_id": 8,
+      "family": "accessions",
+      "report_month": "202505",
+      "filename": "accessions_202505_v5.parquet",
+      "version": "v5",
+      "sha256": "a5fdde8b4cec21d42f7381540aa243401797809b2efad6cddbd562d03fe99c4d",
+      "row_count": 8813,
+      "status": "LOADED"
+    },
+    {
+      "file_id": 9,
+      "family": "separations",
+      "report_month": "202505",
+      "filename": "separations_202505_v5.parquet",
+      "version": "v5",
+      "sha256": "fdff45b1db43d8f76fb49a41950c46c2386f687c85326eb70281401370f891e0",
+      "row_count": 26415,
+      "status": "LOADED"
+    },
+    {
+      "file_id": 10,
+      "family": "employment",
+      "report_month": "202506",
+      "filename": "employment_202506_v4.parquet",
+      "version": "v4",
+      "sha256": "7175959b3a5fdf059baf80597699a16f3e15a4038414f78399cb543852161fd4",
+      "row_count": 2241780,
+      "status": "LOADED"
+    },
+    {
+      "file_id": 11,
+      "family": "accessions",
+      "report_month": "202506",
+      "filename": "accessions_202506_v5.parquet",
+      "version": "v5",
+      "sha256": "7e8456a8b5b8313d5e1763ca5cd685ed7521148c3086298283da900d971ccfab",
+      "row_count": 9954,
+      "status": "LOADED"
+    },
+    {
+      "file_id": 12,
+      "family": "separations",
+      "report_month": "202506",
+      "filename": "separations_202506_v5.parquet",
+      "version": "v5",
+      "sha256": "ae9a452de467c9e144236743b533d1dbc5fc81f3b6f345bce14f94eb76cf423e",
+      "row_count": 19947,
+      "status": "LOADED"
+    },
+    {
+      "file_id": 13,
+      "family": "employment",
+      "report_month": "202507",
+      "filename": "employment_202507_v4.parquet",
+      "version": "v4",
+      "sha256": "1878a97925dd9232e701f6624e9ec0718b91722c42c4dd291de2a508d8026d38",
+      "row_count": 2224444,
+      "status": "LOADED"
+    },
+    {
+      "file_id": 14,
+      "family": "accessions",
+      "report_month": "202507",
+      "filename": "accessions_202507_v5.parquet",
+      "version": "v5",
+      "sha256": "18955760520fab91bc9b858311f499c9fbd6c4f4322b48a17b37eb37ff45ebe8",
+      "row_count": 7760,
+      "status": "LOADED"
+    },
+    {
+      "file_id": 15,
+      "family": "separations",
+      "report_month": "202507",
+      "filename": "separations_202507_v5.parquet",
+      "version": "v5",
+      "sha256": "d08f2f2afdbab11bac6eabf1ca98a14b99c413be087f824c1064d579d09125d6",
+      "row_count": 22640,
+      "status": "LOADED"
+    }
+  ],
+  "monthly_kpis": [
+    {
+      "month_key": 202503,
+      "headcount": 2289192,
+      "accessions": 4862,
+      "separations": 22061
+    },
+    {
+      "month_key": 202504,
+      "headcount": 2271969,
+      "accessions": 7153,
+      "separations": 24088
+    },
+    {
+      "month_key": 202505,
+      "headcount": 2255056,
+      "accessions": 8813,
+      "separations": 26415
+    },
+    {
+      "month_key": 202506,
+      "headcount": 2241780,
+      "accessions": 9954,
+      "separations": 19947
+    },
+    {
+      "month_key": 202507,
+      "headcount": 2224444,
+      "accessions": 7760,
+      "separations": 22640
+    }
+  ],
+  "employment_sample": {
+    "file_id": 4,
+    "source_row_ordinal": 26,
+    "filename": "employment_202504_v4.parquet",
+    "report_month": "202504",
+    "agency_code": "AF",
+    "snapshot_yyyymm": "202504",
+    "raw_count": "1",
+    "count_value": 1,
+    "effective_month": null,
+    "dq_flags": [
+      "PAY_REDACTED"
+    ],
+    "report_month_key": 202504,
+    "snapshot_month_key": 202504,
+    "agency_key": 147,
+    "agency_lookup_state": "MATCHED_DERIVED"
+  },
+  "event_sample": {
+    "file_id": 15,
+    "source_row_ordinal": 837,
+    "filename": "separations_202507_v5.parquet",
+    "report_month": "202507",
+    "agency_code": "AG",
+    "raw_count": "1",
+    "raw_effective_month": "202307",
+    "count_value": 1,
+    "effective_month": "202307",
+    "dq_flags": [
+      "TIME_DIFFERS_FROM_REPORT"
+    ],
+    "report_month_key": 202507,
+    "effective_month_key": 202307,
+    "agency_key": 654,
+    "category_key": 73,
+    "category_code": "SD"
+  },
+  "agency_af_april": {
+    "month_key": 202504,
+    "agency_code": "AF",
+    "headcount": 170447,
+    "source_rows": 170447
+  },
+  "april_layers": [
+    {
+      "family": "accessions",
+      "source_rows": 7153,
+      "staging_rows": 7153,
+      "ods_rows": 7153,
+      "fact_rows": 7153
+    },
+    {
+      "family": "employment",
+      "source_rows": 2271969,
+      "staging_rows": 2271969,
+      "ods_rows": 2271969,
+      "fact_rows": 2271969
+    },
+    {
+      "family": "separations",
+      "source_rows": 24088,
+      "staging_rows": 24088,
+      "ods_rows": 24088,
+      "fact_rows": 24088
+    }
+  ],
+  "april_mart_groups": {
+    "mart.workforce_monthly": 120,
+    "mart.personnel_flows_monthly": 94,
+    "mart.personnel_flows_category_monthly": 410,
+    "mart.dq_coverage_monthly": 26,
+    "mart.personnel_action_timing_monthly": 4
+  },
+  "live_business": {
+    "dw.dim_month": {
+      "rows": 11,
+      "columns": [
+        "month_key",
+        "yyyymm",
+        "calendar_year",
+        "calendar_month"
+      ],
+      "sha256": "0ece14fd5f8b572f1d0b17702a67e320c927b7d7ddd295a1dd1ff924e75b21dd"
+    },
+    "dw.dim_agency": {
+      "rows": 651,
+      "columns": [
+        "month_key",
+        "agency_code",
+        "agency_label",
+        "provenance",
+        "verification_status"
+      ],
+      "sha256": "385ee01f65cb6c6239828c8cb35f981fcae2a0ce206865d54cc843010297a24f"
+    },
+    "dw.dim_action_category": {
+      "rows": 66,
+      "columns": [
+        "month_key",
+        "family",
+        "category_code",
+        "category_label",
+        "provenance",
+        "verification_status"
+      ],
+      "sha256": "cba3e8b4b348d9ea116244835f63c1b65f5586291932edc101f88e5b028a2384"
+    },
+    "mart.workforce_monthly": {
+      "rows": 640,
+      "columns": [
+        "month_key",
+        "agency_code",
+        "agency_label",
+        "headcount",
+        "source_rows"
+      ],
+      "sha256": "4ee6aae9c5b61b5c9a578c1ee5a3f738b0accbf09823ada5773d34fed43df0dc"
+    },
+    "mart.personnel_flows_monthly": {
+      "rows": 448,
+      "columns": [
+        "month_key",
+        "agency_code",
+        "agency_label",
+        "accessions",
+        "separations",
+        "net_actions",
+        "source_rows"
+      ],
+      "sha256": "dda867bf35ef6e277dcffbec02ff929b0d913cd5e93354f235905e6993627f02"
+    },
+    "mart.personnel_flows_category_monthly": {
+      "rows": 2106,
+      "columns": [
+        "month_key",
+        "agency_code",
+        "agency_label",
+        "family",
+        "category_code",
+        "category_label",
+        "events",
+        "source_rows"
+      ],
+      "sha256": "fa9dc36767b83a9a467b5f8c44c30c46b5adf326fa906d8155c1c9e8b2d12a1c"
+    },
+    "mart.dq_coverage_monthly": {
+      "rows": 109,
+      "columns": [
+        "month_key",
+        "family",
+        "lookup_field",
+        "lookup_status",
+        "reference_coverage",
+        "eligible_rows",
+        "official_matched_rows",
+        "official_coverage_pct",
+        "dw_total_rows",
+        "dw_matched_rows",
+        "dw_unknown_rows",
+        "dw_null_rows",
+        "dw_empty_rows",
+        "dw_redacted_rows"
+      ],
+      "sha256": "282f668ba1543de39ad49d65a242175473a495c0b0c51ce4071531a1135b3e19"
+    },
+    "mart.personnel_action_timing_monthly": {
+      "rows": 20,
+      "columns": [
+        "report_month_key",
+        "effective_month_key",
+        "family",
+        "actions"
+      ],
+      "sha256": "3b5a4455cab9cd488f604bf6f436f63b078d39167af04b0ae7c14ef8c9fe03b3"
+    }
+  },
+  "indexes": [
+    {
+      "schemaname": "dw",
+      "tablename": "dim_action_category",
+      "indexname": "dim_action_category_month_key_family_category_code_key",
+      "indexdef": "CREATE UNIQUE INDEX dim_action_category_month_key_family_category_code_key ON dw.dim_action_category USING btree (month_key, family, category_code)"
+    },
+    {
+      "schemaname": "dw",
+      "tablename": "dim_action_category",
+      "indexname": "dim_action_category_pkey",
+      "indexdef": "CREATE UNIQUE INDEX dim_action_category_pkey ON dw.dim_action_category USING btree (category_key)"
+    },
+    {
+      "schemaname": "dw",
+      "tablename": "dim_agency",
+      "indexname": "dim_agency_month_key_agency_code_key",
+      "indexdef": "CREATE UNIQUE INDEX dim_agency_month_key_agency_code_key ON dw.dim_agency USING btree (month_key, agency_code)"
+    },
+    {
+      "schemaname": "dw",
+      "tablename": "dim_agency",
+      "indexname": "dim_agency_pkey",
+      "indexdef": "CREATE UNIQUE INDEX dim_agency_pkey ON dw.dim_agency USING btree (agency_key)"
+    },
+    {
+      "schemaname": "dw",
+      "tablename": "dim_month",
+      "indexname": "dim_month_pkey",
+      "indexdef": "CREATE UNIQUE INDEX dim_month_pkey ON dw.dim_month USING btree (month_key)"
+    },
+    {
+      "schemaname": "dw",
+      "tablename": "dim_month",
+      "indexname": "dim_month_yyyymm_key",
+      "indexdef": "CREATE UNIQUE INDEX dim_month_yyyymm_key ON dw.dim_month USING btree (yyyymm)"
+    },
+    {
+      "schemaname": "dw",
+      "tablename": "fact_accessions",
+      "indexname": "fact_accessions_pkey",
+      "indexdef": "CREATE UNIQUE INDEX fact_accessions_pkey ON dw.fact_accessions USING btree (file_id, source_row_ordinal)"
+    },
+    {
+      "schemaname": "dw",
+      "tablename": "fact_accessions",
+      "indexname": "fact_accessions_report_agency",
+      "indexdef": "CREATE INDEX fact_accessions_report_agency ON dw.fact_accessions USING btree (report_month_key, agency_key)"
+    },
+    {
+      "schemaname": "dw",
+      "tablename": "fact_employment_snapshot",
+      "indexname": "fact_employment_snapshot_month_agency",
+      "indexdef": "CREATE INDEX fact_employment_snapshot_month_agency ON dw.fact_employment_snapshot USING btree (snapshot_month_key, agency_key)"
+    },
+    {
+      "schemaname": "dw",
+      "tablename": "fact_employment_snapshot",
+      "indexname": "fact_employment_snapshot_pkey",
+      "indexdef": "CREATE UNIQUE INDEX fact_employment_snapshot_pkey ON dw.fact_employment_snapshot USING btree (file_id, source_row_ordinal)"
+    },
+    {
+      "schemaname": "dw",
+      "tablename": "fact_separations",
+      "indexname": "fact_separations_pkey",
+      "indexdef": "CREATE UNIQUE INDEX fact_separations_pkey ON dw.fact_separations USING btree (file_id, source_row_ordinal)"
+    },
+    {
+      "schemaname": "dw",
+      "tablename": "fact_separations",
+      "indexname": "fact_separations_report_agency",
+      "indexdef": "CREATE INDEX fact_separations_report_agency ON dw.fact_separations USING btree (report_month_key, agency_key)"
+    },
+    {
+      "schemaname": "mart",
+      "tablename": "dq_coverage_monthly",
+      "indexname": "dq_coverage_monthly_pkey",
+      "indexdef": "CREATE UNIQUE INDEX dq_coverage_monthly_pkey ON mart.dq_coverage_monthly USING btree (month_key, family, lookup_field)"
+    },
+    {
+      "schemaname": "mart",
+      "tablename": "personnel_action_timing_monthly",
+      "indexname": "personnel_action_timing_monthly_pkey",
+      "indexdef": "CREATE UNIQUE INDEX personnel_action_timing_monthly_pkey ON mart.personnel_action_timing_monthly USING btree (report_month_key, effective_month_key, family)"
+    },
+    {
+      "schemaname": "mart",
+      "tablename": "personnel_flows_category_monthly",
+      "indexname": "personnel_flows_category_monthly_pkey",
+      "indexdef": "CREATE UNIQUE INDEX personnel_flows_category_monthly_pkey ON mart.personnel_flows_category_monthly USING btree (month_key, agency_key, family, category_key)"
+    },
+    {
+      "schemaname": "mart",
+      "tablename": "personnel_flows_monthly",
+      "indexname": "personnel_flows_monthly_pkey",
+      "indexdef": "CREATE UNIQUE INDEX personnel_flows_monthly_pkey ON mart.personnel_flows_monthly USING btree (month_key, agency_key)"
+    },
+    {
+      "schemaname": "mart",
+      "tablename": "workforce_monthly",
+      "indexname": "workforce_monthly_pkey",
+      "indexdef": "CREATE UNIQUE INDEX workforce_monthly_pkey ON mart.workforce_monthly USING btree (month_key, agency_key)"
+    }
+  ],
+  "ods_pay_states": [
+    {
+      "pay_state": "NULL",
+      "rows": 4547
+    },
+    {
+      "pay_state": "REDACTED",
+      "rows": 1049466
+    },
+    {
+      "pay_state": "VALUE",
+      "rows": 1217956
+    }
+  ],
+  "restored_current_g5": {
+    "dw.dim_month": {
+      "rows": 11,
+      "columns": [
+        "month_key",
+        "yyyymm",
+        "calendar_year",
+        "calendar_month"
+      ],
+      "sha256": "0ece14fd5f8b572f1d0b17702a67e320c927b7d7ddd295a1dd1ff924e75b21dd"
+    },
+    "dw.dim_agency": {
+      "rows": 651,
+      "columns": [
+        "month_key",
+        "agency_code",
+        "agency_label",
+        "provenance",
+        "verification_status"
+      ],
+      "sha256": "385ee01f65cb6c6239828c8cb35f981fcae2a0ce206865d54cc843010297a24f"
+    },
+    "dw.dim_action_category": {
+      "rows": 66,
+      "columns": [
+        "month_key",
+        "family",
+        "category_code",
+        "category_label",
+        "provenance",
+        "verification_status"
+      ],
+      "sha256": "cba3e8b4b348d9ea116244835f63c1b65f5586291932edc101f88e5b028a2384"
+    },
+    "mart.workforce_monthly": {
+      "rows": 640,
+      "columns": [
+        "month_key",
+        "agency_code",
+        "agency_label",
+        "headcount",
+        "source_rows"
+      ],
+      "sha256": "4ee6aae9c5b61b5c9a578c1ee5a3f738b0accbf09823ada5773d34fed43df0dc"
+    },
+    "mart.personnel_flows_monthly": {
+      "rows": 448,
+      "columns": [
+        "month_key",
+        "agency_code",
+        "agency_label",
+        "accessions",
+        "separations",
+        "net_actions",
+        "source_rows"
+      ],
+      "sha256": "dda867bf35ef6e277dcffbec02ff929b0d913cd5e93354f235905e6993627f02"
+    },
+    "mart.personnel_flows_category_monthly": {
+      "rows": 2106,
+      "columns": [
+        "month_key",
+        "agency_code",
+        "agency_label",
+        "family",
+        "category_code",
+        "category_label",
+        "events",
+        "source_rows"
+      ],
+      "sha256": "fa9dc36767b83a9a467b5f8c44c30c46b5adf326fa906d8155c1c9e8b2d12a1c"
+    },
+    "mart.dq_coverage_monthly": {
+      "rows": 109,
+      "columns": [
+        "month_key",
+        "family",
+        "lookup_field",
+        "lookup_status",
+        "reference_coverage",
+        "eligible_rows",
+        "official_matched_rows",
+        "official_coverage_pct",
+        "dw_total_rows",
+        "dw_matched_rows",
+        "dw_unknown_rows",
+        "dw_null_rows",
+        "dw_empty_rows",
+        "dw_redacted_rows"
+      ],
+      "sha256": "282f668ba1543de39ad49d65a242175473a495c0b0c51ce4071531a1135b3e19"
+    },
+    "mart.personnel_action_timing_monthly": {
+      "rows": 20,
+      "columns": [
+        "report_month_key",
+        "effective_month_key",
+        "family",
+        "actions"
+      ],
+      "sha256": "3b5a4455cab9cd488f604bf6f436f63b078d39167af04b0ae7c14ef8c9fe03b3"
+    }
+  },
+  "aggregate_equivalence": "ALL_EIGHT_TABLES_ALL_BUSINESS_COLUMNS_BY_NATURAL_KEY",
+  "finished_at": "2026-12-16T09:40:30.376442+00:00"
+}
